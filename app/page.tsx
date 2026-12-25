@@ -1357,7 +1357,7 @@ export default function Home() {
               </div>
             ) : filtered.map((q) => {
               const correct = isCorrect(q, scoredAnswers[q.id]);
-              return <details className={`review-item ${correct ? "right" : "wrong"}`} key={q.id}><summary><span aria-label={correct ? "Correct" : "Needs review"}>{correct ? "✓" : "×"}</span><b>{q.collection === "final-cram" ? `FC${q.legacyId}` : String(q.id).padStart(3, "0")}</b><p>{visiblePrompt(q)}</p><small>{q.topic}</small></summary><div className="review-content"><div><small>Your response</small><p>{responseLabel(q, scoredAnswers[q.id])}</p></div><div><small>Best answer</small><p>{correctLabel(q)}</p></div><div className="explanation"><small>Why</small><p>{q.explanation}</p><cite>{q.source}</cite></div>{studyTakeaway(q) && <div className="study-takeaway"><small>Study takeaway</small><p>{studyTakeaway(q)}</p></div>}{q.rationales?.length ? <div className="choice-review"><small>Choice-by-choice reasoning</small><ol>{q.rationales.map((_, index) => <li key={index}><b>{letters[index]}. {q.choices?.[index]}</b><p>{reviewRationale(q, index)}</p></li>)}</ol></div> : q.interactionRationale ? <div className="choice-review"><small>Interaction reasoning</small><p>{q.interactionRationale}</p></div> : null}</div></details>;
+              return <details className={`review-item ${correct ? "right" : "wrong"}`} key={q.id}><summary><span aria-label={correct ? "Correct" : "Needs review"}>{correct ? "✓" : "×"}</span><b>{q.collection === "final-cram" ? `FC${q.legacyId}` : String(q.id).padStart(3, "0")}</b><p>{visiblePrompt(q)}</p><small>{q.topic}</small></summary><div className="review-content">{q.figure && <img className="question-figure" src={q.figure.src} alt={q.figure.alt} width={640} height={260} loading="lazy" />}<div><small>Your response</small><p>{responseLabel(q, scoredAnswers[q.id])}</p></div><div><small>Best answer</small><p>{correctLabel(q)}</p></div><div className="explanation"><small>Why</small><p>{q.explanation}</p><cite>{q.source}</cite></div>{studyTakeaway(q) && <div className="study-takeaway"><small>Study takeaway</small><p>{studyTakeaway(q)}</p></div>}{q.rationales?.length ? <div className="choice-review"><small>Choice-by-choice reasoning</small><ol>{q.rationales.map((_, index) => <li key={index}><b>{letters[index]}. {q.choices?.[index]}</b><p>{reviewRationale(q, index)}</p></li>)}</ol></div> : q.interactionRationale ? <div className="choice-review"><small>Interaction reasoning</small><p>{q.interactionRationale}</p></div> : null}</div></details>;
             })}
           </div>
           <div className="results-actions">
@@ -1425,6 +1425,7 @@ export default function Home() {
           </div>
           {storageFailed && <p className="storage-warning" role="alert">This browser is not saving your progress. Keep this tab open until you finish.</p>}
           <h1 data-view-heading tabIndex={-1}><span className="sr-only">Question {currentIndex + 1} of {sessionTotal}. </span>{visiblePrompt(question)}</h1>
+          {question.figure && <img className="question-figure" src={question.figure.src} alt={question.figure.alt} width={640} height={260} />}
           {mode === "study" && <div className={`hint-key ${controlHeld || hintLens ? "active" : ""}`}>
             <div className="hint-instruction">
               <kbd>Ctrl</kbd>

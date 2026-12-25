@@ -1,10 +1,11 @@
-const CACHE_NAME = "aureum-study-hall-cts-v5";
+const CACHE_NAME = "aureum-study-hall-cts-v6";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./favicon-192.png",
   "./favicon-512.png",
+  "./figures/q232-termination.svg",
   "./audio/narration/manifest.json",
   "./audio/narration/pack.json",
   "./audio/narration/pack-cts-i.json",

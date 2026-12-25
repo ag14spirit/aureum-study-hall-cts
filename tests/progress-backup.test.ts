@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import test from "node:test";
 import {
   applyProgressBackup,
@@ -245,10 +246,12 @@ test("restores the last report per exam and ignores damaged ones", () => {
   assert.equal(readSavedReport(createMemoryStorage(), examConfigs.cts), null);
 });
 
-test("shows no Markdown markers in question text", () => {
+test("ships every picture a question refers to, and no Markdown markers", () => {
   for (const { id: examId, allQuestions } of Object.values(examConfigs)) {
     for (const question of allQuestions) {
       const label = `${examId} question ${question.id}`;
+      if (/following (picture|image|figure|photo)/i.test(question.prompt)) assert.ok(question.figure?.alt, `${label} refers to a picture it does not have`);
+      if (question.figure) assert.ok(existsSync(new URL(`../public/${question.figure.src}`, import.meta.url)), `${label} is missing its picture file`);
       assert.doesNotMatch(JSON.stringify(question), /\*\*|`/, `${label} shows Markdown markers`);
     }
   }

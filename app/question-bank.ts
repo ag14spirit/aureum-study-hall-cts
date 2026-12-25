@@ -32,6 +32,7 @@ export type BaseQuestion = {
   rationales?: string[];
   studyNote?: string;
   interactionRationale?: string;
+  figure?: { src: string; alt: string };
 };
 
 const HOTSPOT_IDS = new Set([6, 18, 31, 44, 56, 74, 91, 102, 118, 149, 176, 190, 196, 203, 210, 217, 224, 231, 238, 245, 252, 259, 266, 273, 280, 287, 294]);
@@ -682,6 +683,12 @@ const auditedOverrides: Record<number, Partial<BaseQuestion>> = {
     prompt: "For an uncompressed digital sample, what is the direct effect of increasing bit depth while sample rate and channel count remain unchanged?",
     choices: ["More quantization levels and a higher data rate", "Fewer quantization levels and a lower data rate", "A lower sample rate", "Automatic lossy compression"], answer: 0,
     explanation: "Each additional bit increases the number of representable amplitude levels and adds data per sample; it does not itself change sample rate or apply compression.",
+  },
+  232: {
+    figure: {
+      src: "./figures/q232-termination.svg",
+      alt: "Side and end views of a cable connector. A round metal collar has a curved slot cut into it, and a single pin sits in the center of the open end.",
+    },
   },
 };
 

@@ -202,6 +202,8 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
 .question-number button { min-height:38px; padding:6px 10px; border:0; background:transparent; color:var(--muted); cursor:pointer; font-size:12px; }
 .question-number button.flagged { color:var(--accent); font-weight:800; }
 .question-stage>h1 { max-width:1040px; font-size:clamp(32px,2.65vw,46px); line-height:1.18; letter-spacing:-.022em; margin-bottom:28px; }
+.question-figure { display:block; width:min(100%,560px); height:auto; margin:0 0 24px; border:1px solid var(--line); background:#fffdf7; }
+.review-content .question-figure { grid-column:1/-1; margin:0; }
 .hint-key { width:max-content; max-width:100%; display:flex; align-items:center; gap:9px; margin:-8px 0 18px auto; color:var(--muted); font-size:10px; letter-spacing:.04em; transition:.18s; }
 .hint-instruction { display:flex; align-items:center; gap:8px; min-width:0; }
 .hint-key kbd { min-width:36px; padding:5px 7px; border:1px solid #aaa79d; border-bottom-width:3px; border-radius:4px; background:#fffdf7; color:#444943; font:700 10px Arial,sans-serif; text-align:center; }
