@@ -158,7 +158,7 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
 .timer span { color:var(--muted); font-size:9px; text-transform:uppercase; letter-spacing:.15em; }
 .timer b { font-variant-numeric:tabular-nums; }
 .timer.urgent b { color:#a51f34; }
-.icon-btn,.navigator-btn { height:100%; border:0; border-right:1px solid var(--line); background:transparent; padding:0 20px; cursor:pointer; font-weight:700; }
+.sources-btn,.navigator-btn { height:100%; border:0; border-right:1px solid var(--line); background:transparent; padding:0 20px; cursor:pointer; font-weight:700; }
 .navigator-btn b { margin-left:10px; color:var(--accent); }
 .exam-layout { min-height:calc(100vh - 70px); width:100%; display:grid; grid-template-columns:264px minmax(0,1fr); }
 .exam-layout>* { min-width:0; }
@@ -194,8 +194,6 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
 .rail-end small { margin:0; color:#e8cf88; font-size:8px; letter-spacing:.1em; text-transform:uppercase; }
 .rail-end b { font-size:10px; }
 .rail-reopen { margin:0 0 16px; border:1px solid var(--gold); background:var(--accent-soft); color:var(--accent); padding:9px 12px; cursor:pointer; display:grid; gap:2px; text-align:left; font-size:10px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; }
-.rail-reopen small { color:inherit; font-size:8px; letter-spacing:.12em; opacity:.72; }
-.rail-reopen span { color:inherit; }
 .question-stage { width:min(100%,1320px); margin:0; padding:clamp(24px,3vw,44px) clamp(30px,4vw,72px) calc(var(--bar) + 40px); }
 .question-number { display:flex; align-items:center; justify-content:space-between; gap:12px; border-bottom:1px solid var(--line); padding-bottom:14px; margin-bottom:24px; }
 .question-number>span { color:var(--gold-dark); font:italic 17px Georgia,serif; letter-spacing:.12em; }
@@ -473,7 +471,7 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
   .integrity-note { grid-template-columns:1fr; gap:20px; }
   .local-progress { grid-template-columns:1fr; gap:24px; }
   .exam-header { grid-template-columns:auto 1fr auto; }
-  .exam-header .brand-button>span,.timer,.icon-btn,.shortcut-help { display:none; }
+  .exam-header .brand-button>span,.timer,.sources-btn,.shortcut-help { display:none; }
   .narrator-trigger { width:52px; min-height:48px; grid-template-columns:1fr; justify-items:center; }
   .narrator-trigger>span:nth-child(2),.narrator-trigger>em { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
   .mobile-timer { display:inline-block; }

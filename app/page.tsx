@@ -1345,6 +1345,7 @@ export default function Home() {
   }
 
   const correctNow = isCorrect(question, response);
+  const hasOptions = question.type !== "numeric" && question.type !== "order";
   const progress = ((currentIndex + 1) / orderedQuestions.length) * 100;
 
   return (
@@ -1355,7 +1356,7 @@ export default function Home() {
         <div className="header-progress" role="img" aria-label={`Question ${currentIndex + 1} of ${sessionTotal}`}><span aria-hidden="true" style={{ width: `${progress}%` }} /><b>{currentIndex + 1}</b><small>of {sessionTotal}</small></div>
         <div className="header-tools">
           {mode === "exam" && <div className={`timer ${timeLeft < 900 ? "urgent" : ""}`} role="timer" aria-label={`Time remaining ${formatTime(timeLeft)}`}><span>Time</span><b>{formatTime(timeLeft)}</b></div>}
-          <button type="button" className="icon-btn" onClick={() => setShowSources(true)} aria-label="Open sources">⌁</button>
+          <button type="button" className="sources-btn" onClick={() => setShowSources(true)}>Sources</button>
           <button type="button" className="navigator-btn" aria-label={`Navigator, ${sessionAnsweredCount}/${sessionTotal} answered`} onClick={() => setShowNavigator(true)}><span>Navigator</span> <b>{sessionAnsweredCount}/{sessionTotal}</b></button>
           <NarrationPlayer context="exam" question={question} reviewAvailable={mode === "study" && isChecked} answerHelp={mode === "study"} examId={selectedExam} />
         </div>
@@ -1383,12 +1384,12 @@ export default function Home() {
             <div className="rail-question-list" aria-label="Current question order">
               {orderedQuestions.map((item, index) => <button type="button" key={item.id} aria-current={currentIndex === index ? "step" : undefined} className={`${currentIndex === index ? "current" : ""} ${answered(item, answers[item.id]) ? "done" : ""} ${flagged.includes(item.id) ? "flag" : ""}`} onClick={() => goToQuestion(index)}><b>{index + 1}</b><span>{flagged.includes(item.id) ? "Flagged" : answered(item, answers[item.id]) ? "Answered" : "Open"}</span></button>)}
             </div>
-            <button type="button" className="rail-end" onClick={() => setShowSubmit(true)}><small>Finished for now?</small><b>End test &amp; see full report</b></button>
+            <button type="button" className="rail-end" onClick={() => setShowSubmit(true)}><small>Finished for now?</small><b>End session &amp; see full report</b></button>
           </div>
         </aside>
 
         <section className="question-stage" id="main-content" tabIndex={-1}>
-          {!railOpen && <button type="button" className="rail-reopen" onClick={() => setRailOpen(true)}><small>Click here to</small><span>Open question rail →</span></button>}
+          {!railOpen && <button type="button" className="rail-reopen" onClick={() => setRailOpen(true)}>Open question rail</button>}
           <div className="question-number">
             <span>{String(currentIndex + 1).padStart(3, "0")}</span>
             {mode === "exam" && <b className={`mobile-timer ${timeLeft < 900 ? "urgent" : ""}`} role="timer" aria-label={`Time remaining ${formatTime(timeLeft)}`}>{formatTime(timeLeft)}</b>}
@@ -1399,8 +1400,8 @@ export default function Home() {
           {mode === "study" && <div className={`hint-key ${controlHeld || hintLens ? "active" : ""}`}>
             <div className="hint-instruction">
               <kbd>Ctrl</kbd>
-              <span className="desktop-hint-copy">{hintLens ? "Answer help is on · choose an option to see why" : controlHeld ? "Answer help is active" : "Hold Control and point at an option to preview why"}</span>
-              <span className="touch-hint-copy">{hintLens ? "Answer help is on · tap an option to see why without answering" : <><b>Press and hold</b> any option to preview why</>}</span>
+              <span className="desktop-hint-copy">{hasOptions ? (hintLens ? "Answer help is on. Choose an option to see why." : controlHeld ? "Point at an option to see why" : "Hold Control and point at an option to see why") : (hintLens || controlHeld ? "The reasoning is shown below the activity" : "Hold Control to see the reasoning")}</span>
+              <span className="touch-hint-copy">{hasOptions ? (hintLens ? "Answer help is on. Tap an option to see why without answering." : <><b>Press and hold</b> any option to see why</>) : (hintLens ? "The reasoning is shown below the activity" : "Use Answer help to see the reasoning")}</span>
             </div>
             <button type="button" className={`hint-lens-btn ${hintLens ? "active" : ""}`} aria-pressed={hintLens} onClick={() => setHintLens((value) => !value)}><span aria-hidden="true">{hintLens ? "×" : "?"}</span>{hintLens ? "Close answer help" : "Answer help"}</button>
           </div>}
@@ -1524,7 +1525,7 @@ function Navigator({ orderedQuestions, current, answers, flagged, onChoose, onCl
 
 function SubmitModal({ total, answeredCount, flagged, onCancel, onSubmit }: { total: number; answeredCount: number; flagged: number; onCancel: () => void; onSubmit: () => void }) {
   const { panelRef, onBackdropMouseDown } = useModalDialog(onCancel);
-  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title"><span className="seal" aria-hidden="true">A</span><p className="eyebrow">Ready to score?</p><h2 id="submit-modal-title">End this {total}-question session</h2><p>You answered <b>{answeredCount}</b>, left <b>{total - answeredCount}</b> open, and flagged <b>{flagged}</b> for review. You will still receive a complete study report.</p><div><button type="button" className="secondary-btn" onClick={onCancel}>Keep working</button><button type="button" className="primary-btn" onClick={onSubmit}>End and score</button></div></section></div>;
+  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title"><span className="seal" aria-hidden="true">A</span><p className="eyebrow">Ready to score?</p><h2 id="submit-modal-title">End this {total}-question session</h2><p>You answered <b>{answeredCount}</b>, left <b>{total - answeredCount}</b> open, and flagged <b>{flagged}</b> for review.{total > answeredCount && " Open questions count as incorrect."} You will still receive a complete study report.</p><div><button type="button" className="secondary-btn" onClick={onCancel}>Keep working</button><button type="button" className="primary-btn" onClick={onSubmit}>End and score</button></div></section></div>;
 }
 
 function TimeUpModal({ total, answeredCount, onResults }: { total: number; answeredCount: number; onResults: () => void }) {
