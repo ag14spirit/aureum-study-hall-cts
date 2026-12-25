@@ -3898,7 +3898,7 @@
     "domain": "D",
     "task": "Test the AV System",
     "topic": "Loudspeaker Impedance Meter Verification Sequence",
-    "prompt": "Arrange the steps for verifying a distributed loudspeaker circuit with an AC impedance meter (`Z`-meter) in the correct order.",
+    "prompt": "Arrange the steps for verifying a distributed loudspeaker circuit with an AC impedance meter (Z-meter) in the correct order.",
     "steps": [
       "Disconnect the loudspeaker circuit completely from the power amplifier output terminals and calculate the expected total impedance (ZT)",
       "Select the appropriate ohm range on the AC impedance meter and calibrate the meter to that scale",
@@ -4245,7 +4245,7 @@
     "domain": "D",
     "task": "Wire the AV Equipment Rack",
     "topic": "Equal Parallel Loudspeaker Impedance Calculation",
-    "prompt": "Four identical 16-ohm low-impedance loudspeakers are wired in parallel (`+` to `+` and `−` to `−`) to a single amplifier channel. Calculate the total circuit impedance (ZT) in ohms.",
+    "prompt": "Four identical 16-ohm low-impedance loudspeakers are wired in parallel (+ to + and − to −) to a single amplifier channel. Calculate the total circuit impedance (ZT) in ohms.",
     "numericAnswer": 4,
     "tolerance": 0,
     "unit": "ohms",
@@ -4792,15 +4792,15 @@
       "Run route print, then run nbtstat -n to extract NetBIOS adapter names"
     ],
     "answer": 2,
-    "explanation": "Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running `arp -a`.",
+    "explanation": "Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running arp -a.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, pp. 306-307",
     "chapter": 12,
-    "studyNote": "Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running `arp -a`. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
+    "studyNote": "Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running arp -a. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: “Run ipconfig /all, then run netstat -r to query active route tables” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running `arp -a`. Best answer: Run ping 192.168.1.50 to populate the ARP cache, then run arp -a.",
-      "Not this one: “Run tracert 192.168.1.50, then run nslookup to resolve the host name” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running `arp -a`. Best answer: Run ping 192.168.1.50 to populate the ARP cache, then run arp -a.",
-      "Correct: Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running `arp -a`. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: “Run route print, then run nbtstat -n to extract NetBIOS adapter names” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running `arp -a`. Best answer: Run ping 192.168.1.50 to populate the ARP cache, then run arp -a."
+      "Not this one: “Run ipconfig /all, then run netstat -r to query active route tables” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running arp -a. Best answer: Run ping 192.168.1.50 to populate the ARP cache, then run arp -a.",
+      "Not this one: “Run tracert 192.168.1.50, then run nslookup to resolve the host name” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running arp -a. Best answer: Run ping 192.168.1.50 to populate the ARP cache, then run arp -a.",
+      "Correct: Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running arp -a. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
+      "Not this one: “Run route print, then run nbtstat -n to extract NetBIOS adapter names” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Pinging a known IP address on the local subnet forces the laptop's Address Resolution Protocol (ARP) table to cache the target's Layer 2 hardware address, which is then displayed by running arp -a. Best answer: Run ping 192.168.1.50 to populate the ARP cache, then run arp -a."
     ]
   },
   {
@@ -4817,15 +4817,15 @@
       "Twelve 8-bit binary nibbles; double-colon abbreviation may be placed at any block boundary"
     ],
     "answer": 0,
-    "explanation": "IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (`::`) may be used only once per address to avoid ambiguity.",
+    "explanation": "IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (::) may be used only once per address to avoid ambiguity.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, pp. 298-299",
     "chapter": 12,
-    "studyNote": "IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (`::`) may be used only once per address to avoid ambiguity. CTS-I cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
+    "studyNote": "IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (::) may be used only once per address to avoid ambiguity. CTS-I cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
     "rationales": [
-      "Correct: IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (`::`) may be used only once per address to avoid ambiguity. CTS-I cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
-      "Not this one: The choice “Four 32-bit decimal octets; double-colon…to twice per address” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (`::`) may be used only once per address to avoid ambiguity. Best answer: Eight 16-bit hexadecimal hextets; double-colon abbreviation may be used once per address.",
-      "Not this one: The choice “Six 16-bit octal blocks; double-colon…any all-zero hextet” relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (`::`) may be used only once per address to avoid ambiguity. Best answer: Eight 16-bit hexadecimal hextets; double-colon abbreviation may be used once per address.",
-      "Not this one: The choice “Twelve 8-bit binary nibbles; double-colon…at any block boundary” relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (`::`) may be used only once per address to avoid ambiguity. Best answer: Eight 16-bit hexadecimal hextets; double-colon abbreviation may be used once per address."
+      "Correct: IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (::) may be used only once per address to avoid ambiguity. CTS-I cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
+      "Not this one: The choice “Four 32-bit decimal octets; double-colon…to twice per address” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (::) may be used only once per address to avoid ambiguity. Best answer: Eight 16-bit hexadecimal hextets; double-colon abbreviation may be used once per address.",
+      "Not this one: The choice “Six 16-bit octal blocks; double-colon…any all-zero hextet” relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (::) may be used only once per address to avoid ambiguity. Best answer: Eight 16-bit hexadecimal hextets; double-colon abbreviation may be used once per address.",
+      "Not this one: The choice “Twelve 8-bit binary nibbles; double-colon…at any block boundary” relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: IPv6 addresses consist of eight 16-bit hexadecimal groups (hextets): 3 network hextets (48 bits), 1 subnet hextet (16 bits), and 4 host hextets (64 bits). A double colon (::) may be used only once per address to avoid ambiguity. Best answer: Eight 16-bit hexadecimal hextets; double-colon abbreviation may be used once per address."
     ]
   },
   {
@@ -4859,7 +4859,7 @@
     "domain": "D",
     "task": "Calibrate the AV System",
     "topic": "System Optimization Audio Gain Calibration Sequence (400 Hz + Piezo)",
-    "prompt": "Arrange the steps for setting electronic audio gain structure using the System Optimization method (`400 Hz` sine wave + piezo tweeter) in the proper order.",
+    "prompt": "Arrange the steps for setting electronic audio gain structure using the System Optimization method (400 Hz sine wave + piezo tweeter) in the proper order.",
     "steps": [
       "Turn power amplifiers OFF, neutralize all EQs/dynamics, inject a 400 Hz sine wave at 0 dBu into a mixer input, and connect a piezo tweeter (2–20 kHz) to the mixer output",
       "Raise the mixer master output until the piezo tweeter buzzes (clipping harmonics), then back off slightly until the piezo goes silent",
@@ -5782,15 +5782,15 @@
       "Hop 4 router drops or deprioritizes ICMP TTL-expired messages for security"
     ],
     "answer": 3,
-    "explanation": "If `tracert` reaches the final destination successfully, a `*` timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route.",
+    "explanation": "If tracert reaches the final destination successfully, a * timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, pp. 306-307",
     "chapter": 12,
-    "studyNote": "If `tracert` reaches the final destination successfully, a `*` timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
+    "studyNote": "If tracert reaches the final destination successfully, a * timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “The upstream gateway has dropped carrier…primary fiber link” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: If `tracert` reaches the final destination successfully, a `*` timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. Best answer: Hop 4 router drops or deprioritizes ICMP TTL-expired messages for security.",
-      "Not this one: The choice “A severe routing loop between Hop 3 and Hop…packet payloads” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: If `tracert` reaches the final destination successfully, a `*` timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. Best answer: Hop 4 router drops or deprioritizes ICMP TTL-expired messages for security.",
-      "Not this one: The choice “The destination server rejected the…MTU packet sizes” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: If `tracert` reaches the final destination successfully, a `*` timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. Best answer: Hop 4 router drops or deprioritizes ICMP TTL-expired messages for security.",
-      "Correct: If `tracert` reaches the final destination successfully, a `*` timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
+      "Not this one: The choice “The upstream gateway has dropped carrier…primary fiber link” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: If tracert reaches the final destination successfully, a * timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. Best answer: Hop 4 router drops or deprioritizes ICMP TTL-expired messages for security.",
+      "Not this one: The choice “A severe routing loop between Hop 3 and Hop…packet payloads” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: If tracert reaches the final destination successfully, a * timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. Best answer: Hop 4 router drops or deprioritizes ICMP TTL-expired messages for security.",
+      "Not this one: The choice “The destination server rejected the…MTU packet sizes” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: If tracert reaches the final destination successfully, a * timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. Best answer: Hop 4 router drops or deprioritizes ICMP TTL-expired messages for security.",
+      "Correct: If tracert reaches the final destination successfully, a * timeout at an intermediate router simply means that router's firewall/ACL blocks ICMP TTL-expired replies rather than indicating a broken route. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
     ]
   },
   {
@@ -6400,7 +6400,7 @@
     "type": "single",
     "domain": "D",
     "task": "Test the AV System",
-    "topic": "Loudspeaker Polarity Verification (`AP-108` Pulse Tester and Battery Test)",
+    "topic": "Loudspeaker Polarity Verification (AP-108 Pulse Tester and Battery Test)",
     "prompt": "Why must loudspeaker polarity be verified across all cabinets, and how does a DC battery touch confirm positive polarity?",
     "choices": [
       "Opposite polarity burns voice coils; positive DC voltage pulls the woofer cone inward toward magnet",
@@ -6409,15 +6409,15 @@
       "An out-of-phase speaker cancels low-frequency bass energy from adjacent speakers; an acoustic polarity pulse detector reads '+'"
     ],
     "answer": 3,
-    "explanation": "When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (`AP-108`), and positive DC voltage pushes a woofer cone outward.",
+    "explanation": "When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (AP-108), and positive DC voltage pushes a woofer cone outward.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, p. 268; Chapter 14, p. 350",
     "chapter": 14,
-    "studyNote": "When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (`AP-108`), and positive DC voltage pushes a woofer cone outward. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
+    "studyNote": "When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (AP-108), and positive DC voltage pushes a woofer cone outward. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “Opposite polarity burns voice coils;…inward toward magnet” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (`AP-108`), and positive DC voltage pushes a woofer cone outward. Best answer: An out-of-phase speaker cancels low-frequency bass energy from adjacent speakers; an acoustic polarity pulse detector reads '+'.",
-      "Not this one: The choice “Opposite polarity reduces impedance;…network capacitance” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (`AP-108`), and positive DC voltage pushes a woofer cone outward. Best answer: An out-of-phase speaker cancels low-frequency bass energy from adjacent speakers; an acoustic polarity pulse detector reads '+'.",
-      "Not this one: The choice “Opposite polarity distorts high…in the magnetic gap” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (`AP-108`), and positive DC voltage pushes a woofer cone outward. Best answer: An out-of-phase speaker cancels low-frequency bass energy from adjacent speakers; an acoustic polarity pulse detector reads '+'.",
-      "Correct: When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (`AP-108`), and positive DC voltage pushes a woofer cone outward. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
+      "Not this one: The choice “Opposite polarity burns voice coils;…inward toward magnet” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (AP-108), and positive DC voltage pushes a woofer cone outward. Best answer: An out-of-phase speaker cancels low-frequency bass energy from adjacent speakers; an acoustic polarity pulse detector reads '+'.",
+      "Not this one: The choice “Opposite polarity reduces impedance;…network capacitance” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (AP-108), and positive DC voltage pushes a woofer cone outward. Best answer: An out-of-phase speaker cancels low-frequency bass energy from adjacent speakers; an acoustic polarity pulse detector reads '+'.",
+      "Not this one: The choice “Opposite polarity distorts high…in the magnetic gap” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (AP-108), and positive DC voltage pushes a woofer cone outward. Best answer: An out-of-phase speaker cancels low-frequency bass energy from adjacent speakers; an acoustic polarity pulse detector reads '+'.",
+      "Correct: When one speaker in a pair is wired with reversed polarity, their low frequencies cancel acoustically; polarity pulse testers verify acoustic phase (AP-108), and positive DC voltage pushes a woofer cone outward. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
     ]
   },
   {
@@ -6425,7 +6425,7 @@
     "type": "single",
     "domain": "D",
     "task": "Test the AV System",
-    "topic": "Assistive Listening System (ALS) Induction Loop and T-Coil Verification (`AP-113`)",
+    "topic": "Assistive Listening System (ALS) Induction Loop and T-Coil Verification (AP-113)",
     "prompt": "How does an audio induction loop transmit signals to listeners, and what must be verified across the seating area under AP-113?",
     "choices": [
       "An RF transmitter broadcasts modulated FM subcarriers to dedicated pocket receivers; verify carrier frequency deviation",
@@ -6659,7 +6659,7 @@
     "type": "hotspot",
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
-    "topic": "Substantial / Practical Completion (`DOC-110`) versus Final Acceptance (`DOC-120`)",
+    "topic": "Substantial / Practical Completion (DOC-110) versus Final Acceptance (DOC-120)",
     "prompt": "Under ANSI/AVIXA 10:2013, how does Substantial Completion (DOC-110) differ from Final Acceptance (DOC-120)? Select the correct labeled region in the diagram.",
     "choices": [
       "Substantial Completion permits beneficial use; Final Acceptance confirms all contractual obligations are complete",
@@ -6743,7 +6743,7 @@
     "type": "connect",
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
-    "topic": "Demonstrating Button-by-Button Control Conformance (`100–106`)",
+    "topic": "Demonstrating Button-by-Button Control Conformance (100–106)",
     "prompt": "When demonstrating control system operation during closeout verification, which document serves as the authoritative performance benchmark? Draw the connection from the prompt node to the best destination.",
     "choices": [
       "The manufacturer standard application programming interface reference manual",
@@ -6818,7 +6818,7 @@
     "type": "single",
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
-    "topic": "Audio Coverage Uniformity Verification (`AP-114` / ANSI/AVIXA A102.01)",
+    "topic": "Audio Coverage Uniformity Verification (AP-114 / ANSI/AVIXA A102.01)",
     "prompt": "Which ANSI/AVIXA standard governs verification item AP-114 for early-arriving sound pressure level uniformity across listener areas?",
     "choices": [
       "ANSI/AVIXA A102.01 (Audio Coverage Uniformity in Listener Areas)",
@@ -7211,7 +7211,7 @@
     "type": "single",
     "domain": "E",
     "task": "Finalize AV Project Documentation",
-    "topic": "Drawings of Record (As-Builts) Definition (`DOC-111` / `DOC-115`)",
+    "topic": "Drawings of Record (As-Builts) Definition (DOC-111 / DOC-115)",
     "prompt": "What are Drawings of Record (as-built drawings) under ANSI/AVIXA 10:2013 closeout requirements?",
     "choices": [
       "Preliminary architectural concept drawings submitted during the initial schematic design bidding phase",
@@ -7236,7 +7236,7 @@
     "type": "single",
     "domain": "E",
     "task": "Finalize AV Project Documentation",
-    "topic": "Organizing Equipment Manuals in the Closeout Package (`DOC-117`)",
+    "topic": "Organizing Equipment Manuals in the Closeout Package (DOC-117)",
     "prompt": "What is best practice for organizing manufacturer equipment manuals in closeout documentation binders?",
     "choices": [
       "Bind manuals chronologically by product manufacture date, and retain all copies at integrator headquarters",
@@ -7270,15 +7270,15 @@
       "To synchronize cloud diagnostic profiles automatically during scheduled network firmware updates"
     ],
     "answer": 0,
-    "explanation": "Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (`DOC-116`).",
+    "explanation": "Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (DOC-116).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 385-387",
     "chapter": 16,
-    "studyNote": "Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (`DOC-116`). CTS-I cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
+    "studyNote": "Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (DOC-116). CTS-I cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
     "rationales": [
-      "Correct: Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (`DOC-116`). CTS-I cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
-      "Not this one: The choice “To satisfy local building department…registration” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (`DOC-116`). Best answer: To allow rapid system restoration if hardware fails, without re-engineering from scratch.",
-      "Not this one: The choice “To allow casual presenters to modify audio…room laptops” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (`DOC-116`). Best answer: To allow rapid system restoration if hardware fails, without re-engineering from scratch.",
-      "Not this one: The choice “To synchronize cloud diagnostic profiles…firmware updates” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (`DOC-116`). Best answer: To allow rapid system restoration if hardware fails, without re-engineering from scratch."
+      "Correct: Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (DOC-116). CTS-I cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
+      "Not this one: The choice “To satisfy local building department…registration” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (DOC-116). Best answer: To allow rapid system restoration if hardware fails, without re-engineering from scratch.",
+      "Not this one: The choice “To allow casual presenters to modify audio…room laptops” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (DOC-116). Best answer: To allow rapid system restoration if hardware fails, without re-engineering from scratch.",
+      "Not this one: The choice “To synchronize cloud diagnostic profiles…firmware updates” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (DOC-116). Best answer: To allow rapid system restoration if hardware fails, without re-engineering from scratch."
     ]
   },
   {
@@ -7286,7 +7286,7 @@
     "type": "hotspot",
     "domain": "E",
     "task": "Finalize AV Project Documentation",
-    "topic": "ANSI/AVIXA 10:2013 Wireless Frequency Licensing Permit (`DOC-103`)",
+    "topic": "ANSI/AVIXA 10:2013 Wireless Frequency Licensing Permit (DOC-103)",
     "prompt": "In ANSI/AVIXA 10:2013 documentation, what does item DOC-103 verify regarding wireless systems? Select the correct labeled region in the diagram.",
     "choices": [
       "Wireless microphone transmission range exceeds two hundred meters through concrete construction",
@@ -7345,7 +7345,7 @@
     "type": "single",
     "domain": "E",
     "task": "Finalize AV Project Documentation",
-    "topic": "Audio, Video, and Control Test Reports (`DOC-112`, `DOC-113`, `DOC-118`, `DOC-114`)",
+    "topic": "Audio, Video, and Control Test Reports (DOC-112, DOC-113, DOC-118, DOC-114)",
     "prompt": "Which quantitative commissioning reports must be finalized and delivered under ANSI/AVIXA 10:2013 closeout?",
     "choices": [
       "Acoustic noise criteria calculations, daily field progress logs, and equipment bills of lading",
@@ -7354,15 +7354,15 @@
       "Network penetration vulnerability scans, software patent disclosures, and employee safety records"
     ],
     "answer": 1,
-    "explanation": "ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (`DOC-112`), Control (`DOC-113`), and Video (`DOC-118`) test reports along with the comprehensive Final Commissioning Report (`DOC-114`).",
+    "explanation": "ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (DOC-112), Control (DOC-113), and Video (DOC-118) test reports along with the comprehensive Final Commissioning Report (DOC-114).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 384-385",
     "chapter": 16,
-    "studyNote": "ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (`DOC-112`), Control (`DOC-113`), and Video (`DOC-118`) test reports along with the comprehensive Final Commissioning Report (`DOC-114`). CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
+    "studyNote": "ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (DOC-112), Control (DOC-113), and Video (DOC-118) test reports along with the comprehensive Final Commissioning Report (DOC-114). CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “Acoustic noise criteria calculations, daily…bills of lading” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (`DOC-112`), Control (`DOC-113`), and Video (`DOC-118`) test reports along with the comprehensive Final Commissioning Report (`DOC-114`). Best answer: Audio, control, and video test reports, plus the final commissioning report.",
-      "Correct: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (`DOC-112`), Control (`DOC-113`), and Video (`DOC-118`) test reports along with the comprehensive Final Commissioning Report (`DOC-114`). CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “Structural anchor pull-test certifications,…line voltage charts” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (`DOC-112`), Control (`DOC-113`), and Video (`DOC-118`) test reports along with the comprehensive Final Commissioning Report (`DOC-114`). Best answer: Audio, control, and video test reports, plus the final commissioning report.",
-      "Not this one: The choice “Network penetration vulnerability scans,…safety records” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (`DOC-112`), Control (`DOC-113`), and Video (`DOC-118`) test reports along with the comprehensive Final Commissioning Report (`DOC-114`). Best answer: Audio, control, and video test reports, plus the final commissioning report."
+      "Not this one: The choice “Acoustic noise criteria calculations, daily…bills of lading” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (DOC-112), Control (DOC-113), and Video (DOC-118) test reports along with the comprehensive Final Commissioning Report (DOC-114). Best answer: Audio, control, and video test reports, plus the final commissioning report.",
+      "Correct: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (DOC-112), Control (DOC-113), and Video (DOC-118) test reports along with the comprehensive Final Commissioning Report (DOC-114). CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
+      "Not this one: The choice “Structural anchor pull-test certifications,…line voltage charts” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (DOC-112), Control (DOC-113), and Video (DOC-118) test reports along with the comprehensive Final Commissioning Report (DOC-114). Best answer: Audio, control, and video test reports, plus the final commissioning report.",
+      "Not this one: The choice “Network penetration vulnerability scans,…safety records” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (DOC-112), Control (DOC-113), and Video (DOC-118) test reports along with the comprehensive Final Commissioning Report (DOC-114). Best answer: Audio, control, and video test reports, plus the final commissioning report."
     ]
   },
   {
@@ -7370,7 +7370,7 @@
     "type": "connect",
     "domain": "E",
     "task": "Finalize AV Project Documentation",
-    "topic": "Warranty Activation and Transfer Documentation (`DOC-119`)",
+    "topic": "Warranty Activation and Transfer Documentation (DOC-119)",
     "prompt": "Under closeout item DOC-119, what must the integration firm complete regarding warranties? Draw the connection from the prompt node to the best destination.",
     "choices": [
       "Archive manufacturer warranty cards at integrator headquarters until warranty service is requested",
@@ -7445,7 +7445,7 @@
     "type": "single",
     "domain": "E",
     "task": "Finalize AV Project Documentation",
-    "topic": "Responsible Recycling When Client Declines Physical Paper Manuals (`DOC-117`)",
+    "topic": "Responsible Recycling When Client Declines Physical Paper Manuals (DOC-117)",
     "prompt": "If a client specifies digital manuals and declines printed paper booklets, what should the installer do?",
     "choices": [
       "Store unwanted paper manuals in empty spaces inside the equipment rack cabinet base",

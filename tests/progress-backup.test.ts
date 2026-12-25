@@ -244,3 +244,12 @@ test("restores the last report per exam and ignores damaged ones", () => {
   }
   assert.equal(readSavedReport(createMemoryStorage(), examConfigs.cts), null);
 });
+
+test("shows no Markdown markers in question text", () => {
+  for (const { id: examId, allQuestions } of Object.values(examConfigs)) {
+    for (const question of allQuestions) {
+      const label = `${examId} question ${question.id}`;
+      assert.doesNotMatch(JSON.stringify(question), /\*\*|`/, `${label} shows Markdown markers`);
+    }
+  }
+});

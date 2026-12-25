@@ -840,8 +840,13 @@ const termLessons: Record<string, string> = {
   "source output gain set too high": "is more likely to overload the next input and cause clipping than to require later stages to amplify their noise floor",
 };
 
+/** Some source files carry Markdown markers, which the app would show (and read aloud) as plain characters. */
+function stripMarkup(value: string) {
+  return value.replace(/\*\*|`/g, "");
+}
+
 function cleanText(value: string) {
-  return value
+  return stripMarkup(value)
     .replace(/^Applied scenario \d+:\s*/i, "")
     .replace(/\b(?:a\(n\)\s+|a\s+|the\s+)?the missing term or value\b/gi, "[…]")
     .replace(/\bW\s+hat\b/gi, "What")
@@ -964,7 +969,7 @@ function buildRationales(question: BaseQuestion, cueLabel = "CTS cue") {
 
 function enrichQuestion(question: BaseQuestion, applyCtsTaskMap = true, cueLabel = "CTS cue") {
   const task = applyCtsTaskMap ? (taskOverrides[question.id] ?? canonicalTasks[question.task] ?? question.task) : question.task;
-  const enriched = { ...question, task };
+  const enriched = { ...question, task, topic: stripMarkup(question.topic) };
   const note = enriched.studyNote ?? studyNote(enriched, cueLabel);
   return {
     ...enriched,
@@ -1024,6 +1029,8 @@ function normalizeFinalCramBank(rawQuestions: BaseQuestion[], cueLabel: string):
     prompt: cleanText(question.prompt),
     explanation: cleanText(question.explanation),
     choices: question.choices?.map(cleanText),
+    studyNote: question.studyNote && stripMarkup(question.studyNote),
+    rationales: question.rationales?.map(stripMarkup),
   }, false, cueLabel));
 }
 
