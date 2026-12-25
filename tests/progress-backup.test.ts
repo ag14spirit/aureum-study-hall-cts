@@ -8,6 +8,7 @@ import {
   NARRATION_PREFERENCES_KEY,
   parseAndValidateBackup,
   parseSessionCsv,
+  readSavedSession,
 } from "../app/progress-backup";
 import { examConfigs } from "../app/question-bank";
 
@@ -217,4 +218,15 @@ test("reconstructs a completed session and AttemptSummary from an exported CSV r
 
   const invalidCsv = parseSessionCsv("Name,Score\nAlice,100");
   assert.equal(invalidCsv.ok, false);
+});
+
+test("keeps first checked answers through a backup and rejects ones outside the session", () => {
+  const config = examConfigs.cts;
+  const storage = createMemoryStorage({
+    [config.storageKey]: JSON.stringify({ mode: "study", currentIndex: 0, answers: { 1: 2 }, firstAnswers: { 1: 0, 99: 1 }, questionIds: [1, 2], timeLeft: 0 }),
+  });
+  assert.deepEqual(readSavedSession(storage, config)?.firstAnswers, { 1: 0 });
+  const parsed = parseAndValidateBackup(JSON.stringify(buildProgressBackup(storage)));
+  assert.ok(parsed.ok);
+  assert.deepEqual(parsed.backup.exams.cts.activeSession?.firstAnswers, { 1: 0 });
 });

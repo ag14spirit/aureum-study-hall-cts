@@ -31,6 +31,8 @@ export type SavedSession = {
   sessionDuty: SessionDuty;
   sessionSeed: string;
   attemptStartedAt: string;
+  /** Study mode: the first answer checked for each question, which is the one that is scored. */
+  firstAnswers?: Record<number, AnswerValue>;
 };
 
 export type NarrationPreferences = {
@@ -130,6 +132,16 @@ function sanitizeAttempt(raw: unknown, examConfig: ExamConfig): AttemptSummary |
   };
 }
 
+function sanitizeAnswers(raw: unknown, questionSet: Set<number>): Record<number, AnswerValue> {
+  const answers: Record<number, AnswerValue> = {};
+  if (!isPlainObject(raw)) return answers;
+  for (const [key, val] of Object.entries(raw)) {
+    const id = Number(key);
+    if (Number.isInteger(id) && questionSet.has(id) && val !== undefined) answers[id] = val as AnswerValue;
+  }
+  return answers;
+}
+
 function sanitizeSavedSession(
   raw: unknown,
   examConfig: ExamConfig,
@@ -140,15 +152,8 @@ function sanitizeSavedSession(
   const questionSet = new Set(raw.questionIds);
   const safeIndex = Math.max(0, Math.min(raw.questionIds.length - 1, Math.floor(Number(raw.currentIndex) || 0)));
 
-  const answers: Record<number, AnswerValue> = {};
-  if (isPlainObject(raw.answers)) {
-    for (const [key, val] of Object.entries(raw.answers)) {
-      const id = Number(key);
-      if (Number.isInteger(id) && questionSet.has(id) && val !== undefined) {
-        answers[id] = val as AnswerValue;
-      }
-    }
-  }
+  const answers = sanitizeAnswers(raw.answers, questionSet);
+  const firstAnswers = sanitizeAnswers(raw.firstAnswers, questionSet);
 
   const filterIds = (list: unknown) => Array.isArray(list)
     ? Array.from(new Set(list.filter((id): id is number => typeof id === "number" && questionSet.has(id))))
@@ -177,6 +182,7 @@ function sanitizeSavedSession(
     sessionDuty,
     sessionSeed: typeof raw.sessionSeed === "string" ? raw.sessionSeed : "",
     attemptStartedAt: typeof raw.attemptStartedAt === "string" ? raw.attemptStartedAt : new Date().toISOString(),
+    ...(Object.keys(firstAnswers).length ? { firstAnswers } : {}),
   };
 }
 

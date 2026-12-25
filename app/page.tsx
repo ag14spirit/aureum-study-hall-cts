@@ -509,6 +509,7 @@ export default function Home() {
   const [flagged, setFlagged] = useState<number[]>([]);
   const [checked, setChecked] = useState<number[]>([]);
   const [timeLeft, setTimeLeft] = useState(examSeconds(OFFICIAL_EXAM_QUESTIONS));
+  const [firstAnswers, setFirstAnswers] = useState<Record<number, AnswerValue>>({});
   const [timeUp, setTimeUp] = useState(false);
   const [timeNotice, setTimeNotice] = useState("");
   const [savedSession, setSavedSession] = useState<SavedSession | null>(null);
@@ -595,8 +596,8 @@ export default function Home() {
 
   useEffect(() => {
     if (screen !== "exam") return;
-    safeSetStorage(activeStorageKey, JSON.stringify({ examId: selectedExam, mode, currentIndex, answers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt }));
-  }, [screen, activeStorageKey, selectedExam, mode, currentIndex, answers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt]);
+    safeSetStorage(activeStorageKey, JSON.stringify({ examId: selectedExam, mode, currentIndex, answers, firstAnswers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt }));
+  }, [screen, activeStorageKey, selectedExam, mode, currentIndex, answers, firstAnswers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt]);
 
   const timeLeftRef = useRef(timeLeft);
   timeLeftRef.current = timeLeft;
@@ -644,6 +645,13 @@ export default function Home() {
     setChecked((all) => all.filter((id) => id !== question.id));
   }, [question.id]);
 
+  const isChecked = checked.includes(question.id);
+
+  function checkAnswer() {
+    setFirstAnswers((all) => question.id in all ? all : { ...all, [question.id]: response });
+    setChecked((all) => all.includes(question.id) ? all : [...all, question.id]);
+  }
+
   useEffect(() => {
     const handleKeyboard = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
@@ -669,8 +677,10 @@ export default function Home() {
     return () => window.removeEventListener("keydown", handleKeyboard);
   }, [screen, showNavigator, showSubmit, showSources, timeUp, question, response, setResponse]);
 
-  const sessionAnsweredCount = useMemo(() => orderedQuestions.filter((q) => answered(q, answers[q.id])).length, [orderedQuestions, answers]);
-  const score = useMemo(() => orderedQuestions.filter((q) => isCorrect(q, answers[q.id])).length, [orderedQuestions, answers]);
+  // Study mode shows the answer after a check, so only the first checked answer is scored.
+  const scoredAnswers = useMemo(() => mode === "study" ? { ...answers, ...firstAnswers } : answers, [mode, answers, firstAnswers]);
+  const sessionAnsweredCount = useMemo(() => orderedQuestions.filter((q) => answered(q, scoredAnswers[q.id])).length, [orderedQuestions, scoredAnswers]);
+  const score = useMemo(() => orderedQuestions.filter((q) => isCorrect(q, scoredAnswers[q.id])).length, [orderedQuestions, scoredAnswers]);
 
   useEffect(() => {
     if (screen !== "results" || !attemptStartedAt || orderedQuestions.length === 0) return;
@@ -713,6 +723,7 @@ export default function Home() {
     setCurrentIndex(0);
     setQuestionIds(nextOrder);
     setAnswers({});
+    setFirstAnswers({});
     setFlagged([]);
     setChecked([]);
     setControlHeld(false);
@@ -746,6 +757,7 @@ export default function Home() {
     setMode(saved.mode);
     setCurrentIndex(saved.currentIndex);
     setAnswers(saved.answers);
+    setFirstAnswers(saved.firstAnswers ?? {});
     setFlagged(saved.flagged);
     setChecked(saved.checked);
     setTimeLeft(saved.timeLeft);
@@ -795,7 +807,7 @@ export default function Home() {
   }
 
   function practiceMissed() {
-    const missedIds = orderedQuestions.filter((item) => !isCorrect(item, answers[item.id])).map((item) => item.id);
+    const missedIds = orderedQuestions.filter((item) => !isCorrect(item, scoredAnswers[item.id])).map((item) => item.id);
     if (!missedIds.length) return;
     setSessionDuty("all");
     requestStart("study", missedIds);
@@ -809,9 +821,9 @@ export default function Home() {
       item.domain,
       item.task,
       item.topic,
-      answered(item, answers[item.id]) ? responseLabel(item, answers[item.id]) : "Unanswered",
+      answered(item, scoredAnswers[item.id]) ? responseLabel(item, scoredAnswers[item.id]) : "Unanswered",
       correctLabel(item),
-      isCorrect(item, answers[item.id]) ? "Correct" : "Review",
+      isCorrect(item, scoredAnswers[item.id]) ? "Correct" : "Review",
       item.source,
     ].map(escapeCell).join(","));
     const csv = ["Position,Question ID,Exam area,Task,Topic,Your response,Best answer,Result,Source", ...rows].join("\n");
@@ -950,7 +962,9 @@ export default function Home() {
       ? sessionSize
       : Math.min(sessionSize, activeExam.questions.filter((item) => item.domain === sessionDuty && (sessionSize === 300 || item.type === "single")).length);
   const latestAttempt = history[0];
-  const bestAttempt = history.length ? Math.max(...history.map((attempt) => attempt.percent)) : null;
+  const bestPercent = (kind: Mode) => history.reduce<number | null>((best, attempt) => attempt.mode === kind && attempt.percent > (best ?? -1) ? attempt.percent : best, null);
+  const bestTimed = bestPercent("exam");
+  const bestStudy = bestPercent("study");
   const sessionTotal = orderedQuestions.length;
   const formatCounts = useMemo(() => {
     const bank = activeExam.questions;
@@ -1073,7 +1087,7 @@ export default function Home() {
           </div>
           <div className="progress-stats">
             <span><small>Completed</small><strong>{history.length}</strong><em>saved attempts</em></span>
-            <span><small>Best score</small><strong>{bestAttempt === null ? "—" : `${bestAttempt}%`}</strong><em>{bestAttempt === null ? "Complete a session" : "on this device"}</em></span>
+            <span><small>Best timed score</small><strong>{bestTimed === null ? "—" : `${bestTimed}%`}</strong><em>{bestStudy !== null ? `Best in study mode: ${bestStudy}%` : bestTimed === null ? "Complete a timed session" : "on this device"}</em></span>
             <span><small>Latest</small><strong>{latestAttempt ? `${latestAttempt.percent}%` : "—"}</strong><em>{latestAttempt ? `${latestAttempt.correct}/${latestAttempt.questions} correct` : "No result yet"}</em></span>
           </div>
         </section>
@@ -1099,11 +1113,11 @@ export default function Home() {
     const rating = percent >= 90 ? "Excellent" : percent >= 80 ? "Strong" : percent >= 70 ? "Developing" : percent >= 60 ? "Foundational" : "Needs focused review";
     const taskResults = Array.from(new Set(orderedQuestions.map((q) => q.task))).map((task) => {
       const set = orderedQuestions.filter((q) => q.task === task);
-      const correct = set.filter((q) => isCorrect(q, answers[q.id])).length;
-      const attempted = set.filter((q) => answered(q, answers[q.id])).length;
+      const correct = set.filter((q) => isCorrect(q, scoredAnswers[q.id])).length;
+      const attempted = set.filter((q) => answered(q, scoredAnswers[q.id])).length;
       return { task, correct, attempted, total: set.length, percent: Math.round((correct / set.length) * 100) };
     });
-    const filtered = orderedQuestions.filter((q) => reviewFilter === "all" ? true : reviewFilter === "missed" ? !isCorrect(q, answers[q.id]) : q.domain === reviewFilter);
+    const filtered = orderedQuestions.filter((q) => reviewFilter === "all" ? true : reviewFilter === "missed" ? !isCorrect(q, scoredAnswers[q.id]) : q.domain === reviewFilter);
     return (
       <main className={`results-page ${activeExam.themeClass}`}>
         <a className="skip-link" href="#main-content">Skip to results summary</a>
@@ -1127,7 +1141,7 @@ export default function Home() {
             {activeExam.domains.map((domain) => {
               const set = orderedQuestions.filter((q) => q.domain === domain);
               if (!set.length) return null;
-              const correct = set.filter((q) => isCorrect(q, answers[q.id])).length;
+              const correct = set.filter((q) => isCorrect(q, scoredAnswers[q.id])).length;
               const pct = Math.round(correct / set.length * 100);
               return <div className="domain-row" key={domain}><span className="domain-badge">{domain}</span><div><b>{activeExam.domainMeta[domain]?.name}</b><small>{correct} of {set.length} correct</small></div><div className="bar" aria-hidden="true"><i style={{ width: `${pct}%` }} /></div><strong>{pct}%</strong></div>;
             })}
@@ -1149,8 +1163,8 @@ export default function Home() {
                 {reviewFilter !== "all" && <button type="button" className="secondary-btn compact" onClick={() => setReviewFilter("all")}>Show all {sessionTotal} questions</button>}
               </div>
             ) : filtered.map((q) => {
-              const correct = isCorrect(q, answers[q.id]);
-              return <details className={`review-item ${correct ? "right" : "wrong"}`} key={q.id}><summary><span aria-label={correct ? "Correct" : "Needs review"}>{correct ? "✓" : "×"}</span><b>{q.collection === "final-cram" ? `FC${q.legacyId}` : String(q.id).padStart(3, "0")}</b><p>{visiblePrompt(q)}</p><small>{q.topic}</small></summary><div className="review-content"><div><small>Your response</small><p>{responseLabel(q, answers[q.id])}</p></div><div><small>Best answer</small><p>{correctLabel(q)}</p></div><div className="explanation"><small>Why</small><p>{q.explanation}</p><cite>{q.source}</cite></div><div className="study-takeaway"><small>Study takeaway</small><p>{q.studyNote ?? q.explanation}</p></div>{q.rationales?.length ? <div className="choice-review"><small>Choice-by-choice reasoning</small><ol>{q.rationales.map((rationale, index) => <li key={index}><b>{letters[index]}. {q.choices?.[index]}</b><p>{rationale}</p></li>)}</ol></div> : q.interactionRationale ? <div className="choice-review"><small>Interaction reasoning</small><p>{q.interactionRationale}</p></div> : null}</div></details>;
+              const correct = isCorrect(q, scoredAnswers[q.id]);
+              return <details className={`review-item ${correct ? "right" : "wrong"}`} key={q.id}><summary><span aria-label={correct ? "Correct" : "Needs review"}>{correct ? "✓" : "×"}</span><b>{q.collection === "final-cram" ? `FC${q.legacyId}` : String(q.id).padStart(3, "0")}</b><p>{visiblePrompt(q)}</p><small>{q.topic}</small></summary><div className="review-content"><div><small>Your response</small><p>{responseLabel(q, scoredAnswers[q.id])}</p></div><div><small>Best answer</small><p>{correctLabel(q)}</p></div><div className="explanation"><small>Why</small><p>{q.explanation}</p><cite>{q.source}</cite></div><div className="study-takeaway"><small>Study takeaway</small><p>{q.studyNote ?? q.explanation}</p></div>{q.rationales?.length ? <div className="choice-review"><small>Choice-by-choice reasoning</small><ol>{q.rationales.map((rationale, index) => <li key={index}><b>{letters[index]}. {q.choices?.[index]}</b><p>{rationale}</p></li>)}</ol></div> : q.interactionRationale ? <div className="choice-review"><small>Interaction reasoning</small><p>{q.interactionRationale}</p></div> : null}</div></details>;
             })}
           </div>
           <div className="results-actions">
@@ -1168,7 +1182,6 @@ export default function Home() {
     );
   }
 
-  const isChecked = checked.includes(question.id);
   const correctNow = isCorrect(question, response);
   const progress = ((currentIndex + 1) / orderedQuestions.length) * 100;
 
@@ -1232,12 +1245,13 @@ export default function Home() {
               <b>{correctNow ? "Correct." : "Not quite."}</b>
               {!correctNow && <p><strong>Best answer:</strong> {correctLabel(question)}</p>}
               <p>{question.studyNote ?? question.explanation}</p><cite>{question.source}</cite>
+              {question.id in firstAnswers && correctNow !== isCorrect(question, firstAnswers[question.id]) && <p>Your first checked answer is the one that counts toward your score.</p>}
             </div>
           )}
           <NarrationPlayer context="exam" question={question} reviewAvailable={mode === "study" && isChecked} answerHelp={mode === "study"} examId={selectedExam} />
           <footer className="question-actions">
             <button type="button" className="secondary-btn compact" disabled={currentIndex === 0} onClick={() => goToQuestion(currentIndex - 1)}>← Previous</button>
-            {mode === "study" && <button type="button" className="check-btn" disabled={!answered(question, response)} onClick={() => setChecked((all) => all.includes(question.id) ? all : [...all, question.id])}>Check answer</button>}
+            {mode === "study" && <button type="button" className="check-btn" disabled={!answered(question, response)} onClick={checkAnswer}>Check answer</button>}
             {currentIndex < orderedQuestions.length - 1 ? <button type="button" className="primary-btn compact" onClick={() => goToQuestion(currentIndex + 1)}>Next question →</button> : <button type="button" className="primary-btn compact" onClick={() => setShowSubmit(true)}>Submit all</button>}
           </footer>
         </section>
