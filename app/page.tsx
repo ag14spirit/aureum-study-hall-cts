@@ -261,6 +261,23 @@ function describeSession(session: SavedSession) {
   ].join(", ");
 }
 
+/** Moves focus in place: a hash link would add a browser history entry and trip the Back handling. */
+function SkipLink({ children }: { children: string }) {
+  return <a className="skip-link" href="#main-content" onClick={(event) => {
+    event.preventDefault();
+    const target = document.getElementById("main-content");
+    target?.focus({ preventScroll: true });
+    target?.scrollIntoView();
+  }}>{children}</a>;
+}
+
+type HistoryEntry = { aureum: Screen; examId: ExamId; restorable: boolean };
+
+function readHistoryEntry(): HistoryEntry | null {
+  const state = window.history.state as Partial<HistoryEntry> | null;
+  if (!state?.aureum || !state.examId || !EXAM_ORDER.includes(state.examId)) return null;
+  return state as HistoryEntry;
+}
 
 function useModalDialog(onClose: () => void) {
   const panelRef = useRef<HTMLElement | null>(null);
@@ -729,6 +746,24 @@ export default function Home() {
     setPendingStart(null);
   }
 
+  /** The start screen is always the entry beneath a session or report, so Back returns to it. */
+  function showScreen(next: "exam" | "results", examId: ExamId, restorable = true) {
+    const entry: HistoryEntry = { aureum: next, examId, restorable };
+    const current = readHistoryEntry();
+    if (current && current.aureum !== "start") window.history.replaceState(entry, "");
+    else window.history.pushState(entry, "");
+    setScreen(next);
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function goToStart() {
+    closeDialogs();
+    setScreen("start");
+    window.scrollTo({ top: 0, behavior: "auto" });
+    const current = readHistoryEntry();
+    if (current && current.aureum !== "start") window.history.back();
+  }
+
   function start(selectedMode: Mode, forcedOrder?: number[]) {
     const nextSeed = forcedOrder?.length && sessionSeed ? sessionSeed : newSessionSeed();
     const nextOrder = forcedOrder?.length
@@ -737,7 +772,6 @@ export default function Home() {
     setPendingStart(null);
     setStartNotice("");
     setMode(selectedMode);
-    setScreen("exam");
     setCurrentIndex(0);
     setQuestionIds(nextOrder);
     setAnswers({});
@@ -752,7 +786,7 @@ export default function Home() {
     setTimeNotice("");
     setSessionSeed(nextSeed);
     setAttemptStartedAt(new Date().toISOString());
-    window.scrollTo({ top: 0, behavior: "auto" });
+    showScreen("exam", selectedExam);
   }
 
   /** Starts right away unless that would erase a saved session with work in it. */
@@ -765,16 +799,17 @@ export default function Home() {
     else start(selectedMode, forcedOrder);
   }
 
-  function resume() {
+  function resume(examId: ExamId = selectedExam) {
     let saved: SavedSession | null = null;
-    try { saved = readSavedSession(localStorage, activeExam); } catch {}
+    try { saved = readSavedSession(localStorage, examConfigs[examId]); } catch {}
     setPendingStart(null);
     if (!saved) {
       setStartNotice("That saved session could not be opened. Your past attempts are still here.");
-      syncLocalRecord();
-      return;
+      syncLocalRecord(examId);
+      return false;
     }
     setStartNotice("");
+    setSelectedExam(examId);
     setMode(saved.mode);
     setCurrentIndex(saved.currentIndex);
     setAnswers(saved.answers);
@@ -791,11 +826,11 @@ export default function Home() {
     setSessionDuty(saved.sessionDuty);
     setSessionSeed(saved.sessionSeed || newSessionSeed());
     setAttemptStartedAt(saved.attemptStartedAt);
-    setScreen("exam");
-    window.scrollTo({ top: 0, behavior: "auto" });
+    showScreen("exam", examId);
+    return true;
   }
 
-  function openReport(report: { examId: ExamId; mode: Mode; questionIds: number[]; answers: Record<number, AnswerValue>; flagged?: number[]; timedOut?: boolean }) {
+  function openReport(report: { examId: ExamId; mode: Mode; questionIds: number[]; answers: Record<number, AnswerValue>; flagged?: number[]; timedOut?: boolean }, restorable: boolean) {
     setSelectedExam(report.examId);
     setMode(report.mode);
     setQuestionIds(report.questionIds);
@@ -808,15 +843,39 @@ export default function Home() {
     setTimedOut(Boolean(report.timedOut));
     setAttemptStartedAt("");
     setReviewFilter("missed");
-    setScreen("results");
-    window.scrollTo({ top: 0, behavior: "auto" });
+    showScreen("results", report.examId, restorable);
   }
 
-  function openSavedReport() {
+  function openSavedReport(examId: ExamId = selectedExam) {
     let report: SavedReport | null = null;
-    try { report = readSavedReport(localStorage, activeExam); } catch {}
-    if (report) openReport(report);
+    try { report = readSavedReport(localStorage, examConfigs[examId]); } catch {}
+    if (!report) return false;
+    openReport(report, true);
+    return true;
   }
+
+  // Browser Back and Forward move between the start screen, the session, and its report.
+  const restoreEntryRef = useRef<() => void>(() => {});
+  restoreEntryRef.current = () => {
+    const entry = readHistoryEntry();
+    closeDialogs();
+    setTimeUp(false);
+    if (entry?.aureum === "exam" && resume(entry.examId)) return;
+    if (entry?.aureum === "results" && entry.restorable && openSavedReport(entry.examId)) return;
+    window.history.replaceState({ aureum: "start", examId: selectedExam, restorable: true } satisfies HistoryEntry, "");
+    setScreen("start");
+  };
+  useEffect(() => {
+    const entry = readHistoryEntry();
+    // After a refresh, reopen a finished report. A session waits on the start screen with its clock paused.
+    if (!(entry?.aureum === "results" && entry.restorable && openSavedReport(entry.examId))) {
+      if (entry) setSelectedExam(entry.examId);
+      window.history.replaceState({ aureum: "start", examId: entry?.examId ?? "cts", restorable: true } satisfies HistoryEntry, "");
+    }
+    const handlePopState = () => restoreEntryRef.current();
+    window.addEventListener("popstate", handlePopState);
+    return () => window.removeEventListener("popstate", handlePopState);
+  }, []);
 
   function toggleFlag() {
     setFlagged((all) => all.includes(question.id) ? all.filter((id) => id !== question.id) : [...all, question.id]);
@@ -849,8 +908,7 @@ export default function Home() {
     setTimeUp(false);
     setTimedOut(ranOutOfTime);
     setReviewFilter("missed");
-    setScreen("results");
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    showScreen("results", selectedExam);
   }
 
   function practiceMissed() {
@@ -988,7 +1046,7 @@ export default function Home() {
 
   function openImportedCsvReport() {
     if (!importedCsvSession) return;
-    openReport({ ...importedCsvSession, mode: "study" });
+    openReport({ ...importedCsvSession, mode: "study" }, false);
   }
 
   const activeTotalQuestions = selectedExam === "cts" ? TOTAL_QUESTIONS : activeExam.questions.length;
@@ -1018,7 +1076,7 @@ export default function Home() {
   if (screen === "start") {
     return (
       <main className={`landing ${activeExam.themeClass}`}>
-        <a className="skip-link" href="#main-content">Skip to session builder</a>
+        <SkipLink>Skip to session builder</SkipLink>
         <section className="hero-shell">
           <div className="hero-top-bar">
             <div className="hero-kicker"><img className="seal" src="./favicon-512.png" alt="" /> Aureum Study Hall</div>
@@ -1158,9 +1216,9 @@ export default function Home() {
     const filtered = orderedQuestions.filter((q) => reviewFilter === "all" ? true : reviewFilter === "missed" ? !isCorrect(q, scoredAnswers[q.id]) : q.domain === reviewFilter);
     return (
       <main className={`results-page ${activeExam.themeClass}`}>
-        <a className="skip-link" href="#main-content">Skip to results summary</a>
+        <SkipLink>Skip to results summary</SkipLink>
         <header className="results-hero">
-          <button type="button" className="brand-button" onClick={() => setScreen("start")}><img className="seal small" src="./favicon-512.png" alt="" /> Aureum Study Hall <em className="header-exam-badge">{activeExam.code}</em></button>
+          <button type="button" className="brand-button" onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /> Aureum Study Hall <em className="header-exam-badge">{activeExam.code}</em></button>
           <button type="button" className="secondary-btn compact" onClick={() => setShowSources(true)}>Sources</button>
           <div className="score-ring" style={{ "--score": `${percent * 3.6}deg` } as React.CSSProperties} aria-label={`Overall score ${percent} percent, ${score} of ${sessionTotal} correct`}><div><strong>{percent}%</strong><span>{score} / {sessionTotal}</span></div></div>
           <p className="eyebrow">{activeExam.code} assessment complete</p>
@@ -1211,7 +1269,7 @@ export default function Home() {
             <button type="button" className="secondary-btn" onClick={() => requestStart(mode, questionIds)}>Retake this session</button>
             <button type="button" className="secondary-btn" onClick={downloadResults}>Download CSV report</button>
             <button type="button" className="secondary-btn" onClick={printResults}>Print / save PDF</button>
-            <button type="button" className="text-btn results-home" onClick={() => setScreen("start")}>Build another session</button>
+            <button type="button" className="text-btn results-home" onClick={goToStart}>Build another session</button>
           </div>
         </section>
         {pendingStart && <ReplaceSessionModal saved={pendingStart.saved} onCancel={() => setPendingStart(null)} onResume={() => resume()} onReplace={() => start(pendingStart.mode, pendingStart.forcedOrder)} />}
@@ -1226,9 +1284,9 @@ export default function Home() {
 
   return (
     <main className={`exam-page ${activeExam.themeClass}`}>
-      <a className="skip-link" href="#main-content">Skip to current question</a>
+      <SkipLink>Skip to current question</SkipLink>
       <header className="exam-header">
-        <button type="button" className="brand-button" aria-label={`Return to ${activeExam.code} session builder (progress is saved)`} onClick={() => setScreen("start")}><img className="seal small" src="./favicon-512.png" alt="" /><span>Aureum Study Hall</span><em className="header-exam-badge">{activeExam.code}</em></button>
+        <button type="button" className="brand-button" aria-label={`Return to ${activeExam.code} session builder (progress is saved)`} onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /><span>Aureum Study Hall</span><em className="header-exam-badge">{activeExam.code}</em></button>
         <div className="header-progress" aria-label={`Question ${currentIndex + 1} of ${sessionTotal}`}><span aria-hidden="true" style={{ width: `${progress}%` }} /><b>{currentIndex + 1}</b><small>of {sessionTotal}</small>{shuffleOn && <em>Set {sessionSeed}</em>}</div>
         <div className="header-tools">
           {mode === "exam" && <div className={`timer ${timeLeft < 900 ? "urgent" : ""}`} aria-label={`Time remaining ${formatTime(timeLeft)}`}><span>Time</span><b>{formatTime(timeLeft)}</b></div>}
