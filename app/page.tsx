@@ -235,12 +235,37 @@ function correctLabel(question: BaseQuestion) {
   return question.choices?.[Number(question.answer)] ?? "";
 }
 
+function isCorrectOption(question: BaseQuestion, index: number) {
+  if (question.type === "multi") return ((question.answer as number[]) ?? []).includes(index);
+  if (question.type === "hotspot") return question.hotspots?.[index]?.id === question.answer;
+  return Number(question.answer) === index;
+}
+
+function plainWords(text: string) {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+/** The study note without the explanation it often opens with, or null when nothing is left to add. */
+function studyTakeaway(question: BaseQuestion) {
+  const note = question.studyNote?.trim();
+  if (!note) return null;
+  const explanation = question.explanation.trim().replace(/[.;]+$/, "");
+  const extra = note.startsWith(explanation) ? note.slice(explanation.length).replace(/^[.;\s]+/, "") : note;
+  return extra && plainWords(extra) !== plainWords(explanation) ? extra : null;
+}
+
+/** One option's reasoning for the results review, which already shows the best answer and the explanation above it. */
+function reviewRationale(question: BaseQuestion, index: number) {
+  const rationale = question.rationales?.[index] ?? "";
+  if (isCorrectOption(question, index)) {
+    const reason = rationale.replace(/^Correct:\s*/i, "");
+    return plainWords(reason).startsWith(plainWords(question.explanation)) ? "Best answer, for the reason above." : `Best answer. ${reason}`;
+  }
+  return rationale.replace(/^Not this one:\s*/i, "").replace(/\s*(?:Decisive rule|Best answer):[\s\S]*$/, "");
+}
+
 function choiceRationale(question: BaseQuestion, index: number) {
-  const correct = question.type === "multi"
-    ? ((question.answer as number[]) ?? []).includes(index)
-    : question.type === "hotspot"
-      ? question.hotspots?.[index]?.id === question.answer
-      : Number(question.answer) === index;
+  const correct = isCorrectOption(question, index);
   const auditedRationale = question.rationales?.[index];
   if (auditedRationale) {
     const normalized = auditedRationale.replace(/^(Correct|Incorrect)\s*[:—-]\s*/i, "");
@@ -1251,8 +1276,11 @@ export default function Home() {
   if (screen === "results") {
     const percent = Math.round((score / sessionTotal) * 100);
     const attemptedAccuracy = sessionAnsweredCount ? Math.round((score / sessionAnsweredCount) * 100) : 0;
+    // An overall score says little when most questions are still open, so lead with accuracy instead.
+    const partial = sessionAnsweredCount < sessionTotal / 2;
+    const headline = partial ? attemptedAccuracy : percent;
     const incorrectAnswered = Math.max(0, sessionAnsweredCount - score);
-    const rating = percent >= 90 ? "Excellent" : percent >= 80 ? "Strong" : percent >= 70 ? "Developing" : percent >= 60 ? "Foundational" : "Needs focused review";
+    const rating = partial ? "Partial session" : percent >= 90 ? "Excellent" : percent >= 80 ? "Strong" : percent >= 70 ? "Developing" : percent >= 60 ? "Foundational" : "Needs focused review";
     const taskResults = Array.from(new Set(orderedQuestions.map((q) => q.task))).map((task) => {
       const set = orderedQuestions.filter((q) => q.task === task);
       const correct = set.filter((q) => isCorrect(q, scoredAnswers[q.id])).length;
@@ -1275,10 +1303,10 @@ export default function Home() {
             <button type="button" className="secondary-btn compact" onClick={() => setShowSources(true)}>Sources</button>
             <NarrationPlayer context="results" examId={selectedExam} />
           </div>
-          <p className="eyebrow">{activeExam.code} assessment complete</p>
-          <h1 data-view-heading tabIndex={-1}>{percent >= 80 ? "Strong command." : percent >= 70 ? "Building consistency." : "Your next study map is ready."}</h1>
+          <p className="eyebrow">{activeExam.code} session results</p>
+          <h1 data-view-heading tabIndex={-1}>{partial ? (sessionAnsweredCount === 0 ? "No questions answered yet." : `You answered ${sessionAnsweredCount} of ${sessionTotal}.`) : percent >= 80 ? "Strong command." : percent >= 70 ? "Building consistency." : "Your next study map is ready."}</h1>
           <p className="lede">Review the evidence behind every response, then retake with a clean slate when you are ready.</p>
-          <div className="score-ring" role="img" style={{ "--score": `${percent * 3.6}deg` } as React.CSSProperties} aria-label={`Overall score ${percent} percent, ${score} of ${sessionTotal} correct`}><div><strong>{percent}%</strong><span>{score} / {sessionTotal}</span></div></div>
+          <div className="score-ring" role="img" style={{ "--score": `${headline * 3.6}deg` } as React.CSSProperties} aria-label={partial ? `Answered accuracy ${attemptedAccuracy} percent, ${score} of ${sessionAnsweredCount} answered correctly` : `Overall score ${percent} percent, ${score} of ${sessionTotal} correct`}><div><strong>{headline}%</strong><span>{partial ? `${score} of ${sessionAnsweredCount} answered` : `${score} / ${sessionTotal}`}</span></div></div>
         </header>
         <section className="results-body" id="main-content" tabIndex={-1}>
           {storageFailed && <p className="storage-warning" role="alert">This browser is not saving data, so this report will be lost when you leave. Download the CSV report to keep it.</p>}
@@ -1329,7 +1357,7 @@ export default function Home() {
               </div>
             ) : filtered.map((q) => {
               const correct = isCorrect(q, scoredAnswers[q.id]);
-              return <details className={`review-item ${correct ? "right" : "wrong"}`} key={q.id}><summary><span aria-label={correct ? "Correct" : "Needs review"}>{correct ? "✓" : "×"}</span><b>{q.collection === "final-cram" ? `FC${q.legacyId}` : String(q.id).padStart(3, "0")}</b><p>{visiblePrompt(q)}</p><small>{q.topic}</small></summary><div className="review-content"><div><small>Your response</small><p>{responseLabel(q, scoredAnswers[q.id])}</p></div><div><small>Best answer</small><p>{correctLabel(q)}</p></div><div className="explanation"><small>Why</small><p>{q.explanation}</p><cite>{q.source}</cite></div><div className="study-takeaway"><small>Study takeaway</small><p>{q.studyNote ?? q.explanation}</p></div>{q.rationales?.length ? <div className="choice-review"><small>Choice-by-choice reasoning</small><ol>{q.rationales.map((rationale, index) => <li key={index}><b>{letters[index]}. {q.choices?.[index]}</b><p>{rationale}</p></li>)}</ol></div> : q.interactionRationale ? <div className="choice-review"><small>Interaction reasoning</small><p>{q.interactionRationale}</p></div> : null}</div></details>;
+              return <details className={`review-item ${correct ? "right" : "wrong"}`} key={q.id}><summary><span aria-label={correct ? "Correct" : "Needs review"}>{correct ? "✓" : "×"}</span><b>{q.collection === "final-cram" ? `FC${q.legacyId}` : String(q.id).padStart(3, "0")}</b><p>{visiblePrompt(q)}</p><small>{q.topic}</small></summary><div className="review-content"><div><small>Your response</small><p>{responseLabel(q, scoredAnswers[q.id])}</p></div><div><small>Best answer</small><p>{correctLabel(q)}</p></div><div className="explanation"><small>Why</small><p>{q.explanation}</p><cite>{q.source}</cite></div>{studyTakeaway(q) && <div className="study-takeaway"><small>Study takeaway</small><p>{studyTakeaway(q)}</p></div>}{q.rationales?.length ? <div className="choice-review"><small>Choice-by-choice reasoning</small><ol>{q.rationales.map((_, index) => <li key={index}><b>{letters[index]}. {q.choices?.[index]}</b><p>{reviewRationale(q, index)}</p></li>)}</ol></div> : q.interactionRationale ? <div className="choice-review"><small>Interaction reasoning</small><p>{q.interactionRationale}</p></div> : null}</div></details>;
             })}
           </div>
           <div className="results-actions">
