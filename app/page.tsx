@@ -551,7 +551,7 @@ export default function Home() {
   const [hintLens, setHintLens] = useState(false);
   const [shuffleOn, setShuffleOn] = useState(true);
   const [questionIds, setQuestionIds] = useState<number[]>(standardQuestionIds);
-  const [railOpen, setRailOpen] = useState(true);
+  const [railOpen, setRailOpen] = useState(false);
   const [jumpValue, setJumpValue] = useState("");
   const [sessionSize, setSessionSize] = useState<SessionSize>(115);
   const [sessionDuty, setSessionDuty] = useState<SessionDuty>("all");
@@ -1347,22 +1347,24 @@ export default function Home() {
       <p className={`time-notice ${timeNotice ? "visible" : ""}`} role="status">{timeNotice}</p>
 
       <div className={`exam-layout ${railOpen ? "" : "rail-closed"}`}>
-        <aside className="question-meta" aria-label="Question blueprint metadata">
+        <aside className="question-meta" aria-label="Question rail">
           <div className="rail-head"><b>Question rail</b><button type="button" onClick={() => setRailOpen(false)} aria-label="Close question rail">×</button></div>
+          {mode === "study" && <div className="rail-blueprint">
           <span className="domain-badge large" aria-hidden="true">{question.domain}</span>
           <p className="eyebrow">Exam area {question.domain}</p>
-          <h3>{activeExam.domainMeta[question.domain]?.name}</h3>
+          <h2>{activeExam.domainMeta[question.domain]?.name}</h2>
           <div className="meta-rule" />
           <small>Blueprint task</small><p>{question.task}</p>
           <small>Topic</small><p>{question.topic}</p>
           <small>Question style</small><p>{questionStyle(question)}</p>
+          </div>}
           <div className="rail-navigator">
             <small>Jump to position</small>
             <form onSubmit={submitJump}><input aria-label="Question position" type="number" min="1" max={sessionTotal} value={jumpValue} onChange={(event) => setJumpValue(event.target.value)} placeholder={`1–${sessionTotal}`} /><button type="submit">Go</button></form>
             <div className="rail-list-head"><b>Current order</b><span>{shuffleOn ? "Shuffled" : "Standard"}</span></div>
             <p className="rail-click-hint">Click any question to move around</p>
             <div className="rail-question-list" aria-label="Current question order">
-              {orderedQuestions.map((item, index) => <button type="button" key={item.id} aria-current={currentIndex === index ? "step" : undefined} className={`${currentIndex === index ? "current" : ""} ${answered(item, answers[item.id]) ? "done" : ""} ${flagged.includes(item.id) ? "flag" : ""}`} onClick={() => goToQuestion(index)}><b>{index + 1}</b><span>{item.collection === "final-cram" ? `FC${item.legacyId}` : `Q${item.id}`} · {item.domain}</span></button>)}
+              {orderedQuestions.map((item, index) => <button type="button" key={item.id} aria-current={currentIndex === index ? "step" : undefined} className={`${currentIndex === index ? "current" : ""} ${answered(item, answers[item.id]) ? "done" : ""} ${flagged.includes(item.id) ? "flag" : ""}`} onClick={() => goToQuestion(index)}><b>{index + 1}</b><span>{flagged.includes(item.id) ? "Flagged" : answered(item, answers[item.id]) ? "Answered" : "Open"}</span></button>)}
             </div>
             <button type="button" className="rail-end" onClick={() => setShowSubmit(true)}><small>Finished for now?</small><b>End test &amp; see full report</b></button>
           </div>
@@ -1500,7 +1502,7 @@ function QuestionInput({ question, response, setResponse, moveStep, answerHelp, 
 
 function Navigator({ orderedQuestions, current, answers, flagged, onChoose, onClose, onSubmit }: { orderedQuestions: BaseQuestion[]; current: number; answers: Record<number, AnswerValue>; flagged: number[]; onChoose: (index: number) => void; onClose: () => void; onSubmit: () => void }) {
   const { panelRef, onBackdropMouseDown } = useModalDialog(onClose);
-  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="navigator-panel" role="dialog" aria-modal="true" aria-labelledby="navigator-modal-title"><div className="modal-head"><div><p className="eyebrow">Session navigator</p><h2 id="navigator-modal-title">{orderedQuestions.length} questions</h2></div><button type="button" onClick={onClose} aria-label="Close navigator">×</button></div><div className="legend"><span><i className="done" aria-hidden="true" />Answered</span><span><i className="flag" aria-hidden="true" />Flagged</span><span><i aria-hidden="true" />Open</span></div><div className="question-grid">{orderedQuestions.map((q, index) => <button type="button" key={q.id} aria-current={current === index ? "step" : undefined} className={`${answered(q, answers[q.id]) ? "done" : ""} ${flagged.includes(q.id) ? "flag" : ""} ${current === index ? "current" : ""}`} onClick={() => onChoose(index)} aria-label={`Position ${index + 1}, ${q.collection === "final-cram" ? `Final Cram question ${q.legacyId}` : `source question ${q.id}`}${answered(q, answers[q.id]) ? ", answered" : ", open"}${flagged.includes(q.id) ? ", flagged" : ""}`}>{q.collection === "final-cram" ? q.legacyId : q.id}</button>)}</div><div className="navigator-footer"><button type="button" className="secondary-btn compact" onClick={onClose}>Return to question</button><button type="button" className="primary-btn compact" onClick={onSubmit}>End session</button></div></section></div>;
+  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="navigator-panel" role="dialog" aria-modal="true" aria-labelledby="navigator-modal-title"><div className="modal-head"><div><p className="eyebrow">Session navigator</p><h2 id="navigator-modal-title">{orderedQuestions.length} questions</h2></div><button type="button" onClick={onClose} aria-label="Close navigator">×</button></div><div className="legend"><span><i className="done" aria-hidden="true" />Answered</span><span><i className="flag" aria-hidden="true" />Flagged</span><span><i aria-hidden="true" />Open</span></div><div className="question-grid">{orderedQuestions.map((q, index) => <button type="button" key={q.id} aria-current={current === index ? "step" : undefined} className={`${answered(q, answers[q.id]) ? "done" : ""} ${flagged.includes(q.id) ? "flag" : ""} ${current === index ? "current" : ""}`} onClick={() => onChoose(index)} aria-label={`Question ${index + 1}${answered(q, answers[q.id]) ? ", answered" : ", open"}${flagged.includes(q.id) ? ", flagged" : ""}`}>{index + 1}</button>)}</div><div className="navigator-footer"><button type="button" className="secondary-btn compact" onClick={onClose}>Return to question</button><button type="button" className="primary-btn compact" onClick={onSubmit}>End session</button></div></section></div>;
 }
 
 function SubmitModal({ total, answeredCount, flagged, onCancel, onSubmit }: { total: number; answeredCount: number; flagged: number; onCancel: () => void; onSubmit: () => void }) {

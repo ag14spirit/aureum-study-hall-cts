@@ -262,13 +262,17 @@ test("precaches the built files so the app opens offline after one visit", async
 });
 
 test("protects saved sessions and keeps timed mode exam-like", async () => {
-  const page = await readFile(new URL("app/page.tsx", root), "utf8");
+  const [page, css] = await Promise.all([
+    readFile(new URL("app/page.tsx", root), "utf8"),
+    readFile(new URL("app/globals.css", root), "utf8"),
+  ]);
 
   assert.match(page, /Replace your saved session\?/);
   assert.match(page, /Time is up/);
   assert.match(page, /hint=\{answerHelp \? choiceRationale\(question, index\) : null\}/, "timed options must never receive rationale text");
   assert.doesNotMatch(page, /hint=\{choiceRationale/);
   assert.match(page, /View last report/);
+  assert.match(css, /\.question-meta \{[^}]*overflow-y:auto/, "the question rail must scroll on short screens");
 });
 
 test("supports portable JSON progress backup export/import and CSV session restore", async () => {
