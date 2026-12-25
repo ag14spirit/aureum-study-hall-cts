@@ -329,14 +329,16 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
 .modal-head>button { width:42px; height:42px; border:1px solid var(--line); background:transparent; font-size:25px; cursor:pointer; }
 .legend { display:flex; gap:20px; margin-bottom:16px; color:#6c706a; font-size:11px; }
 .legend span { display:flex; align-items:center; gap:6px; }
-.legend i { width:12px; height:12px; border:1px solid #aaa; }
+.legend i { width:14px; height:14px; border:1px solid #aaa; }
 .legend i.done { background:var(--accent); }
-.legend i.flag { background:var(--gold); }
+.legend i.flag { box-shadow:inset 0 -4px var(--gold-dark); }
+.legend i.current { outline:2px solid var(--ink); outline-offset:1px; }
 .question-grid { display:grid; grid-template-columns:repeat(20,1fr); gap:6px; }
 .question-grid button { aspect-ratio:1; min-width:0; border:1px solid var(--line); background:#f1ede4; font-size:10px; cursor:pointer; }
 .question-grid button.done { background:var(--accent); color:#fff; }
-.question-grid button.flag { box-shadow:inset 0 -4px var(--gold); }
-.question-grid button.current { outline:3px solid var(--gold); outline-offset:1px; }
+.question-grid button.flag { box-shadow:inset 0 -4px var(--gold-dark); }
+.question-grid button.done.flag { box-shadow:inset 0 -4px var(--gold); }
+.question-grid button.current { outline:3px solid var(--ink); outline-offset:1px; }
 .navigator-panel { padding-bottom:0; }
 .navigator-footer { position:sticky; bottom:0; display:flex; justify-content:flex-end; gap:10px; margin:24px -34px 0; padding:14px 34px; border-top:1px solid var(--line); background:var(--cream); }
 .navigator-footer button { min-height:44px; }
