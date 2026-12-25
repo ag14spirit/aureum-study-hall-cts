@@ -1097,11 +1097,11 @@ export default function Home() {
 
   const activeTotalQuestions = selectedExam === "cts" ? TOTAL_QUESTIONS : activeExam.questions.length;
   const activeCramCount = selectedExam === "cts" ? finalCramQuestions.length : activeExam.finalCramQuestions.length;
-  const selectedQuestionCount = sessionSize === 75
-    ? activeCramCount
-    : sessionDuty === "all"
-      ? sessionSize
-      : Math.min(sessionSize, activeExam.questions.filter((item) => item.domain === sessionDuty && (sessionSize === 300 || item.type === "single")).length);
+  // Built with the real selection logic, because study mode can draw on more question types than timed mode.
+  const [timedCount, studyCount] = useMemo(
+    () => (["exam", "study"] as const).map((kind) => buildQuestionOrder(sessionSize, sessionDuty, false, kind, "preview", activeExam).length),
+    [sessionSize, sessionDuty, activeExam],
+  );
   const latestAttempt = history[0];
   const bestPercent = (kind: Mode) => history.reduce<number | null>((best, attempt) => attempt.mode === kind && attempt.percent > (best ?? -1) ? attempt.percent : best, null);
   const bestTimed = bestPercent("exam");
@@ -1164,7 +1164,7 @@ export default function Home() {
                   {SESSION_SIZES.map((size) => <button type="button" key={size} className={sessionSize === size ? "active" : ""} aria-pressed={sessionSize === size} onClick={() => setSessionSize(size)}><b>{size}</b><small>{size === 20 ? "Quick drill" : size === 60 ? "Deep practice" : size === 75 ? "Final cram" : size === 115 ? "Exam simulation" : "Full bank study"}</small></button>)}
                 </div>
                 <label className="duty-select"><span>Coverage</span><select disabled={sessionSize === 75} value={sessionSize === 75 ? "all" : sessionDuty} onChange={(event) => setSessionDuty(event.target.value as SessionDuty)}><option value="all">{sessionSize === 75 ? "Curated high-yield final review" : activeExam.coverageAllLabel}</option>{activeExam.domains.map((domain) => <option value={domain} key={domain}>Exam area {domain} — {activeExam.domainMeta[domain]?.name ?? domainMeta[domain as "A" | "B" | "C" | "D"]?.name}</option>)}</select></label>
-                <div className="session-preview" aria-live="polite"><b>{selectedQuestionCount} questions</b><span>{sessionSize === 300 ? "Untimed complete study" : `${formatTime(examSeconds(selectedQuestionCount))} timed pace`}</span><span>{sessionSize === 75 ? "75 newly edited single-best-answer questions" : sessionDuty === "all" ? "Blueprint balanced" : `Focused on exam area ${sessionDuty}`}</span></div>
+                <div className="session-preview" aria-live="polite"><b>{sessionSize === 300 ? studyCount : timedCount} questions</b>{sessionSize !== 300 && studyCount !== timedCount && <span>{studyCount} in study mode</span>}<span>{sessionSize === 300 ? "Untimed study" : `${formatTime(examSeconds(timedCount))} if timed`}</span><span>{sessionSize === 75 ? "Single-best-answer questions" : sessionDuty === "all" ? "Balanced across all exam areas" : `Exam area ${sessionDuty} only`}</span></div>
               </div>
               <div className="hero-actions">
                 <button type="button" className="primary-btn" onClick={() => requestStart(sessionSize === 300 ? "study" : "exam")}>{sessionSize === 300 ? "Begin full-bank study" : "Begin timed session"} <span aria-hidden="true">→</span></button>
@@ -1172,7 +1172,7 @@ export default function Home() {
               </div>
               <button type="button" className={`shuffle-toggle ${shuffleOn ? "active" : ""}`} role="switch" aria-checked={shuffleOn} onClick={() => setShuffleOn((value) => !value)}>
                 <span aria-hidden="true">⇄</span>
-                <span><b>Shuffle this session</b><small>{shuffleOn ? "On — a fresh, reproducible order will be created without duplicate question IDs." : "Off — questions follow the curated order."}</small></span>
+                <span><b>Shuffle this session</b><small>{shuffleOn ? "On: questions come in a random order." : "Off: questions follow the standard order."}</small></span>
                 <i aria-hidden="true"><em /></i>
               </button>
             </div>
@@ -1352,7 +1352,7 @@ export default function Home() {
       <SkipLink>Skip to current question</SkipLink>
       <header className="exam-header">
         <button type="button" className="brand-button" aria-label={`Aureum Study Hall ${activeExam.code}, return to the start screen. Progress is saved.`} onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /><span>Aureum Study Hall</span>{" "}<em className="header-exam-badge">{activeExam.code}</em></button>
-        <div className="header-progress" role="img" aria-label={`Question ${currentIndex + 1} of ${sessionTotal}`}><span aria-hidden="true" style={{ width: `${progress}%` }} /><b>{currentIndex + 1}</b><small>of {sessionTotal}</small>{shuffleOn && <em>Set {sessionSeed}</em>}</div>
+        <div className="header-progress" role="img" aria-label={`Question ${currentIndex + 1} of ${sessionTotal}`}><span aria-hidden="true" style={{ width: `${progress}%` }} /><b>{currentIndex + 1}</b><small>of {sessionTotal}</small></div>
         <div className="header-tools">
           {mode === "exam" && <div className={`timer ${timeLeft < 900 ? "urgent" : ""}`} role="timer" aria-label={`Time remaining ${formatTime(timeLeft)}`}><span>Time</span><b>{formatTime(timeLeft)}</b></div>}
           <button type="button" className="icon-btn" onClick={() => setShowSources(true)} aria-label="Open sources">⌁</button>

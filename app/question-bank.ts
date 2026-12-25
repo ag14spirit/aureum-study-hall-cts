@@ -1180,7 +1180,7 @@ export const examConfigs: Record<ExamId, ExamConfig> = {
     heroHeadline: ["Build the judgment", "behind the signal."],
     heroLede: "Free, independent practice grounded in the third-edition CTS Exam Guide and calibrated to the current four-duty outline. Your work stays on this device.",
     coverageAllLabel: "All four exam areas — blueprint balanced",
-    cardFlourish: "MM",
+    cardFlourish: "CTS",
     cardEyebrow: "Inside Aureum CTS",
     cardFinePrint: "The 115-question simulation uses the official 150-minute pace and only single-best-answer questions. Custom learning activities appear in study mode. Progress saves only in this browser.",
     integrityNote: "AVIXA states that the live CTS exam uses four response alternatives and one best answer. Timed practice now follows that response format. Labeled choices, matching, ordering, numeric, and multi-select exercises are clearly marked study activities—not actual or leaked exam questions. No practice tool can guarantee a pass or predict a live exam.",

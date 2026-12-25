@@ -153,7 +153,6 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
 .header-progress>span { position:absolute; height:3px; left:0; bottom:0; background:linear-gradient(90deg,var(--accent),var(--gold)); transition:width .3s; }
 .header-progress b { font:500 24px Georgia,serif; }
 .header-progress small { color:var(--muted); }
-.header-progress em { margin-left:8px; padding:4px 7px; border:1px solid var(--gold); color:var(--gold-dark); font:800 8px/1 Arial,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
 .header-tools { height:100%; display:flex; align-items:center; }
 .timer { padding:0 22px; display:grid; border-right:1px solid var(--line); }
 .timer span { color:var(--muted); font-size:9px; text-transform:uppercase; letter-spacing:.15em; }
@@ -528,7 +527,6 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
   .header-progress { gap:4px; }
   .header-progress b { font-size:21px; }
   .header-progress small { font-size:9px; }
-  .header-progress em { display:none; }
   .navigator-btn { padding:0 9px; }
   .header-tools .narrator-dock { margin:0 8px; }
   .header-tools .narrator-trigger { width:46px; min-height:46px; }
