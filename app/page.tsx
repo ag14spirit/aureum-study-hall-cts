@@ -686,9 +686,13 @@ export default function Home() {
   const isChecked = checked.includes(question.id);
   const isLastQuestion = currentIndex >= orderedQuestions.length - 1;
   const canCheck = mode === "study" && !isChecked && answered(question, response);
+  const nextButtonRef = useRef<HTMLButtonElement | null>(null);
+  const feedbackRef = useRef<HTMLDivElement | null>(null);
 
   function checkAnswer() {
     if (!canCheck) return;
+    // The Check button leaves the page once used, so hand keyboard focus to Next.
+    if (document.activeElement?.classList.contains("check-btn")) nextButtonRef.current?.focus();
     setFirstAnswers((all) => question.id in all ? all : { ...all, [question.id]: response });
     setChecked((all) => all.includes(question.id) ? all : [...all, question.id]);
   }
@@ -697,6 +701,10 @@ export default function Home() {
     if (isLastQuestion) setShowSubmit(true);
     else goToQuestion(currentIndex + 1);
   }
+
+  useEffect(() => {
+    if (isChecked) feedbackRef.current?.scrollIntoView({ block: "nearest" });
+  }, [isChecked, question.id]);
 
   useEffect(() => {
     const handleKeyboard = (event: KeyboardEvent) => {
@@ -1377,7 +1385,7 @@ export default function Home() {
           {question.type !== "single" && <div className="practice-format-note"><b>Study activity</b><span>This interaction teaches the concept in a hands-on format. The {activeExam.code} exam itself uses four choices and one best answer.</span></div>}
           <QuestionInput question={question} response={response} setResponse={setResponse} moveStep={moveStep} answerHelp={mode === "study"} controlHeld={mode === "study" && controlHeld} hintLens={mode === "study" && hintLens} examId={selectedExam} />
           {mode === "study" && isChecked && (
-            <div className={`feedback ${correctNow ? "correct" : "incorrect"}`} role="status" aria-live="polite">
+            <div ref={feedbackRef} className={`feedback ${correctNow ? "correct" : "incorrect"}`} role="status" aria-live="polite">
               <b>{correctNow ? "Correct." : "Not quite."}</b>
               {!correctNow && <p><strong>Best answer:</strong> {correctLabel(question)}</p>}
               <p>{question.studyNote ?? question.explanation}</p><cite>{question.source}</cite>
@@ -1395,15 +1403,14 @@ export default function Home() {
             <label><input type="checkbox" checked={shortcutsOn} onChange={(event) => { setShortcutsOn(event.target.checked); safeSetStorage(SHORTCUTS_KEY, event.target.checked ? "on" : "off"); }} /> Use these shortcuts</label>
           </details>
           <NarrationPlayer context="exam" question={question} reviewAvailable={mode === "study" && isChecked} answerHelp={mode === "study"} examId={selectedExam} />
-          <footer className="question-actions">
-            <button type="button" className="secondary-btn compact" disabled={currentIndex === 0} onClick={() => goToQuestion(currentIndex - 1)}>← Previous</button>
-            {mode === "study" && <button type="button" className="check-btn" disabled={!answered(question, response)} onClick={checkAnswer}>Check answer</button>}
-            {currentIndex < orderedQuestions.length - 1 ? <button type="button" className="primary-btn compact" onClick={() => goToQuestion(currentIndex + 1)}>Next question →</button> : <button type="button" className="primary-btn compact" onClick={() => setShowSubmit(true)}>Submit all</button>}
+          <footer className="action-bar">
+            <button type="button" className="secondary-btn compact" disabled={currentIndex === 0} onClick={() => goToQuestion(currentIndex - 1)}>Previous</button>
+            {mode === "study" && !isChecked && <button type="button" className={`${canCheck ? "primary-btn" : "secondary-btn"} compact check-btn`} disabled={!canCheck} onClick={checkAnswer}>Check answer</button>}
+            <button type="button" ref={nextButtonRef} className={`${canCheck ? "secondary-btn" : "primary-btn"} compact next-btn`} onClick={goNext}>{isLastQuestion ? "Finish" : "Next question"}</button>
           </footer>
         </section>
       </div>
 
-      <div className="bottom-rail"><button type="button" onClick={() => setShowNavigator(true)}><span aria-hidden="true" style={{ width: `${sessionAnsweredCount / sessionTotal * 100}%` }} />Answered {sessionAnsweredCount} · Flagged {flagged.length} · Open {sessionTotal - sessionAnsweredCount}</button></div>
       {showNavigator && <Navigator orderedQuestions={orderedQuestions} current={currentIndex} answers={answers} flagged={flagged} onChoose={(index) => { goToQuestion(index); setShowNavigator(false); }} onClose={() => setShowNavigator(false)} onSubmit={() => { setShowNavigator(false); setShowSubmit(true); }} />}
       {showSubmit && <SubmitModal total={sessionTotal} answeredCount={sessionAnsweredCount} flagged={flagged.length} onCancel={() => setShowSubmit(false)} onSubmit={() => submit()} />}
       {timeUp && <TimeUpModal total={sessionTotal} answeredCount={sessionAnsweredCount} onResults={() => submit(true)} />}
