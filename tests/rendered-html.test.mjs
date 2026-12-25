@@ -235,7 +235,7 @@ test("enforces WCAG 2.2 AA accessibility, modal focus trapping, LAN/private-brow
   assert.match(page, /role="status" aria-live="polite"/, "study-mode check-answer feedback must announce via polite live region");
   assert.match(page, /if \(event\.ctrlKey \|\| event\.metaKey \|\| event\.altKey\) return/, "modifier-chord shortcuts like Ctrl+1 must not select answers");
   assert.match(page, /crypto\.getRandomValues/, "session seed generator must fall back when crypto.randomUUID is unavailable over HTTP LAN");
-  assert.match(page, /start\(mode, questionIds\)/, "retaking a session must preserve study vs timed mode");
+  assert.match(page, /requestStart\(mode, questionIds\)/, "retaking a session must preserve study vs timed mode");
   assert.match(page, /className=\{`mobile-timer/, "timed mode must keep a visible timer on <=900px viewports");
 
   assert.match(player, /prepareSpeechText\(clip\.text\)/, "Web Speech fallback should use phonetic AV acronym rules");
@@ -259,6 +259,12 @@ test("precaches the built files so the app opens offline after one visit", async
   assert.ok(assets.some((path) => path.endsWith(".css")));
   assert.ok(assets.filter((path) => path.endsWith(".js")).length >= 5);
   await Promise.all(assets.map((path) => stat(new URL(`dist/${path.slice(2)}`, root))));
+});
+
+test("protects saved sessions and keeps timed mode exam-like", async () => {
+  const page = await readFile(new URL("app/page.tsx", root), "utf8");
+
+  assert.match(page, /Replace your saved session\?/);
 });
 
 test("supports portable JSON progress backup export/import and CSV session restore", async () => {

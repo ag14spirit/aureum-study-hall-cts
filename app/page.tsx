@@ -243,6 +243,18 @@ function choiceRationale(question: BaseQuestion, index: number) {
   return `Incorrect — “${label ?? "This option"}” does not fit the condition in the prompt; the guide-supported response is “${correctLabel(question)}.”`;
 }
 
+/** One line describing a saved session, shared by the resume card and the replace dialog. */
+function describeSession(session: SavedSession) {
+  const answeredCount = Object.values(session.answers).filter((value) => value !== null && value !== "").length;
+  return [
+    session.mode === "exam" ? "Timed" : "Study",
+    `question ${session.currentIndex + 1} of ${session.questionIds.length}`,
+    `${answeredCount} answered`,
+    ...(session.mode === "exam" ? [session.timeLeft > 0 ? `${formatTime(session.timeLeft)} left` : "time is up"] : []),
+  ].join(", ");
+}
+
+
 function useModalDialog(onClose: () => void) {
   const panelRef = useRef<HTMLElement | null>(null);
   const onCloseRef = useRef(onClose);
@@ -497,6 +509,7 @@ export default function Home() {
   const [checked, setChecked] = useState<number[]>([]);
   const [timeLeft, setTimeLeft] = useState(examSeconds(OFFICIAL_EXAM_QUESTIONS));
   const [savedSession, setSavedSession] = useState<SavedSession | null>(null);
+  const [pendingStart, setPendingStart] = useState<{ mode: Mode; forcedOrder?: number[]; saved: SavedSession } | null>(null);
   const [startNotice, setStartNotice] = useState("");
   const [showNavigator, setShowNavigator] = useState(false);
   const [showSubmit, setShowSubmit] = useState(false);
@@ -662,6 +675,7 @@ export default function Home() {
     const nextOrder = forcedOrder?.length
       ? [...forcedOrder]
       : buildQuestionOrder(sessionSize, sessionDuty, shuffleOn, selectedMode, nextSeed, activeExam);
+    setPendingStart(null);
     setStartNotice("");
     setMode(selectedMode);
     setScreen("exam");
@@ -678,9 +692,18 @@ export default function Home() {
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
+  /** Starts right away unless that would erase a saved session with work in it. */
+  function requestStart(selectedMode: Mode, forcedOrder?: number[]) {
+    let saved: SavedSession | null = null;
+    try { saved = readSavedSession(localStorage, activeExam); } catch {}
+    if (saved && (Object.keys(saved.answers).length || saved.flagged.length)) setPendingStart({ mode: selectedMode, forcedOrder, saved });
+    else start(selectedMode, forcedOrder);
+  }
+
   function resume() {
     let saved: SavedSession | null = null;
     try { saved = readSavedSession(localStorage, activeExam); } catch {}
+    setPendingStart(null);
     if (!saved) {
       setStartNotice("That saved session could not be opened. Your past attempts are still here.");
       syncLocalRecord();
@@ -739,7 +762,7 @@ export default function Home() {
     const missedIds = orderedQuestions.filter((item) => !isCorrect(item, answers[item.id])).map((item) => item.id);
     if (!missedIds.length) return;
     setSessionDuty("all");
-    start("study", missedIds);
+    requestStart("study", missedIds);
   }
 
   function downloadResults() {
@@ -936,6 +959,12 @@ export default function Home() {
               <p className="eyebrow">{activeExam.code}® practice • {activeTotalQuestions}-question mastery bank</p>
               <h1>{activeExam.heroHeadline[0]}<br />{activeExam.heroHeadline[1]}</h1>
               <p className="lede">{activeExam.heroLede}</p>
+              {savedSession && (
+                <div className="resume-card">
+                  <div><b>Paused session</b><span>{describeSession(savedSession)}{savedSession.mode === "exam" && savedSession.timeLeft > 0 ? ". The clock is paused." : ""}</span></div>
+                  <button type="button" className="secondary-btn compact" onClick={() => resume()}>Resume saved session</button>
+                </div>
+              )}
               {startNotice && <p className="start-notice" role="alert">{startNotice}</p>}
               <div className="session-builder" aria-label="Build a practice session">
                 <div className="builder-heading"><span aria-hidden="true">01</span><div><b>Choose your session</b><small>Start small, use the curated final review, simulate the official pace, or work the complete bank.</small></div></div>
@@ -946,9 +975,8 @@ export default function Home() {
                 <div className="session-preview" aria-live="polite"><b>{selectedQuestionCount} questions</b><span>{sessionSize === 300 ? "Untimed complete study" : `${formatTime(examSeconds(selectedQuestionCount))} timed pace`}</span><span>{sessionSize === 75 ? "75 newly edited single-best-answer questions" : sessionDuty === "all" ? "Blueprint balanced" : `Focused on exam area ${sessionDuty}`}</span></div>
               </div>
               <div className="hero-actions">
-                <button type="button" className="primary-btn" onClick={() => start(sessionSize === 300 ? "study" : "exam")}>{sessionSize === 300 ? "Begin full-bank study" : "Begin timed session"} <span aria-hidden="true">→</span></button>
-                <button type="button" className="secondary-btn" onClick={() => start("study")}>Open study mode</button>
-                {savedSession && <button type="button" className="text-btn" onClick={resume}>Resume saved session</button>}
+                <button type="button" className="primary-btn" onClick={() => requestStart(sessionSize === 300 ? "study" : "exam")}>{sessionSize === 300 ? "Begin full-bank study" : "Begin timed session"} <span aria-hidden="true">→</span></button>
+                <button type="button" className="secondary-btn" onClick={() => requestStart("study")}>Open study mode</button>
               </div>
               <button type="button" className={`shuffle-toggle ${shuffleOn ? "active" : ""}`} role="switch" aria-checked={shuffleOn} onClick={() => setShuffleOn((value) => !value)}>
                 <span aria-hidden="true">⇄</span>
@@ -1021,6 +1049,7 @@ export default function Home() {
           <p>{activeExam.integrityNote || "AVIXA states that the live CTS exam uses four response alternatives and one best answer. Timed practice now follows that response format."}</p>
           <button type="button" className="source-link" onClick={() => setShowSources(true)}>Review research sources ↗</button>
         </section>
+        {pendingStart && <ReplaceSessionModal saved={pendingStart.saved} onCancel={() => setPendingStart(null)} onResume={() => resume()} onReplace={() => start(pendingStart.mode, pendingStart.forcedOrder)} />}
         <NarrationPlayer context="landing" examId={selectedExam} />
         {showSources && <SourcesModal exam={activeExam} onClose={() => setShowSources(false)} />}
       </main>
@@ -1090,12 +1119,13 @@ export default function Home() {
           </div>
           <div className="results-actions">
             {score < sessionTotal && <button type="button" className="primary-btn" onClick={practiceMissed}>Practice {sessionTotal - score} review items</button>}
-            <button type="button" className="secondary-btn" onClick={() => start(mode, questionIds)}>Retake this session</button>
+            <button type="button" className="secondary-btn" onClick={() => requestStart(mode, questionIds)}>Retake this session</button>
             <button type="button" className="secondary-btn" onClick={downloadResults}>Download CSV report</button>
             <button type="button" className="secondary-btn" onClick={printResults}>Print / save PDF</button>
             <button type="button" className="text-btn results-home" onClick={() => setScreen("start")}>Build another session</button>
           </div>
         </section>
+        {pendingStart && <ReplaceSessionModal saved={pendingStart.saved} onCancel={() => setPendingStart(null)} onResume={() => resume()} onReplace={() => start(pendingStart.mode, pendingStart.forcedOrder)} />}
         <NarrationPlayer context="results" examId={selectedExam} />
         {showSources && <SourcesModal exam={activeExam} onClose={() => setShowSources(false)} />}
       </main>
@@ -1268,6 +1298,11 @@ function Navigator({ orderedQuestions, current, answers, flagged, onChoose, onCl
 function SubmitModal({ total, answeredCount, flagged, onCancel, onSubmit }: { total: number; answeredCount: number; flagged: number; onCancel: () => void; onSubmit: () => void }) {
   const { panelRef, onBackdropMouseDown } = useModalDialog(onCancel);
   return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title"><span className="seal" aria-hidden="true">A</span><p className="eyebrow">Ready to score?</p><h2 id="submit-modal-title">End this {total}-question session</h2><p>You answered <b>{answeredCount}</b>, left <b>{total - answeredCount}</b> open, and flagged <b>{flagged}</b> for review. You will still receive a complete study report.</p><div><button type="button" className="secondary-btn" onClick={onCancel}>Keep working</button><button type="button" className="primary-btn" onClick={onSubmit}>End and score</button></div></section></div>;
+}
+
+function ReplaceSessionModal({ saved, onCancel, onResume, onReplace }: { saved: SavedSession; onCancel: () => void; onResume: () => void; onReplace: () => void }) {
+  const { panelRef, onBackdropMouseDown } = useModalDialog(onCancel);
+  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="submit-modal" role="dialog" aria-modal="true" aria-labelledby="replace-modal-title" aria-describedby="replace-modal-copy"><h2 id="replace-modal-title">Replace your saved session?</h2><p id="replace-modal-copy">You have a paused session: {describeSession(saved)}. Starting a new one erases it.</p><div><button type="button" className="primary-btn" onClick={onResume}>Resume saved session</button><button type="button" className="secondary-btn" onClick={onReplace}>Replace and start new</button><button type="button" className="text-btn" onClick={onCancel}>Cancel</button></div></section></div>;
 }
 
 function SourcesModal({ exam = examConfigs.cts, onClose }: { exam?: ExamConfig; onClose: () => void }) {
