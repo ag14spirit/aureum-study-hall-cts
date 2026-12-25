@@ -266,6 +266,8 @@ test("protects saved sessions and keeps timed mode exam-like", async () => {
 
   assert.match(page, /Replace your saved session\?/);
   assert.match(page, /Time is up/);
+  assert.match(page, /hint=\{answerHelp \? choiceRationale\(question, index\) : null\}/, "timed options must never receive rationale text");
+  assert.doesNotMatch(page, /hint=\{choiceRationale/);
 });
 
 test("supports portable JSON progress backup export/import and CSV session restore", async () => {

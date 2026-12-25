@@ -36,7 +36,7 @@ function segmentAtProgress(clip: NarrationClip, progress: number) {
   return Math.max(0, clip.segments.length - 1);
 }
 
-export function NarrationPlayer({ context, question, reviewAvailable = false, examId = "cts" }: { context: NarrationContext; question?: BaseQuestion; reviewAvailable?: boolean; examId?: ExamId }) {
+export function NarrationPlayer({ context, question, reviewAvailable = false, answerHelp = true, examId = "cts" }: { context: NarrationContext; question?: BaseQuestion; reviewAvailable?: boolean; answerHelp?: boolean; examId?: ExamId }) {
   const [open, setOpen] = useState(false);
   const [enabled, setEnabled] = useState(false);
   const [autoRead, setAutoRead] = useState(false);
@@ -51,10 +51,12 @@ export function NarrationPlayer({ context, question, reviewAvailable = false, ex
   const questionClip = useMemo(() => contextClip(context, question, examId), [context, question, examId]);
   const reviewClip = useMemo(() => question ? reviewNarrationClip(question, examId) : null, [question, examId]);
   const guideClip = useMemo(() => {
+    // The recorded controls guide describes answer help, which timed sessions do not have.
+    if (context === "exam" && !answerHelp) return null;
     const clips = getInterfaceNarrationClips(examId);
     const suffix = context === "exam" ? "interface-exam-controls" : context === "landing" ? "interface-session-builder" : "";
     return suffix ? clips.find((clip) => clip.id.endsWith(suffix)) ?? null : null;
-  }, [context, examId]);
+  }, [answerHelp, context, examId]);
   const availableClipIds = useMemo(() => new Set(pack?.availableClipIds ?? []), [pack]);
   const packReady = pack?.status === "ready" || pack?.status === "partial";
   const speechSupported = typeof window !== "undefined" && "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
