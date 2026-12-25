@@ -265,6 +265,7 @@ test("protects saved sessions and keeps timed mode exam-like", async () => {
   const page = await readFile(new URL("app/page.tsx", root), "utf8");
 
   assert.match(page, /Replace your saved session\?/);
+  assert.match(page, /Time is up/);
 });
 
 test("supports portable JSON progress backup export/import and CSV session restore", async () => {

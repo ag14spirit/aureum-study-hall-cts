@@ -32,6 +32,7 @@ const OFFICIAL_EXAM_QUESTIONS = 115;
 const OFFICIAL_EXAM_SECONDS = 150 * 60;
 const SESSION_SIZES: SessionSize[] = [20, 60, 75, 115, 300];
 const DUTY_WEIGHTS: Record<"A" | "B" | "C" | "D", number> = { A: 0.35, B: 0.30, C: 0.15, D: 0.20 };
+const TIME_WARNINGS = [60, 5 * 60, 15 * 60];
 const letters = "ABCDE";
 const standardQuestionIds = questions.map((question) => question.id);
 const finalCramQuestionIds = finalCramQuestions.map((question) => question.id);
@@ -508,6 +509,8 @@ export default function Home() {
   const [flagged, setFlagged] = useState<number[]>([]);
   const [checked, setChecked] = useState<number[]>([]);
   const [timeLeft, setTimeLeft] = useState(examSeconds(OFFICIAL_EXAM_QUESTIONS));
+  const [timeUp, setTimeUp] = useState(false);
+  const [timeNotice, setTimeNotice] = useState("");
   const [savedSession, setSavedSession] = useState<SavedSession | null>(null);
   const [pendingStart, setPendingStart] = useState<{ mode: Mode; forcedOrder?: number[]; saved: SavedSession } | null>(null);
   const [startNotice, setStartNotice] = useState("");
@@ -595,20 +598,41 @@ export default function Home() {
     safeSetStorage(activeStorageKey, JSON.stringify({ examId: selectedExam, mode, currentIndex, answers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt }));
   }, [screen, activeStorageKey, selectedExam, mode, currentIndex, answers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt]);
 
+  const timeLeftRef = useRef(timeLeft);
+  timeLeftRef.current = timeLeft;
+
+  // Count toward a fixed deadline: browsers throttle or suspend intervals in hidden tabs.
   useEffect(() => {
-    if (screen !== "exam" || mode !== "exam") return;
-    const timer = window.setInterval(() => {
-      setTimeLeft((value) => {
-        if (value <= 1) {
-          window.clearInterval(timer);
-          setScreen("results");
-          return 0;
-        }
-        return value - 1;
-      });
-    }, 1000);
-    return () => window.clearInterval(timer);
-  }, [screen, mode]);
+    if (screen !== "exam" || mode !== "exam" || timeUp) return;
+    let previous = timeLeftRef.current;
+    const deadline = Date.now() + previous * 1000;
+    const tick = () => {
+      const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      setTimeLeft(left);
+      if (left === 0) {
+        closeDialogs();
+        setTimeNotice("");
+        setTimeUp(true);
+      } else if (TIME_WARNINGS.some((mark) => previous > mark && left <= mark)) {
+        const minutes = Math.ceil(left / 60);
+        setTimeNotice(`${minutes} minute${minutes === 1 ? "" : "s"} left`);
+      }
+      previous = left;
+    };
+    tick();
+    const timer = window.setInterval(tick, 1000);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", tick);
+    };
+  }, [screen, mode, timeUp, attemptStartedAt]);
+
+  useEffect(() => {
+    if (!timeNotice) return;
+    const timer = window.setTimeout(() => setTimeNotice(""), 10000);
+    return () => window.clearTimeout(timer);
+  }, [timeNotice]);
 
   useEffect(() => {
     if (screen !== "exam" || question.type !== "order" || answers[question.id]) return;
@@ -630,7 +654,7 @@ export default function Home() {
         return;
       }
       if (event.ctrlKey || event.metaKey || event.altKey) return;
-      if (screen !== "exam" || showNavigator || showSubmit || showSources || !/^[1-5]$/.test(event.key)) return;
+      if (screen !== "exam" || showNavigator || showSubmit || showSources || timeUp || !/^[1-5]$/.test(event.key)) return;
       if (event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement || event.target instanceof HTMLTextAreaElement) return;
       const index = Number(event.key) - 1;
       if (question.type === "single" && question.choices?.[index]) setResponse(index);
@@ -643,7 +667,7 @@ export default function Home() {
     };
     window.addEventListener("keydown", handleKeyboard);
     return () => window.removeEventListener("keydown", handleKeyboard);
-  }, [screen, showNavigator, showSubmit, showSources, question, response, setResponse]);
+  }, [screen, showNavigator, showSubmit, showSources, timeUp, question, response, setResponse]);
 
   const sessionAnsweredCount = useMemo(() => orderedQuestions.filter((q) => answered(q, answers[q.id])).length, [orderedQuestions, answers]);
   const score = useMemo(() => orderedQuestions.filter((q) => isCorrect(q, answers[q.id])).length, [orderedQuestions, answers]);
@@ -670,6 +694,13 @@ export default function Home() {
     safeRemoveStorage(activeStorageKey);
   }, [screen, attemptStartedAt, mode, orderedQuestions, sessionAnsweredCount, score, sessionDuty, selectedExam, activeHistoryKey, activeStorageKey]);
 
+  function closeDialogs() {
+    setShowNavigator(false);
+    setShowSubmit(false);
+    setShowSources(false);
+    setPendingStart(null);
+  }
+
   function start(selectedMode: Mode, forcedOrder?: number[]) {
     const nextSeed = forcedOrder?.length && sessionSeed ? sessionSeed : newSessionSeed();
     const nextOrder = forcedOrder?.length
@@ -687,6 +718,8 @@ export default function Home() {
     setControlHeld(false);
     setHintLens(false);
     setTimeLeft(examSeconds(nextOrder.length));
+    setTimeUp(false);
+    setTimeNotice("");
     setSessionSeed(nextSeed);
     setAttemptStartedAt(new Date().toISOString());
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -716,6 +749,8 @@ export default function Home() {
     setFlagged(saved.flagged);
     setChecked(saved.checked);
     setTimeLeft(saved.timeLeft);
+    setTimeUp(false);
+    setTimeNotice("");
     setQuestionIds(saved.questionIds);
     setShuffleOn(saved.shuffleOn);
     setSessionSize(saved.sessionSize);
@@ -753,7 +788,8 @@ export default function Home() {
   }
 
   function submit() {
-    setShowSubmit(false);
+    closeDialogs();
+    setTimeUp(false);
     setScreen("results");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -1149,6 +1185,8 @@ export default function Home() {
         </div>
       </header>
 
+      <p className={`time-notice ${timeNotice ? "visible" : ""}`} role="status">{timeNotice}</p>
+
       <div className={`exam-layout ${railOpen ? "" : "rail-closed"}`}>
         <aside className="question-meta" aria-label="Question blueprint metadata">
           <div className="rail-head"><b>Question rail</b><button type="button" onClick={() => setRailOpen(false)} aria-label="Close question rail">×</button></div>
@@ -1208,6 +1246,7 @@ export default function Home() {
       <div className="bottom-rail"><button type="button" onClick={() => setShowNavigator(true)}><span aria-hidden="true" style={{ width: `${sessionAnsweredCount / sessionTotal * 100}%` }} />Answered {sessionAnsweredCount} · Flagged {flagged.length} · Open {sessionTotal - sessionAnsweredCount}</button></div>
       {showNavigator && <Navigator orderedQuestions={orderedQuestions} current={currentIndex} answers={answers} flagged={flagged} onChoose={(index) => { goToQuestion(index); setShowNavigator(false); }} onClose={() => setShowNavigator(false)} onSubmit={() => { setShowNavigator(false); setShowSubmit(true); }} />}
       {showSubmit && <SubmitModal total={sessionTotal} answeredCount={sessionAnsweredCount} flagged={flagged.length} onCancel={() => setShowSubmit(false)} onSubmit={submit} />}
+      {timeUp && <TimeUpModal total={sessionTotal} answeredCount={sessionAnsweredCount} onResults={submit} />}
       {showSources && <SourcesModal exam={activeExam} onClose={() => setShowSources(false)} />}
     </main>
   );
@@ -1298,6 +1337,12 @@ function Navigator({ orderedQuestions, current, answers, flagged, onChoose, onCl
 function SubmitModal({ total, answeredCount, flagged, onCancel, onSubmit }: { total: number; answeredCount: number; flagged: number; onCancel: () => void; onSubmit: () => void }) {
   const { panelRef, onBackdropMouseDown } = useModalDialog(onCancel);
   return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title"><span className="seal" aria-hidden="true">A</span><p className="eyebrow">Ready to score?</p><h2 id="submit-modal-title">End this {total}-question session</h2><p>You answered <b>{answeredCount}</b>, left <b>{total - answeredCount}</b> open, and flagged <b>{flagged}</b> for review. You will still receive a complete study report.</p><div><button type="button" className="secondary-btn" onClick={onCancel}>Keep working</button><button type="button" className="primary-btn" onClick={onSubmit}>End and score</button></div></section></div>;
+}
+
+function TimeUpModal({ total, answeredCount, onResults }: { total: number; answeredCount: number; onResults: () => void }) {
+  const { panelRef } = useModalDialog(onResults);
+  const open = total - answeredCount;
+  return <div className="modal-backdrop"><section ref={panelRef} tabIndex={-1} className="submit-modal" role="dialog" aria-modal="true" aria-labelledby="time-up-title" aria-describedby="time-up-copy"><h2 id="time-up-title">Time is up</h2><p id="time-up-copy">Your answers are saved. You answered <b>{answeredCount}</b> of <b>{total}</b> questions.{open > 0 && ` The ${open} left open count${open === 1 ? "s" : ""} as incorrect.`}</p><div><button type="button" className="primary-btn" onClick={onResults}>See results</button></div></section></div>;
 }
 
 function ReplaceSessionModal({ saved, onCancel, onResume, onReplace }: { saved: SavedSession; onCancel: () => void; onResume: () => void; onReplace: () => void }) {

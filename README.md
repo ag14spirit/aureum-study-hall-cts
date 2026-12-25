@@ -8,7 +8,7 @@ Aureum Study Hall is a free, independent study series. This release expands the 
 
 - 20-question quick drills, 60-question deep practice, a curated Final Cram 75, a 115-question / 150-minute simulation, or the complete 300-question mastery bank.
 - Trinary exam switcher (`CTS` | `CTS-I` | `CTS-D`, defaulting to `CTS`) with blueprint-balanced sessions or focused practice for any exam area (`A–D` for CTS and CTS-D; `A–F` for CTS-I).
-- Exam-faithful timed sessions with four choices and one best answer; clearly labeled custom interactions remain in study mode.
+- Exam-faithful timed sessions with four choices and one best answer, with time warnings at 15, 5, and 1 minutes; clearly labeled custom interactions remain in study mode.
 - Deterministic shuffle sets that group by concept and best answer, preventing semantically repeated variants in normal timed sessions.
 - Responsive mobile and tablet layouts with larger question text, visible timed-exam clock on narrow screens, notched safe-area insets, 16px touch inputs to prevent iOS Safari auto-zoom, press-and-hold answer help, a plain-language Answer Help button, and the desktop Control shortcut.
 - WCAG 2.2 AA accessibility: high-contrast text and focus-visible rings across light and dark surfaces, keyboard skip links, modal focus trapping with Escape/backdrop dismissal, and screen-reader live status announcements.
