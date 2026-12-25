@@ -447,7 +447,7 @@ function ChoiceOption({ label, option, hint, selected, forcedHint = false, onSel
       className={`${selected ? "selected" : ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
-      aria-label={hintVisible ? `Answer help: ${hint}` : `Option ${label}: ${option}`}
+      aria-label={`Option ${label}: ${option}${hintVisible ? `. Answer help: ${hint}` : ""}`}
       data-hint-active={hintVisible ? "true" : "false"}
       onPointerDown={press.onPointerDown}
       onPointerMove={press.onPointerMove}
@@ -457,7 +457,7 @@ function ChoiceOption({ label, option, hint, selected, forcedHint = false, onSel
       onContextMenu={press.onContextMenu}
       onClick={(event) => press.onClick(event, onSelect)}
     >
-      <span>{label}</span>
+      <span>{label}</span>{" "}
       <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} />
       <i aria-hidden="true" />
       {hint !== null && <em className="hint-bubble">{hint}</em>}
@@ -474,7 +474,7 @@ function HotspotOption({ label, option, hint, selected, forcedHint = false, onSe
       className={`hotspot ${selected ? "selected" : ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
-      aria-label={hintVisible ? `Answer help: ${hint}` : `Choice ${label}: ${option}`}
+      aria-label={`Choice ${label}: ${option}${hintVisible ? `. Answer help: ${hint}` : ""}`}
       data-hint-active={hintVisible ? "true" : "false"}
       onPointerDown={press.onPointerDown}
       onPointerMove={press.onPointerMove}
@@ -484,7 +484,7 @@ function HotspotOption({ label, option, hint, selected, forcedHint = false, onSe
       onContextMenu={press.onContextMenu}
       onClick={(event) => press.onClick(event, onSelect)}
     >
-      <b>{label}</b>
+      <b>{label}</b>{" "}
       <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} as="span" />
       {hint !== null && <em className="hint-bubble">{hint}</em>}
       <small className="hold-meter" aria-hidden="true" />
@@ -500,7 +500,7 @@ function ConnectionOption({ label, option, hint, selected, forcedHint = false, o
       className={`${selected ? "selected" : ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
-      aria-label={hintVisible ? `Hint: ${hint}` : `Destination ${label}: ${option}`}
+      aria-label={`Destination ${label}: ${option}${hintVisible ? `. Answer help: ${hint}` : ""}`}
       data-hint-active={hintVisible ? "true" : "false"}
       onPointerDown={press.onPointerDown}
       onPointerMove={press.onPointerMove}
@@ -511,7 +511,7 @@ function ConnectionOption({ label, option, hint, selected, forcedHint = false, o
       onClick={(event) => press.onClick(event, onSelect)}
     >
       <i aria-hidden="true" />
-      <span>{label}</span>
+      <span>{label}</span>{" "}
       <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} />
       {hint !== null && <em className="hint-bubble">{hint}</em>}
       <small className="hold-meter" aria-hidden="true" />
@@ -662,6 +662,15 @@ export default function Home() {
     const timer = window.setTimeout(() => setTimeNotice(""), 10000);
     return () => window.clearTimeout(timer);
   }, [timeNotice]);
+
+  // A new screen or question replaces what was being read, so focus follows it to the heading.
+  const viewKey = screen === "exam" ? `exam:${question.id}` : screen;
+  const viewKeyRef = useRef(viewKey);
+  useEffect(() => {
+    if (viewKeyRef.current === viewKey) return;
+    viewKeyRef.current = viewKey;
+    document.querySelector<HTMLElement>("[data-view-heading]")?.focus({ preventScroll: true });
+  }, [viewKey]);
 
   const setResponse = useCallback((value: AnswerValue) => {
     setAnswers((all) => ({ ...all, [question.id]: value }));
@@ -886,7 +895,7 @@ export default function Home() {
     setHintLens(false);
     setCurrentIndex(Math.max(0, Math.min(orderedQuestions.length - 1, index)));
     setJumpValue("");
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "auto" });
   }
 
   function submitJump(event: React.FormEvent<HTMLFormElement>) {
@@ -1102,7 +1111,7 @@ export default function Home() {
           <div className="hero-grid" id="main-content" tabIndex={-1}>
             <div>
               <p className="eyebrow">{activeExam.code}® practice • {activeTotalQuestions}-question mastery bank</p>
-              <h1>{activeExam.heroHeadline[0]}<br />{activeExam.heroHeadline[1]}</h1>
+              <h1 data-view-heading tabIndex={-1}>{activeExam.heroHeadline[0]}<br />{activeExam.heroHeadline[1]}</h1>
               <p className="lede">{activeExam.heroLede}</p>
               {savedSession && (
                 <div className="resume-card">
@@ -1220,9 +1229,9 @@ export default function Home() {
         <header className="results-hero">
           <button type="button" className="brand-button" onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /> Aureum Study Hall <em className="header-exam-badge">{activeExam.code}</em></button>
           <button type="button" className="secondary-btn compact" onClick={() => setShowSources(true)}>Sources</button>
-          <div className="score-ring" style={{ "--score": `${percent * 3.6}deg` } as React.CSSProperties} aria-label={`Overall score ${percent} percent, ${score} of ${sessionTotal} correct`}><div><strong>{percent}%</strong><span>{score} / {sessionTotal}</span></div></div>
+          <div className="score-ring" role="img" style={{ "--score": `${percent * 3.6}deg` } as React.CSSProperties} aria-label={`Overall score ${percent} percent, ${score} of ${sessionTotal} correct`}><div><strong>{percent}%</strong><span>{score} / {sessionTotal}</span></div></div>
           <p className="eyebrow">{activeExam.code} assessment complete</p>
-          <h1>{percent >= 80 ? "Strong command." : percent >= 70 ? "Building consistency." : "Your next study map is ready."}</h1>
+          <h1 data-view-heading tabIndex={-1}>{percent >= 80 ? "Strong command." : percent >= 70 ? "Building consistency." : "Your next study map is ready."}</h1>
           <p className="lede">Review the evidence behind every response, then retake with a clean slate when you are ready.</p>
         </header>
         <section className="results-body" id="main-content" tabIndex={-1}>
@@ -1286,12 +1295,12 @@ export default function Home() {
     <main className={`exam-page ${activeExam.themeClass}`}>
       <SkipLink>Skip to current question</SkipLink>
       <header className="exam-header">
-        <button type="button" className="brand-button" aria-label={`Return to ${activeExam.code} session builder (progress is saved)`} onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /><span>Aureum Study Hall</span><em className="header-exam-badge">{activeExam.code}</em></button>
-        <div className="header-progress" aria-label={`Question ${currentIndex + 1} of ${sessionTotal}`}><span aria-hidden="true" style={{ width: `${progress}%` }} /><b>{currentIndex + 1}</b><small>of {sessionTotal}</small>{shuffleOn && <em>Set {sessionSeed}</em>}</div>
+        <button type="button" className="brand-button" aria-label={`Aureum Study Hall ${activeExam.code}, return to the start screen. Progress is saved.`} onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /><span>Aureum Study Hall</span>{" "}<em className="header-exam-badge">{activeExam.code}</em></button>
+        <div className="header-progress" role="img" aria-label={`Question ${currentIndex + 1} of ${sessionTotal}`}><span aria-hidden="true" style={{ width: `${progress}%` }} /><b>{currentIndex + 1}</b><small>of {sessionTotal}</small>{shuffleOn && <em>Set {sessionSeed}</em>}</div>
         <div className="header-tools">
-          {mode === "exam" && <div className={`timer ${timeLeft < 900 ? "urgent" : ""}`} aria-label={`Time remaining ${formatTime(timeLeft)}`}><span>Time</span><b>{formatTime(timeLeft)}</b></div>}
+          {mode === "exam" && <div className={`timer ${timeLeft < 900 ? "urgent" : ""}`} role="timer" aria-label={`Time remaining ${formatTime(timeLeft)}`}><span>Time</span><b>{formatTime(timeLeft)}</b></div>}
           <button type="button" className="icon-btn" onClick={() => setShowSources(true)} aria-label="Open sources">⌁</button>
-          <button type="button" className="navigator-btn" aria-label={`Open question navigator, ${sessionAnsweredCount} of ${sessionTotal} answered`} onClick={() => setShowNavigator(true)}>Navigator <b>{sessionAnsweredCount}/{sessionTotal}</b></button>
+          <button type="button" className="navigator-btn" aria-label={`Navigator, ${sessionAnsweredCount}/${sessionTotal} answered`} onClick={() => setShowNavigator(true)}><span>Navigator</span> <b>{sessionAnsweredCount}/{sessionTotal}</b></button>
         </div>
       </header>
 
@@ -1323,11 +1332,11 @@ export default function Home() {
           {!railOpen && <button type="button" className="rail-reopen" onClick={() => setRailOpen(true)}><small>Click here to</small><span>Open question rail →</span></button>}
           <div className="question-number">
             <span>{String(currentIndex + 1).padStart(3, "0")}</span>
-            {mode === "exam" && <b className={`mobile-timer ${timeLeft < 900 ? "urgent" : ""}`} aria-label={`Time remaining ${formatTime(timeLeft)}`}>{formatTime(timeLeft)}</b>}
+            {mode === "exam" && <b className={`mobile-timer ${timeLeft < 900 ? "urgent" : ""}`} role="timer" aria-label={`Time remaining ${formatTime(timeLeft)}`}>{formatTime(timeLeft)}</b>}
             <button type="button" className={flagged.includes(question.id) ? "flagged" : ""} aria-pressed={flagged.includes(question.id)} onClick={toggleFlag}>{flagged.includes(question.id) ? "◆ Flagged" : "◇ Flag for review"}</button>
           </div>
           {storageFailed && <p className="storage-warning" role="alert">This browser is not saving your progress. Keep this tab open until you finish.</p>}
-          <h1>{visiblePrompt(question)}</h1>
+          <h1 data-view-heading tabIndex={-1}><span className="sr-only">Question {currentIndex + 1} of {sessionTotal}. </span>{visiblePrompt(question)}</h1>
           {mode === "study" && <div className={`hint-key ${controlHeld || hintLens ? "active" : ""}`}>
             <div className="hint-instruction">
               <kbd>Ctrl</kbd>
