@@ -35,6 +35,7 @@ const OFFICIAL_EXAM_QUESTIONS = 115;
 const OFFICIAL_EXAM_SECONDS = 150 * 60;
 const SESSION_SIZES: SessionSize[] = [20, 60, 75, 115, 300];
 const DUTY_WEIGHTS: Record<"A" | "B" | "C" | "D", number> = { A: 0.35, B: 0.30, C: 0.15, D: 0.20 };
+const SHORTCUTS_KEY = "aureum-study-hall-shortcuts-v1";
 const TIME_WARNINGS = [60, 5 * 60, 15 * 60];
 const letters = "ABCDE";
 const standardQuestionIds = questions.map((question) => question.id);
@@ -541,6 +542,7 @@ export default function Home() {
   const [pendingStart, setPendingStart] = useState<{ mode: Mode; forcedOrder?: number[]; saved: SavedSession } | null>(null);
   const [startNotice, setStartNotice] = useState("");
   const [storageFailed, setStorageFailed] = useState(false);
+  const [shortcutsOn, setShortcutsOn] = useState(true);
   const [showNavigator, setShowNavigator] = useState(false);
   const [showSubmit, setShowSubmit] = useState(false);
   const [showSources, setShowSources] = useState(false);
@@ -672,16 +674,28 @@ export default function Home() {
     document.querySelector<HTMLElement>("[data-view-heading]")?.focus({ preventScroll: true });
   }, [viewKey]);
 
+  useEffect(() => {
+    try { setShortcutsOn(localStorage.getItem(SHORTCUTS_KEY) !== "off"); } catch {}
+  }, []);
+
   const setResponse = useCallback((value: AnswerValue) => {
     setAnswers((all) => ({ ...all, [question.id]: value }));
     setChecked((all) => all.filter((id) => id !== question.id));
   }, [question.id]);
 
   const isChecked = checked.includes(question.id);
+  const isLastQuestion = currentIndex >= orderedQuestions.length - 1;
+  const canCheck = mode === "study" && !isChecked && answered(question, response);
 
   function checkAnswer() {
+    if (!canCheck) return;
     setFirstAnswers((all) => question.id in all ? all : { ...all, [question.id]: response });
     setChecked((all) => all.includes(question.id) ? all : [...all, question.id]);
+  }
+
+  function goNext() {
+    if (isLastQuestion) setShowSubmit(true);
+    else goToQuestion(currentIndex + 1);
   }
 
   useEffect(() => {
@@ -694,8 +708,23 @@ export default function Home() {
         return;
       }
       if (event.ctrlKey || event.metaKey || event.altKey) return;
-      if (screen !== "exam" || showNavigator || showSubmit || showSources || timeUp || !/^[1-5]$/.test(event.key)) return;
-      if (event.target instanceof HTMLInputElement || event.target instanceof HTMLSelectElement || event.target instanceof HTMLTextAreaElement) return;
+      if (screen !== "exam" || !shortcutsOn || showNavigator || showSubmit || showSources || timeUp) return;
+      const target = event.target instanceof HTMLElement ? event.target : null;
+      const inField = Boolean(target?.closest("input, select, textarea"));
+      if (event.key === "Enter") {
+        if (event.repeat) return;
+        if (target?.id.startsWith("numeric-answer-")) checkAnswer();
+        else if (!target?.closest("button, a, summary, input, select, textarea")) {
+          if (canCheck) checkAnswer();
+          else goNext();
+        }
+        return;
+      }
+      if (inField) return;
+      if (event.key === "ArrowRight" && !isLastQuestion) return goToQuestion(currentIndex + 1);
+      if (event.key === "ArrowLeft" && currentIndex > 0) return goToQuestion(currentIndex - 1);
+      if (event.key.toLowerCase() === "f" && !event.repeat) return toggleFlag();
+      if (!/^[1-5]$/.test(event.key)) return;
       const index = Number(event.key) - 1;
       if (question.type === "single" && question.choices?.[index]) setResponse(index);
       if (question.type === "connect" && question.choices?.[index]) setResponse(String(index));
@@ -707,7 +736,7 @@ export default function Home() {
     };
     window.addEventListener("keydown", handleKeyboard);
     return () => window.removeEventListener("keydown", handleKeyboard);
-  }, [screen, showNavigator, showSubmit, showSources, timeUp, question, response, setResponse]);
+  });
 
   // Study mode shows the answer after a check, so only the first checked answer is scored.
   const scoredAnswers = useMemo(() => mode === "study" ? { ...answers, ...firstAnswers } : answers, [mode, answers, firstAnswers]);
@@ -1340,7 +1369,7 @@ export default function Home() {
           {mode === "study" && <div className={`hint-key ${controlHeld || hintLens ? "active" : ""}`}>
             <div className="hint-instruction">
               <kbd>Ctrl</kbd>
-              <span className="desktop-hint-copy">{hintLens ? "Answer help is on · choose an option to see why" : controlHeld ? "Answer help is active" : "Hold Control to preview why · press 1–4 to answer"}</span>
+              <span className="desktop-hint-copy">{hintLens ? "Answer help is on · choose an option to see why" : controlHeld ? "Answer help is active" : "Hold Control and point at an option to preview why"}</span>
               <span className="touch-hint-copy">{hintLens ? "Answer help is on · tap an option to see why without answering" : <><b>Press and hold</b> any option to preview why</>}</span>
             </div>
             <button type="button" className={`hint-lens-btn ${hintLens ? "active" : ""}`} aria-pressed={hintLens} onClick={() => setHintLens((value) => !value)}><span aria-hidden="true">{hintLens ? "×" : "?"}</span>{hintLens ? "Close answer help" : "Answer help"}</button>
@@ -1355,6 +1384,16 @@ export default function Home() {
               {question.id in firstAnswers && correctNow !== isCorrect(question, firstAnswers[question.id]) && <p>Your first checked answer is the one that counts toward your score.</p>}
             </div>
           )}
+          <details className="shortcut-help">
+            <summary>Keyboard shortcuts</summary>
+            <dl>
+              <div><dt><kbd>1</kbd> to <kbd>5</kbd></dt><dd>Choose an option</dd></div>
+              <div><dt><kbd>Enter</kbd></dt><dd>{mode === "study" ? "Check, then go to the next question" : "Next question"}</dd></div>
+              <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Previous or next question</dd></div>
+              <div><dt><kbd>F</kbd></dt><dd>Flag for review</dd></div>
+            </dl>
+            <label><input type="checkbox" checked={shortcutsOn} onChange={(event) => { setShortcutsOn(event.target.checked); safeSetStorage(SHORTCUTS_KEY, event.target.checked ? "on" : "off"); }} /> Use these shortcuts</label>
+          </details>
           <NarrationPlayer context="exam" question={question} reviewAvailable={mode === "study" && isChecked} answerHelp={mode === "study"} examId={selectedExam} />
           <footer className="question-actions">
             <button type="button" className="secondary-btn compact" disabled={currentIndex === 0} onClick={() => goToQuestion(currentIndex - 1)}>← Previous</button>

@@ -302,6 +302,15 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
 .time-notice.visible { padding:12px 20px; background:#a51f34; color:#fff; font-size:16px; font-weight:700; box-shadow:0 10px 26px rgba(40,10,16,.24); }
 .storage-warning { margin:0 0 22px; padding:12px 14px; border:1px solid #a52f42; background:#fff5f6; color:#7c1d2c; font-size:14px; line-height:1.45; }
 .keep-order { justify-self:start; color:var(--accent); min-height:44px; }
+.shortcut-help { margin-top:28px; color:var(--muted); font-size:14px; }
+.shortcut-help summary { display:inline-block; padding:10px 0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+.shortcut-help dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 28px; max-width:620px; margin:8px 0 16px; }
+.shortcut-help dl div { display:grid; grid-template-columns:76px 1fr; gap:10px; align-items:baseline; }
+.shortcut-help dt { white-space:nowrap; }
+.shortcut-help dd { margin:0; }
+.shortcut-help kbd { padding:2px 6px; border:1px solid #aaa79d; border-radius:4px; background:#fffdf7; color:#444943; font:700 12px Arial,sans-serif; }
+.shortcut-help label { display:inline-flex; align-items:center; gap:8px; min-height:44px; }
+.shortcut-help input { width:18px; height:18px; accent-color:var(--accent); }
 
 .modal-backdrop { position:fixed; z-index:100; inset:0; display:grid; grid-template-columns:minmax(0,1fr); place-items:center; padding:24px; background:rgba(11,22,18,.72); backdrop-filter:blur(8px); }
 .navigator-panel,.sources-modal { width:min(1000px,100%); max-height:90vh; overflow:auto; padding:34px; background:var(--cream); box-shadow:0 28px 80px rgba(0,0,0,.38); }
@@ -455,7 +464,7 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
   .integrity-note { grid-template-columns:1fr; gap:20px; }
   .local-progress { grid-template-columns:1fr; gap:24px; }
   .exam-header { grid-template-columns:auto 1fr auto; }
-  .brand-button>span:not(.seal),.timer,.icon-btn { display:none; }
+  .brand-button>span:not(.seal),.timer,.icon-btn,.shortcut-help { display:none; }
   .mobile-timer { display:inline-block; }
   .navigator-btn { font-size:0; }
   .navigator-btn b { font-size:11px; margin:0; }
