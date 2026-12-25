@@ -246,6 +246,21 @@ test("enforces WCAG 2.2 AA accessibility, modal focus trapping, LAN/private-brow
   assert.match(css, /@media \(pointer:coarse\)/, "coarse pointers should use 16px form controls to prevent iOS Safari auto-zoom");
 });
 
+test("precaches the built files so the app opens offline after one visit", async () => {
+  const [built, serviceWorker] = await Promise.all([
+    readFile(new URL("dist/index.html", root), "utf8"),
+    readFile(new URL("public/service-worker.js", root), "utf8"),
+  ]);
+
+  // Run the service worker's own pattern against the real build so a change in output format is caught.
+  const pattern = serviceWorker.match(/matchAll\(\/(.+)\/g\)/)?.[1];
+  assert.ok(pattern, "service worker must read built files from the page");
+  const assets = [...built.matchAll(new RegExp(pattern, "g"))].map((match) => match[1]);
+  assert.ok(assets.some((path) => path.endsWith(".css")));
+  assert.ok(assets.filter((path) => path.endsWith(".js")).length >= 5);
+  await Promise.all(assets.map((path) => stat(new URL(`dist/${path.slice(2)}`, root))));
+});
+
 test("supports portable JSON progress backup export/import and CSV session restore", async () => {
   const [page, css, backup] = await Promise.all([
     readFile(new URL("app/page.tsx", root), "utf8"),

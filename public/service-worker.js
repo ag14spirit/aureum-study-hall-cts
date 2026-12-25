@@ -1,4 +1,4 @@
-const CACHE_NAME = "aureum-study-hall-cts-v4";
+const CACHE_NAME = "aureum-study-hall-cts-v5";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -11,8 +11,17 @@ const APP_SHELL = [
   "./audio/narration/pack-cts-d.json",
 ];
 
+// Built file names change with every release, so read them from the page itself.
+async function precache() {
+  const cache = await caches.open(CACHE_NAME);
+  await cache.addAll(APP_SHELL);
+  const page = await (await cache.match("./index.html")).text();
+  const assets = [...page.matchAll(/(?:src|href)="(\.\/assets\/[^"]+)"/g)].map((match) => match[1]);
+  await cache.addAll([...new Set(assets)]);
+}
+
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)));
+  event.waitUntil(precache());
   self.skipWaiting();
 });
 
@@ -38,7 +47,8 @@ self.addEventListener("fetch", (event) => {
     return;
   }
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request).then((response) => {
+    // Hosts that send "Vary: Origin" would otherwise never match the precached modules.
+    caches.match(event.request, { ignoreVary: true }).then((cached) => cached || fetch(event.request).then((response) => {
       if (!response.ok) return response;
       if (response.status !== 200) return response;
       const copy = response.clone();
