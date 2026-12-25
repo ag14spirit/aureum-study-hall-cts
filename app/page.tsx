@@ -264,6 +264,19 @@ function reviewRationale(question: BaseQuestion, index: number) {
   return rationale.replace(/^Not this one:\s*/i, "").replace(/\s*(?:Decisive rule|Best answer):[\s\S]*$/, "");
 }
 
+type Verdict = "correct" | "incorrect" | null;
+
+/** How to mark an option once a study answer is checked: every right option, plus any wrong one that was picked. */
+function optionVerdict(question: BaseQuestion, index: number, selected: boolean, checked: boolean): Verdict {
+  if (!checked) return null;
+  return isCorrectOption(question, index) ? "correct" : selected ? "incorrect" : null;
+}
+
+function verdictLabel(verdict: Verdict, selected: boolean) {
+  if (!verdict) return "";
+  return verdict === "correct" ? (selected ? "Your answer: correct" : "Correct answer") : "Your answer: incorrect";
+}
+
 function choiceRationale(question: BaseQuestion, index: number) {
   const correct = isCorrectOption(question, index);
   const auditedRationale = question.rationales?.[index];
@@ -465,15 +478,15 @@ function useLongPressHint(enabled: boolean, onReveal?: () => void) {
   return { hintActive, pressing, onPointerDown, onPointerMove, finishPress, onClick, onContextMenu };
 }
 
-function ChoiceOption({ label, option, hint, selected, forcedHint = false, onSelect, onHint }: { label: string; option: string; hint: string | null; selected: boolean; forcedHint?: boolean; onSelect: () => void; onHint?: () => void }) {
+function ChoiceOption({ label, option, hint, selected, verdict, forcedHint = false, onSelect, onHint }: { label: string; option: string; hint: string | null; selected: boolean; verdict: Verdict; forcedHint?: boolean; onSelect: () => void; onHint?: () => void }) {
   const press = useLongPressHint(hint !== null, onHint);
   const hintVisible = hint !== null && (press.hintActive || forcedHint);
   return (
     <button
-      className={`${selected ? "selected" : ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
+      className={`${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
-      aria-label={`Option ${label}: ${option}${hintVisible ? `. Answer help: ${hint}` : ""}`}
+      aria-label={`Option ${label}: ${option}${verdict ? `. ${verdictLabel(verdict, selected)}` : ""}${hintVisible ? `. Answer help: ${hint}` : ""}`}
       data-hint-active={hintVisible ? "true" : "false"}
       onPointerDown={press.onPointerDown}
       onPointerMove={press.onPointerMove}
@@ -486,21 +499,22 @@ function ChoiceOption({ label, option, hint, selected, forcedHint = false, onSel
       <span>{label}</span>{" "}
       <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} />
       <i aria-hidden="true" />
+      {verdict && <strong className="verdict">{verdictLabel(verdict, selected)}</strong>}
       {hint !== null && <em className="hint-bubble">{hint}</em>}
       <small className="hold-meter" aria-hidden="true" />
     </button>
   );
 }
 
-function HotspotOption({ label, option, hint, selected, forcedHint = false, onSelect, onHint }: { label: string; option: string; hint: string | null; selected: boolean; forcedHint?: boolean; onSelect: () => void; onHint?: () => void }) {
+function HotspotOption({ label, option, hint, selected, verdict, forcedHint = false, onSelect, onHint }: { label: string; option: string; hint: string | null; selected: boolean; verdict: Verdict; forcedHint?: boolean; onSelect: () => void; onHint?: () => void }) {
   const press = useLongPressHint(hint !== null, onHint);
   const hintVisible = hint !== null && (press.hintActive || forcedHint);
   return (
     <button
-      className={`hotspot ${selected ? "selected" : ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
+      className={`hotspot ${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
-      aria-label={`Choice ${label}: ${option}${hintVisible ? `. Answer help: ${hint}` : ""}`}
+      aria-label={`Choice ${label}: ${option}${verdict ? `. ${verdictLabel(verdict, selected)}` : ""}${hintVisible ? `. Answer help: ${hint}` : ""}`}
       data-hint-active={hintVisible ? "true" : "false"}
       onPointerDown={press.onPointerDown}
       onPointerMove={press.onPointerMove}
@@ -512,21 +526,22 @@ function HotspotOption({ label, option, hint, selected, forcedHint = false, onSe
     >
       <b>{label}</b>{" "}
       <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} as="span" />
+      {verdict && <strong className="verdict">{verdictLabel(verdict, selected)}</strong>}
       {hint !== null && <em className="hint-bubble">{hint}</em>}
       <small className="hold-meter" aria-hidden="true" />
     </button>
   );
 }
 
-function ConnectionOption({ label, option, hint, selected, forcedHint = false, onSelect, onHint }: { label: string; option: string; hint: string | null; selected: boolean; forcedHint?: boolean; onSelect: () => void; onHint?: () => void }) {
+function ConnectionOption({ label, option, hint, selected, verdict, forcedHint = false, onSelect, onHint }: { label: string; option: string; hint: string | null; selected: boolean; verdict: Verdict; forcedHint?: boolean; onSelect: () => void; onHint?: () => void }) {
   const press = useLongPressHint(hint !== null, onHint);
   const hintVisible = hint !== null && (press.hintActive || forcedHint);
   return (
     <button
-      className={`${selected ? "selected" : ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
+      className={`${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
-      aria-label={`Destination ${label}: ${option}${hintVisible ? `. Answer help: ${hint}` : ""}`}
+      aria-label={`Destination ${label}: ${option}${verdict ? `. ${verdictLabel(verdict, selected)}` : ""}${hintVisible ? `. Answer help: ${hint}` : ""}`}
       data-hint-active={hintVisible ? "true" : "false"}
       onPointerDown={press.onPointerDown}
       onPointerMove={press.onPointerMove}
@@ -539,6 +554,7 @@ function ConnectionOption({ label, option, hint, selected, forcedHint = false, o
       <i aria-hidden="true" />
       <span>{label}</span>{" "}
       <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} />
+      {verdict && <strong className="verdict">{verdictLabel(verdict, selected)}</strong>}
       {hint !== null && <em className="hint-bubble">{hint}</em>}
       <small className="hold-meter" aria-hidden="true" />
     </button>
@@ -1435,7 +1451,7 @@ export default function Home() {
             <button type="button" className={`hint-lens-btn ${hintLens ? "active" : ""}`} aria-pressed={hintLens} onClick={() => setHintLens((value) => !value)}><span aria-hidden="true">{hintLens ? "×" : "?"}</span>{hintLens ? "Close answer help" : "Answer help"}</button>
           </div>}
           {question.type !== "single" && <div className="practice-format-note"><b>Study activity</b><span>This interaction teaches the concept in a hands-on format. The {activeExam.code} exam itself uses four choices and one best answer.</span></div>}
-          <QuestionInput question={question} response={response} setResponse={setResponse} moveStep={moveStep} answerHelp={mode === "study"} controlHeld={mode === "study" && controlHeld} hintLens={mode === "study" && hintLens} examId={selectedExam} />
+          <QuestionInput question={question} response={response} checked={mode === "study" && isChecked} setResponse={setResponse} moveStep={moveStep} answerHelp={mode === "study"} controlHeld={mode === "study" && controlHeld} hintLens={mode === "study" && hintLens} examId={selectedExam} />
           {mode === "study" && isChecked && (
             <div ref={feedbackRef} className={`feedback ${correctNow ? "correct" : "incorrect"}`} role="status" aria-live="polite">
               <b>{correctNow ? "Correct." : "Not quite."}</b>
@@ -1470,7 +1486,7 @@ export default function Home() {
   );
 }
 
-function QuestionInput({ question, response, setResponse, moveStep, answerHelp, controlHeld, hintLens, examId = "cts" }: { question: BaseQuestion; response: AnswerValue; setResponse: (value: AnswerValue) => void; moveStep: (index: number, direction: -1 | 1) => void; answerHelp: boolean; controlHeld: boolean; hintLens: boolean; examId?: ExamId }) {
+function QuestionInput({ question, response, checked, setResponse, moveStep, answerHelp, controlHeld, hintLens, examId = "cts" }: { question: BaseQuestion; response: AnswerValue; checked: boolean; setResponse: (value: AnswerValue) => void; moveStep: (index: number, direction: -1 | 1) => void; answerHelp: boolean; controlHeld: boolean; hintLens: boolean; examId?: ExamId }) {
   const [pinnedHint, setPinnedHint] = useState<number | null>(null);
   const spokenRationales = useMemo(() => rationaleNarrationClips(question, examId), [question, examId]);
 
@@ -1492,7 +1508,7 @@ function QuestionInput({ question, response, setResponse, moveStep, answerHelp, 
   if (question.type === "single") return (
     <div className={`choice-list ${controlHeld ? "hints-on" : ""}`} role="group" aria-label="Answer choices">
       {question.choices?.map((choice, index) => (
-        <ChoiceOption key={index} label={letters[index]} option={choice} hint={answerHelp ? choiceRationale(question, index) : null} selected={response === index} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(index))} />
+        <ChoiceOption key={index} label={letters[index]} option={choice} hint={answerHelp ? choiceRationale(question, index) : null} selected={response === index} verdict={optionVerdict(question, index, response === index, checked)} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(index))} />
       ))}
     </div>
   );
@@ -1501,7 +1517,7 @@ function QuestionInput({ question, response, setResponse, moveStep, answerHelp, 
     return (
       <div className={`choice-list multi-list ${controlHeld ? "hints-on" : ""}`} role="group" aria-label="Multiple-answer choices">
         {question.choices?.map((choice, index) => (
-          <ChoiceOption key={index} label={selected.includes(index) ? "✓" : letters[index]} option={choice} hint={answerHelp ? choiceRationale(question, index) : null} selected={selected.includes(index)} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(selected.includes(index) ? selected.filter((n) => n !== index) : [...selected, index]))} />
+          <ChoiceOption key={index} label={selected.includes(index) && !checked ? "✓" : letters[index]} option={choice} hint={answerHelp ? choiceRationale(question, index) : null} selected={selected.includes(index)} verdict={optionVerdict(question, index, selected.includes(index), checked)} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(selected.includes(index) ? selected.filter((n) => n !== index) : [...selected, index]))} />
         ))}
       </div>
     );
@@ -1521,7 +1537,7 @@ function QuestionInput({ question, response, setResponse, moveStep, answerHelp, 
       <p className="interaction-hint">Choose one clearly labeled answer area. A check mark and “Selected” label will confirm your choice.</p>
       <div className="labeled-choice-board" role="group" aria-label="Labeled answer choices">
         {question.hotspots?.map((spot, index) => (
-          <HotspotOption key={spot.id} label={letters[index]} option={spot.label} hint={answerHelp ? choiceRationale(question, index) : null} selected={response === spot.id} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(spot.id))} />
+          <HotspotOption key={spot.id} label={letters[index]} option={spot.label} hint={answerHelp ? choiceRationale(question, index) : null} selected={response === spot.id} verdict={optionVerdict(question, index, response === spot.id, checked)} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(spot.id))} />
         ))}
       </div>
     </div>
@@ -1537,7 +1553,7 @@ function QuestionInput({ question, response, setResponse, moveStep, answerHelp, 
           <div className="source-node" aria-hidden="true"><small>Prompt</small><b>Best match</b><i /></div>
           <div className="target-list">
             {question.choices?.map((choice, index) => (
-              <ConnectionOption key={index} label={letters[index]} option={choice} hint={answerHelp ? choiceRationale(question, index) : null} selected={selected === index} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(String(index)))} />
+              <ConnectionOption key={index} label={letters[index]} option={choice} hint={answerHelp ? choiceRationale(question, index) : null} selected={selected === index} verdict={optionVerdict(question, index, selected === index, checked)} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(String(index)))} />
             ))}
           </div>
         </div>
