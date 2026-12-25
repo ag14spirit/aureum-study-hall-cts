@@ -1208,7 +1208,7 @@ export default function Home() {
               <p className="stat-label">source-grounded mastery questions</p>
               <p className="cram-stat"><b>+{activeCramCount}</b> newly edited Final Cram questions</p>
               <div className="format-grid">
-                <span><b>{formatCounts.single}</b> choice</span><span><b>{formatCounts.hotspot}</b> hotspots</span><span><b>{formatCounts.connect}</b> connections</span><span><b>{formatCounts.order}</b> sequences</span><span><b>{formatCounts.numeric}</b> numeric</span><span><b>{formatCounts.multi}</b> multi-select</span>
+                <span><b>{formatCounts.single}</b> best answer</span><span><b>{formatCounts.hotspot}</b> labeled choice</span><span><b>{formatCounts.connect}</b> matching</span><span><b>{formatCounts.order}</b> sequences</span><span><b>{formatCounts.numeric}</b> numeric</span><span><b>{formatCounts.multi}</b> multi-select</span>
               </div>
               <div className="rule" />
               <p className="fine-print">{activeExam.cardFinePrint}</p>
@@ -1569,6 +1569,8 @@ function ReplaceSessionModal({ saved, onCancel, onResume, onReplace }: { saved: 
 
 function SourcesModal({ exam = examConfigs.cts, onClose }: { exam?: ExamConfig; onClose: () => void }) {
   const { panelRef, onBackdropMouseDown } = useModalDialog(onClose);
-  const sources = exam.researchSources ?? researchSources;
-  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="sources-modal" role="dialog" aria-modal="true" aria-labelledby="sources-modal-title"><div className="modal-head"><div><p className="eyebrow">Research ledger · {exam.code}</p><h2 id="sources-modal-title">Primary confirmation sources</h2></div><button type="button" onClick={onClose} aria-label="Close sources">×</button></div><p className="source-intro">{exam.sourceIntro}</p><div className="source-list">{sources.map((source, index) => <a href={source.url} target="_blank" rel="noopener noreferrer" key={`${source.label}-${index}`}><span>{String(index + 1).padStart(2, "0")}</span><p>{source.label}</p><b aria-hidden="true">↗</b></a>)}</div><p className="fine-print">Independent study material. Not affiliated with, sponsored by, or endorsed by AVIXA. CTS®, CTS-I®, CTS-D®, and AVIXA® are marks of AVIXA, Inc. No live exam questions are included.</p></section></div>;
+  // Several documents can live on one page, so list each page once with everything it covers.
+  const sources = new Map<string, string[]>();
+  for (const { url, label } of exam.researchSources ?? researchSources) sources.set(url, [...(sources.get(url) ?? []), label]);
+  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="sources-modal" role="dialog" aria-modal="true" aria-labelledby="sources-modal-title"><div className="modal-head"><div><p className="eyebrow">Research ledger · {exam.code}</p><h2 id="sources-modal-title">Primary confirmation sources</h2></div><button type="button" onClick={onClose} aria-label="Close sources">×</button></div><p className="source-intro">{exam.sourceIntro}</p><div className="source-list">{[...sources].map(([url, labels], index) => <a href={url} target="_blank" rel="noopener noreferrer" key={url}><span>{String(index + 1).padStart(2, "0")}</span><div>{labels.map((label) => <p key={label}>{label}</p>)}</div><b aria-hidden="true">↗</b></a>)}</div><p className="fine-print">Independent study material. Not affiliated with, sponsored by, or endorsed by AVIXA. CTS®, CTS-I®, CTS-D®, and AVIXA® are marks of AVIXA, Inc. No live exam questions are included.</p></section></div>;
 }
