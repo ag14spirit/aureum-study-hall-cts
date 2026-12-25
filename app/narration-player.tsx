@@ -252,32 +252,30 @@ export function NarrationPlayer({ context, question, reviewAvailable = false, an
   };
 
   const statusCopy = !pack
-    ? "Checking voice pack…"
-    : playback === "playing"
-      ? `Reading ${currentClip.label}`
-      : pack.status === "awaiting_voice"
-        ? "Scripts ready · awaiting your Fish voice"
-        : pack.status === "awaiting_generation"
-          ? enabled ? "Browser voice ready · Fish S2.1 Pro queued" : "S2.1 Pro voice selected · generation pending"
-          : playback === "gesture"
-            ? "Tap play once to allow audio"
-            : playback === "pending"
-              ? "This clip is queued for the voice pack"
-              : playback === "error"
-                ? "Audio could not be loaded"
-                : enabled ? "Read aloud is on · ready" : "Read aloud is off";
+    ? "Checking for a recorded voice…"
+    : !canRead
+      ? "This browser cannot read aloud"
+      : playback === "playing"
+        ? `Reading ${currentClip.label}`
+        : playback === "gesture"
+          ? "Press Read once to allow audio"
+          : playback === "error"
+            ? "The audio could not be loaded. Press Read to try again."
+            : enabled && playback === "pending"
+              ? "This passage could not be read aloud"
+              : packReady ? "Uses a recorded voice" : "Uses your browser's voice";
 
   return (
     <aside className={`narrator-dock ${open ? "open" : ""} ${enabled ? "enabled" : ""}`} aria-label="Read-aloud controls">
       <button type="button" ref={triggerRef} className="narrator-trigger" onClick={() => setOpen((value) => !value)} aria-expanded={open}>
         <span className="voice-orb compact-orb" aria-hidden="true"><i /><i /><i /><i /></span>
-        <span><b>Read aloud</b><small>{playback === "playing" ? "Reading now" : pack?.status === "awaiting_voice" ? "Voice pending" : pack?.status === "awaiting_generation" ? (enabled ? "Browser voice" : "S2.1 Pro queued") : enabled ? "On" : "Off"}</small></span>
+        <span><b>Read aloud</b><small>{playback === "playing" ? "Reading now" : enabled ? "On" : "Off"}</small></span>
         <em aria-hidden="true">{open ? "×" : "⌄"}</em>
       </button>
       {open && (
         <section className="narrator-panel">
           <div className="narrator-head">
-            <div><span className="narrator-kicker">Aureum voice layer</span><h2>Read aloud</h2></div>
+            <div><h2>Read aloud</h2></div>
             <button type="button" className="narrator-close" onClick={closePanel} aria-label="Close read-aloud controls">×</button>
           </div>
 
@@ -303,8 +301,6 @@ export function NarrationPlayer({ context, question, reviewAvailable = false, an
             <button type="button" className={autoRead ? "active" : ""} aria-pressed={autoRead} onClick={() => setAutoRead((value) => !value)}><span>Auto-read new questions</span><b>{autoRead ? "On" : "Off"}</b></button>
             <label><span>Playback pace</span><select value={rate} onChange={(event) => setRate(Number(event.target.value))}><option value={0.85}>Calm · 0.85×</option><option value={1}>Standard · 1×</option><option value={1.15}>Focused · 1.15×</option></select></label>
           </div>
-
-          {!packReady && <p className="voice-pack-note"><b>{pack?.status === "awaiting_generation" ? "Static MP3 pack pending." : "No voice has been chosen."}</b> The complete scripts and private generation pipeline are ready; browser speech is available now without contacting Fish Audio or spending credits.</p>}
         </section>
       )}
     </aside>
