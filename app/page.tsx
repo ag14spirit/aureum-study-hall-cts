@@ -1259,6 +1259,12 @@ export default function Home() {
       const attempted = set.filter((q) => answered(q, scoredAnswers[q.id])).length;
       return { task, correct, attempted, total: set.length, percent: Math.round((correct / set.length) * 100) };
     });
+    const weakest = activeExam.domains.map((domain) => {
+      const attempted = orderedQuestions.filter((q) => q.domain === domain && answered(q, scoredAnswers[q.id]));
+      return { domain, attempted: attempted.length, correct: attempted.filter((q) => isCorrect(q, scoredAnswers[q.id])).length };
+    }).filter((area) => area.correct < area.attempted)
+      .sort((a, b) => a.correct / a.attempted - b.correct / b.attempted || b.attempted - a.attempted)[0];
+    const openCount = sessionTotal - sessionAnsweredCount;
     const filtered = orderedQuestions.filter((q) => reviewFilter === "all" ? true : reviewFilter === "missed" ? !isCorrect(q, scoredAnswers[q.id]) : q.domain === reviewFilter);
     return (
       <main className={`results-page ${activeExam.themeClass}`}>
@@ -1269,13 +1275,26 @@ export default function Home() {
             <button type="button" className="secondary-btn compact" onClick={() => setShowSources(true)}>Sources</button>
             <NarrationPlayer context="results" examId={selectedExam} />
           </div>
-          <div className="score-ring" role="img" style={{ "--score": `${percent * 3.6}deg` } as React.CSSProperties} aria-label={`Overall score ${percent} percent, ${score} of ${sessionTotal} correct`}><div><strong>{percent}%</strong><span>{score} / {sessionTotal}</span></div></div>
           <p className="eyebrow">{activeExam.code} assessment complete</p>
           <h1 data-view-heading tabIndex={-1}>{percent >= 80 ? "Strong command." : percent >= 70 ? "Building consistency." : "Your next study map is ready."}</h1>
           <p className="lede">Review the evidence behind every response, then retake with a clean slate when you are ready.</p>
+          <div className="score-ring" role="img" style={{ "--score": `${percent * 3.6}deg` } as React.CSSProperties} aria-label={`Overall score ${percent} percent, ${score} of ${sessionTotal} correct`}><div><strong>{percent}%</strong><span>{score} / {sessionTotal}</span></div></div>
         </header>
         <section className="results-body" id="main-content" tabIndex={-1}>
           {storageFailed && <p className="storage-warning" role="alert">This browser is not saving data, so this report will be lost when you leave. Download the CSV report to keep it.</p>}
+          <section className="next-step" aria-labelledby="next-step-title">
+            <div>
+              <h2 id="next-step-title">{score === sessionTotal ? "Nothing left to review" : "What to do next"}</h2>
+              {timedOut && <p>Time ran out. {openCount === 0 ? "Every question had an answer." : `${openCount} open question${openCount === 1 ? "" : "s"} counted as incorrect.`}</p>}
+              {weakest ? <p>Weakest area: <b>{activeExam.domainMeta[weakest.domain]?.name}</b>, {weakest.correct} of {weakest.attempted} answered correctly.</p>
+                : sessionAnsweredCount === 0 ? <p>No questions were answered, so there is no weakest area yet.</p>
+                : <p>Every question you answered was correct.</p>}
+            </div>
+            <div className="next-step-actions">
+              {score < sessionTotal && <button type="button" className="primary-btn" onClick={practiceMissed}>Practice {sessionTotal - score} review items</button>}
+              <button type="button" className="secondary-btn" onClick={() => requestStart(mode, questionIds)}>Retake this session</button>
+            </div>
+          </section>
           <div className="report-overview" aria-label="Attempt report summary">
             <div><small>Session rating</small><strong>{rating}</strong><span>{percent}% across this {sessionTotal}-question session</span></div>
             <div><small>Answered accuracy</small><strong>{attemptedAccuracy}%</strong><span>{score} correct from {sessionAnsweredCount} answered</span></div>
@@ -1314,8 +1333,6 @@ export default function Home() {
             })}
           </div>
           <div className="results-actions">
-            {score < sessionTotal && <button type="button" className="primary-btn" onClick={practiceMissed}>Practice {sessionTotal - score} review items</button>}
-            <button type="button" className="secondary-btn" onClick={() => requestStart(mode, questionIds)}>Retake this session</button>
             <button type="button" className="secondary-btn" onClick={downloadResults}>Download CSV report</button>
             <button type="button" className="secondary-btn" onClick={printResults}>Print / save PDF</button>
             <button type="button" className="text-btn results-home" onClick={goToStart}>Build another session</button>
