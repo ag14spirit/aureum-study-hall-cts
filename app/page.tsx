@@ -635,11 +635,6 @@ export default function Home() {
     return () => window.clearTimeout(timer);
   }, [timeNotice]);
 
-  useEffect(() => {
-    if (screen !== "exam" || question.type !== "order" || answers[question.id]) return;
-    setAnswers((value) => ({ ...value, [question.id]: shuffledSteps(question) }));
-  }, [screen, question, answers]);
-
   const setResponse = useCallback((value: AnswerValue) => {
     setAnswers((all) => ({ ...all, [question.id]: value }));
     setChecked((all) => all.filter((id) => id !== question.id));
@@ -1310,7 +1305,7 @@ function QuestionInput({ question, response, setResponse, moveStep, answerHelp, 
   }
   if (question.type === "order") {
     const order = (response as string[]) ?? shuffledSteps(question);
-    return <div className={`order-task ${controlHeld || hintLens ? "hints-on" : ""}`} role="group" aria-label="Arrange steps in sequence"><p className="interaction-hint">Use the arrow controls to arrange the steps from first to last.</p>{order.map((step, index) => <div className="order-row" key={step}><span>{index + 1}</span><p>{step}</p><div><button type="button" aria-label={`Move step ${index + 1} up: ${step}`} disabled={index === 0} onClick={() => moveStep(index, -1)}>↑</button><button type="button" aria-label={`Move step ${index + 1} down: ${step}`} disabled={index === order.length - 1} onClick={() => moveStep(index, 1)}>↓</button></div></div>)}{answerHelp && <em className="interaction-rationale">{question.interactionRationale}</em>}</div>;
+    return <div className={`order-task ${controlHeld || hintLens ? "hints-on" : ""}`} role="group" aria-label="Arrange steps in sequence"><p className="interaction-hint">Use the arrow controls to arrange the steps from first to last.</p>{!Array.isArray(response) && <button type="button" className="secondary-btn compact keep-order" onClick={() => setResponse(order)}>Use this order</button>}{order.map((step, index) => <div className="order-row" key={step}><span>{index + 1}</span><p>{step}</p><div><button type="button" aria-label={`Move step ${index + 1} up: ${step}`} disabled={index === 0} onClick={() => moveStep(index, -1)}>↑</button><button type="button" aria-label={`Move step ${index + 1} down: ${step}`} disabled={index === order.length - 1} onClick={() => moveStep(index, 1)}>↓</button></div></div>)}{answerHelp && <em className="interaction-rationale">{question.interactionRationale}</em>}</div>;
   }
   if (question.type === "hotspot") return (
     <div className={`hotspot-wrap ${controlHeld ? "hints-on" : ""}`}>
