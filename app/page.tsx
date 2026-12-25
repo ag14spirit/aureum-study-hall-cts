@@ -17,9 +17,10 @@ import {
   parseSessionCsv,
   PROGRESS_IMPORTED_EVENT,
   ProgressBackupV1,
+  readSavedSession,
+  SavedSession,
   SessionDuty,
   SessionSize,
-  validQuestionOrder,
 } from "./progress-backup";
 
 type Screen = "start" | "exam" | "results";
@@ -495,7 +496,8 @@ export default function Home() {
   const [flagged, setFlagged] = useState<number[]>([]);
   const [checked, setChecked] = useState<number[]>([]);
   const [timeLeft, setTimeLeft] = useState(examSeconds(OFFICIAL_EXAM_QUESTIONS));
-  const [hasSaved, setHasSaved] = useState(false);
+  const [savedSession, setSavedSession] = useState<SavedSession | null>(null);
+  const [startNotice, setStartNotice] = useState("");
   const [showNavigator, setShowNavigator] = useState(false);
   const [showSubmit, setShowSubmit] = useState(false);
   const [showSources, setShowSources] = useState(false);
@@ -526,19 +528,16 @@ export default function Home() {
     if (metaTheme) metaTheme.setAttribute("content", activeExam.themeColorHex);
   }, [activeExam]);
 
-  const syncLocalRecord = useCallback((storageKey = activeStorageKey, historyKey = activeHistoryKey, lookup = activeQuestionById, maxLen = activeExam.allQuestions.length) => {
-    setHasSaved(false);
+  const syncLocalRecord = useCallback((examId: ExamId = selectedExam) => {
+    const config = examConfigs[examId];
+    setSavedSession(null);
     setHistory([]);
     try {
-      const saved = localStorage.getItem(storageKey);
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (validQuestionOrder(parsed.questionIds, lookup, maxLen)) setHasSaved(true);
-      }
-      const savedHistory = JSON.parse(localStorage.getItem(historyKey) ?? "[]");
+      setSavedSession(readSavedSession(localStorage, config));
+      const savedHistory = JSON.parse(localStorage.getItem(config.historyKey) ?? "[]");
       if (Array.isArray(savedHistory)) setHistory(savedHistory.slice(0, HISTORY_CAP));
     } catch {}
-  }, [activeStorageKey, activeHistoryKey, activeQuestionById, activeExam.allQuestions.length]);
+  }, [selectedExam]);
 
   useEffect(() => {
     if (screen !== "start") return;
@@ -553,6 +552,7 @@ export default function Home() {
       setSessionDuty("all");
     }
     setReviewFilter("missed");
+    setStartNotice("");
   }
 
   useEffect(() => {
@@ -580,7 +580,6 @@ export default function Home() {
   useEffect(() => {
     if (screen !== "exam") return;
     safeSetStorage(activeStorageKey, JSON.stringify({ examId: selectedExam, mode, currentIndex, answers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt }));
-    setHasSaved(true);
   }, [screen, activeStorageKey, selectedExam, mode, currentIndex, answers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt]);
 
   useEffect(() => {
@@ -656,7 +655,6 @@ export default function Home() {
       return next;
     });
     safeRemoveStorage(activeStorageKey);
-    setHasSaved(false);
   }, [screen, attemptStartedAt, mode, orderedQuestions, sessionAnsweredCount, score, sessionDuty, selectedExam, activeHistoryKey, activeStorageKey]);
 
   function start(selectedMode: Mode, forcedOrder?: number[]) {
@@ -664,6 +662,7 @@ export default function Home() {
     const nextOrder = forcedOrder?.length
       ? [...forcedOrder]
       : buildQuestionOrder(sessionSize, sessionDuty, shuffleOn, selectedMode, nextSeed, activeExam);
+    setStartNotice("");
     setMode(selectedMode);
     setScreen("exam");
     setCurrentIndex(0);
@@ -674,35 +673,34 @@ export default function Home() {
     setControlHeld(false);
     setHintLens(false);
     setTimeLeft(examSeconds(nextOrder.length));
-    setHasSaved(false);
     setSessionSeed(nextSeed);
     setAttemptStartedAt(new Date().toISOString());
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
   function resume() {
-    try {
-      const saved = JSON.parse(localStorage.getItem(activeStorageKey) ?? "{}");
-      const validSavedOrder = validQuestionOrder(saved.questionIds, activeQuestionById, activeExam.allQuestions.length);
-      const restoredOrder = validSavedOrder ? saved.questionIds : activeExam.questions.map((item) => item.id);
-      const safeIndex = Math.max(0, Math.min(restoredOrder.length - 1, Number(saved.currentIndex) || 0));
-      setMode(saved.mode === "study" ? "study" : "exam");
-      setCurrentIndex(safeIndex);
-      setAnswers(saved.answers && typeof saved.answers === "object" && !Array.isArray(saved.answers) ? saved.answers : {});
-      setFlagged(Array.isArray(saved.flagged) ? saved.flagged : []);
-      setChecked(Array.isArray(saved.checked) ? saved.checked : []);
-      setTimeLeft(typeof saved.timeLeft === "number" && saved.timeLeft > 0 ? saved.timeLeft : examSeconds(validSavedOrder ? saved.questionIds.length : OFFICIAL_EXAM_QUESTIONS));
-      setQuestionIds(restoredOrder);
-      setShuffleOn(Boolean(saved.shuffleOn));
-      setSessionSize(SESSION_SIZES.includes(saved.sessionSize) ? saved.sessionSize : 115);
-      setSessionDuty(["all", ...activeExam.domains].includes(saved.sessionDuty) ? saved.sessionDuty : "all");
-      setSessionSeed(typeof saved.sessionSeed === "string" ? saved.sessionSeed : newSessionSeed());
-      setAttemptStartedAt(saved.attemptStartedAt ?? new Date().toISOString());
-      setScreen("exam");
-      window.scrollTo({ top: 0, behavior: "auto" });
-    } catch {
-      start("exam");
+    let saved: SavedSession | null = null;
+    try { saved = readSavedSession(localStorage, activeExam); } catch {}
+    if (!saved) {
+      setStartNotice("That saved session could not be opened. Your past attempts are still here.");
+      syncLocalRecord();
+      return;
     }
+    setStartNotice("");
+    setMode(saved.mode);
+    setCurrentIndex(saved.currentIndex);
+    setAnswers(saved.answers);
+    setFlagged(saved.flagged);
+    setChecked(saved.checked);
+    setTimeLeft(saved.timeLeft);
+    setQuestionIds(saved.questionIds);
+    setShuffleOn(saved.shuffleOn);
+    setSessionSize(saved.sessionSize);
+    setSessionDuty(saved.sessionDuty);
+    setSessionSeed(saved.sessionSeed || newSessionSeed());
+    setAttemptStartedAt(saved.attemptStartedAt);
+    setScreen("exam");
+    window.scrollTo({ top: 0, behavior: "auto" });
   }
 
   function toggleFlag() {
@@ -819,8 +817,7 @@ export default function Home() {
         const { merged, added } = mergeAttemptHistory(existingList, [result.summary]);
         safeSetStorage(targetConfig.historyKey, JSON.stringify(merged));
         if (result.examId !== selectedExam) selectExam(result.examId);
-        const lookup = new Map(targetConfig.allQuestions.map((item) => [item.id, item]));
-        syncLocalRecord(targetConfig.storageKey, targetConfig.historyKey, lookup, targetConfig.allQuestions.length);
+        syncLocalRecord(result.examId);
         setImportedCsvSession(result);
         setProgressNotice({
           tone: "ok",
@@ -939,6 +936,7 @@ export default function Home() {
               <p className="eyebrow">{activeExam.code}® practice • {activeTotalQuestions}-question mastery bank</p>
               <h1>{activeExam.heroHeadline[0]}<br />{activeExam.heroHeadline[1]}</h1>
               <p className="lede">{activeExam.heroLede}</p>
+              {startNotice && <p className="start-notice" role="alert">{startNotice}</p>}
               <div className="session-builder" aria-label="Build a practice session">
                 <div className="builder-heading"><span aria-hidden="true">01</span><div><b>Choose your session</b><small>Start small, use the curated final review, simulate the official pace, or work the complete bank.</small></div></div>
                 <div className="size-options" role="group" aria-label="Session question count">
@@ -950,7 +948,7 @@ export default function Home() {
               <div className="hero-actions">
                 <button type="button" className="primary-btn" onClick={() => start(sessionSize === 300 ? "study" : "exam")}>{sessionSize === 300 ? "Begin full-bank study" : "Begin timed session"} <span aria-hidden="true">→</span></button>
                 <button type="button" className="secondary-btn" onClick={() => start("study")}>Open study mode</button>
-                {hasSaved && <button type="button" className="text-btn" onClick={resume}>Resume saved session</button>}
+                {savedSession && <button type="button" className="text-btn" onClick={resume}>Resume saved session</button>}
               </div>
               <button type="button" className={`shuffle-toggle ${shuffleOn ? "active" : ""}`} role="switch" aria-checked={shuffleOn} onClick={() => setShuffleOn((value) => !value)}>
                 <span aria-hidden="true">⇄</span>

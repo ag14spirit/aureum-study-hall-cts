@@ -199,6 +199,12 @@ function readJson(storage: StorageReader, key: string): unknown {
   }
 }
 
+/** Reads the saved session for one exam, or null when there is none or it cannot be used. */
+export function readSavedSession(storage: StorageReader, config: ExamConfig): SavedSession | null {
+  return sanitizeSavedSession(readJson(storage, config.storageKey), config, new Map(config.allQuestions.map((q) => [q.id, q])));
+}
+
+
 /**
  * Serializes attempt history, active sessions, and narration settings across all exams.
  */
