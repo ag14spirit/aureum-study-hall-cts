@@ -1144,6 +1144,7 @@ export default function Home() {
                 );
               })}
             </div>
+            <NarrationPlayer context="landing" examId={selectedExam} />
           </div>
           <div className="hero-grid" id="main-content" tabIndex={-1}>
             <div>
@@ -1242,7 +1243,6 @@ export default function Home() {
           <button type="button" className="source-link" onClick={() => setShowSources(true)}>Review research sources ↗</button>
         </section>
         {pendingStart && <ReplaceSessionModal saved={pendingStart.saved} onCancel={() => setPendingStart(null)} onResume={() => resume()} onReplace={() => start(pendingStart.mode, pendingStart.forcedOrder)} />}
-        <NarrationPlayer context="landing" examId={selectedExam} />
         {showSources && <SourcesModal exam={activeExam} onClose={() => setShowSources(false)} />}
       </main>
     );
@@ -1264,8 +1264,11 @@ export default function Home() {
       <main className={`results-page ${activeExam.themeClass}`}>
         <SkipLink>Skip to results summary</SkipLink>
         <header className="results-hero">
-          <button type="button" className="brand-button" onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /> Aureum Study Hall <em className="header-exam-badge">{activeExam.code}</em></button>
-          <button type="button" className="secondary-btn compact" onClick={() => setShowSources(true)}>Sources</button>
+          <div className="results-bar">
+            <button type="button" className="brand-button" onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /> <span>Aureum Study Hall</span> <em className="header-exam-badge">{activeExam.code}</em></button>
+            <button type="button" className="secondary-btn compact" onClick={() => setShowSources(true)}>Sources</button>
+            <NarrationPlayer context="results" examId={selectedExam} />
+          </div>
           <div className="score-ring" role="img" style={{ "--score": `${percent * 3.6}deg` } as React.CSSProperties} aria-label={`Overall score ${percent} percent, ${score} of ${sessionTotal} correct`}><div><strong>{percent}%</strong><span>{score} / {sessionTotal}</span></div></div>
           <p className="eyebrow">{activeExam.code} assessment complete</p>
           <h1 data-view-heading tabIndex={-1}>{percent >= 80 ? "Strong command." : percent >= 70 ? "Building consistency." : "Your next study map is ready."}</h1>
@@ -1319,7 +1322,6 @@ export default function Home() {
           </div>
         </section>
         {pendingStart && <ReplaceSessionModal saved={pendingStart.saved} onCancel={() => setPendingStart(null)} onResume={() => resume()} onReplace={() => start(pendingStart.mode, pendingStart.forcedOrder)} />}
-        <NarrationPlayer context="results" examId={selectedExam} />
         {showSources && <SourcesModal exam={activeExam} onClose={() => setShowSources(false)} />}
       </main>
     );
@@ -1338,6 +1340,7 @@ export default function Home() {
           {mode === "exam" && <div className={`timer ${timeLeft < 900 ? "urgent" : ""}`} role="timer" aria-label={`Time remaining ${formatTime(timeLeft)}`}><span>Time</span><b>{formatTime(timeLeft)}</b></div>}
           <button type="button" className="icon-btn" onClick={() => setShowSources(true)} aria-label="Open sources">⌁</button>
           <button type="button" className="navigator-btn" aria-label={`Navigator, ${sessionAnsweredCount}/${sessionTotal} answered`} onClick={() => setShowNavigator(true)}><span>Navigator</span> <b>{sessionAnsweredCount}/{sessionTotal}</b></button>
+          <NarrationPlayer context="exam" question={question} reviewAvailable={mode === "study" && isChecked} answerHelp={mode === "study"} examId={selectedExam} />
         </div>
       </header>
 
@@ -1402,7 +1405,6 @@ export default function Home() {
             </dl>
             <label><input type="checkbox" checked={shortcutsOn} onChange={(event) => { setShortcutsOn(event.target.checked); safeSetStorage(SHORTCUTS_KEY, event.target.checked ? "on" : "off"); }} /> Use these shortcuts</label>
           </details>
-          <NarrationPlayer context="exam" question={question} reviewAvailable={mode === "study" && isChecked} answerHelp={mode === "study"} examId={selectedExam} />
           <footer className="action-bar">
             <button type="button" className="secondary-btn compact" disabled={currentIndex === 0} onClick={() => goToQuestion(currentIndex - 1)}>Previous</button>
             {mode === "study" && !isChecked && <button type="button" className={`${canCheck ? "primary-btn" : "secondary-btn"} compact check-btn`} disabled={!canCheck} onClick={checkAnswer}>Check answer</button>}
