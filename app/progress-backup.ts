@@ -35,6 +35,17 @@ export type SavedSession = {
   firstAnswers?: Record<number, AnswerValue>;
 };
 
+/** The most recent completed report for one exam, kept so it survives a refresh. */
+export type SavedReport = {
+  examId: ExamId;
+  completedAt: string;
+  mode: Mode;
+  questionIds: number[];
+  answers: Record<number, AnswerValue>;
+  flagged: number[];
+  timedOut: boolean;
+};
+
 export type NarrationPreferences = {
   enabled: boolean;
   autoRead: boolean;
@@ -210,6 +221,27 @@ export function readSavedSession(storage: StorageReader, config: ExamConfig): Sa
   return sanitizeSavedSession(readJson(storage, config.storageKey), config, new Map(config.allQuestions.map((q) => [q.id, q])));
 }
 
+export function reportStorageKey(config: ExamConfig): string {
+  return config.storageKey.replace("-session-", "-report-");
+}
+
+/** Reads the last completed report for one exam, or null when there is none or it cannot be used. */
+export function readSavedReport(storage: StorageReader, config: ExamConfig): SavedReport | null {
+  const raw = readJson(storage, reportStorageKey(config));
+  if (!isPlainObject(raw)) return null;
+  if (typeof raw.completedAt !== "string" || Number.isNaN(Date.parse(raw.completedAt))) return null;
+  if (!validQuestionOrder(raw.questionIds, new Map(config.allQuestions.map((q) => [q.id, q])), config.allQuestions.length)) return null;
+  const questionSet = new Set(raw.questionIds);
+  return {
+    examId: config.id,
+    completedAt: raw.completedAt,
+    mode: raw.mode === "study" ? "study" : "exam",
+    questionIds: [...raw.questionIds],
+    answers: sanitizeAnswers(raw.answers, questionSet),
+    flagged: Array.isArray(raw.flagged) ? raw.flagged.filter((id): id is number => typeof id === "number" && questionSet.has(id)) : [],
+    timedOut: Boolean(raw.timedOut),
+  };
+}
 
 /**
  * Serializes attempt history, active sessions, and narration settings across all exams.

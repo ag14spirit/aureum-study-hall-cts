@@ -14,7 +14,7 @@ Aureum Study Hall is a free, independent study series. This release expands the 
 - WCAG 2.2 AA accessibility: high-contrast text and focus-visible rings across light and dark surfaces, keyboard skip links, modal focus trapping with Escape/backdrop dismissal, and screen-reader live status announcements.
 - Complete Fish Audio S2.1 Pro read-aloud coverage: 2,211 static question, response, rationale, review, and interface clips; auto-read; replay; and three playback speeds.
 - Tokenized site-wide exam themes (`Emerald` for CTS, `Crimson` for CTS-I, `Sapphire` for CTS-D) paired with neutral gold selected states and explicit check marks, so decorative color is never mistaken for correctness.
-- Paused sessions that are never replaced without asking.
+- Paused sessions that are never replaced without asking, plus the last full report for each exam.
 - Study mode scores the first checked answer, and timed and study bests are kept apart.
 - Local attempt history, missed-question practice, CSV export, and printable/PDF-ready reports.
 - Installable offline behavior after the first visit.

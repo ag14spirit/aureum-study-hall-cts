@@ -299,6 +299,7 @@ h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
 .bottom-rail span { position:absolute; left:0; bottom:0; height:3px; background:var(--gold); }
 .time-notice { position:fixed; z-index:25; top:82px; left:50%; margin:0; padding:0; transform:translateX(-50%); pointer-events:none; }
 .time-notice.visible { padding:12px 20px; background:#a51f34; color:#fff; font-size:16px; font-weight:700; box-shadow:0 10px 26px rgba(40,10,16,.24); }
+.storage-warning { margin:0 0 22px; padding:12px 14px; border:1px solid #a52f42; background:#fff5f6; color:#7c1d2c; font-size:14px; line-height:1.45; }
 .keep-order { justify-self:start; color:var(--accent); min-height:44px; }
 
 .modal-backdrop { position:fixed; z-index:100; inset:0; display:grid; grid-template-columns:minmax(0,1fr); place-items:center; padding:24px; background:rgba(11,22,18,.72); backdrop-filter:blur(8px); }

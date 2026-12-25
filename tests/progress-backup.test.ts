@@ -8,7 +8,9 @@ import {
   NARRATION_PREFERENCES_KEY,
   parseAndValidateBackup,
   parseSessionCsv,
+  readSavedReport,
   readSavedSession,
+  reportStorageKey,
 } from "../app/progress-backup";
 import { examConfigs } from "../app/question-bank";
 
@@ -229,4 +231,16 @@ test("keeps first checked answers through a backup and rejects ones outside the 
   const parsed = parseAndValidateBackup(JSON.stringify(buildProgressBackup(storage)));
   assert.ok(parsed.ok);
   assert.deepEqual(parsed.backup.exams.cts.activeSession?.firstAnswers, { 1: 0 });
+});
+
+test("restores the last report per exam and ignores damaged ones", () => {
+  const config = examConfigs["cts-i"];
+  assert.equal(reportStorageKey(config), "aureum-study-hall-cts-i-report-v1");
+  const report = { examId: "cts-i", completedAt: "2026-12-25T10:00:00.000Z", mode: "exam", questionIds: [3, 1], answers: { 3: 1, 77: 0 }, flagged: [1, 77], timedOut: true };
+  const restored = readSavedReport(createMemoryStorage({ [reportStorageKey(config)]: JSON.stringify(report) }), config);
+  assert.deepEqual(restored, { ...report, answers: { 3: 1 }, flagged: [1] });
+  for (const bad of ["{", "null", JSON.stringify({ ...report, questionIds: [999999] }), JSON.stringify({ ...report, completedAt: "soon" })]) {
+    assert.equal(readSavedReport(createMemoryStorage({ [reportStorageKey(config)]: bad }), config), null);
+  }
+  assert.equal(readSavedReport(createMemoryStorage(), examConfigs.cts), null);
 });

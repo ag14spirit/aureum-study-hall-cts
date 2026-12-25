@@ -17,7 +17,10 @@ import {
   parseSessionCsv,
   PROGRESS_IMPORTED_EVENT,
   ProgressBackupV1,
+  readSavedReport,
   readSavedSession,
+  reportStorageKey,
+  SavedReport,
   SavedSession,
   SessionDuty,
   SessionSize,
@@ -73,7 +76,10 @@ function newSessionSeed() {
 function safeSetStorage(key: string, value: string) {
   try {
     localStorage.setItem(key, value);
-  } catch {}
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 function safeRemoveStorage(key: string) {
@@ -511,10 +517,13 @@ export default function Home() {
   const [timeLeft, setTimeLeft] = useState(examSeconds(OFFICIAL_EXAM_QUESTIONS));
   const [firstAnswers, setFirstAnswers] = useState<Record<number, AnswerValue>>({});
   const [timeUp, setTimeUp] = useState(false);
+  const [timedOut, setTimedOut] = useState(false);
   const [timeNotice, setTimeNotice] = useState("");
   const [savedSession, setSavedSession] = useState<SavedSession | null>(null);
+  const [savedReport, setSavedReport] = useState<SavedReport | null>(null);
   const [pendingStart, setPendingStart] = useState<{ mode: Mode; forcedOrder?: number[]; saved: SavedSession } | null>(null);
   const [startNotice, setStartNotice] = useState("");
+  const [storageFailed, setStorageFailed] = useState(false);
   const [showNavigator, setShowNavigator] = useState(false);
   const [showSubmit, setShowSubmit] = useState(false);
   const [showSources, setShowSources] = useState(false);
@@ -548,9 +557,11 @@ export default function Home() {
   const syncLocalRecord = useCallback((examId: ExamId = selectedExam) => {
     const config = examConfigs[examId];
     setSavedSession(null);
+    setSavedReport(null);
     setHistory([]);
     try {
       setSavedSession(readSavedSession(localStorage, config));
+      setSavedReport(readSavedReport(localStorage, config));
       const savedHistory = JSON.parse(localStorage.getItem(config.historyKey) ?? "[]");
       if (Array.isArray(savedHistory)) setHistory(savedHistory.slice(0, HISTORY_CAP));
     } catch {}
@@ -596,7 +607,7 @@ export default function Home() {
 
   useEffect(() => {
     if (screen !== "exam") return;
-    safeSetStorage(activeStorageKey, JSON.stringify({ examId: selectedExam, mode, currentIndex, answers, firstAnswers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt }));
+    setStorageFailed(!safeSetStorage(activeStorageKey, JSON.stringify({ examId: selectedExam, mode, currentIndex, answers, firstAnswers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt })));
   }, [screen, activeStorageKey, selectedExam, mode, currentIndex, answers, firstAnswers, flagged, checked, timeLeft, shuffleOn, questionIds, sessionSize, sessionDuty, sessionSeed, attemptStartedAt]);
 
   const timeLeftRef = useRef(timeLeft);
@@ -696,8 +707,20 @@ export default function Home() {
       safeSetStorage(activeHistoryKey, JSON.stringify(next));
       return next;
     });
-    safeRemoveStorage(activeStorageKey);
-  }, [screen, attemptStartedAt, mode, orderedQuestions, sessionAnsweredCount, score, sessionDuty, selectedExam, activeHistoryKey, activeStorageKey]);
+    const report: SavedReport = {
+      examId: selectedExam,
+      completedAt: summary.completedAt,
+      mode,
+      questionIds: orderedQuestions.map((item) => item.id),
+      answers: scoredAnswers,
+      flagged,
+      timedOut,
+    };
+    const reportSaved = safeSetStorage(reportStorageKey(activeExam), JSON.stringify(report));
+    setStorageFailed(!reportSaved);
+    // Without a stored report, the session is the only copy of this work.
+    if (reportSaved) safeRemoveStorage(activeStorageKey);
+  }, [screen, attemptStartedAt, mode, orderedQuestions, sessionAnsweredCount, score, scoredAnswers, flagged, timedOut, sessionDuty, selectedExam, activeExam, activeHistoryKey, activeStorageKey]);
 
   function closeDialogs() {
     setShowNavigator(false);
@@ -725,6 +748,7 @@ export default function Home() {
     setHintLens(false);
     setTimeLeft(examSeconds(nextOrder.length));
     setTimeUp(false);
+    setTimedOut(false);
     setTimeNotice("");
     setSessionSeed(nextSeed);
     setAttemptStartedAt(new Date().toISOString());
@@ -735,7 +759,9 @@ export default function Home() {
   function requestStart(selectedMode: Mode, forcedOrder?: number[]) {
     let saved: SavedSession | null = null;
     try { saved = readSavedSession(localStorage, activeExam); } catch {}
-    if (saved && (Object.keys(saved.answers).length || saved.flagged.length)) setPendingStart({ mode: selectedMode, forcedOrder, saved });
+    // A finished attempt can still be in storage if its report could not be saved.
+    const finished = screen === "results" && saved?.attemptStartedAt === attemptStartedAt;
+    if (saved && !finished && (Object.keys(saved.answers).length || saved.flagged.length)) setPendingStart({ mode: selectedMode, forcedOrder, saved });
     else start(selectedMode, forcedOrder);
   }
 
@@ -757,6 +783,7 @@ export default function Home() {
     setChecked(saved.checked);
     setTimeLeft(saved.timeLeft);
     setTimeUp(false);
+    setTimedOut(false);
     setTimeNotice("");
     setQuestionIds(saved.questionIds);
     setShuffleOn(saved.shuffleOn);
@@ -766,6 +793,29 @@ export default function Home() {
     setAttemptStartedAt(saved.attemptStartedAt);
     setScreen("exam");
     window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function openReport(report: { examId: ExamId; mode: Mode; questionIds: number[]; answers: Record<number, AnswerValue>; flagged?: number[]; timedOut?: boolean }) {
+    setSelectedExam(report.examId);
+    setMode(report.mode);
+    setQuestionIds(report.questionIds);
+    setCurrentIndex(0);
+    setAnswers(report.answers);
+    setFirstAnswers({});
+    setFlagged(report.flagged ?? []);
+    setChecked([]);
+    setTimeUp(false);
+    setTimedOut(Boolean(report.timedOut));
+    setAttemptStartedAt("");
+    setReviewFilter("missed");
+    setScreen("results");
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function openSavedReport() {
+    let report: SavedReport | null = null;
+    try { report = readSavedReport(localStorage, activeExam); } catch {}
+    if (report) openReport(report);
   }
 
   function toggleFlag() {
@@ -794,9 +844,11 @@ export default function Home() {
     setResponse(order);
   }
 
-  function submit() {
+  function submit(ranOutOfTime = false) {
     closeDialogs();
     setTimeUp(false);
+    setTimedOut(ranOutOfTime);
+    setReviewFilter("missed");
     setScreen("results");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -936,17 +988,7 @@ export default function Home() {
 
   function openImportedCsvReport() {
     if (!importedCsvSession) return;
-    const { examId, questionIds: importedIds, answers: importedAnswers } = importedCsvSession;
-    setSelectedExam(examId);
-    setMode("study");
-    setQuestionIds(importedIds);
-    setAnswers(importedAnswers);
-    setFlagged([]);
-    setChecked([]);
-    setAttemptStartedAt("");
-    setReviewFilter("missed");
-    setScreen("results");
-    window.scrollTo({ top: 0, behavior: "auto" });
+    openReport({ ...importedCsvSession, mode: "study" });
   }
 
   const activeTotalQuestions = selectedExam === "cts" ? TOTAL_QUESTIONS : activeExam.questions.length;
@@ -1052,6 +1094,7 @@ export default function Home() {
             <h2>Your local {activeExam.code} study record</h2>
             <p>No account, analytics, or cloud sync. Attempt history and resume data stay in this browser—export a portable backup to move progress to another device.</p>
             <div className="progress-actions">
+              {savedReport && <button type="button" className="secondary-btn compact" onClick={() => openSavedReport()}>View last report</button>}
               <button type="button" className="secondary-btn compact" onClick={exportProgress}>Export progress (.json)</button>
               <button type="button" className="secondary-btn compact" onClick={() => importInputRef.current?.click()}>Import progress (.json / .csv)</button>
               <input
@@ -1125,6 +1168,7 @@ export default function Home() {
           <p className="lede">Review the evidence behind every response, then retake with a clean slate when you are ready.</p>
         </header>
         <section className="results-body" id="main-content" tabIndex={-1}>
+          {storageFailed && <p className="storage-warning" role="alert">This browser is not saving data, so this report will be lost when you leave. Download the CSV report to keep it.</p>}
           <div className="report-overview" aria-label="Attempt report summary">
             <div><small>Session rating</small><strong>{rating}</strong><span>{percent}% across this {sessionTotal}-question session</span></div>
             <div><small>Answered accuracy</small><strong>{attemptedAccuracy}%</strong><span>{score} correct from {sessionAnsweredCount} answered</span></div>
@@ -1224,6 +1268,7 @@ export default function Home() {
             {mode === "exam" && <b className={`mobile-timer ${timeLeft < 900 ? "urgent" : ""}`} aria-label={`Time remaining ${formatTime(timeLeft)}`}>{formatTime(timeLeft)}</b>}
             <button type="button" className={flagged.includes(question.id) ? "flagged" : ""} aria-pressed={flagged.includes(question.id)} onClick={toggleFlag}>{flagged.includes(question.id) ? "◆ Flagged" : "◇ Flag for review"}</button>
           </div>
+          {storageFailed && <p className="storage-warning" role="alert">This browser is not saving your progress. Keep this tab open until you finish.</p>}
           <h1>{visiblePrompt(question)}</h1>
           {mode === "study" && <div className={`hint-key ${controlHeld || hintLens ? "active" : ""}`}>
             <div className="hint-instruction">
@@ -1254,8 +1299,8 @@ export default function Home() {
 
       <div className="bottom-rail"><button type="button" onClick={() => setShowNavigator(true)}><span aria-hidden="true" style={{ width: `${sessionAnsweredCount / sessionTotal * 100}%` }} />Answered {sessionAnsweredCount} · Flagged {flagged.length} · Open {sessionTotal - sessionAnsweredCount}</button></div>
       {showNavigator && <Navigator orderedQuestions={orderedQuestions} current={currentIndex} answers={answers} flagged={flagged} onChoose={(index) => { goToQuestion(index); setShowNavigator(false); }} onClose={() => setShowNavigator(false)} onSubmit={() => { setShowNavigator(false); setShowSubmit(true); }} />}
-      {showSubmit && <SubmitModal total={sessionTotal} answeredCount={sessionAnsweredCount} flagged={flagged.length} onCancel={() => setShowSubmit(false)} onSubmit={submit} />}
-      {timeUp && <TimeUpModal total={sessionTotal} answeredCount={sessionAnsweredCount} onResults={submit} />}
+      {showSubmit && <SubmitModal total={sessionTotal} answeredCount={sessionAnsweredCount} flagged={flagged.length} onCancel={() => setShowSubmit(false)} onSubmit={() => submit()} />}
+      {timeUp && <TimeUpModal total={sessionTotal} answeredCount={sessionAnsweredCount} onResults={() => submit(true)} />}
       {showSources && <SourcesModal exam={activeExam} onClose={() => setShowSources(false)} />}
     </main>
   );
