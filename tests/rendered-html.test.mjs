@@ -206,6 +206,22 @@ test("supports trinary CTS / CTS-I / CTS-D exam switcher, color themes, and full
   assert.equal(parsedQuality.exams["cts-d"].questions, 300);
 });
 
+// Add each bank here once its options are balanced.
+test("option length does not give away Final Cram answers", async () => {
+  for (const file of ["final-cram-ctsi"]) {
+    const bank = JSON.parse(await readFile(new URL(`app/${file}.generated.json`, root), "utf8"));
+    for (const [name, extreme] of [["longest", Math.max], ["shortest", Math.min]]) {
+      const hits = bank.map(({ choices, answer }) => {
+        const lengths = choices.map((choice) => choice.length);
+        const target = extreme(...lengths);
+        return lengths[answer] === target ? 1 / lengths.filter((length) => length === target).length : 0;
+      });
+      const score = hits.reduce((sum, hit) => sum + hit, 0) / bank.length;
+      assert.ok(score <= 0.35, `${file}: picking the ${name} option scores ${Math.round(score * 100)}%; guessing scores 25%`);
+    }
+  }
+});
+
 test("enforces WCAG 2.2 AA accessibility, modal focus trapping, LAN/private-browsing safety, and cross-device safeguards", async () => {
   const [page, player, css, indexHtml, manifest, serviceWorker] = await Promise.all([
     readFile(new URL("app/page.tsx", root), "utf8"),
