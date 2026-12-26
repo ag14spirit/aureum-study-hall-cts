@@ -266,7 +266,7 @@ export function NarrationPlayer({ context, question, reviewAvailable = false, an
               : packReady ? "Uses a recorded voice" : "Uses your browser's voice";
 
   return (
-    <aside className={`narrator-dock ${open ? "open" : ""} ${enabled ? "enabled" : ""}`} aria-label="Read-aloud controls">
+    <aside className={`narrator-dock ${open ? "open" : ""} ${enabled ? "enabled" : ""} ${playback === "playing" ? "reading" : ""}`} aria-label="Read-aloud controls">
       <button type="button" ref={triggerRef} className="narrator-trigger" onClick={() => setOpen((value) => !value)} aria-expanded={open}>
         <span className="voice-orb compact-orb" aria-hidden="true"><i /><i /><i /><i /></span>
         <span><b>Read aloud</b><small>{playback === "playing" ? "Reading now" : enabled ? "On" : "Off"}</small></span>
