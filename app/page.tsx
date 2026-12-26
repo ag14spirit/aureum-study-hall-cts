@@ -1552,7 +1552,7 @@ function QuestionInput({ question, response, checked, setResponse, moveStep, ans
     return (
       <div className={`choice-list multi-list ${controlHeld ? "hints-on" : ""}`} role="group" aria-label="Multiple-answer choices">
         {question.choices?.map((choice, index) => (
-          <ChoiceOption key={index} label={selected.includes(index) && !checked ? "✓" : letters[index]} option={choice} hint={answerHelp ? choiceRationale(question, index) : null} selected={selected.includes(index)} verdict={optionVerdict(question, index, selected.includes(index), checked)} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(selected.includes(index) ? selected.filter((n) => n !== index) : [...selected, index]))} />
+          <ChoiceOption key={index} label={letters[index]} option={choice} hint={answerHelp ? choiceRationale(question, index) : null} selected={selected.includes(index)} verdict={optionVerdict(question, index, selected.includes(index), checked)} forcedHint={hintLens && pinnedHint === index} onHint={() => narrateHint(index)} onSelect={() => chooseOrHint(index, () => setResponse(selected.includes(index) ? selected.filter((n) => n !== index) : [...selected, index]))} />
         ))}
       </div>
     );
