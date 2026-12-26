@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { existsSync } from "node:fs";
 import test from "node:test";
 import {
   applyProgressBackup,
@@ -8,8 +9,11 @@ import {
   NARRATION_PREFERENCES_KEY,
   parseAndValidateBackup,
   parseSessionCsv,
+  readSavedReport,
+  readSavedSession,
+  reportStorageKey,
 } from "../app/progress-backup";
-import { examConfigs } from "../app/question-bank";
+import { examConfigs, loadExams } from "../app/question-bank";
 
 function createMemoryStorage(initial: Record<string, string> = {}) {
   const map = new Map<string, string>(Object.entries(initial));
@@ -21,6 +25,8 @@ function createMemoryStorage(initial: Record<string, string> = {}) {
     dump: () => Object.fromEntries(map.entries()),
   };
 }
+
+await loadExams("cts-i", "cts-d");
 
 test("exports and validates a multi-exam JSON progress backup", () => {
   const sourceStorage = createMemoryStorage({
@@ -217,4 +223,38 @@ test("reconstructs a completed session and AttemptSummary from an exported CSV r
 
   const invalidCsv = parseSessionCsv("Name,Score\nAlice,100");
   assert.equal(invalidCsv.ok, false);
+});
+
+test("keeps first checked answers through a backup and rejects ones outside the session", () => {
+  const config = examConfigs.cts;
+  const storage = createMemoryStorage({
+    [config.storageKey]: JSON.stringify({ mode: "study", currentIndex: 0, answers: { 1: 2 }, firstAnswers: { 1: 0, 99: 1 }, questionIds: [1, 2], timeLeft: 0 }),
+  });
+  assert.deepEqual(readSavedSession(storage, config)?.firstAnswers, { 1: 0 });
+  const parsed = parseAndValidateBackup(JSON.stringify(buildProgressBackup(storage)));
+  assert.ok(parsed.ok);
+  assert.deepEqual(parsed.backup.exams.cts.activeSession?.firstAnswers, { 1: 0 });
+});
+
+test("restores the last report per exam and ignores damaged ones", () => {
+  const config = examConfigs["cts-i"];
+  assert.equal(reportStorageKey(config), "aureum-study-hall-cts-i-report-v1");
+  const report = { examId: "cts-i", completedAt: "2026-12-25T10:00:00.000Z", mode: "exam", questionIds: [3, 1], answers: { 3: 1, 77: 0 }, flagged: [1, 77], timedOut: true };
+  const restored = readSavedReport(createMemoryStorage({ [reportStorageKey(config)]: JSON.stringify(report) }), config);
+  assert.deepEqual(restored, { ...report, answers: { 3: 1 }, flagged: [1] });
+  for (const bad of ["{", "null", JSON.stringify({ ...report, questionIds: [999999] }), JSON.stringify({ ...report, completedAt: "soon" })]) {
+    assert.equal(readSavedReport(createMemoryStorage({ [reportStorageKey(config)]: bad }), config), null);
+  }
+  assert.equal(readSavedReport(createMemoryStorage(), examConfigs.cts), null);
+});
+
+test("ships every picture a question refers to, and no Markdown markers", () => {
+  for (const { id: examId, allQuestions } of Object.values(examConfigs)) {
+    for (const question of allQuestions) {
+      const label = `${examId} question ${question.id}`;
+      if (/following (picture|image|figure|photo)/i.test(question.prompt)) assert.ok(question.figure?.alt, `${label} refers to a picture it does not have`);
+      if (question.figure) assert.ok(existsSync(new URL(`../public/${question.figure.src}`, import.meta.url)), `${label} is missing its picture file`);
+      assert.doesNotMatch(JSON.stringify(question), /\*\*|`/, `${label} shows Markdown markers`);
+    }
+  }
 });

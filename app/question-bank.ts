@@ -1,9 +1,5 @@
 import parsed from "./questions.generated.json";
 import parsedFinalCram from "./final-cram.generated.json";
-import parsedCtsi from "./questions-ctsi.generated.json";
-import parsedFinalCramCtsi from "./final-cram-ctsi.generated.json";
-import parsedCtsd from "./questions-ctsd.generated.json";
-import parsedFinalCramCtsd from "./final-cram-ctsd.generated.json";
 
 export type ExamId = "cts" | "cts-i" | "cts-d";
 export type Domain = "A" | "B" | "C" | "D" | "E" | "F";
@@ -32,6 +28,7 @@ export type BaseQuestion = {
   rationales?: string[];
   studyNote?: string;
   interactionRationale?: string;
+  figure?: { src: string; alt: string };
 };
 
 const HOTSPOT_IDS = new Set([6, 18, 31, 44, 56, 74, 91, 102, 118, 149, 176, 190, 196, 203, 210, 217, 224, 231, 238, 245, 252, 259, 266, 273, 280, 287, 294]);
@@ -683,6 +680,12 @@ const auditedOverrides: Record<number, Partial<BaseQuestion>> = {
     choices: ["More quantization levels and a higher data rate", "Fewer quantization levels and a lower data rate", "A lower sample rate", "Automatic lossy compression"], answer: 0,
     explanation: "Each additional bit increases the number of representable amplitude levels and adds data per sample; it does not itself change sample rate or apply compression.",
   },
+  232: {
+    figure: {
+      src: "./figures/q232-termination.svg",
+      alt: "Side and end views of a cable connector. A round metal collar has a curved slot cut into it, and a single pin sits in the center of the open end.",
+    },
+  },
 };
 
 const nonChoiceIds = new Set([28, 49, 90, 105, 129, 135, 146, 154, 159, 162, 171, 178, 183, 192, 193]);
@@ -840,8 +843,13 @@ const termLessons: Record<string, string> = {
   "source output gain set too high": "is more likely to overload the next input and cause clipping than to require later stages to amplify their noise floor",
 };
 
+/** Some source files carry Markdown markers, which the app would show (and read aloud) as plain characters. */
+function stripMarkup(value: string) {
+  return value.replace(/\*\*|`/g, "");
+}
+
 function cleanText(value: string) {
-  return value
+  return stripMarkup(value)
     .replace(/^Applied scenario \d+:\s*/i, "")
     .replace(/\b(?:a\(n\)\s+|a\s+|the\s+)?the missing term or value\b/gi, "[…]")
     .replace(/\bW\s+hat\b/gi, "What")
@@ -964,7 +972,7 @@ function buildRationales(question: BaseQuestion, cueLabel = "CTS cue") {
 
 function enrichQuestion(question: BaseQuestion, applyCtsTaskMap = true, cueLabel = "CTS cue") {
   const task = applyCtsTaskMap ? (taskOverrides[question.id] ?? canonicalTasks[question.task] ?? question.task) : question.task;
-  const enriched = { ...question, task };
+  const enriched = { ...question, task, topic: stripMarkup(question.topic) };
   const note = enriched.studyNote ?? studyNote(enriched, cueLabel);
   return {
     ...enriched,
@@ -1024,6 +1032,8 @@ function normalizeFinalCramBank(rawQuestions: BaseQuestion[], cueLabel: string):
     prompt: cleanText(question.prompt),
     explanation: cleanText(question.explanation),
     choices: question.choices?.map(cleanText),
+    studyNote: question.studyNote && stripMarkup(question.studyNote),
+    rationales: question.rationales?.map(stripMarkup),
   }, false, cueLabel));
 }
 
@@ -1109,13 +1119,38 @@ export const questions: BaseQuestion[] = [...base, ...auditedServiceQuestions];
 export const finalCramQuestions: BaseQuestion[] = parsedFinalCram as BaseQuestion[];
 export const allQuestions: BaseQuestion[] = [...questions, ...finalCramQuestions];
 
-export const ctsiQuestions: BaseQuestion[] = normalizeAdditionalBank(parsedCtsi as BaseQuestion[], "CTS-I cue");
-export const ctsiFinalCramQuestions: BaseQuestion[] = normalizeFinalCramBank(parsedFinalCramCtsi as BaseQuestion[], "CTS-I cue");
-export const ctsiAllQuestions: BaseQuestion[] = [...ctsiQuestions, ...ctsiFinalCramQuestions];
+type Bank = Pick<ExamConfig, "questions" | "finalCramQuestions" | "allQuestions">;
 
-export const ctsdQuestions: BaseQuestion[] = normalizeAdditionalBank(parsedCtsd as BaseQuestion[], "CTS-D cue");
-export const ctsdFinalCramQuestions: BaseQuestion[] = normalizeFinalCramBank(parsedFinalCramCtsd as BaseQuestion[], "CTS-D cue");
-export const ctsdAllQuestions: BaseQuestion[] = [...ctsdQuestions, ...ctsdFinalCramQuestions];
+const banks: Partial<Record<ExamId, Bank>> = { cts: { questions, finalCramQuestions, allQuestions } };
+
+/** The specialty banks load on demand. JSON widens literal types, hence the casts through unknown. */
+const bankFiles = {
+  "cts-i": () => Promise.all([import("./questions-ctsi.generated.json"), import("./final-cram-ctsi.generated.json")]),
+  "cts-d": () => Promise.all([import("./questions-ctsd.generated.json"), import("./final-cram-ctsd.generated.json")]),
+};
+
+export function examLoaded(examId: ExamId) {
+  return Boolean(banks[examId]);
+}
+
+/** Loads the question banks for the given exams. Rejects if one cannot be fetched. */
+export async function loadExams(...examIds: ExamId[]) {
+  await Promise.all(examIds.map(async (examId) => {
+    if (examId === "cts" || banks[examId]) return;
+    const [mastery, finalCram] = await bankFiles[examId]();
+    const cueLabel = `${examConfigs[examId].code} cue`;
+    const masteryBank = normalizeAdditionalBank(mastery.default as unknown as BaseQuestion[], cueLabel);
+    const cramBank = normalizeFinalCramBank(finalCram.default as unknown as BaseQuestion[], cueLabel);
+    banks[examId] ??= { questions: masteryBank, finalCramQuestions: cramBank, allQuestions: [...masteryBank, ...cramBank] };
+  }));
+}
+
+/** Throws when a bank is missing: an empty one would make good saved sessions look damaged. */
+function bank(examId: ExamId): Bank {
+  const loaded = banks[examId];
+  if (!loaded) throw new Error(`The ${examId} question bank has not been loaded`);
+  return loaded;
+}
 
 export const domainMeta: Record<"A" | "B" | "C" | "D", { name: string; weight: string }> = {
   A: { name: "Creating AV Solutions", weight: "35%" },
@@ -1180,7 +1215,7 @@ export const examConfigs: Record<ExamId, ExamConfig> = {
     heroHeadline: ["Build the judgment", "behind the signal."],
     heroLede: "Free, independent practice grounded in the third-edition CTS Exam Guide and calibrated to the current four-duty outline. Your work stays on this device.",
     coverageAllLabel: "All four exam areas — blueprint balanced",
-    cardFlourish: "MM",
+    cardFlourish: "CTS",
     cardEyebrow: "Inside Aureum CTS",
     cardFinePrint: "The 115-question simulation uses the official 150-minute pace and only single-best-answer questions. Custom learning activities appear in study mode. Progress saves only in this browser.",
     integrityNote: "AVIXA states that the live CTS exam uses four response alternatives and one best answer. Timed practice now follows that response format. Labeled choices, matching, ordering, numeric, and multi-select exercises are clearly marked study activities—not actual or leaked exam questions. No practice tool can guarantee a pass or predict a live exam.",
@@ -1211,7 +1246,7 @@ export const examConfigs: Record<ExamId, ExamConfig> = {
     cardFlourish: "CTS·I",
     cardEyebrow: "Inside Aureum CTS-I",
     cardFinePrint: "Covers pre-installation readiness, ongoing field coordination, rough-in rigging & conduit math, rack build (F502.01), audio/video calibration & verification (ANSI/AVIXA 10), closeout, and post-project maintenance.",
-    integrityNote: "AVIXA’s live CTS-I examination tests installation, verification, closeout, and troubleshooting competencies across six duties using four-choice questions. Timed practice uses single-best-answer questions, while study mode unlocks hands-on calculations, sequencing, hotspot, and connection drills.",
+    integrityNote: "AVIXA’s live CTS-I examination tests installation, verification, closeout, and troubleshooting competencies across six duties using four-choice questions. Timed practice uses single-best-answer questions, while study mode unlocks hands-on calculations, sequencing, labeled-choice, and matching activities.",
     sourceIntro: "The CTS-I practice bank was developed from the CTS-I Certified Technology Specialist–Installation Exam Guide, Second Edition (Andy Ciddor) and verified against the current AVIXA CTS-I Exam Content Outline and Job Task Analysis.",
     storageKey: "aureum-study-hall-cts-i-session-v1",
     historyKey: "aureum-study-hall-cts-i-history-v1",
@@ -1224,9 +1259,9 @@ export const examConfigs: Record<ExamId, ExamConfig> = {
       E: { name: "Perform AV Systems Closeout", weight: "12%", weightNum: 0.12 },
       F: { name: "Conduct Post Project Activities", weight: "8%", weightNum: 0.08 },
     },
-    questions: ctsiQuestions,
-    finalCramQuestions: ctsiFinalCramQuestions,
-    allQuestions: ctsiAllQuestions,
+    get questions() { return bank("cts-i").questions; },
+    get finalCramQuestions() { return bank("cts-i").finalCramQuestions; },
+    get allQuestions() { return bank("cts-i").allQuestions; },
     researchSources: [
       { label: "AVIXA CTS-I Exam Content Outline (2023/2024 JTA)", url: "https://www.avixa.org/certification-section/cts-i" },
       { label: "AVIXA CTS-I Job Task Analysis (2023)", url: "https://www.avixa.org/certification-section/cts-i" },
@@ -1250,7 +1285,7 @@ export const examConfigs: Record<ExamId, ExamConfig> = {
     cardFlourish: "CTS·D",
     cardEyebrow: "Inside Aureum CTS-D",
     cardFinePrint: "Covers needs assessment & program reports, allied-trade A/E coordination (structural, MEP, acoustics, IT/security), DISCAS/ISCR/PAG-NAG/EPR engineering calculations, and D401.01 design deployment.",
-    integrityNote: "AVIXA’s live CTS-D examination evaluates needs assessment, allied-trade coordination, conceptual and final AV engineering design, and deployment verification using four-choice questions. Timed practice follows that format; study mode includes calculation, sequencing, hotspot, and connection activities.",
+    integrityNote: "AVIXA’s live CTS-D examination evaluates needs assessment, allied-trade coordination, conceptual and final AV engineering design, and deployment verification using four-choice questions. Timed practice follows that format; study mode includes calculation, sequencing, labeled-choice, and matching activities.",
     sourceIntro: "The CTS-D practice bank was developed from the CTS-D Certified Technology Specialist–Design Exam Guide, Second Edition (Andy Ciddor), the 2024 AVIXA CTS-D Master Formula Sheet, and the official CTS-D Exam Content Outline and Job Task Analysis.",
     storageKey: "aureum-study-hall-cts-d-session-v1",
     historyKey: "aureum-study-hall-cts-d-history-v1",
@@ -1261,9 +1296,9 @@ export const examConfigs: Record<ExamId, ExamConfig> = {
       C: { name: "Develop and Document AV Designs", weight: "38%", weightNum: 0.38 },
       D: { name: "Deploy AV Designs", weight: "14%", weightNum: 0.14 },
     },
-    questions: ctsdQuestions,
-    finalCramQuestions: ctsdFinalCramQuestions,
-    allQuestions: ctsdAllQuestions,
+    get questions() { return bank("cts-d").questions; },
+    get finalCramQuestions() { return bank("cts-d").finalCramQuestions; },
+    get allQuestions() { return bank("cts-d").allQuestions; },
     researchSources: [
       { label: "AVIXA CTS-D Exam Content Outline (2023/2024 JTA)", url: "https://www.avixa.org/certification-section/cts-d" },
       { label: "AVIXA CTS-D Job Task Analysis (2023)", url: "https://www.avixa.org/certification-section/cts-d" },

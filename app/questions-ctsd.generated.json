@@ -1229,7 +1229,7 @@
       "Maximum 200 mm (8 in.) protrusion with controls placed between 500 and 1500 mm AFF"
     ],
     "answer": 2,
-    "explanation": "Per cited ADA guidance, wall-mounted displays in circulation paths must protrude no more than 100 mm (4 in.), overhead clearance must be at least 2030 mm (80 in.), and operator controls are 380–1220 mm (15–48 in.) for forward approach or 380–1370 mm (15–54 in.) for side approach.",
+    "explanation": "Per cited ADA guidance, wall-mounted displays in circulation paths must protrude no more than 100 mm (4 in.), overhead clearance must be at least 2030 mm (80 in.), and operator controls sit 380–1220 mm (15–48 in.) AFF. The exam guide still lists 1370 mm (54 in.) for side approach, but the 2010 ADA Standards lowered that limit to 1220 mm (48 in.).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 185-188",
     "chapter": 9
   },

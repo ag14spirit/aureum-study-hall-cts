@@ -61,7 +61,7 @@ test("preserves question navigation, rationale, and detailed reporting contracts
   assert.match(page, /aria-pressed/);
 });
 
-test("supports responsive mobile hint decoding without changing desktop controls", async () => {
+test("supports responsive answer help without changing desktop controls", async () => {
   const [page, css, indexHtml] = await Promise.all([
     readFile(new URL("app/page.tsx", root), "utf8"),
     readFile(new URL("app/globals.css", root), "utf8"),
@@ -75,8 +75,8 @@ test("supports responsive mobile hint decoding without changing desktop controls
   assert.match(page, /Press and hold/);
   assert.match(page, /Answer help is on/);
   assert.match(page, /chooseOrHint/);
-  assert.match(css, /\.matrix-active/);
-  assert.match(css, /@keyframes matrix-decode/);
+  assert.match(page, /className="option-copy">\{option\}/, "an option stays readable while its hint is open");
+  assert.match(css, /\.option-hint/);
   assert.match(css, /\.narrator-dock \{[^}]*pointer-events:none/);
   assert.match(css, /\.narrator-trigger \{[^}]*pointer-events:auto/);
   assert.match(css, /min-height:100dvh/);
@@ -206,6 +206,22 @@ test("supports trinary CTS / CTS-I / CTS-D exam switcher, color themes, and full
   assert.equal(parsedQuality.exams["cts-d"].questions, 300);
 });
 
+// Add each bank here once its options are balanced.
+test("option length does not give away Final Cram answers", async () => {
+  for (const file of ["final-cram-ctsi", "final-cram-ctsd"]) {
+    const bank = JSON.parse(await readFile(new URL(`app/${file}.generated.json`, root), "utf8"));
+    for (const [name, extreme] of [["longest", Math.max], ["shortest", Math.min]]) {
+      const hits = bank.map(({ choices, answer }) => {
+        const lengths = choices.map((choice) => choice.length);
+        const target = extreme(...lengths);
+        return lengths[answer] === target ? 1 / lengths.filter((length) => length === target).length : 0;
+      });
+      const score = hits.reduce((sum, hit) => sum + hit, 0) / bank.length;
+      assert.ok(score <= 0.35, `${file}: picking the ${name} option scores ${Math.round(score * 100)}%; guessing scores 25%`);
+    }
+  }
+});
+
 test("enforces WCAG 2.2 AA accessibility, modal focus trapping, LAN/private-browsing safety, and cross-device safeguards", async () => {
   const [page, player, css, indexHtml, manifest, serviceWorker] = await Promise.all([
     readFile(new URL("app/page.tsx", root), "utf8"),
@@ -235,7 +251,7 @@ test("enforces WCAG 2.2 AA accessibility, modal focus trapping, LAN/private-brow
   assert.match(page, /role="status" aria-live="polite"/, "study-mode check-answer feedback must announce via polite live region");
   assert.match(page, /if \(event\.ctrlKey \|\| event\.metaKey \|\| event\.altKey\) return/, "modifier-chord shortcuts like Ctrl+1 must not select answers");
   assert.match(page, /crypto\.getRandomValues/, "session seed generator must fall back when crypto.randomUUID is unavailable over HTTP LAN");
-  assert.match(page, /start\(mode, questionIds\)/, "retaking a session must preserve study vs timed mode");
+  assert.match(page, /requestStart\(mode, questionIds\)/, "retaking a session must preserve study vs timed mode");
   assert.match(page, /className=\{`mobile-timer/, "timed mode must keep a visible timer on <=900px viewports");
 
   assert.match(player, /prepareSpeechText\(clip\.text\)/, "Web Speech fallback should use phonetic AV acronym rules");
@@ -244,6 +260,35 @@ test("enforces WCAG 2.2 AA accessibility, modal focus trapping, LAN/private-brow
   assert.match(css, /--gold-dark:#7a5818/, "gold-dark token must meet 4.5:1 AA contrast on warm paper");
   assert.match(css, /--muted:#555a53/, "muted text token must meet 4.5:1 AA contrast on warm paper");
   assert.match(css, /@media \(pointer:coarse\)/, "coarse pointers should use 16px form controls to prevent iOS Safari auto-zoom");
+});
+
+test("precaches the built files so the app opens offline after one visit", async () => {
+  const [built, serviceWorker] = await Promise.all([
+    readFile(new URL("dist/index.html", root), "utf8"),
+    readFile(new URL("public/service-worker.js", root), "utf8"),
+  ]);
+
+  // Run the service worker's own pattern against the real build so a change in output format is caught.
+  const pattern = serviceWorker.match(/matchAll\(\/(.+)\/g\)/)?.[1];
+  assert.ok(pattern, "service worker must read built files from the page");
+  const assets = [...built.matchAll(new RegExp(pattern, "g"))].map((match) => match[1]);
+  assert.ok(assets.some((path) => path.endsWith(".css")));
+  assert.ok(assets.filter((path) => path.endsWith(".js")).length >= 5);
+  await Promise.all(assets.map((path) => stat(new URL(`dist/${path.slice(2)}`, root))));
+});
+
+test("protects saved sessions and keeps timed mode exam-like", async () => {
+  const [page, css] = await Promise.all([
+    readFile(new URL("app/page.tsx", root), "utf8"),
+    readFile(new URL("app/globals.css", root), "utf8"),
+  ]);
+
+  assert.match(page, /Replace your saved session\?/);
+  assert.match(page, /Time is up/);
+  assert.match(page, /hint=\{answerHelp \? choiceRationale\(question, index\) : null\}/, "timed options must never receive rationale text");
+  assert.doesNotMatch(page, /hint=\{choiceRationale/);
+  assert.match(page, /View last report/);
+  assert.match(css, /\.question-meta \{[^}]*overflow-y:auto/, "the question rail must scroll on short screens");
 });
 
 test("supports portable JSON progress backup export/import and CSV session restore", async () => {

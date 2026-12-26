@@ -60,6 +60,8 @@ export function prepareSpeechText(value: string) {
     .replace(/\bNAG\b/g, "N A G")
     .replace(/\bEPR\b/g, "E P R")
     .replace(/\bAV\b/g, "A V")
+    .replace(/\bCSV\b/g, "C S V")
+    .replace(/\bPDF\b/g, "P D F")
     .replace(/\bIPv4\b/g, "I P version four")
     .replace(/\bIPv6\b/g, "I P version six")
     .replace(/\bHDMI\b/g, "H D M I")
@@ -213,7 +215,7 @@ export function rationaleNarrationClips(question: BaseQuestion, examId: ExamId =
 }
 
 export function getInterfaceNarrationClips(examId: ExamId = "cts"): NarrationClip[] {
-  const spokenExam = examId === "cts-i" ? "C T S I installation" : examId === "cts-d" ? "C T S D design" : "C T S";
+  const spokenExam = examId === "cts-i" ? "CTS-I installation" : examId === "cts-d" ? "CTS-D design" : "CTS";
   return [
     makeClip(prefixId("interface-welcome", examId), "interface", "Welcome", [
       { label: "Welcome", text: `Welcome to Aureum Study Hall, ${spokenExam} practice.` },
@@ -233,7 +235,7 @@ export function getInterfaceNarrationClips(examId: ExamId = "cts"): NarrationCli
     makeClip(prefixId("interface-results", examId), "interface", "Results guide", [
       { label: "Results", text: "Your study report separates overall score, answered accuracy, exam-area performance, and blueprint-task performance." },
       { label: "Review", text: "Open each review item to compare your response, the best answer, the explanation, and its source citation." },
-      { label: "Next step", text: "You can practice missed items, download a C S V report, print a P D F, or build another session." },
+      { label: "Next step", text: "You can practice missed items, download a CSV report, print a PDF, or build another session." },
     ]),
   ];
 }

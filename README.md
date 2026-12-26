@@ -8,18 +8,20 @@ Aureum Study Hall is a free, independent study series. This release expands the 
 
 - 20-question quick drills, 60-question deep practice, a curated Final Cram 75, a 115-question / 150-minute simulation, or the complete 300-question mastery bank.
 - Trinary exam switcher (`CTS` | `CTS-I` | `CTS-D`, defaulting to `CTS`) with blueprint-balanced sessions or focused practice for any exam area (`A–D` for CTS and CTS-D; `A–F` for CTS-I).
-- Exam-faithful timed sessions with four choices and one best answer; clearly labeled custom interactions remain in study mode.
+- Exam-faithful timed sessions with four choices, one best answer, no answer help, and time warnings at 15, 5, and 1 minutes; clearly labeled custom interactions remain in study mode.
 - Deterministic shuffle sets that group by concept and best answer, preventing semantically repeated variants in normal timed sessions.
-- Responsive mobile and tablet layouts with larger question text, visible timed-exam clock on narrow screens, notched safe-area insets, 16px touch inputs to prevent iOS Safari auto-zoom, press-and-hold answer help, a plain-language Answer Help button, and the desktop Control shortcut.
+- Responsive mobile and tablet layouts with larger question text, visible timed-exam clock on narrow screens, notched safe-area insets, 16px touch inputs to prevent iOS Safari auto-zoom, plus answer help in study mode by press and hold, an Answer Help button, or the desktop Control shortcut.
 - WCAG 2.2 AA accessibility: high-contrast text and focus-visible rings across light and dark surfaces, keyboard skip links, modal focus trapping with Escape/backdrop dismissal, and screen-reader live status announcements.
 - Complete Fish Audio S2.1 Pro read-aloud coverage: 2,211 static question, response, rationale, review, and interface clips; auto-read; replay; and three playback speeds.
 - Tokenized site-wide exam themes (`Emerald` for CTS, `Crimson` for CTS-I, `Sapphire` for CTS-D) paired with neutral gold selected states and explicit check marks, so decorative color is never mistaken for correctness.
+- Paused sessions that are never replaced without asking, plus the last full report for each exam.
+- Study mode scores the first checked answer, and timed and study bests are kept apart.
 - Local attempt history, missed-question practice, CSV export, and printable/PDF-ready reports.
 - Installable offline behavior after the first visit.
 
 ## Privacy and architecture
 
-This release is a static React/Vite site with per-bank bundle splitting (`vendor`, `bank-cts`, `bank-ctsi`, `bank-ctsd` via `vite.config.ts`). It has no backend, Firebase project, authentication, payment system, account tracking, or analytics. Session and history data are stored only in the learner's browser using isolated per-exam `localStorage` keys (`aureum-study-hall-cts-*`, `aureum-study-hall-cts-i-*`, `aureum-study-hall-cts-d-*`), with graceful fallback when storage is restricted or full, and deterministic seed generation that works over both HTTPS and plain HTTP LAN dev servers.
+This release is a static React/Vite site with per-bank bundle splitting (`vendor`, `bank-cts`, `bank-ctsi`, `bank-ctsd` via `vite.config.ts`). The CTS bank loads with the page; the CTS-I and CTS-D banks load when chosen, or in the background once the page is idle, and are kept for offline use. It has no backend, Firebase project, authentication, payment system, account tracking, or analytics. Session and history data are stored only in the learner's browser using isolated per-exam `localStorage` keys (`aureum-study-hall-cts-*`, `aureum-study-hall-cts-i-*`, `aureum-study-hall-cts-d-*`), with graceful fallback when storage is restricted or full, and deterministic seed generation that works over both HTTPS and plain HTTP LAN dev servers.
 
 The deployed app never sends text or credentials to Fish Audio. Narration is generated privately into static MP3 files, then played and cached on demand by the browser (skipping partial `206` audio range responses so service-worker caching stays error-free across mobile and desktop browsers). The Fish API key must remain in the private shell environment and must never be added to this repository.
 

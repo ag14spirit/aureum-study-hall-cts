@@ -1,9 +1,20 @@
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
+
+/** Links the banks that load on demand, so browsers fetch them when idle and the service worker keeps them offline. */
+const linkLazyBanks: Plugin = {
+  name: "link-lazy-banks",
+  transformIndexHtml: {
+    order: "post",
+    handler: (html, { bundle }) => Object.values(bundle ?? {})
+      .filter((file) => file.type === "chunk" && file.name.startsWith("bank-") && !html.includes(file.fileName))
+      .map((file) => ({ tag: "link", attrs: { rel: "prefetch", href: `./${file.fileName}` }, injectTo: "head" })),
+  },
+};
 
 export default defineConfig({
   base: "./",
-  plugins: [react()],
+  plugins: [react(), linkLazyBanks],
   build: {
     outDir: "dist",
     emptyOutDir: true,

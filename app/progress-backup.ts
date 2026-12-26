@@ -31,6 +31,19 @@ export type SavedSession = {
   sessionDuty: SessionDuty;
   sessionSeed: string;
   attemptStartedAt: string;
+  /** Study mode: the first answer checked for each question, which is the one that is scored. */
+  firstAnswers?: Record<number, AnswerValue>;
+};
+
+/** The most recent completed report for one exam, kept so it survives a refresh. */
+export type SavedReport = {
+  examId: ExamId;
+  completedAt: string;
+  mode: Mode;
+  questionIds: number[];
+  answers: Record<number, AnswerValue>;
+  flagged: number[];
+  timedOut: boolean;
 };
 
 export type NarrationPreferences = {
@@ -130,6 +143,16 @@ function sanitizeAttempt(raw: unknown, examConfig: ExamConfig): AttemptSummary |
   };
 }
 
+function sanitizeAnswers(raw: unknown, questionSet: Set<number>): Record<number, AnswerValue> {
+  const answers: Record<number, AnswerValue> = {};
+  if (!isPlainObject(raw)) return answers;
+  for (const [key, val] of Object.entries(raw)) {
+    const id = Number(key);
+    if (Number.isInteger(id) && questionSet.has(id) && val !== undefined) answers[id] = val as AnswerValue;
+  }
+  return answers;
+}
+
 function sanitizeSavedSession(
   raw: unknown,
   examConfig: ExamConfig,
@@ -140,15 +163,8 @@ function sanitizeSavedSession(
   const questionSet = new Set(raw.questionIds);
   const safeIndex = Math.max(0, Math.min(raw.questionIds.length - 1, Math.floor(Number(raw.currentIndex) || 0)));
 
-  const answers: Record<number, AnswerValue> = {};
-  if (isPlainObject(raw.answers)) {
-    for (const [key, val] of Object.entries(raw.answers)) {
-      const id = Number(key);
-      if (Number.isInteger(id) && questionSet.has(id) && val !== undefined) {
-        answers[id] = val as AnswerValue;
-      }
-    }
-  }
+  const answers = sanitizeAnswers(raw.answers, questionSet);
+  const firstAnswers = sanitizeAnswers(raw.firstAnswers, questionSet);
 
   const filterIds = (list: unknown) => Array.isArray(list)
     ? Array.from(new Set(list.filter((id): id is number => typeof id === "number" && questionSet.has(id))))
@@ -177,6 +193,7 @@ function sanitizeSavedSession(
     sessionDuty,
     sessionSeed: typeof raw.sessionSeed === "string" ? raw.sessionSeed : "",
     attemptStartedAt: typeof raw.attemptStartedAt === "string" ? raw.attemptStartedAt : new Date().toISOString(),
+    ...(Object.keys(firstAnswers).length ? { firstAnswers } : {}),
   };
 }
 
@@ -197,6 +214,33 @@ function readJson(storage: StorageReader, key: string): unknown {
   } catch {
     return null;
   }
+}
+
+/** Reads the saved session for one exam, or null when there is none or it cannot be used. */
+export function readSavedSession(storage: StorageReader, config: ExamConfig): SavedSession | null {
+  return sanitizeSavedSession(readJson(storage, config.storageKey), config, new Map(config.allQuestions.map((q) => [q.id, q])));
+}
+
+export function reportStorageKey(config: ExamConfig): string {
+  return config.storageKey.replace("-session-", "-report-");
+}
+
+/** Reads the last completed report for one exam, or null when there is none or it cannot be used. */
+export function readSavedReport(storage: StorageReader, config: ExamConfig): SavedReport | null {
+  const raw = readJson(storage, reportStorageKey(config));
+  if (!isPlainObject(raw)) return null;
+  if (typeof raw.completedAt !== "string" || Number.isNaN(Date.parse(raw.completedAt))) return null;
+  if (!validQuestionOrder(raw.questionIds, new Map(config.allQuestions.map((q) => [q.id, q])), config.allQuestions.length)) return null;
+  const questionSet = new Set(raw.questionIds);
+  return {
+    examId: config.id,
+    completedAt: raw.completedAt,
+    mode: raw.mode === "study" ? "study" : "exam",
+    questionIds: [...raw.questionIds],
+    answers: sanitizeAnswers(raw.answers, questionSet),
+    flagged: Array.isArray(raw.flagged) ? raw.flagged.filter((id): id is number => typeof id === "number" && questionSet.has(id)) : [],
+    timedOut: Boolean(raw.timedOut),
+  };
 }
 
 /**

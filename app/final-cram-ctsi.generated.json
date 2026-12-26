@@ -9,10 +9,10 @@
     "topic": "Resolving Structural Conflicts via Request for Information (RFI)",
     "prompt": "While reviewing vertical section drawings before rough-in, the CTS-I sees a structural steel header occupying the ceiling cavity designated for a recessed projection screen. What action should the installer take first?",
     "choices": [
-      "Submit a documented Request for Information (RFI) through the project manager before cutting ceiling framing",
-      "Notch the bottom flange of the steel header on site to clear the screen housing",
-      "Surface-mount the screen below the ceiling grid without consulting the design team",
-      "Order a smaller flat-panel display and bill the cost difference at project closeout"
+      "Submit an RFI through the project manager before cutting any framing",
+      "Notch the bottom flange of the steel header to clear the screen housing",
+      "Surface-mount the screen below the ceiling grid and document it later",
+      "Order a flat-panel display instead and bill the difference at closeout"
     ],
     "answer": 0,
     "explanation": "When drawings reveal a structural obstruction or trade clash, the installer must halt affected rough-in and submit a formal RFI through the project manager for architect/engineer resolution.",
@@ -36,10 +36,10 @@
     "topic": "Three-Cable Conduit Jam Ratio Calculation",
     "prompt": "A conduit schedule routes three cables with outer diameters of 7 mm, 8 mm, and 9 mm through a conduit with a 24 mm inner diameter. Using JAM = ID ÷ ((OD₁ + OD₂ + OD₃) ÷ 3), what is the jam ratio and required action?",
     "choices": [
-      "Jam ratio is 3.0, falling in the 2.8 to 3.2 danger zone and requiring a larger conduit",
-      "Jam ratio is 1.0, allowing the pull to proceed with standard wire lubricant",
-      "Jam ratio is 3.4, clearing the jamming zone without pathway changes",
-      "Jam ratio is 9.0, exceeding the 40% cross-sectional conduit fill limit"
+      "Jam ratio 3.0: inside the 2.8 to 3.2 danger zone, so use a larger conduit",
+      "Jam ratio 1.0: well below the danger zone, so pull with standard lubricant",
+      "Jam ratio 3.4: above the danger zone, so pull without changing the pathway",
+      "Jam ratio 9.0: over the 40% conduit fill limit, so split the cable group"
     ],
     "answer": 0,
     "explanation": "Average cable OD = (7 + 8 + 9) ÷ 3 = 8 mm, so JAM = 24 ÷ 8 = 3.0. Because 2.8 to 3.2 risks wedging three cables at bends, the conduit should be upsized.",
@@ -50,7 +50,7 @@
       "Correct: Dividing the 24 mm ID by the 8 mm average OD yields 3.0, which sits inside the 2.8 to 3.2 three-cable jamming danger zone.",
       "Not this one: 1.0 divides by the sum of outer diameters (24 mm) instead of the three-cable average (8 mm).",
       "Not this one: 3.4 divides 24 mm by only the smallest 7 mm cable rather than the average of all three cables.",
-      "Not this one: 9.0 multiplies instead of dividing and confuses jam ratio with cross-sectional fill percentage."
+      "Not this one: 9.0 divides the diameters by 3 twice, and jam ratio is not a conduit fill percentage."
     ]
   },
   {
@@ -118,9 +118,9 @@
     "prompt": "In AV project financial management, why must the client fee exceed direct labor and material costs?",
     "choices": [
       "To cover company overhead expenses and provide business profit",
-      "To comply with commercial audiovisual equipment retail price maintenance legislation",
-      "To fund unexpected emergency warranty replacement parts during the closeout phase",
-      "To offset mandatory freight shipping surcharges assessed by overseas hardware vendors"
+      "To comply with retail price rules for commercial AV equipment",
+      "To fund warranty replacement parts needed during project closeout",
+      "To offset freight surcharges from overseas equipment vendors"
     ],
     "answer": 0,
     "explanation": "Charging a fee equal to direct cost leaves nothing to pay business overhead (rent, insurance, taxes, benefits) or generate profit; Client Fee = Cost + Markup.",
@@ -129,7 +129,7 @@
     "chapter": 3,
     "rationales": [
       "Correct: Client fee must cover direct project costs plus markup for company operating overhead and profit.",
-      "Not this one: Integrator pricing is determined by market rates and markup structures rather than legal retail price maintenance.",
+      "Not this one: Integrators set prices from their costs and the market. No retail price rule requires a fee above cost.",
       "Not this one: Contingencies and warranty costs should be budgeted in project estimates rather than ad-hoc fee padding.",
       "Not this one: Shipping freight is a direct project cost rather than the primary justification for overhead markup."
     ]
@@ -144,10 +144,10 @@
     "topic": "Verifying Ceiling-Tile-to-Slab Clearance and Obstructions",
     "prompt": "Why must an installer inspect above drop-ceiling tiles during a site survey rather than relying solely on the Reflected Ceiling Plan?",
     "choices": [
-      "To confirm that acoustic ceiling tiles meet local seismic deflection ratings for ceiling speakers",
-      "To verify clearance and identify unmapped ductwork, plumbing, or structural framing",
-      "To verify that plenum return-air flow rates meet manufacturer thermal ventilation requirements",
-      "To check whether ceiling grid suspension wires are bonded to the building lightning arrestor system"
+      "To confirm that the tiles meet seismic ratings for ceiling speakers",
+      "To verify clearance and find unmapped ductwork, plumbing, or framing",
+      "To verify that plenum airflow meets the equipment cooling requirements",
+      "To check that the grid suspension wires are bonded to building ground"
     ],
     "answer": 1,
     "explanation": "Field-installed HVAC ducts, sprinkler pipes, and structural trusses frequently deviate from design prints; visually inspecting and measuring above the ceiling tiles prevents rough-in collisions.",
@@ -171,10 +171,10 @@
     "topic": "Surveying Wireless RF Spectrum and Antenna Line of Sight",
     "prompt": "During a pre-installation site survey for wireless microphones and Wi-Fi control, what onsite RF evaluation is required?",
     "choices": [
-      "Measure electromagnetic shielding attenuation provided by architectural window glass coatings",
-      "Test the electrical conductivity of raised floor access tiles across the stage performance area",
-      "Calculate microwave absorption losses caused by decorative drywall finishes and acoustical fabric",
-      "Scan local RF spectrum for interference and confirm line-of-sight antenna locations"
+      "Measure how much radio signal the coatings on the windows block",
+      "Test the electrical conductivity of the stage's raised floor tiles",
+      "Calculate the microwave absorption of the wall finishes and fabric",
+      "Scan the local RF spectrum and confirm antenna line of sight"
     ],
     "answer": 3,
     "explanation": "Surveying the venue's RF environment with a spectrum/wireless analyzer identifies active local frequencies and ensures remote antennas have clear line-of-sight placement away from metal walls or racks.",
@@ -198,10 +198,10 @@
     "topic": "Surveying Throw Distance vs. Mount Center Reference Points",
     "prompt": "Why must an installer account for the distance between the projector lens reference mark and ceiling mount center?",
     "choices": [
-      "Projector horizontal keystone correction limits depend directly on the mount offset distance",
-      "The offset dimension determines the required electrical branch circuit conduit diameter",
-      "Throw distance measures from the lens, while pipes anchor at the mount center",
-      "Cooling fan exhaust clearance requires fixed separation between mounting brackets and lens barrels"
+      "Horizontal keystone correction range depends directly on the mount offset distance",
+      "The offset distance determines the size of conduit needed for the branch circuit",
+      "Throw distance is measured from the lens, but the pipe attaches at the mount center",
+      "The offset sets the clearance that the projector's exhaust fan needs for cooling"
     ],
     "answer": 2,
     "explanation": "Throw distance is calculated from the front of the lens (or lens reference mark), while the suspension pipe attaches to the bracket's center of gravity behind the lens; failing to account for this offset misplaces the mount.",
@@ -225,10 +225,10 @@
     "topic": "Extra-Low Voltage (ELV) vs. Low Voltage (LV) AC Thresholds",
     "prompt": "Under typical electrical safety standards, what AC voltage threshold separates Extra-Low Voltage (ELV) from Low Voltage (LV)?",
     "choices": [
-      "24 V AC threshold between extra-low and low voltage systems",
-      "50 V AC threshold between extra-low and low voltage systems",
-      "70.7 V AC threshold between extra-low and low voltage systems",
-      "120 V AC threshold between extra-low and low voltage systems"
+      "24 V AC",
+      "50 V AC",
+      "70.7 V AC",
+      "120 V AC"
     ],
     "answer": 1,
     "explanation": "Typical AHJ electrical classifications define Extra-Low Voltage (ELV) as less than 50 V AC and Low Voltage (LV) as approximately 50 V to 1,000 V AC.",
@@ -252,7 +252,7 @@
     "topic": "Mains Supply (Live/Hot) Fuse and Breaker Placement Rule",
     "prompt": "In an AC electrical power distribution system feeding AV equipment, where must switches, fuses, and circuit breakers be installed?",
     "choices": [
-      "In the ungrounded supply phase conductor",
+      "In the ungrounded (hot) supply phase conductor",
       "In the grounded neutral return circuit conductor",
       "In the equipment grounding conductor path",
       "In the isolated technical ground busbar tie"
@@ -279,10 +279,10 @@
     "topic": "Power Sequencer Readiness for High Inrush Current Loads",
     "prompt": "Why is a programmable AC power sequencer required in venues with large audio amplifiers and high-output projectors?",
     "choices": [
-      "To convert alternating current into high-efficiency direct current for digital signal processors",
-      "To stagger startup delays and prevent high inrush currents from tripping breakers",
-      "To balance three-phase electrical loads evenly across neutral busbars during peak operations",
-      "To regulate mains voltage fluctuations and correct power factor phase angle discrepancies"
+      "To convert AC into efficient DC power for the signal processors",
+      "To stagger startup so that inrush current does not trip the breakers",
+      "To balance the three-phase load across the building's neutral busbars",
+      "To regulate the mains voltage and correct the load's power factor"
     ],
     "answer": 1,
     "explanation": "Power amplifiers, discharge lamps, and power supplies draw massive momentary inrush current when first energized; staggering turn-on in timed steps prevents tripping main breakers and also enforces 'amps on last / amps off first.'",
@@ -360,10 +360,10 @@
     "topic": "Five Key Elements of a Project Driven by Client Need",
     "prompt": "Audiovisual installation control balances five core elements: Scope, Time, Cost, Quality, and Risk. What factor must drive all five elements?",
     "choices": [
-      "The contractor overtime schedule",
-      "The equipment vendor availability",
-      "The architectural interior design theme",
-      "The client need"
+      "The contractor's schedule",
+      "The vendor's lead times",
+      "The architect's theme",
+      "The client's need"
     ],
     "answer": 3,
     "explanation": "All five key project elements - Scope, Time, Cost, Quality, and Risk - are driven by the client's need, which sets the benchmark for project quality.",
@@ -387,10 +387,10 @@
     "topic": "Logging ANSI/INFOCOMM 10:2013 Six Verification Phases",
     "prompt": "Which sequence correctly lists the verification phases and milestones defined in ANSI/INFOCOMM 10:2013?",
     "choices": [
-      "Needs Analysis, Schematic Design, Design Development, Contract Award, Construction Administration, and Project Closeout",
-      "Pre-Integration, Systems Integration, Post-Integration, Substantial Completion, Closeout, and Final Acceptance",
-      "Sales Quoting, Material Procurement, Rough-In Installation, Cable Termination, Audio Commissioning, and Warranty Billing",
-      "Request for Information, Submittal Review, Rough-In Inspection, Change Order Approval, Punch List, and System Handoff"
+      "Needs analysis, schematic design, design development, contract award, construction, project closeout",
+      "Pre-integration, integration, post-integration, substantial completion, closeout, final acceptance",
+      "Sales quoting, material procurement, cable rough-in, termination, commissioning, warranty billing",
+      "Request for information, submittal review, rough-in inspection, change order, punch list, handoff"
     ],
     "answer": 1,
     "explanation": "ANSI/INFOCOMM 10:2013 structures ~150 verification items across six chronological stages: Pre-Integration, Systems Integration, Post-Integration, Substantial/Practical Completion, Closeout, and Final Acceptance.",
@@ -414,10 +414,10 @@
     "topic": "Reporting Unpowered Copper Continuity Verification Before Energizing",
     "prompt": "Why must continuity and short-circuit testing of copper cables be completed with all connected equipment unpowered?",
     "choices": [
-      "To prevent meter damage and avoid shorting circuits before power-up",
-      "To prevent high-frequency noise interference from coupling into test meter leads",
-      "To allow cable insulation resistance to stabilize before testing dielectric strength",
-      "To avoid magnetic saturation in adjacent structured cabling bundles during measurement"
+      "To protect the meter and find short circuits before power-up",
+      "To keep high-frequency noise from coupling into the test leads",
+      "To let the cable insulation settle before its strength is tested",
+      "To avoid magnetic saturation in the adjacent cable bundles"
     ],
     "answer": 0,
     "explanation": "Ohmmeter/continuity checks use an internal battery to measure resistance and must only be performed on unpowered circuits; catching shorts before power-up protects both the test meter and AV electronics.",
@@ -439,15 +439,15 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "ANSI/INFOCOMM 2M-2010 Cross-Trade Coordination Standard",
-    "prompt": "Which ANSI/AVIXA standard defines audiovisual system design and coordination processes across project delivery phases?",
+    "prompt": "Which standard defines audiovisual system design and coordination processes across project delivery phases?",
     "choices": [
-      "AVIXA F501.01 standard for telecommunications and audiovisual cable labeling",
-      "ANSI/AVIXA V201.01 standard for image system contrast ratio verification",
-      "ANSI/INFOCOMM 2M-2010 (Standard Guide for Audiovisual Systems Design and Coordination Processes)",
-      "ANSI/AVIXA A102.01 standard for sound system audio coverage uniformity"
+      "AVIXA F501.01-2015",
+      "ANSI/AVIXA V201.01-2021",
+      "ANSI/INFOCOMM 2M-2010",
+      "ANSI/AVIXA A102.01-2022"
     ],
     "answer": 2,
-    "explanation": "ANSI/INFOCOMM 2M-2010 (updated toward D401.01) outlines the standard project phases, stakeholder roles, and allied-trade coordination processes for AV installations.",
+    "explanation": "ANSI/INFOCOMM 2M-2010 (now ANSI/AVIXA D401.01:2023) outlines the standard project phases, stakeholder roles, and allied-trade coordination processes for AV installations.",
     "studyNote": "Match 2M-2010 to Design & Coordination Processes, 10:2013 to Performance Verification, F501.01 to Cable Labeling, and F502.01/02 to Racks.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, p. 34; Appendix B, p. 439",
     "chapter": 3,
@@ -468,10 +468,10 @@
     "topic": "Fire Protection Sprinkler Clearance Coordination",
     "prompt": "Why must ceiling-mounted AV devices maintain specified clearances from fire sprinkler heads and smoke detectors?",
     "choices": [
-      "To prevent electromagnetic radiation from desensitizing addressable fire alarm loop controllers",
-      "To comply with national electrical code rules governing low-voltage Class 2 conductor separation",
-      "To avoid acoustic resonance coupling between ceiling speaker backcans and rigid fire piping",
-      "To prevent blocking sprinkler spray discharge and detector airflow sensing"
+      "To keep radio emissions from desensitizing the fire alarm loops",
+      "To meet electrical code separation rules for Class 2 wiring",
+      "To avoid acoustic resonance between speakers and sprinkler pipes",
+      "To avoid blocking the sprinkler spray or the detectors' airflow"
     ],
     "answer": 3,
     "explanation": "AV equipment must never obstruct fire sprinkler spray patterns, dousers, or smoke detector airflows, nor should hot projector exhaust be aimed at thermally triggered sprinkler bulbs.",
@@ -495,10 +495,10 @@
     "topic": "Coordinating Network Security (NAC, ACLs, and Least Privilege) with IT",
     "prompt": "Under AVIXA RP-C303.01, what security model should an AV installer coordinate with IT network administrators?",
     "choices": [
-      "Open subnet peering with promiscuous VLAN bridging across administrative switches",
-      "Least Privilege access with Network Access Control and Access Control Lists",
-      "Shared enterprise credentials with universal administrative rights across devices",
-      "Unrestricted multicast routing across default virtual local area network trunks"
+      "Open subnet peering, with VLANs bridged across the admin switches",
+      "Least privilege, with network access control and access control lists",
+      "Shared administrator credentials, with full rights on every AV device",
+      "Unrestricted multicast, with routing across the default VLAN trunks"
     ],
     "answer": 1,
     "explanation": "Enterprise AV cybersecurity follows the Principle of Least Privilege, using NAC (MAC/certificate authentication), ACLs, firewalls, and changing default passwords so devices only access authorized ports and peers.",
@@ -523,9 +523,9 @@
     "prompt": "Which statement accurately describes the distinct roles of an RFI, an RFC, and a Change Order?",
     "choices": [
       "An RFI clarifies conflicts, an RFC proposes changes, and a signed Change Order amends the contract",
-      "An RFI authorizes contractor payment, an RFC orders field materials, and a Change Order clarifies scope",
-      "An RFI proposes contract scope adjustments, an RFC authorizes billing milestones, and a Change Order requests design drawings",
-      "An RFI certifies substantial completion, an RFC issues site directives, and a Change Order logs daily labor"
+      "An RFI authorizes payment, an RFC orders field materials, and a Change Order clarifies the scope",
+      "An RFI proposes scope changes, an RFC authorizes billing, and a Change Order requests new drawings",
+      "An RFI certifies completion, an RFC issues site directives, and a Change Order logs the daily labor"
     ],
     "answer": 0,
     "explanation": "The formal change-control chain uses an RFI to clarify questions/conflicts, an RFC to propose changes with cost/schedule impact, a signed CO to authorize contractual changes, or a written CCD for urgent owner/GC field directives.",
@@ -549,10 +549,10 @@
     "topic": "Field Redline Escalation Chain (`Redline → PM → RFI/RFC → CO`)",
     "prompt": "An installer discovers that a planned wall box location conflicts with a structural steel column. What is the proper procedure?",
     "choices": [
-      "Relocate the wall box to adjacent drywall partitions and notify the client after installation",
-      "Modify the structural steel column flange using an abrasive grinder to create required depth",
-      "Stop, redline the drawings, consult the project manager, and await formal approval",
-      "Omit the wall box and coil the field cables inside the suspended ceiling for future trim-out"
+      "Move the wall box to a nearby partition and tell the client after the install",
+      "Grind the steel column flange until there is enough depth for the wall box",
+      "Stop, redline the drawings, consult the project manager, and await approval",
+      "Omit the wall box and coil the cables above the ceiling for later trim-out"
     ],
     "answer": 2,
     "explanation": "Installers must never make unilateral design or structural changes in the field; follow the chain: Stop → Consult PM/Designer → Redline drawing → Submit RFI/RFC → Execute after CO/approval.",
@@ -576,10 +576,10 @@
     "topic": "Re-Calibrating System Optimization Chain After Device Replacement",
     "prompt": "Why does replacing an audio processor in a System Optimization calibrated system require downstream recalibration?",
     "choices": [
-      "Digital signal processors operate on proprietary clock sync frequencies that drift over time",
-      "System Optimization mandates fixed 0 dBu voltage levels across balanced analog audio connections",
-      "Replacement processors alter line impedance and require manual transformer tapping adjustments",
-      "Each stage gain is matched to the specific clipping threshold of upstream equipment"
+      "The new processor's clock frequency drifts away from the rest of the system",
+      "System Optimization requires a fixed 0 dBu level at every analog connection",
+      "The new processor changes line impedance, so transformer taps must be reset",
+      "Each stage's gain is set to match the clipping point of the stage before it"
     ],
     "answer": 3,
     "explanation": "In Unity Gain, every device outputs the same fixed reference (0.775 V or 1.23 V), making units directly swappable; in System Optimization, each stage is calibrated relative to the clip point of the preceding device, so replacing one device requires recalibrating downstream stages.",
@@ -603,10 +603,10 @@
     "topic": "Testing Legacy Gear Before De-Installation and Removing Abandoned Cables",
     "prompt": "When upgrading an AV system with reused speakers and switcher, what two steps are required during de-installation?",
     "choices": [
-      "Cut existing wiring flush with walls and ship all components to the factory for recertification",
-      "Benchmark existing equipment before removal and remove all abandoned cabling",
-      "Reterminate legacy video cables with compression connectors and coil them above the ceiling",
-      "Re-flash legacy equipment firmware to latest builds before evaluating mechanical audio components"
+      "Cut the old wiring flush at the walls, then ship the gear for recertification",
+      "Benchmark the existing equipment, then remove all abandoned cabling",
+      "Reterminate the old video cables, then coil them above the ceiling",
+      "Update the old equipment's firmware, then check its mechanical parts"
     ],
     "answer": 1,
     "explanation": "Testing legacy gear before removal proves whether it works prior to being touched, and pulling out all unused cables prevents abandoned-cable fire/code violations.",
@@ -630,10 +630,10 @@
     "topic": "Five Mechanical Failure Modes of AV Mounts",
     "prompt": "In structural mounting analysis, what are the primary mechanical failure modes that cause mounted AV equipment to fall?",
     "choices": [
-      "Improper load calculations, fastener shear, bolt tensile failure, and anchor pull-out",
-      "Digital keystone distortion, thermal shutdown, HDMI handshake failure, and EDID timeout",
-      "Conductive heat transfer, air convection stalling, acoustic reflection, and modal resonance",
-      "Galvanic corrosion between cables, improper grounding, phase cancellation, and jitter"
+      "Load miscalculation, fastener shear, bolt tensile failure, and anchor pull-out",
+      "Keystone distortion, thermal shutdown, handshake failure, and EDID timeout",
+      "Heat transfer, stalled convection, acoustic reflection, and modal resonance",
+      "Cable corrosion, improper grounding, phase cancellation, and signal jitter"
     ],
     "answer": 0,
     "explanation": "The five mounting failure modes are improper load calculation, fastener shearing, fastener tensile strength failure, substrate pull-out, and improper bolt placement (especially missing top bolts on cantilevered brackets).",
@@ -657,10 +657,10 @@
     "topic": "Locking Threaded Pipe Junctions Against Vibration and Rotation",
     "prompt": "When suspending equipment from a threaded pipe, what must be done at every threaded pipe-to-flange connection?",
     "choices": [
-      "Apply high-viscosity thread lubricant to ensure smooth swivel adjustments during alignment",
-      "Wrap pipe threads with Teflon sealing tape to eliminate mechanical acoustic vibration coupling",
-      "Mechanically lock the junction using a setscrew or through-bolt to prevent rotation",
-      "Weld the threaded joints solid to eliminate the need for structural safety cable attachments"
+      "Apply thread lubricant so that it swivels freely during alignment",
+      "Wrap it in PTFE tape so that vibration does not couple through it",
+      "Lock it with a setscrew or through-bolt so that it cannot rotate",
+      "Weld it solid so that a structural safety cable is not needed"
     ],
     "answer": 2,
     "explanation": "Every threaded pipe connection in an overhead suspension mount must be mechanically locked with a tightened setscrew or through-bolt/cotter pin so panning the projector or building vibration cannot back the threads out.",
@@ -684,10 +684,10 @@
     "topic": "Power Drill Safety: Unplugging Before Chucking Bits and Depth Control",
     "prompt": "What safety precaution must be taken before changing bits in a mains-powered drill, and how should depth be controlled?",
     "choices": [
-      "Engage the trigger lock while changing bits, and monitor motor amperage to control depth",
-      "Wear heavy leather gloves while holding the chuck under power, and gauge depth by sound",
-      "Switch the drill to reverse when seating the bit, and measure depth by counting chuck rotations",
-      "Unplug the drill before chucking bits, inspect behind surfaces, and use a depth stop"
+      "Engage the trigger lock, and watch the motor current to judge depth",
+      "Hold the chuck with heavy gloves, and judge the depth by sound",
+      "Switch to reverse, and count the chuck rotations to judge depth",
+      "Unplug the drill, check behind the surface, and use a depth stop"
     ],
     "answer": 3,
     "explanation": "Always disconnect AC power before changing drill bits, verify no hidden utilities sit behind the surface, start slowly and straight without wobbling, and use a depth stop or tape marker on the bit.",
@@ -709,22 +709,22 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Conduit Inside Diameter Formula and Fill Factor Thresholds",
-    "prompt": "Which formula calculates minimum conduit inside diameter (ID) for multiple cables, and what fill factor applies for exactly two cables?",
+    "prompt": "Two cables with outer diameters d₁ and d₂ share one conduit. Which formula gives the minimum inside diameter (ID)?",
     "choices": [
-      "`ID = sqrt[ ÷ fp]`; where `fp = 0.31` (31%) for 2 cables (`0.53` for 1 cable, and `0.40` for 3 or more cables)",
-      "ID = [(d1 + d2 + ... + dn) ÷ fp], where fp = 0.53 applies to two cables in commercial installations",
-      "ID = sqrt[(d1² + d2² + ... + dn²) × fp], where fp = 0.40 applies to two cables in branch raceways",
-      "ID = [(d1² + d2² + ... + dn²) ÷ fp], where fp = 0.53 applies to two cables across structured raceways"
+      "ID = √((d₁² + d₂²) ÷ 0.31)",
+      "ID = (d₁ + d₂) ÷ 0.53",
+      "ID = √((d₁² + d₂²) × 0.40)",
+      "ID = (d₁² + d₂²) ÷ 0.53"
     ],
     "answer": 0,
-    "explanation": "Minimum conduit inside diameter is ID = sqrt[(d1² + d2² + … + dn²) ÷ fp], using fp = 0.53 for 1 cable, fp = 0.31 for 2 cables, and fp = 0.40 for 3 or more cables.",
-    "studyNote": "Memorize `ID = sqrt(Σ(d²) / fp)` and the three fill factors: 1 cable = 53% (`0.53`), 2 cables = 31% (`0.31`), 3+ cables = 40% (`0.40`).",
+    "explanation": "Minimum conduit inside diameter is the square root of the sum of the squared cable diameters divided by the fill factor. The fill factor is 0.53 for one cable, 0.31 for two cables, and 0.40 for three or more.",
+    "studyNote": "Memorize ID = √(Σd² ÷ fill) and the three fill factors: 1 cable = 53% (0.53), 2 cables = 31% (0.31), 3 or more cables = 40% (0.40).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 130-132, 151",
     "chapter": 6,
     "rationales": [
-      "Correct: The inside diameter formula uses root sum of squares divided by fill factor, where fp = 0.31 for two cables.",
+      "Correct: Square each diameter, add them, divide by the two-cable fill factor of 0.31, and take the square root.",
       "Not this one: Cable diameters cannot be summed linearly because conduit area scales with the square of the diameter.",
-      "Not this one: The fill factor must divide the squared sum rather than multiply it, and fp = 0.31 applies for two cables.",
+      "Not this one: The fill factor must divide the squared sum rather than multiply it, and 0.40 is the factor for three or more cables.",
       "Not this one: This formula omits the square root operation and uses 0.53, which is the fill factor for a single cable."
     ]
   },
@@ -738,10 +738,10 @@
     "topic": "Optical Fiber 4-Layer Concentric Construction (Inside to Outside)",
     "prompt": "From the center outward, what are the four concentric layers of a standard optical fiber cable?",
     "choices": [
-      "Outer Jacket, Strength Member, Buffer Coating, and Core",
-      "Core, Cladding, Coating, and Jacket",
-      "Conductive Core, Foam Dielectric, Foil Shield, and Outer Jacket",
-      "Optical Cladding, Refractive Core, Kevlar Strength Layer, and Outer Sheath"
+      "Jacket, strength member, buffer, core",
+      "Core, cladding, coating, jacket",
+      "Conductor, dielectric, shield, jacket",
+      "Cladding, core, strength layer, sheath"
     ],
     "answer": 1,
     "explanation": "Optical fiber is built from the inside out: Core (carries light) → Cladding (lower refractive index glass that traps light in the core) → Coating/Buffer (protects glass) → Sheath/Jacket (with Kevlar strength members).",
@@ -765,10 +765,10 @@
     "topic": "Category 5e, 6, 6A, and 8 Bandwidth and Speed Ratings",
     "prompt": "Which pairing correctly matches Category twisted-pair cables with their rated bandwidth and performance?",
     "choices": [
-      "Cat 5e rated to 250 MHz, Cat 6 rated to 500 MHz, Cat 6A rated to 1 GHz, and Cat 8 rated to 10 GHz",
-      "Cat 5e rated to 10 MHz, Cat 6 rated to 100 MHz, Cat 6A rated to 250 MHz, and Cat 8 rated to 500 MHz",
+      "Cat 5e (250 MHz), Cat 6 (500 MHz), Cat 6A (1 GHz), Cat 8 (10 GHz)",
+      "Cat 5e (10 MHz), Cat 6 (100 MHz), Cat 6A (250 MHz), Cat 8 (500 MHz)",
       "Cat 5e (100 MHz), Cat 6 (250 MHz), Cat 6A (500 MHz), Cat 8 (2 GHz)",
-      "Cat 5e rated to 50 MHz, Cat 6 rated to 100 MHz, Cat 6A rated to 200 MHz, and Cat 8 rated to 1 GHz"
+      "Cat 5e (50 MHz), Cat 6 (100 MHz), Cat 6A (200 MHz), Cat 8 (1 GHz)"
     ],
     "answer": 2,
     "explanation": "Cat 5e is rated to 100 MHz (1 Gbps/100 m); Cat 6 to 250 MHz (10 Gbps/55 m); Cat 6A to 500 MHz (10 Gbps/100 m); and Cat 8 to 2 GHz (2000 MHz, 40 Gbps/30 m).",
@@ -795,7 +795,7 @@
       "Higher temperature increases dielectric strength, improving capacitive isolation",
       "Higher temperature stabilizes dielectric strength, preventing signal attenuation",
       "Higher temperature converts polymer insulation into a crystalline semiconductor",
-      "Higher temperature decreases dielectric strength, increasing breakdown risk"
+      "Higher temperature decreases dielectric strength, raising the risk of breakdown"
     ],
     "answer": 3,
     "explanation": "Elevated temperatures reduce an insulator's dielectric strength - weakening its electrical isolation between conductors - which is why cables must be kept away from hot steam pipes, lighting ballasts, and unventilated heat sources.",
@@ -819,10 +819,10 @@
     "topic": "Handling Acoustic Drop-Ceiling Tiles with Clean Gloves",
     "prompt": "Why should an installer wear clean gloves when handling mineral-fiber acoustic ceiling tiles?",
     "choices": [
-      "To prevent skin oils and dirt from leaving permanent stains on porous tiles",
-      "To protect the installer from hazardous high-voltage static charges stored in acoustic tiles",
-      "To prevent skin contact from altering the acoustic noise reduction coefficient of the ceiling",
-      "To comply with mandatory environmental air quality regulations governing drop-ceiling grids"
+      "To keep skin oils and dirt from staining the porous tiles",
+      "To protect the installer from static charge held in the tiles",
+      "To keep skin contact from changing how the tiles absorb sound",
+      "To comply with air quality rules for suspended ceiling grids"
     ],
     "answer": 0,
     "explanation": "Porous white acoustic ceiling tiles absorb skin oils and dirt instantly, and replacement tiles rarely match the aged tint of existing ceilings; always handle tiles with clean gloves and cut holes on a clean surface.",
@@ -844,12 +844,12 @@
     "domain": "D",
     "task": "Assemble AV Rack",
     "topic": "Seven AV Equipment Rack Styles and Applications",
-    "prompt": "Which rack style pulls out and rotates for rear service access in tight millwork without rear doors?",
+    "prompt": "Which rack style gives rear service access in tight millwork that has no rear doors?",
     "choices": [
-      "A two-post open-frame telecommunications distribution rack anchored to finished floors",
-      "A slide-out (and rotating) millwork rack equipped with a properly dressed rear umbilical service loop",
-      "A wall-mounted double-hinged swing gate enclosure equipped with lockable vented side panels",
-      "A floor-standing gangable equipment enclosure with solid removable steel side panels"
+      "A two-post open-frame rack anchored to the floor",
+      "A slide-out, rotating rack with a service loop",
+      "A wall-mounted swing-gate rack with side panels",
+      "A floor-standing gangable rack with side panels"
     ],
     "answer": 1,
     "explanation": "Slide-out (and rotating) racks mount on heavy-duty telescoping slides inside furniture or closets so the entire rack pulls out and rotates for rear wiring service where rear access doors are impossible.",
@@ -873,10 +873,10 @@
     "topic": "Blanking Panels and Rack Thermal Airflow Control",
     "prompt": "Why does AVIXA F502.01 require solid blanking panels across unused front rack unit spaces in fan-cooled racks?",
     "choices": [
-      "To shield sensitive audio preamplifiers from high-frequency wireless network interference",
-      "To provide mechanical structural bracing that prevents vertical rack rail deflection",
-      "To force intake air through equipment chassis and prevent hot exhaust recirculation",
-      "To increase total rack mass and lower mechanical resonance in high-SPL environments"
+      "To shield sensitive audio preamplifiers from wireless network interference",
+      "To add the bracing that keeps the vertical rack rails from deflecting",
+      "To force intake air through the equipment and stop hot air recirculating",
+      "To add mass to the rack and lower its resonance in loud environments"
     ],
     "answer": 2,
     "explanation": "Open front RU gaps allow pressurized cool intake air to escape out the front (or allow hot rear air to loop back to the front intake); blanking panels seal the front plane so cooling air must pass through the equipment.",
@@ -900,10 +900,10 @@
     "topic": "Bonding Multi-Bay Ganged Racks and Doors to Technical Ground",
     "prompt": "Why must paint be scraped from rack bond points when connecting ground straps between ganged equipment racks?",
     "choices": [
-      "Powder coat paint reacts electrochemically with copper lugs, accelerating galvanic corrosion",
-      "Paint prevents thermal conduction needed to dissipate power amplifier heat through the frame",
-      "Surface paint traps electrostatic charges that cause audio signal ground loops in preamps",
-      "Paint acts as an electrical insulator, preventing low-resistance bonding to ground"
+      "Powder coat reacts with the copper lugs and speeds up galvanic corrosion",
+      "Paint blocks the heat that amplifiers shed through the metal rack frame",
+      "Paint traps static charge that causes ground loops in the preamplifiers",
+      "Paint is an electrical insulator, so it prevents a low-resistance bond"
     ],
     "answer": 3,
     "explanation": "Powder coat and paint insulate metal surfaces; reliable grounding and Faraday EMI shielding require scraping bond points to bare metal, applying antioxidant, and bolting copper ground lugs/straps across frames, doors, and busbars.",
@@ -927,10 +927,10 @@
     "topic": "Voltage Ratio Between Mic Level and AC Mains (~50,000:1 / ~94 dB)",
     "prompt": "Why does AVIXA F502.01 mandate opposite-side separation between AC mains and microphone wiring in an equipment rack?",
     "choices": [
-      "Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs",
-      "Category network signaling frequencies create destructive RF interference with audio shields",
-      "Large voltage differences cause magnetic induction that induces audible hum in microphone cables",
-      "Thermal radiation from AC conductors degrades microphone audio transformer core permeability"
+      "High-voltage runs add parasitic capacitance that overloads the preamps",
+      "Network cable signaling interferes with the microphone cables' shields",
+      "Mains wiring can induce audible hum in the far weaker microphone signal",
+      "Heat from the mains conductors degrades the microphone transformers"
     ],
     "answer": 2,
     "explanation": "A 1–10 mV microphone signal is roughly 50,000 times smaller (~94 dB voltage difference) than a 100–240 V AC mains line; separating them onto opposite sides of the rack prevents inductive hum.",
@@ -938,10 +938,10 @@
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 8, pp. 197-198",
     "chapter": 8,
     "rationales": [
-      "Not this one: Voltage difference and magnetic induction cause hum, not parasitic capacitive current draw.",
+      "Not this one: The problem is hum induced in the low-level microphone wiring, not extra capacitance at the preamplifier.",
       "Not this one: RF interference from network cables is a separate concern from 50/60 Hz power mains hum induction.",
-      "Correct: The 50,000:1 voltage ratio between mains and mic lines causes magnetic induction if bundled together.",
-      "Not this one: Magnetic induction into low-level conductors causes hum, not thermal degradation of transformers."
+      "Correct: Mains voltage is roughly 50,000 times mic level, so even slight coupling between the bundles becomes audible hum.",
+      "Not this one: The coupling is electrical. Mains wiring in a rack does not heat microphone transformers enough to matter."
     ]
   },
   {
@@ -954,10 +954,10 @@
     "topic": "Anchoring Rack Bundles to Lacing Bars for Connector Strain Relief",
     "prompt": "Why must rear rack cable bundles be secured to horizontal lacing bars behind equipment connectors?",
     "choices": [
-      "To provide an auxiliary technical ground bond between the device chassis and structural rack rail",
-      "To improve thermal convective heat transfer across internal digital signal processing cards",
-      "To prevent electromagnetic crosstalk between adjacent balanced audio input channel pairs",
-      "To relieve strain and prevent cable weight from damaging connectors and solder joints"
+      "To provide an extra ground bond between the chassis and the rack rail",
+      "To improve heat transfer away from the signal processing cards",
+      "To prevent crosstalk between adjacent balanced audio channels",
+      "To keep the cables' weight from damaging connectors and solder joints"
     ],
     "answer": 3,
     "explanation": "Securing cables to horizontal lacing bars with hook-and-loop ties relieves mechanical strain so the weight of the harness does not bend connectors or crack internal PCB solder joints.",
@@ -982,9 +982,9 @@
     "prompt": "Which microphone transducer uses a capacitor capsule and requires phantom power supplied on Pins 2 and 3?",
     "choices": [
       "A condenser microphone",
-      "A moving-coil dynamic microphone",
-      "A passive aluminum ribbon microphone",
-      "A piezoelectric contact crystal microphone"
+      "A dynamic microphone",
+      "A ribbon microphone",
+      "A piezoelectric microphone"
     ],
     "answer": 0,
     "explanation": "Condenser microphones work on electrostatic capacitance between a light diaphragm and backplate and require +12 V to +48 V DC phantom power (carried equally on XLR Pins 2 and 3, returning on Pin 1 shield).",
@@ -1008,10 +1008,10 @@
     "topic": "Five Basic Components of a Video Signal (R, G, B, H, V)",
     "prompt": "What are the five fundamental components of a full-bandwidth color video signal?",
     "choices": [
-      "Luminance, Chrominance, Audio Carrier, Parity, and Frame Sync",
-      "Red, Green, Blue, Horizontal Sync, and Vertical Sync",
-      "Hue, Saturation, Brightness, Line Timing, and Subcarrier Clock",
-      "HDMI Data, DisplayPort Link, Audio Return, Clock, and Ground"
+      "Luminance, chrominance, audio carrier, parity, frame sync",
+      "Red, green, blue, horizontal sync, and vertical sync",
+      "Hue, saturation, brightness, timing, and subcarrier",
+      "HDMI data, DisplayPort link, audio return, clock, ground"
     ],
     "answer": 1,
     "explanation": "Every foundational video signal comprises Red, Green, and Blue color channels plus Horizontal Sync (line-end timing) and Vertical Sync (top/bottom frame timing): R, G, B, H, and V.",
@@ -1035,10 +1035,10 @@
     "topic": "Loudspeaker Dispersion Pattern and 1.4:1 Wall Reflection Ratio",
     "prompt": "What minimum distance-to-wall ratio should a directional loudspeaker maintain relative to its pattern length to prevent early reflections?",
     "choices": [
-      "A 0.5:1 distance ratio to maximize boundary bass loading effects",
-      "A 2.5:1 distance ratio to eliminate high-frequency acoustic shadowing",
-      "A 1.4:1 distance ratio to keep pattern boundaries off the wall",
-      "A 3.2:1 distance ratio to prevent standing wave modal room resonance"
+      "0.5:1, to use the wall for bass reinforcement",
+      "2.5:1, to remove high-frequency shadowing",
+      "1.4:1, to keep the pattern edge off the wall",
+      "3.2:1, to prevent standing waves in the room"
     ],
     "answer": 2,
     "explanation": "Early first reflections off adjacent side walls degrade speech intelligibility (%ALCONS/STI); maintaining at least a 1.4:1 pattern-length-to-wall distance ratio and aiming the horn axis at the seating area keeps direct sound dominant over wall reflections.",
@@ -1062,10 +1062,10 @@
     "topic": "DISCAS Display Bottom-Edge Floor Clearance and Sightlines",
     "prompt": "Why should the bottom edge of a display be mounted at least 40 to 48 inches above finished floor in flat rooms?",
     "choices": [
-      "To ensure unobstructed sightlines over seated participants while respecting viewing angles",
-      "To maintain required ADA architectural reach limits for wall-mounted equipment controls",
-      "To allow sufficient space beneath the display for stage-mounted center channel loudspeakers",
-      "To prevent thermal boundary layer interference caused by floor-mounted radiant heating vents"
+      "To give a clear view over seated people within the viewing angle limits",
+      "To meet the accessible reach range for controls mounted on the wall",
+      "To leave room below the display for a center channel loudspeaker",
+      "To keep warm air from floor vents from disturbing the image"
     ],
     "answer": 0,
     "explanation": "Mounting height balances unobstructed sightlines over the heads of seated participants and conference tables against the maximum 30° upward vertical viewing angle to the top of the image.",
@@ -1089,10 +1089,10 @@
     "topic": "Direct-View LED (dvLED) Pixel Pitch and Cabinet Seam Alignment",
     "prompt": "Why must mounting frames for modular dvLED video walls be leveled to sub-millimeter tolerances before installing modules?",
     "choices": [
-      "To maintain uniform thermal dissipation across the cabinet power supply cooling fins",
-      "To prevent visible dark or bright seam lines and protect edge diodes from crushing",
-      "To comply with seismic structural building codes governing planar deflection limits",
-      "To prevent high-frequency electromagnetic emissions from leaking between unshielded cabinet seams"
+      "To spread heat evenly across the cabinet power supply cooling fins",
+      "To prevent visible seam lines and protect edge diodes from damage",
+      "To meet seismic building codes that limit structural deflection",
+      "To stop emissions from leaking between the unshielded cabinets"
     ],
     "answer": 1,
     "explanation": "Fine-pitch dvLED walls have no bezels; if adjacent cabinets are not coplanar (Z-axis) and spaced to exact pixel-pitch tolerances (X/Y axes), the human eye immediately sees dark gaps or bright seam lines, and edge diodes easily shear off.",
@@ -1119,7 +1119,7 @@
       "Conductance, Capacitance, and Characteristic impedance",
       "Compression stroke, Crimp diameter, and Continuity",
       "Cable gauge, Cut depth, and Connector collar length",
-      "Center pin, dielectric Core, and outer Cover braid"
+      "Center conductor, dielectric Core, and outer braid Cover"
     ],
     "answer": 3,
     "explanation": "A precision rotary coax stripper scores the three concentric layers - Center conductor, dielectric Core, and braided Cover/jacket (the 3 C's) - without nicking the copper center wire or braid strands, preserving constant 75-ohm impedance.",
@@ -1143,10 +1143,10 @@
     "topic": "Optical Fiber End-Face Inspection and Cleaning Before Mating",
     "prompt": "What procedure must an installer perform before mating an optical fiber connector into a transceiver?",
     "choices": [
-      "Polish the ceramic ferrule tip using fine aluminum oxide abrasive paper on a rubber pad",
-      "Apply a thin layer of optical matching gel to the ferrule tip to reduce Fresnel reflection",
-      "Inspect the ferrule end-face with a microscope and clean it before mating",
-      "Look directly into the active fiber core to verify optical laser power transmission"
+      "Polish the ferrule tip with aluminum oxide paper on a rubber pad",
+      "Apply optical matching gel to the ferrule to reduce reflection",
+      "Inspect the ferrule end face with a fiber microscope and clean it",
+      "Look into the active fiber to confirm that light is coming through"
     ],
     "answer": 2,
     "explanation": "A single dust particle on a 9 µm single-mode core blocks light and pits the glass when mated; always keep dust caps on, clean with optical-grade dry/wet-dry tools, inspect with a fiber microscope, and never view live fibers with the naked eye.",
@@ -1168,15 +1168,15 @@
     "domain": "D",
     "task": "Terminate Cables",
     "topic": "Solid-Core vs. Stranded Twisted-Pair Conductor Terminations",
-    "prompt": "Why must solid-core Category cable be terminated onto IDC punch-down blocks instead of standard crimp plugs?",
+    "prompt": "Why should solid-core Category cable be terminated on IDC punch-down blocks rather than in plugs made for stranded wire?",
     "choices": [
-      "Solid copper conductors cannot conduct Power over Ethernet current without melting IDC blocks",
-      "Standard crimp tangs slip off solid conductors, causing intermittent connections",
-      "Standard crimp plugs introduce excessive near-end crosstalk that violates Category link certification",
-      "IDC punch-down blocks are required by fire codes to maintain plenum smoke barrier ratings"
+      "Solid conductors cannot carry Power over Ethernet without melting the block",
+      "Contacts made for stranded wire do not grip a solid conductor reliably",
+      "Plugs add so much near-end crosstalk that the link fails certification",
+      "Fire codes require punch-down blocks to keep the plenum smoke barrier"
     ],
     "answer": 1,
-    "explanation": "Solid horizontal cable belongs in IDC keystone jacks/patch panels where V-blades grip the solid wire core; stranded cable belongs in flexible patch cords where piercing plug contacts grip the wire strands.",
+    "explanation": "Solid horizontal cable belongs in IDC jacks and patch panels, where V-blades grip the solid conductor. Stranded cable belongs in flexible patch cords, where the plug contacts pierce the strands. Plugs made for solid wire do exist, so always match the plug to the conductor.",
     "studyNote": "Solid-core cable = structured horizontal runs terminated on IDC keystone jacks/patch panels; Stranded cable = flexible equipment patch cords.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 82-85",
     "chapter": 5,
@@ -1198,9 +1198,9 @@
     "prompt": "In the OSI model, which layers handle MAC address switching and IP packet routing?",
     "choices": [
       "Layer 2 Data Link handles MAC switching, and Layer 3 Network handles IP routing",
-      "Layer 1 Physical handles MAC frame switching, and Layer 4 Transport handles logical IP packet routing",
-      "Layer 3 Network handles physical MAC switching, and Layer 2 Data Link handles inter-subnet IP routing",
-      "Layer 4 Transport handles MAC address switching, and Layer 7 Application handles IP packet routing"
+      "Layer 1 Physical handles MAC switching, and Layer 4 Transport handles IP routing",
+      "Layer 3 Network handles MAC switching, and Layer 2 Data Link handles IP routing",
+      "Layer 4 Transport handles MAC switching, and Layer 7 Application handles IP routing"
     ],
     "answer": 0,
     "explanation": "OSI Layer 2 (Data Link) forwards Ethernet frames within a local broadcast domain/VLAN using 48-bit MAC addresses; Layer 3 (Network) routes IP packets across different subnets using IP addresses and default gateways.",
@@ -1224,10 +1224,10 @@
     "topic": "CIDR Subnet Masks, Host Range, and Default Gateway",
     "prompt": "An AV device has IP 192.168.10.25/24 and Gateway 192.168.10.1. How many usable hosts exist, and when is the Gateway used?",
     "choices": [
-      "256 usable hosts; the gateway is contacted for all local broadcast transmissions across the VLAN",
-      "128 usable hosts; the gateway is contacted to request dynamic network IP configurations from DHCP servers",
-      "254 usable hosts; the gateway is used to reach addresses outside the local subnet",
-      "254 usable hosts; the gateway is used to provide Power over Ethernet to connected switches"
+      "256 usable hosts; the gateway is used for local broadcasts across the VLAN",
+      "128 usable hosts; the gateway is used to request addresses from DHCP servers",
+      "254 usable hosts; the gateway is used to reach addresses outside the subnet",
+      "254 usable hosts; the gateway is used to supply PoE to connected switches"
     ],
     "answer": 2,
     "explanation": "A `/24` (`255.255.255.0`) subnet has 8 host bits (`2^8 - 2 = 254` usable hosts from `.1` to `.254`, since `.0` is the Network ID and `.255` is Broadcast), and the Default Gateway routes traffic bound for other subnets.",
@@ -1251,10 +1251,10 @@
     "topic": "IGMP Snooping and IGMP Querier for Multicast AV-over-IP",
     "prompt": "What occurs on a network switch when multicast AV-over-IP encoders stream without IGMP Snooping enabled?",
     "choices": [
-      "The switch converts multicast video into unicast TCP packets, introducing severe latency",
-      "The encoders disable their PoE power interfaces to prevent thermal overload in the rack",
-      "The switch isolates the streaming ports into an unroutable guest administrative VLAN",
-      "The switch floods multicast traffic to all ports, saturating network bandwidth"
+      "The switch converts the multicast video to unicast TCP, which adds latency",
+      "The encoders turn off their PoE interfaces to keep the rack from overheating",
+      "The switch isolates the streaming ports in a guest VLAN with no routing",
+      "The switch floods the multicast traffic to all ports and uses up bandwidth"
     ],
     "answer": 3,
     "explanation": "Without IGMP Snooping and an active IGMP Querier maintaining group membership tables, a Layer 2 switch floods multicast traffic to all ports in the VLAN just like broadcast traffic, overwhelming lower-bandwidth endpoints.",
@@ -1278,10 +1278,10 @@
     "topic": "IEEE 802.3af / 802.3at / 802.3bt PoE Wattage Classes and Total Switch PoE Budget",
     "prompt": "A 370 W PoE switch powers twenty 22 W endpoints totaling 440 W. What occurs when total demand exceeds budget?",
     "choices": [
-      "The switch draws auxiliary power from connected Cat 6A data pairs to meet demand",
-      "The switch denies power or reboots ports once cumulative draw exceeds 370 W",
-      "All ports operate normally because each individual endpoint consumes less than 30 W",
-      "The internal power supply reduces port voltage to 12 V DC to balance current draw"
+      "The switch draws extra power through the data pairs to meet the demand",
+      "The switch denies or drops power to some ports once the draw exceeds 370 W",
+      "All ports work normally because each endpoint draws less than 30 W",
+      "The power supply lowers the port voltage to 12 V DC to share the current"
     ],
     "answer": 1,
     "explanation": "Installers must verify BOTH the per-port IEEE PoE standard (`802.3af` 15.4 W, `802.3at` PoE+ 30 W, `802.3bt` Type 3 60 W / Type 4 90–100 W at PSE) AND the switch's aggregate PoE wattage budget across all active ports.",
@@ -1305,10 +1305,10 @@
     "topic": "RS-232 vs. RS-422 / RS-485 Serial Control and Null-Modem TX/RX Crossover",
     "prompt": "Why is RS-232 serial control limited to short distances and often requires a null-modem crossover cable?",
     "choices": [
-      "RS-232 uses unbalanced single-ended signals and requires crossing TX and RX between DTE ports",
-      "RS-232 uses high-impedance balanced differential pairs that suffer from severe capacitive phase jitter",
-      "RS-232 requires bidirectional hardware handshaking voltages that degrade significantly beyond fifteen meters",
-      "RS-232 operates on proprietary clock frequencies that drift out of synchronization over long cable runs"
+      "RS-232 is unbalanced, and two DTE ports need their TX and RX lines crossed",
+      "RS-232 uses balanced differential pairs that suffer from capacitive jitter",
+      "RS-232 needs bidirectional handshaking voltages that fade beyond 15 meters",
+      "RS-232 uses a proprietary clock that drifts out of sync over long cable runs"
     ],
     "answer": 0,
     "explanation": "RS-232 uses unbalanced voltage swings relative to signal ground (limiting runs to ~15 m / 50 ft) and requires TX->RX crossover between two DTE devices plus identical UART framing (`Baud, Data bits, Parity, Stop bits`). RS-422/485 use balanced differential pairs for runs up to ~1,200 m (4,000 ft) and multi-drop bus topologies.",
@@ -1332,10 +1332,10 @@
     "topic": "IR Control Emitters vs. Contact Closure (GPIO) and Relays",
     "prompt": "What common installation issue causes an adhesive IR emitter on a display to ignore control commands intermittently?",
     "choices": [
-      "Connecting the emitter to a low-voltage contact closure relay port on the processor",
-      "Reversing the signal and ground conductor polarity on the mono 3.5 mm control connector",
-      "Excessive emitter drive level or ambient light flooding the receiver photodiode",
-      "Using unshielded 18 AWG stranded wiring for the emitter extension run through ceiling conduit"
+      "The emitter is connected to a contact closure relay port on the processor",
+      "The signal and ground wires are reversed on the emitter's 3.5 mm plug",
+      "The emitter is driven too hard, or ambient light is flooding the receiver",
+      "The emitter extension was run in conduit with unshielded 18 AWG wire"
     ],
     "answer": 2,
     "explanation": "IR photodiodes easily overload (saturate) when a stick-on emitter is driven too hard or when ambient sunlight hits the sensor; turning down the IR port modulation drive level and placing an opaque shield cap over the emitter cures intermittent IR failures.",
@@ -1356,24 +1356,24 @@
     "type": "single",
     "domain": "D",
     "task": "Test the AV System",
-    "topic": "Three Verification Phases of ANSI/INFOCOMM 10:2013",
-    "prompt": "Under ANSI/INFOCOMM 10:2013, what are the three progressive verification phases?",
+    "topic": "ANSI/INFOCOMM 10:2013 Substantial Completion Milestone",
+    "prompt": "In ANSI/INFOCOMM 10:2013, what does the substantial (practical) completion milestone mean?",
     "choices": [
-      "Architectural Programming Verification, Schematic Design Verification, and Construction Administration Verification",
-      "Rough-In Cable Verification, Structural Anchor Pull Verification, and Closeout Warranty Verification",
-      "Network Switch Configuration Verification, Audio Tuning Verification, and Control Software Verification",
-      "Component Verification, Systems Integration Verification, and Systems Performance Verification"
+      "All documents are delivered and every punch-list item is closed",
+      "The racks are wired, but the system has not yet been powered up",
+      "The contract is signed and the design is approved for installation",
+      "The system is ready for owner use, with some deliverables outstanding"
     ],
     "answer": 3,
-    "explanation": "ANSI/INFOCOMM 10:2013 structures verification into three phases: Component Verification (individual items/cables work), Systems Integration Verification (mounted/wired/labeled safely as a system), and Systems Performance Verification (meets measurable acoustic/visual/functional criteria).",
-    "studyNote": "Memorize the 3 verification tiers in ANSI/INFOCOMM 10:2013: Component Verification -> Systems Integration Verification -> Systems Performance Verification.",
+    "explanation": "Substantial (practical) completion is conditional acceptance at the end of post-integration: the owner can use the system while some deliverables are still outstanding. Final acceptance comes after closeout.",
+    "studyNote": "Substantial completion means the owner can use the system while some items remain. It comes after post-integration, and before closeout and final acceptance.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 263-270",
     "chapter": 11,
     "rationales": [
-      "Not this one: These describe architectural project delivery stages rather than audiovisual performance verification phases.",
-      "Not this one: Rough-in and structural checks are individual task milestones within Systems Integration Verification.",
-      "Not this one: Network, audio, and control checks are sub-tasks within the comprehensive performance verification framework.",
-      "Correct: ANSI/INFOCOMM 10:2013 establishes Component, Systems Integration, and Systems Performance verification phases."
+      "Not this one: That describes final acceptance, the last milestone, which follows closeout.",
+      "Not this one: Wiring racks is part of systems integration, well before the owner can use the system.",
+      "Not this one: Contract award and design approval come before the installation milestones.",
+      "Correct: Substantial completion is conditional acceptance. The owner can use the system while remaining items are finished."
     ]
   },
   {
@@ -1386,10 +1386,10 @@
     "topic": "70V / 100V Constant-Voltage Loudspeaker Sweep with an Impedance Meter",
     "prompt": "Why must a 70V distributed speaker line be tested with an AC impedance meter rather than a DC ohmmeter?",
     "choices": [
-      "DC multimeters emit high-voltage test spikes that damage loudspeaker voice coil adhesive bonds",
-      "Transformers present near-zero DC resistance, while an AC meter measures true operating impedance",
-      "AC impedance meters detect electromagnetic crosstalk between audio cables and building power conductors",
-      "Constant-voltage speaker transformers contain internal blocking capacitors that prevent DC current flow"
+      "The DC test voltage from the ohmmeter damages the loudspeaker voice coils",
+      "The transformers read near zero ohms at DC, so only AC shows the true load",
+      "Only an impedance meter can detect crosstalk from the building power wiring",
+      "The transformers contain blocking capacitors that stop all direct current"
     ],
     "answer": 1,
     "explanation": "Step-down transformers on 70 V/100 V speakers have very low DC winding resistance (~a few ohms), fooling a DC ohmmeter; only an AC impedance meter measures true impedance (`Z = E^2 / P`) across the parallel transformer primaries.",
@@ -1413,10 +1413,10 @@
     "topic": "Loudspeaker Polarity Testing Across a Multi-Speaker Room",
     "prompt": "What occurs when one loudspeaker is wired with reversed polarity relative to adjacent speakers, and what tool verifies it?",
     "choices": [
-      "Phase cancellation reduces low frequencies; an acoustic polarity tester verifies correct cone movement",
-      "Total amplifier impedance doubles; a digital multimeter measures differential voice coil resistance",
-      "Harmonic distortion increases across high frequencies; a real-time analyzer identifies phase inversion",
-      "Radio frequency interference enters the audio path; an inductive amplifier probe detects line polarity"
+      "Low frequencies cancel; an acoustic polarity tester checks the cone movement",
+      "The line impedance doubles; a digital multimeter measures the voice coils",
+      "High frequencies distort; a real-time analyzer identifies the phase inversion",
+      "Radio interference enters the line; an amplifier probe detects the polarity"
     ],
     "answer": 0,
     "explanation": "When one speaker pushes outward on a positive pulse while its neighbor pulls inward (`180°` polarity reversal), low frequencies cancel out in the overlap zone; an acoustic pulse polarity tester checks every driver from the amplifier rack to the room.",
@@ -1440,21 +1440,21 @@
     "topic": "Audio Gain Structure: Unity Gain (1 kHz DMM) vs. System Optimization (Pink Noise + Clipping)",
     "prompt": "What is the critical procedural difference between Unity Gain and System Optimization when setting gain structure?",
     "choices": [
-      "Unity Gain requires power amplifiers connected at full load; System Optimization requires dummy load resistors",
-      "Unity Gain maximizes overall signal-to-noise ratio; System Optimization standardizes identical stage voltages",
-      "Unity Gain sets 1:1 voltage with amps unhooked; System Optimization trims stages below clipping",
-      "Unity Gain relies on automated pink noise sweeps; System Optimization utilizes manual 10 kHz test tones"
+      "Unity Gain needs the amplifiers at full load; System Optimization needs dummy loads",
+      "Unity Gain gives the best signal-to-noise ratio; System Optimization equalizes voltage",
+      "Unity Gain keeps the level equal at each stage; System Optimization sets it below clipping",
+      "Unity Gain uses pink noise sweeps; System Optimization uses manual 10 kHz test tones"
     ],
     "answer": 2,
-    "explanation": "Never feed a continuous full-scale 1 kHz test tone into connected loudspeakers! Unity Gain uses a 1 kHz sine wave and a DMM with amplifiers disconnected to verify 0 dB stage-to-stage unity; System Optimization uses pink noise to maximize signal-to-noise ratio just below clipping at each stage before setting final amplifier sensitivity.",
-    "studyNote": "Exam Distinction: **Unity Gain** = `1 kHz sine wave` + DMM + **Amps DISCONNECTED**. **System Optimization** = `Pink Noise` + `400 Hz` high-passed piezo clip detector to find clip points and back off for headroom.",
+    "explanation": "Unity Gain uses a 1 kHz tone and an RMS meter to keep the level into and out of every stage the same. System Optimization uses a 400 Hz tone with a piezo tweeter or oscilloscope to set each stage just below clipping. Keep the power amplifiers off in both methods and set their gain last. Never feed a full-scale test tone into connected loudspeakers.",
+    "studyNote": "Exam distinction: Unity Gain uses 1 kHz and an RMS meter. System Optimization uses 400 Hz and a piezo tweeter to find each clip point, then backs off. Amplifiers stay off in both.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 329-335",
     "chapter": 14,
     "rationales": [
-      "Not this one: Feeding high-level calibration tones into connected amplifiers during unity gain setup risks destroying speakers.",
+      "Not this one: Neither method runs the amplifiers under load. Keep them off so that test tones cannot damage the loudspeakers.",
       "Not this one: System Optimization maximizes dynamic range and SNR, whereas Unity Gain establishes uniform 1:1 voltage gain.",
       "Correct: Unity Gain establishes 0 dB reference with amps unhooked; System Optimization optimizes dynamic range below clipping.",
-      "Not this one: System Optimization typically uses pink noise and clip detection rather than manual 10 kHz tones."
+      "Not this one: Unity Gain uses a steady 1 kHz tone, and System Optimization uses a 400 Hz tone. Pink noise is for equalization."
     ]
   },
   {
@@ -1467,10 +1467,10 @@
     "topic": "RTA (Real-Time Analyzer) vs. Dual-Channel FFT Acoustic Analyzer",
     "prompt": "Why is a dual-channel FFT analyzer superior to a single-channel RTA for sound system equalization?",
     "choices": [
-      "It generates higher acoustic sound pressure levels during automated room sweep measurements",
-      "It eliminates the need for a calibrated omnidirectional measurement microphone in reflective rooms",
-      "It automatically recalibrates digital signal processor filter coefficients without human operator intervention",
-      "It compares output to input to display magnitude, phase, coherence, and time delay"
+      "It produces higher sound levels during automated room sweeps",
+      "It needs no calibrated measurement microphone in reflective rooms",
+      "It corrects the processor's filters without help from an operator",
+      "It compares output to input to show phase, coherence, and delay"
     ],
     "answer": 3,
     "explanation": "A single-channel RTA is 'time-blind' and 'phase-blind' - it cannot distinguish a room reflection or acoustic cancellation null from a driver response dip. A Dual-Channel FFT compares the electronic reference signal to the mic signal to measure transfer function (magnitude, phase, coherence, and delay).",
@@ -1494,10 +1494,10 @@
     "topic": "Never Boost Deep Narrow Acoustic Cancellation Nulls with EQ",
     "prompt": "Why should a technician never apply 15 dB of parametric EQ boost to correct an acoustic cancellation dip?",
     "choices": [
-      "Parametric equalizers are technically incapable of applying positive boost filter adjustments below 500 Hz",
-      "Boosting increases direct and reflected sound equally, wasting amplifier power without fixing the null",
-      "Acoustic cancellations automatically shift center frequency when electronic equalizer boost filters are engaged",
-      "Boosting narrow frequency bands causes immediate thermal failure in passive loudspeaker crossover networks"
+      "Parametric equalizers cannot apply any boost to sounds below 500 Hz",
+      "Boost raises direct and reflected sound equally, so the null stays",
+      "The null moves to another frequency whenever a boost filter is used",
+      "The boost causes immediate thermal failure in passive crossovers"
     ],
     "answer": 1,
     "explanation": "Electronic EQ cannot cure an acoustic path-length phase cancellation: boosting the frequency boosts both the direct sound and the out-of-phase reflection equally, robbing amplifier headroom (+3 dB = 2x power; +15 dB = 31.6x power) and causing severe distortion. Use cut-mostly EQ on resonant peaks and fix nulls via speaker placement or acoustic treatment.",
@@ -1521,10 +1521,10 @@
     "topic": "Sound Pressure Level (SPL) Meter Weightings: dBA vs. dBC and Slow vs. Fast",
     "prompt": "How do A-weighting and C-weighting differ when measuring sound pressure levels?",
     "choices": [
-      "A-weighting rolls off low frequencies for ambient noise; C-weighting remains flat for program audio",
-      "A-weighting measures peak transient acoustic spikes; C-weighting averages root-mean-square levels over time",
-      "A-weighting applies to speech reinforcement indoors; C-weighting applies to outdoor environmental noise compliance",
-      "A-weighting captures high-frequency distortion; C-weighting evaluates room reverberation decay time characteristics"
+      "A-weighting rolls off low frequencies; C-weighting is nearly flat",
+      "A-weighting reads transient peaks; C-weighting averages over time",
+      "A-weighting is for indoor speech; C-weighting is for outdoor noise",
+      "A-weighting captures distortion; C-weighting captures reverberation"
     ],
     "answer": 0,
     "explanation": "A-weighting (`dBA`) follows the 40-phon equal-loudness contour (heavily rolling off low bass) for quiet ambient noise and speech intelligibility surveys; C-weighting (`dBC`) has a nearly flat response across bass and treble for higher-SPL program measurements.",
@@ -1548,10 +1548,10 @@
     "topic": "EDID 6-Step Handshake and Solving 'Works Direct, Fails Through Switcher'",
     "prompt": "A laptop displays directly on a screen but blanks when routed through a 4K switcher. What causes this, and how is it resolved?",
     "choices": [
-      "An HDCP key revocation occurs; cycle AC mains power on the display and reflash laptop graphics drivers",
-      "A Hot Plug Detect ground fault occurs; install a galvanic ground isolator on the HDMI patch cable",
-      "An EDID mismatch occurs; lock a compatible 1080p EDID profile to the switcher input",
-      "A TMDS clock jitter overload occurs; replace horizontal copper cabling with multimode optical fiber"
+      "An HDCP key revocation; power-cycle the display and update the laptop",
+      "A Hot Plug Detect ground fault; add an isolator to the HDMI cable",
+      "An EDID mismatch; lock a compatible 1080p EDID on the switcher input",
+      "TMDS clock jitter; replace the copper cable with multimode fiber"
     ],
     "answer": 2,
     "explanation": "EDID is the unencrypted capability table read over the DDC (I2C) channel after Hot-Plug Detect (+5 V HPD) asserts. In a matrix switcher, managing and locking the input EDID slot to match the common denominator capability of all sinks ensures reliable source output.",
@@ -1575,10 +1575,10 @@
     "topic": "HDCP 2.2 Key Limits, Repeater Hop Depth, and Non-Compliant Sink Symptom",
     "prompt": "Why do displays on an HDMI splitter lose video when a non-HDCP capture card is plugged into an open output?",
     "choices": [
-      "The capture card introduces a 50 Hz ground loop that destabilizes HDMI transition-minimized differential signaling",
-      "The capture card draws excessive 5 V DC current from the splitter, collapsing the hot plug detect bus voltage",
-      "The HDMI splitter runs out of internal TMDS clock buffer memory and shuts down video transmission channels",
-      "The non-compliant device fails authentication, prompting the source to mute protected video"
+      "The capture card adds a ground loop that disrupts the HDMI signaling",
+      "The capture card draws too much 5 V current and drops the Hot Plug line",
+      "The splitter runs out of clock buffer memory and stops all of its outputs",
+      "The card fails HDCP authentication, so the source mutes protected video"
     ],
     "answer": 3,
     "explanation": "HDCP encrypts protected content across every repeater level and downstream sink. Under HDCP 2.2 (up to 32 devices and 4 repeater levels), if one active branch fails HDCP authentication or the source runs out of KSV keys, protected video is muted or replaced with snow/error screens.",
@@ -1629,10 +1629,10 @@
     "topic": "Internal Punch List Inspection vs. Formal Client Acceptance Walkthrough",
     "prompt": "Why must the AV installation team complete an internal punch list before scheduling the client acceptance walkthrough?",
     "choices": [
-      "To resolve deficiencies internally, protecting project credibility and facilitating formal client sign-off",
-      "To ensure that all manufacturer hardware warranties expire prior to substantial completion site certification",
-      "To allow the general contractor to backcharge the client for completed architectural drywall and electrical work",
-      "To prevent the client from requesting contracted operations and maintenance training documentation packages"
+      "To fix deficiencies first, so that the client walkthrough leads to sign-off",
+      "To let all manufacturer warranties expire before substantial completion",
+      "To let the general contractor bill the client for finished drywall work",
+      "To keep the client from asking for the contracted training documents"
     ],
     "answer": 0,
     "explanation": "Conducting a thorough internal pre-closeout inspection and clearing internal punch-list defects before the client walkthrough ensures the acceptance demonstration runs smoothly and minimizes client-generated punch items.",
@@ -1656,10 +1656,10 @@
     "topic": "Handling Client Scope Additions Requested During Final Acceptance Walkthrough",
     "prompt": "A client requests additional microphones and programming during final acceptance sign-off. How should the installer respond?",
     "choices": [
-      "Refuse to complete the walkthrough and immediately remove the installed equipment from the premises",
-      "Obtain sign-off on the contracted scope and document new requests as a separate change order",
-      "Perform the additional programming on site and supply the extra wireless microphones without additional billing",
-      "Sign the client acceptance document on behalf of the project manager and invoice the original contract balance"
+      "Stop the walkthrough and remove the installed equipment from the site",
+      "Get sign-off on the contracted scope and quote the new work separately",
+      "Do the extra programming and supply the microphones at no added charge",
+      "Sign the acceptance form for the client and invoice the contract balance"
     ],
     "answer": 1,
     "explanation": "A closeout acceptance walkthrough verifies conformance to the contracted Scope of Work and approved Change Orders. New feature requests discovered at closeout must be separated from contract punch items and quoted via a formal Change Order or follow-on work order so baseline acceptance and invoicing are not held hostage.",
@@ -1683,10 +1683,10 @@
     "topic": "Commissioning Test Report Deliverables (SPL, STI/%ALCONS, ISCR, Cable Certs)",
     "prompt": "What objective evidence must accompany a live demonstration to prove an installation meets performance standards?",
     "choices": [
-      "A verbal assurance from the lead technician confirming satisfactory subjective audio quality",
-      "Manufacturer promotional brochures illustrating product specifications and warranty terms",
-      "Signed, dated commissioning test reports containing quantitative measurement data",
-      "Photographs of equipment delivery pallets staged inside the completed facility loading dock"
+      "The lead technician's verbal assurance that the audio sounds good",
+      "Manufacturer brochures that list the specifications and warranties",
+      "Signed, dated test reports that contain the measured values",
+      "Photographs of the equipment staged inside the completed facility"
     ],
     "answer": 2,
     "explanation": "Formal performance verification under ANSI/INFOCOMM 10:2013 requires documented test reports showing actual measured values (SPL, STI, ISCR, cable certs, impedance) compared against the specified acceptance criteria.",
@@ -1710,10 +1710,10 @@
     "topic": "Tailoring End-User Training vs. Technical Administrator Training Tiers",
     "prompt": "Why should closeout training be divided into separate sessions for non-technical presenters and technical administrators?",
     "choices": [
-      "Presenters must learn DSP firmware flashing, while technicians must focus on basic microphone handling techniques",
-      "Facility security policies prohibit non-technical personnel from viewing touchpanel graphical user interfaces",
-      "Separate training sessions allow the installation contractor to double the total billed labor training hours",
-      "Presenters require operational training, while technicians require maintenance and configuration procedures"
+      "Presenters must learn firmware updates; technicians must learn microphone use",
+      "Security policies bar nontechnical staff from seeing the touchpanel screens",
+      "Separate sessions let the contractor bill for twice as many training hours",
+      "Presenters need to operate the system; technicians need to maintain it"
     ],
     "answer": 3,
     "explanation": "Overwhelming everyday presenters with DSP IP addresses and rack breaker sequences causes confusion and support calls; tailoring training by audience role (End-User Operational vs. Technical Support/Admin) ensures each group masters the tasks relevant to their role.",
@@ -1737,10 +1737,10 @@
     "topic": "Collecting Training Attendance Sign-In Sheets and Recording Video Walkthroughs",
     "prompt": "Why is collecting signed training attendance sheets and recording sessions critical during project closeout?",
     "choices": [
-      "To prove contractual training completion and provide an onboarding resource for future staff",
-      "To satisfy national fire protection standards governing commercial facility emergency evacuation training",
-      "To transfer legal liability for hardware equipment failures directly to individual client employees",
-      "To automatically void manufacturer hardware warranties if untrained personnel operate the AV system"
+      "To prove that training was delivered and to help train future staff",
+      "To meet fire protection rules for emergency evacuation training",
+      "To shift liability for equipment failures to the client's employees",
+      "To void the warranty if untrained people operate the AV system"
     ],
     "answer": 0,
     "explanation": "A signed Training Attendance Sheet proves the integrator fulfilled the contractual training requirement, and a recorded walkthrough video helps the client train future employees who join after project closeout.",
@@ -1764,10 +1764,10 @@
     "topic": "Field Redlines / Marked-Up Drawings vs. Final As-Built Drawings (Drawings of Record)",
     "prompt": "What is the distinction between Field Redlines and final As-Built Drawings?",
     "choices": [
-      "Redlines show architectural interior finishes, while As-Built drawings show structural steel framing",
-      "Redlines document actual site changes, which CAD incorporates into formal As-Built drawings",
-      "Redlines are created during the schematic design phase, while As-Built drawings guide pre-bid estimates",
-      "Redlines specify manufacturer catalog numbers, while As-Built drawings show rough-in conduit sizing"
+      "Redlines show interior finishes; as-builts show the structural steel framing",
+      "Redlines mark site changes; as-builts are the final drawings made from them",
+      "Redlines belong to schematic design; as-builts are used for pre-bid estimates",
+      "Redlines list catalog numbers; as-builts show only the rough-in conduit sizes"
     ],
     "answer": 1,
     "explanation": "Installers continuously mark up the on-site working prints ('Redlines') whenever a pull route, cable number, rack RU position, or port assignment changes; the CAD designer then updates the master CAD files from those redlines to issue formal 'As-Built' / 'Drawings of Record' at closeout.",
@@ -1789,12 +1789,12 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "AVIXA D401.01 Closeout Documentation Package (DOC-100 through DOC-120)",
-    "prompt": "Which digital files must be included in the closeout package to ensure the system can be restored after a failure?",
+    "prompt": "What must the closeout package include so that the system can be restored after a failure?",
     "choices": [
-      "Cardboard product packaging materials, discarded shipping pallets, and contractor daily meal receipts",
-      "Generic manufacturer marketing brochures, sales presentation slide decks, and distributor line cards",
-      "Uncompiled control code, DSP configuration files, network tables, credentials, and test reports",
-      "Pre-bid estimation spreadsheets, subcontractor insurance certificates, and raw audio sample recordings"
+      "Approved shop drawings, submittal data sheets, and the project schedule",
+      "Product brochures, printed user guides, and manufacturer warranty cards",
+      "Uncompiled control code, DSP files, network tables, and credentials",
+      "Estimating spreadsheets, insurance certificates, and audio samples"
     ],
     "answer": 2,
     "explanation": "If a DSP or control processor fails two years later, the service technician cannot restore the room without the final DSP tuning file, uncompiled control source code (`DOC-120`), IP/MAC/VLAN schedule, firmware log, and admin credentials archived at closeout.",
@@ -1802,10 +1802,10 @@
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 15, pp. 368-374",
     "chapter": 15,
     "rationales": [
-      "Not this one: Packaging materials and personal receipts are waste items that should be removed from site, not closeout deliverables.",
-      "Not this one: Marketing collateral provides no technical configuration value for ongoing system maintenance and restoration.",
+      "Not this one: These record how the project was approved and run, but none of them can reload a failed processor.",
+      "Not this one: The owner may want these, but they hold none of this system's settings.",
       "Correct: Uncompiled control code, DSP files, IP schedules, credentials, and commissioning reports are essential for restoration.",
-      "Not this one: Internal accounting and insurance paperwork belong in administrative files rather than technical closeout packages."
+      "Not this one: Accounting and insurance paperwork belongs in administrative files, not in the technical closeout package."
     ]
   },
   {
@@ -1818,10 +1818,10 @@
     "topic": "Warranty Start Date, Certificate of Substantial Completion, and SLA Handover",
     "prompt": "What milestone document triggers the system warranty period and transfers custody of equipment to the client?",
     "choices": [
-      "The executed purchase order issued by the general contractor at contract award",
-      "The approved submittal package returned by the consulting engineer before rough-in",
-      "The initial request for information submitted during the pre-construction survey",
-      "The client-signed Certificate of Substantial Completion / Final System Acceptance Sign-Off Form"
+      "The purchase order that the general contractor issued at award",
+      "The submittal package that the consultant returned before rough-in",
+      "The request for information submitted during the site survey",
+      "The signed certificate of substantial completion or acceptance"
     ],
     "answer": 3,
     "explanation": "Once the client signs the System Acceptance / Certificate of Substantial Completion, financial billing milestones are released, the contractual warranty clock starts on a clearly documented date, and ongoing support transitions to the service/maintenance team.",
@@ -1845,10 +1845,10 @@
     "topic": "Internal Post-Project Review (Lessons Learned Meeting)",
     "prompt": "Why should the project team hold an internal lessons learned meeting after project closeout?",
     "choices": [
-      "To compare estimated versus actual hours and improve future installation workflows",
-      "To reallocate unspent project contingency funds toward executive staff discretionary bonuses",
-      "To identify individual technician installation errors for formal disciplinary employment action",
-      "To prepare additional billing invoices for undocumented scope changes completed during rough-in"
+      "To compare estimated and actual hours and improve future projects",
+      "To move unspent contingency funds into bonuses for the executives",
+      "To identify technicians whose errors call for disciplinary action",
+      "To prepare invoices for scope changes that were never documented"
     ],
     "answer": 0,
     "explanation": "An internal Lessons Learned debrief compares estimated vs. actual labor/materials and analyzes what went right or wrong in design, staging, and site coordination so future projects avoid repeating the same costly mistakes.",
@@ -1872,10 +1872,10 @@
     "topic": "Preventive Maintenance vs. Break/Fix Maintenance and SLA Response Tiers",
     "prompt": "What is the primary operational benefit of scheduled preventive maintenance compared to reactive break-fix service?",
     "choices": [
-      "It removes the operational requirement for active hardware manufacturer equipment warranties",
-      "It identifies failing parts early to minimize unplanned downtime during critical operations",
-      "It allows the client to operate high-output projection systems without routine filter cleaning",
-      "It transfers equipment ownership and property tax liability directly to the service contractor"
+      "It removes the need for manufacturer warranties on active equipment",
+      "It finds failing parts early, which reduces unplanned downtime",
+      "It lets the client run projectors without routine filter cleaning",
+      "It transfers ownership of the equipment to the service contractor"
     ],
     "answer": 1,
     "explanation": "Scheduled preventive maintenance catches clogged filters, failing UPS batteries, loose mounts, and calibration drift during planned maintenance windows before they cause catastrophic mid-meeting failures.",
@@ -1899,10 +1899,10 @@
     "topic": "Firmware Update Discipline: Backup Config First and Read Release Notes",
     "prompt": "What discipline applies before loading a firmware update onto a functioning production AV system?",
     "choices": [
-      "Reset all network switch ports to factory default settings before beginning component flash updates",
-      "Update all connected audiovisual endpoints simultaneously over wireless network links to save site time",
-      "Back up configurations, review release notes, and update during an approved maintenance window",
-      "Disconnect all primary and redundant technical ground conductors to prevent firmware memory corruption"
+      "Reset all network switch ports to factory defaults before the update",
+      "Update every connected endpoint at once over Wi-Fi to save site time",
+      "Back up configurations, read the release notes, and schedule a window",
+      "Disconnect the technical ground conductors to protect the firmware"
     ],
     "answer": 2,
     "explanation": "Blindly updating firmware on a stable system can break control drivers, wipe static IP settings, or incompatible protocol versions; always read release notes first, back up all running configs/code, and never update right before a live event.",
@@ -1926,10 +1926,10 @@
     "topic": "Handling Projector Lamps (Hg Vapor / Skin Oils) and Optical Engine Air Filters",
     "prompt": "Why must a technician avoid touching quartz projector bulbs and blowing air inward through dirty filters?",
     "choices": [
-      "Skin oils react with lamp reflector coatings to generate toxic mercury gas fumes in the room",
-      "Compressed air generates electrostatic discharge spikes that erase projector control processor firmware",
-      "Quartz glass absorbs skin moisture, creating optical color temperature shifts across the projected image",
-      "Skin oils cause quartz bulbs to shatter, and compressed air forces dust into optics"
+      "Skin oils react with the lamp coating and release toxic mercury gas",
+      "Compressed air creates static that erases the projector's firmware",
+      "Quartz absorbs skin moisture, which shifts the image's color temperature",
+      "Skin oils can shatter the lamp, and blown air drives dust into the optics"
     ],
     "answer": 3,
     "explanation": "Finger oils on a quartz projector bulb alter glass surface tension and heat dissipation, causing the high-pressure envelope to shatter violently under operating heat; similarly, blowing compressed air into a projector pushes abrasive dust straight onto internal optical panels.",
@@ -1950,21 +1950,21 @@
     "type": "single",
     "domain": "F",
     "task": "Repair AV Systems",
-    "topic": "AVIXA 3-Step Troubleshooting Methodology (Analyze -> Isolate -> Repair & Verify)",
-    "prompt": "What are the three steps in the AVIXA troubleshooting methodology, and what is the initial action in Step 1?",
+    "topic": "Three-Step Troubleshooting Method",
+    "prompt": "In the three-step troubleshooting method, what comes first?",
     "choices": [
-      "Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms",
-      "Document, Procure, Replace; start by issuing emergency change orders to purchase replacement rack components",
-      "De-install, Rebuild, Recalibrate; start by disassembling all field wiring connections inside the main equipment rack",
-      "Benchmark, Equalize, Commission; start by running automated pink noise acoustic transfer function sweeps in the room"
+      "Recognize the symptom and establish what normal operation looks like",
+      "Replace the most likely component and see whether the fault clears",
+      "Disassemble the rack wiring and inspect every connection for damage",
+      "Run an acoustic transfer function sweep and compare it to the baseline"
     ],
     "answer": 0,
-    "explanation": "Structured troubleshooting follows three disciplined steps: (1) Analyze (verify/reproduce the symptom, ask what changed, check docs), (2) Isolate (divide the signal chain in half using known-good test generators/monitors, changing only ONE variable at a time), and (3) Repair, Verify full system operation, and Document in the service log.",
-    "studyNote": "Memorize the **3-Step Troubleshooting Process**: **1. Analyze** (reproduce symptom, ask what changed, check docs) -> **2. Isolate** (half-split signal path, change ONE variable at a time) -> **3. Repair, Verify & Document**.",
+    "explanation": "The three steps are (1) recognize and elaborate on the symptom, working out normal and abnormal behavior with the user; (2) list and localize the functions that could be at fault; and (3) analyze the fault and why it happened, so that it does not recur.",
+    "studyNote": "Memorize the three steps: recognize the symptom, localize the faulty function, analyze the fault. Then repair, verify full operation, and record it in the service log.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 388-393",
     "chapter": 16,
     "rationales": [
-      "Correct: The 3-step troubleshooting sequence is Analyze, Isolate, Repair/Verify, beginning with symptom reproduction.",
+      "Correct: Start by confirming the symptom with the user and agreeing on what normal operation looks like.",
       "Not this one: Replacing components before isolating the root cause wastes time and money without diagnosing the problem.",
       "Not this one: Disassembling wiring before testing destroys diagnostic evidence and introduces new cabling faults.",
       "Not this one: Acoustic benchmarking is a commissioning procedure, not the starting point for general fault troubleshooting."
@@ -1980,10 +1980,10 @@
     "topic": "Half-Splitting Signal Chain with Known-Good Test Generator and Test Monitor",
     "prompt": "A projector fed through a wall plate, tie-line, rack switcher, and receiver displays no signal. How is half-splitting applied?",
     "choices": [
-      "Replace the 50-meter horizontal HDBaseT tie-line cable before testing active matrix switcher processing components",
-      "Test signal at the rack switcher to determine whether the fault lies upstream or downstream",
-      "Reprogram the central control processor serial driver codes to verify bidirectional projector polling status",
-      "Install an in-line EDID emulator at the ceiling projector input before checking source signal transmission"
+      "Replace the 50-meter tie-line before testing anything at the switcher",
+      "Test at the rack switcher to show whether the fault is before or after it",
+      "Reprogram the control processor to confirm that it polls the projector",
+      "Add an EDID emulator at the projector before checking the source signal"
     ],
     "answer": 1,
     "explanation": "Half-splitting tests the signal at the accessible midpoint of the chain (the rack switcher) using a known-good test monitor/analyzer or test generator. Eliminating half of the signal path on each test locates faults in `log2(N)` steps instead of testing every component end-to-end.",
@@ -2007,10 +2007,10 @@
     "topic": "Ground-Loop Hum Diagnosis and Proper Technical Grounding vs. Lifting Safety Grounds",
     "prompt": "A 60 Hz hum occurs between distant AC-powered audio devices. What causes this, and why is cutting the ground pin forbidden?",
     "choices": [
-      "Speaker wire impedance mismatch causes oscillation; cutting ground pins damages amplifier output transformer stages",
-      "Microphone phantom power leaks into chassis metal; cutting ground pins voids manufacturer hardware warranties",
-      "Ground loops circulate current along shields; cutting ground pins creates a lethal shock hazard",
-      "High ambient RF noise couples into audio cables; cutting ground pins increases digital packet transmission jitter"
+      "Speaker impedance mismatch; cutting the pin damages the amplifier output",
+      "Phantom power leaking to the chassis; cutting the pin voids the warranty",
+      "A ground loop through the shields; cutting the pin creates a shock hazard",
+      "Radio noise entering the audio cables; cutting the pin adds digital jitter"
     ],
     "answer": 2,
     "explanation": "A 50/60 Hz hum when two AC-powered devices interconnect across distant branch circuits is a classic ground loop caused by differing ground potentials along the audio shield. Never defeat an AC safety ground pin ('cheater plug'); use a 1:1 audio isolation transformer (hum bucker), balanced differential input isolation, or power both devices from the same technical ground reference.",
