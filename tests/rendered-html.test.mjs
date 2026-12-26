@@ -61,7 +61,7 @@ test("preserves question navigation, rationale, and detailed reporting contracts
   assert.match(page, /aria-pressed/);
 });
 
-test("supports responsive mobile hint decoding without changing desktop controls", async () => {
+test("supports responsive answer help without changing desktop controls", async () => {
   const [page, css, indexHtml] = await Promise.all([
     readFile(new URL("app/page.tsx", root), "utf8"),
     readFile(new URL("app/globals.css", root), "utf8"),
@@ -75,8 +75,8 @@ test("supports responsive mobile hint decoding without changing desktop controls
   assert.match(page, /Press and hold/);
   assert.match(page, /Answer help is on/);
   assert.match(page, /chooseOrHint/);
-  assert.match(css, /\.matrix-active/);
-  assert.match(css, /@keyframes matrix-decode/);
+  assert.match(page, /className="option-copy">\{option\}/, "an option stays readable while its hint is open");
+  assert.match(css, /\.option-hint/);
   assert.match(css, /\.narrator-dock \{[^}]*pointer-events:none/);
   assert.match(css, /\.narrator-trigger \{[^}]*pointer-events:auto/);
   assert.match(css, /min-height:100dvh/);

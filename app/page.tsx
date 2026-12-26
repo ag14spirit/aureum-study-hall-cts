@@ -281,12 +281,12 @@ function choiceRationale(question: BaseQuestion, index: number) {
   const correct = isCorrectOption(question, index);
   const auditedRationale = question.rationales?.[index];
   if (auditedRationale) {
-    const normalized = auditedRationale.replace(/^(Correct|Incorrect)\s*[:—-]\s*/i, "");
-    return `${correct ? "Correct" : "Incorrect"} — ${normalized}`;
+    const normalized = auditedRationale.replace(/^(Correct|Incorrect|Not this one)\s*[:—-]\s*/i, "");
+    return `${correct ? "Correct" : "Incorrect"}. ${normalized}`;
   }
-  if (correct) return `Correct — ${question.explanation}`;
+  if (correct) return `Correct. ${question.explanation}`;
   const label = question.type === "hotspot" ? question.hotspots?.[index]?.label : question.choices?.[index];
-  return `Incorrect — “${label ?? "This option"}” does not fit the condition in the prompt; the guide-supported response is “${correctLabel(question)}.”`;
+  return `Incorrect. “${label ?? "This option"}” does not fit the condition in the prompt; the guide-supported response is “${correctLabel(question)}.”`;
 }
 
 /** One line describing a saved session, shared by the resume card and the replace dialog. */
@@ -375,42 +375,6 @@ function useModalDialog(onClose: () => void) {
 }
 
 const LONG_PRESS_MS = 520;
-const MATRIX_GLYPHS = "01<>/\\[]{}#*+=-";
-
-function MatrixSwapText({ option, hint, active, as = "p" }: { option: string; hint: string; active: boolean; as?: "p" | "span" }) {
-  const [displayText, setDisplayText] = useState(option);
-
-  useEffect(() => {
-    if (!active) {
-      setDisplayText(option);
-      return;
-    }
-
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reducedMotion) {
-      setDisplayText(hint);
-      return;
-    }
-
-    let frame = 0;
-    const totalFrames = 13;
-    const timer = window.setInterval(() => {
-      frame += 1;
-      const revealed = Math.ceil((frame / totalFrames) * hint.length);
-      setDisplayText(Array.from(hint, (character, index) => {
-        if (character === " " || index < revealed) return character;
-        return MATRIX_GLYPHS[(index + frame) % MATRIX_GLYPHS.length];
-      }).join(""));
-      if (frame >= totalFrames) window.clearInterval(timer);
-    }, 28);
-
-    return () => window.clearInterval(timer);
-  }, [active, hint, option]);
-
-  const className = `option-copy ${active ? "matrix-copy" : ""}`;
-  if (as === "span") return <span className={className} aria-hidden="true">{displayText}</span>;
-  return <p className={className} aria-hidden="true">{displayText}</p>;
-}
 
 function useLongPressHint(enabled: boolean, onReveal?: () => void) {
   const [hintActive, setHintActive] = useState(false);
@@ -483,7 +447,7 @@ function ChoiceOption({ label, option, hint, selected, verdict, forcedHint = fal
   const hintVisible = hint !== null && (press.hintActive || forcedHint);
   return (
     <button
-      className={`${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
+      className={`${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "hint-open" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
       aria-label={`Option ${label}: ${option}${verdict ? `. ${verdictLabel(verdict, selected)}` : ""}${hintVisible ? `. Answer help: ${hint}` : ""}`}
@@ -497,9 +461,10 @@ function ChoiceOption({ label, option, hint, selected, verdict, forcedHint = fal
       onClick={(event) => press.onClick(event, onSelect)}
     >
       <span>{label}</span>{" "}
-      <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} />
+      <p className="option-copy">{option}</p>
       <i aria-hidden="true" />
       {verdict && <strong className="verdict">{verdictLabel(verdict, selected)}</strong>}
+      {hintVisible && <em className="option-hint">{hint}</em>}
       {hint !== null && <em className="hint-bubble">{hint}</em>}
       <small className="hold-meter" aria-hidden="true" />
     </button>
@@ -511,7 +476,7 @@ function HotspotOption({ label, option, hint, selected, verdict, forcedHint = fa
   const hintVisible = hint !== null && (press.hintActive || forcedHint);
   return (
     <button
-      className={`hotspot ${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
+      className={`hotspot ${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "hint-open" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
       aria-label={`Choice ${label}: ${option}${verdict ? `. ${verdictLabel(verdict, selected)}` : ""}${hintVisible ? `. Answer help: ${hint}` : ""}`}
@@ -525,8 +490,9 @@ function HotspotOption({ label, option, hint, selected, verdict, forcedHint = fa
       onClick={(event) => press.onClick(event, onSelect)}
     >
       <b>{label}</b>{" "}
-      <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} as="span" />
+      <span className="option-copy">{option}</span>
       {verdict && <strong className="verdict">{verdictLabel(verdict, selected)}</strong>}
+      {hintVisible && <em className="option-hint">{hint}</em>}
       {hint !== null && <em className="hint-bubble">{hint}</em>}
       <small className="hold-meter" aria-hidden="true" />
     </button>
@@ -538,7 +504,7 @@ function ConnectionOption({ label, option, hint, selected, verdict, forcedHint =
   const hintVisible = hint !== null && (press.hintActive || forcedHint);
   return (
     <button
-      className={`${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "matrix-active" : ""}`}
+      className={`${selected ? "selected" : ""} ${verdict ?? ""} ${press.pressing ? "press-arming" : ""} ${hintVisible ? "hint-open" : ""}`}
       aria-pressed={selected}
       aria-expanded={hint === null ? undefined : hintVisible}
       aria-label={`Destination ${label}: ${option}${verdict ? `. ${verdictLabel(verdict, selected)}` : ""}${hintVisible ? `. Answer help: ${hint}` : ""}`}
@@ -553,8 +519,9 @@ function ConnectionOption({ label, option, hint, selected, verdict, forcedHint =
     >
       <i aria-hidden="true" />
       <span>{label}</span>{" "}
-      <MatrixSwapText option={option} hint={hint ?? ""} active={hintVisible} />
+      <p className="option-copy">{option}</p>
       {verdict && <strong className="verdict">{verdictLabel(verdict, selected)}</strong>}
+      {hintVisible && <em className="option-hint">{hint}</em>}
       {hint !== null && <em className="hint-bubble">{hint}</em>}
       <small className="hold-meter" aria-hidden="true" />
     </button>
