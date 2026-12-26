@@ -37,8 +37,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
   --select-bg:#0d2c49;
   --dock-trig-grad:linear-gradient(145deg,#12385e,#081d33); --dock-panel-grad:linear-gradient(150deg,rgba(14,44,74,.98),rgba(7,23,40,.99)); --orb-bg:#091f36;
 }
-.landing,.exam-page,.results-page { min-height:100vh; min-height:100dvh; background-color:var(--paper); background-image:radial-gradient(circle at 10% 15%,rgba(255,255,255,.72) 0 8%,transparent 23%),radial-gradient(circle at 88% 74%,var(--glow) 0,transparent 32%),linear-gradient(112deg,transparent 0 42%,rgba(111,85,42,.055) 48%,transparent 56%); transition:background-color .28s ease; }
-.landing:before,.exam-page:before,.results-page:before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.28; mix-blend-mode:multiply; background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(84,74,55,.025) 4px); }
+.landing,.exam-page,.results-page { min-height:100vh; min-height:100dvh; background-color:var(--paper); background-image:radial-gradient(circle at 10% 15%,rgba(255,255,255,.72) 0 8%,transparent 23%),radial-gradient(circle at 88% 74%,var(--glow) 0,transparent 32%); transition:background-color .28s ease; }
+.landing:before,.results-page:before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.28; mix-blend-mode:multiply; background-image:repeating-linear-gradient(0deg,transparent 0 3px,rgba(84,74,55,.025) 4px); }
+.exam-page { background-image:none; }
 
 h1,h2,h3,p { margin-top:0; }
 h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; text-wrap:balance; overflow-wrap:anywhere; }
