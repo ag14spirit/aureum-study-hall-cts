@@ -208,7 +208,7 @@ test("supports trinary CTS / CTS-I / CTS-D exam switcher, color themes, and full
 
 // Add each bank here once its options are balanced.
 test("option length does not give away Final Cram answers", async () => {
-  for (const file of ["final-cram-ctsi"]) {
+  for (const file of ["final-cram-ctsi", "final-cram-ctsd"]) {
     const bank = JSON.parse(await readFile(new URL(`app/${file}.generated.json`, root), "utf8"));
     for (const [name, extreme] of [["longest", Math.max], ["shortest", Math.min]]) {
       const hits = bank.map(({ choices, answer }) => {
