@@ -38,6 +38,8 @@ const DUTY_WEIGHTS: Record<"A" | "B" | "C" | "D", number> = { A: 0.35, B: 0.30, 
 const SHORTCUTS_KEY = "aureum-study-hall-shortcuts-v1";
 const TIME_WARNINGS = [60, 5 * 60, 15 * 60];
 const letters = "ABCDE";
+/** Shown at 58px at most, so the small file is enough on nearly every screen. */
+const SEAL = { src: "./favicon-512.png", srcSet: "./favicon-192.png 192w, ./favicon-512.png 512w", sizes: "58px" };
 const standardQuestionIds = questions.map((question) => question.id);
 const finalCramQuestionIds = finalCramQuestions.map((question) => question.id);
 const questionById = new Map(allQuestions.map((question) => [question.id, question]));
@@ -1133,7 +1135,7 @@ export default function Home() {
         <SkipLink>Skip to session builder</SkipLink>
         <section className="hero-shell">
           <div className="hero-top-bar">
-            <div className="hero-kicker"><img className="seal" src="./favicon-512.png" alt="" /> Aureum Study Hall</div>
+            <div className="hero-kicker"><img className="seal" {...SEAL} alt="" /> Aureum Study Hall</div>
             <div className="exam-switcher" role="group" aria-label="Select certification exam">
               {EXAM_ORDER.map((examId) => {
                 const item = examConfigs[examId];
@@ -1282,7 +1284,7 @@ export default function Home() {
         <SkipLink>Skip to results summary</SkipLink>
         <header className="results-hero">
           <div className="results-bar">
-            <button type="button" className="brand-button" onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /> <span>Aureum Study Hall</span> <em className="header-exam-badge">{activeExam.code}</em></button>
+            <button type="button" className="brand-button" onClick={goToStart}><img className="seal small" {...SEAL} alt="" /> <span>Aureum Study Hall</span> <em className="header-exam-badge">{activeExam.code}</em></button>
             <button type="button" className="secondary-btn compact" onClick={() => setShowSources(true)}>Sources</button>
             <NarrationPlayer context="results" examId={selectedExam} />
           </div>
@@ -1363,7 +1365,7 @@ export default function Home() {
     <main className={`exam-page ${activeExam.themeClass}`}>
       <SkipLink>Skip to current question</SkipLink>
       <header className="exam-header">
-        <button type="button" className="brand-button" aria-label={`Aureum Study Hall ${activeExam.code}, return to the start screen. Progress is saved.`} onClick={goToStart}><img className="seal small" src="./favicon-512.png" alt="" /><span>Aureum Study Hall</span>{" "}<em className="header-exam-badge">{activeExam.code}</em></button>
+        <button type="button" className="brand-button" aria-label={`Aureum Study Hall ${activeExam.code}, return to the start screen. Progress is saved.`} onClick={goToStart}><img className="seal small" {...SEAL} alt="" /><span>Aureum Study Hall</span>{" "}<em className="header-exam-badge">{activeExam.code}</em></button>
         <div className="header-progress" role="img" aria-label={`Question ${currentIndex + 1} of ${sessionTotal}`}><span aria-hidden="true" style={{ width: `${progress}%` }} /><b>{currentIndex + 1}</b><small>of {sessionTotal}</small></div>
         <div className="header-tools">
           {mode === "exam" && <div className={`timer ${timeLeft < 900 ? "urgent" : ""}`} role="timer" aria-label={`Time remaining ${formatTime(timeLeft)}`}><span>Time</span><b>{formatTime(timeLeft)}</b></div>}

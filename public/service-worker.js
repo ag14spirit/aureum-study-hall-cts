@@ -4,7 +4,6 @@ const APP_SHELL = [
   "./index.html",
   "./manifest.webmanifest",
   "./favicon-192.png",
-  "./favicon-512.png",
   "./figures/q232-termination.svg",
   "./audio/narration/manifest.json",
   "./audio/narration/pack.json",
