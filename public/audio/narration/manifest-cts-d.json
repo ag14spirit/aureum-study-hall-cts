@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "series": "Aureum Study Hall",
   "project": "CTS-D",
-  "generatedAt": "2026-11-13T21:51:27.483Z",
+  "generatedAt": "2026-12-26T05:14:23.159Z",
   "voiceStatus": "approved",
   "approvedVoice": {
     "provider": "Fish Audio",
@@ -16,13 +16,13 @@
       "id": "cts-d-interface-welcome",
       "kind": "interface",
       "label": "Welcome",
-      "text": "Welcome to Aureum Study Hall, C T S D design practice. Build the judgment behind the signal with original, source-grounded practice. Your session and attempt history remain in this browser. No account is required.",
+      "text": "Welcome to Aureum Study Hall, CTS-D design practice. Build the judgment behind the signal with original, source-grounded practice. Your session and attempt history remain in this browser. No account is required.",
       "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Welcome to Aureum Study Hall, C T S D design practice. Build the judgment behind the signal with original, source-grounded practice. Your session and attempt history remain in this browser. No account is required.",
       "audioPath": "./audio/narration/clips/cts-d-interface-welcome.mp3",
       "segments": [
         {
           "label": "Welcome",
-          "text": "Welcome to Aureum Study Hall, C T S D design practice."
+          "text": "Welcome to Aureum Study Hall, CTS-D design practice."
         },
         {
           "label": "Purpose",
@@ -82,7 +82,7 @@
       "id": "cts-d-interface-results",
       "kind": "interface",
       "label": "Results guide",
-      "text": "Your study report separates overall score, answered accuracy, exam-area performance, and blueprint-task performance. Open each review item to compare your response, the best answer, the explanation, and its source citation. You can practice missed items, download a C S V report, print a P D F, or build another session.",
+      "text": "Your study report separates overall score, answered accuracy, exam-area performance, and blueprint-task performance. Open each review item to compare your response, the best answer, the explanation, and its source citation. You can practice missed items, download a CSV report, print a PDF, or build another session.",
       "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Your study report separates overall score, answered accuracy, exam-area performance, and blueprint-task performance. Open each review item to compare your response, the best answer, the explanation, and its source citation. You can practice missed items, download a C S V report, print a P D F, or build another session.",
       "audioPath": "./audio/narration/clips/cts-d-interface-results.mp3",
       "segments": [
@@ -96,7 +96,7 @@
         },
         {
           "label": "Next step",
-          "text": "You can practice missed items, download a C S V report, print a P D F, or build another session."
+          "text": "You can practice missed items, download a CSV report, print a PDF, or build another session."
         }
       ]
     },
@@ -24022,7 +24022,7 @@
       "label": "Question 174, option A rationale",
       "questionId": 174,
       "text": "Option A. CAD plotting layers hide structural columns when printed in grayscale. Incorrect. Not this one: \"CAD plotting layers hide structural columns when printed in grayscale\" names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. CAD plotting layers hide structural columns when printed in grayscale. Incorrect. Not this one: \"CAD plotting layers hide structural columns when printed in grayscale\" names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. CAD plotting layers hide structural columns when printed in grayscale. Incorrect. Not this one: \"CAD plotting layers hide structural columns when printed in grayscale\" names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Printing a P D F or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
       "audioPath": "./audio/narration/clips/cts-d-q174-option-a-rationale.mp3",
       "segments": [
         {
@@ -24041,7 +24041,7 @@
       "label": "Question 174, option B rationale",
       "questionId": 174,
       "text": "Option B. Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale. Correct. Correct: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale. Correct. Correct: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. C T S D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale. Correct. Correct: Printing a P D F or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. C T S D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
       "audioPath": "./audio/narration/clips/cts-d-q174-option-b-rationale.mp3",
       "segments": [
         {
@@ -24060,7 +24060,7 @@
       "label": "Question 174, option C rationale",
       "questionId": 174,
       "text": "Option C. Architectural title blocks list nominal ceiling height instead of plan scale. Incorrect. Not this one: The choice \"Architectural title blocks list nominal…instead of plan scale\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. Architectural title blocks list nominal ceiling height instead of plan scale. Incorrect. Not this one: The choice \"Architectural title blocks list nominal…instead of plan scale\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. Architectural title blocks list nominal ceiling height instead of plan scale. Incorrect. Not this one: The choice \"Architectural title blocks list nominal…instead of plan scale\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Printing a P D F or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
       "audioPath": "./audio/narration/clips/cts-d-q174-option-c-rationale.mp3",
       "segments": [
         {
@@ -24079,7 +24079,7 @@
       "label": "Question 174, option D rationale",
       "questionId": 174,
       "text": "Option D. Metric drawing scales cannot be converted into U.S. customary throw distances. Incorrect. Not this one: The choice \"Metric drawing scales cannot be converted…throw distances\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Metric drawing scales cannot be converted into U.S. customary throw distances. Incorrect. Not this one: The choice \"Metric drawing scales cannot be converted…throw distances\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Metric drawing scales cannot be converted into U.S. customary throw distances. Incorrect. Not this one: The choice \"Metric drawing scales cannot be converted…throw distances\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Printing a P D F or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. Best answer: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale.",
       "audioPath": "./audio/narration/clips/cts-d-q174-option-d-rationale.mp3",
       "segments": [
         {
@@ -24098,7 +24098,7 @@
       "label": "Question 174 review",
       "questionId": 174,
       "text": "Study review. The best answer is: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale. Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct. The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale. Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. C T S D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct. The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale. Printing a P D F or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block. C T S D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct. The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-d-q174-review.mp3",
       "segments": [
         {
@@ -30397,7 +30397,7 @@
       "label": "Question 221",
       "questionId": 221,
       "text": "Exam area C. Topic: Shop (workshop/submittal) drawings purpose and unalterable format. What is the purpose of shop drawings, and in what electronic format should drawing distributions be issued? Choose the single best answer. Option A. Conceptual schematic diagrams for bidding; distributed in editable DWG format for field revisions. Option B. Preliminary spatial layouts for planning; distributed as unscaled spreadsheet equipment schedules. Option C. Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format. Option D. As-built punch list records for closeout; distributed as raw text files without title blocks.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area C. Topic: Shop (workshop/submittal) drawings purpose and unalterable format. What is the purpose of shop drawings, and in what electronic format should drawing distributions be issued? Choose the single best answer. Option A. Conceptual schematic diagrams for bidding; distributed in editable DWG format for field revisions. Option B. Preliminary spatial layouts for planning; distributed as unscaled spreadsheet equipment schedules. Option C. Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format. Option D. As-built punch list records for closeout; distributed as raw text files without title blocks.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area C. Topic: Shop (workshop/submittal) drawings purpose and unalterable format. What is the purpose of shop drawings, and in what electronic format should drawing distributions be issued? Choose the single best answer. Option A. Conceptual schematic diagrams for bidding; distributed in editable DWG format for field revisions. Option B. Preliminary spatial layouts for planning; distributed as unscaled spreadsheet equipment schedules. Option C. Detailed fabrication and wiring drawings; distributed in locked, unalterable P D F format. Option D. As-built punch list records for closeout; distributed as raw text files without title blocks.",
       "audioPath": "./audio/narration/clips/cts-d-q221-question.mp3",
       "segments": [
         {
@@ -30436,7 +30436,7 @@
       "label": "Question 221, option A rationale",
       "questionId": 221,
       "text": "Option A. Conceptual schematic diagrams for bidding; distributed in editable DWG format for field revisions. Incorrect. Not this one: The choice \"Conceptual schematic diagrams for bidding;…for field revisions\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Conceptual schematic diagrams for bidding; distributed in editable DWG format for field revisions. Incorrect. Not this one: The choice \"Conceptual schematic diagrams for bidding;…for field revisions\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Conceptual schematic diagrams for bidding; distributed in editable DWG format for field revisions. Incorrect. Not this one: The choice \"Conceptual schematic diagrams for bidding;…for field revisions\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked P D F format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable P D F format.",
       "audioPath": "./audio/narration/clips/cts-d-q221-option-a-rationale.mp3",
       "segments": [
         {
@@ -30455,7 +30455,7 @@
       "label": "Question 221, option B rationale",
       "questionId": 221,
       "text": "Option B. Preliminary spatial layouts for planning; distributed as unscaled spreadsheet equipment schedules. Incorrect. Not this one: The choice \"Preliminary spatial layouts for planning;…equipment schedules\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. Preliminary spatial layouts for planning; distributed as unscaled spreadsheet equipment schedules. Incorrect. Not this one: The choice \"Preliminary spatial layouts for planning;…equipment schedules\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. Preliminary spatial layouts for planning; distributed as unscaled spreadsheet equipment schedules. Incorrect. Not this one: The choice \"Preliminary spatial layouts for planning;…equipment schedules\" addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked P D F format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable P D F format.",
       "audioPath": "./audio/narration/clips/cts-d-q221-option-b-rationale.mp3",
       "segments": [
         {
@@ -30474,7 +30474,7 @@
       "label": "Question 221, option C rationale",
       "questionId": 221,
       "text": "Option C. Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format. Correct. Correct: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format. Correct. Correct: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. C T S D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. Detailed fabrication and wiring drawings; distributed in locked, unalterable P D F format. Correct. Correct: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked P D F format prevents unauthorized or accidental edits. C T S D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
       "audioPath": "./audio/narration/clips/cts-d-q221-option-c-rationale.mp3",
       "segments": [
         {
@@ -30493,7 +30493,7 @@
       "label": "Question 221, option D rationale",
       "questionId": 221,
       "text": "Option D. As-built punch list records for closeout; distributed as raw text files without title blocks. Incorrect. Not this one: The choice \"As-built punch list records for closeout;…without title blocks\" relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. As-built punch list records for closeout; distributed as raw text files without title blocks. Incorrect. Not this one: The choice \"As-built punch list records for closeout;…without title blocks\" relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. As-built punch list records for closeout; distributed as raw text files without title blocks. Incorrect. Not this one: The choice \"As-built punch list records for closeout;…without title blocks\" relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked P D F format prevents unauthorized or accidental edits. Best answer: Detailed fabrication and wiring drawings; distributed in locked, unalterable P D F format.",
       "audioPath": "./audio/narration/clips/cts-d-q221-option-d-rationale.mp3",
       "segments": [
         {
@@ -30512,7 +30512,7 @@
       "label": "Question 221 review",
       "questionId": 221,
       "text": "Study review. The best answer is: Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format. Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job. The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format. Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits. C T S D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job. The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Detailed fabrication and wiring drawings; distributed in locked, unalterable P D F format. Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked P D F format prevents unauthorized or accidental edits. C T S D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job. The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-d-q221-review.mp3",
       "segments": [
         {

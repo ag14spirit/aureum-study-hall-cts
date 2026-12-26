@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "series": "Aureum Study Hall",
   "project": "CTS-I",
-  "generatedAt": "2026-12-25T18:28:36.113Z",
+  "generatedAt": "2026-12-26T05:14:23.095Z",
   "voiceStatus": "approved",
   "approvedVoice": {
     "provider": "Fish Audio",
@@ -16,13 +16,13 @@
       "id": "cts-i-interface-welcome",
       "kind": "interface",
       "label": "Welcome",
-      "text": "Welcome to Aureum Study Hall, C T S I installation practice. Build the judgment behind the signal with original, source-grounded practice. Your session and attempt history remain in this browser. No account is required.",
+      "text": "Welcome to Aureum Study Hall, CTS-I installation practice. Build the judgment behind the signal with original, source-grounded practice. Your session and attempt history remain in this browser. No account is required.",
       "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Welcome to Aureum Study Hall, C T S I installation practice. Build the judgment behind the signal with original, source-grounded practice. Your session and attempt history remain in this browser. No account is required.",
       "audioPath": "./audio/narration/clips/cts-i-interface-welcome.mp3",
       "segments": [
         {
           "label": "Welcome",
-          "text": "Welcome to Aureum Study Hall, C T S I installation practice."
+          "text": "Welcome to Aureum Study Hall, CTS-I installation practice."
         },
         {
           "label": "Purpose",
@@ -82,7 +82,7 @@
       "id": "cts-i-interface-results",
       "kind": "interface",
       "label": "Results guide",
-      "text": "Your study report separates overall score, answered accuracy, exam-area performance, and blueprint-task performance. Open each review item to compare your response, the best answer, the explanation, and its source citation. You can practice missed items, download a C S V report, print a P D F, or build another session.",
+      "text": "Your study report separates overall score, answered accuracy, exam-area performance, and blueprint-task performance. Open each review item to compare your response, the best answer, the explanation, and its source citation. You can practice missed items, download a CSV report, print a PDF, or build another session.",
       "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Your study report separates overall score, answered accuracy, exam-area performance, and blueprint-task performance. Open each review item to compare your response, the best answer, the explanation, and its source citation. You can practice missed items, download a C S V report, print a P D F, or build another session.",
       "audioPath": "./audio/narration/clips/cts-i-interface-results.mp3",
       "segments": [
@@ -96,7 +96,7 @@
         },
         {
           "label": "Next step",
-          "text": "You can practice missed items, download a C S V report, print a P D F, or build another session."
+          "text": "You can practice missed items, download a CSV report, print a PDF, or build another session."
         }
       ]
     },
