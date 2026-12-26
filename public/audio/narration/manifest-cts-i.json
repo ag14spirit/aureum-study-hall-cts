@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "series": "Aureum Study Hall",
   "project": "CTS-I",
-  "generatedAt": "2026-12-26T05:56:47.511Z",
+  "generatedAt": "2026-12-26T05:58:04.825Z",
   "voiceStatus": "approved",
   "approvedVoice": {
     "provider": "Fish Audio",
@@ -48971,8 +48971,8 @@
       "kind": "review",
       "label": "Final Cram question 51 review",
       "questionId": 1051,
-      "text": "Study review. The best answer is: The system is ready for owner use, with some deliverables outstanding. Know the order in ANSI/INFOCOMM 10:2013: pre-integration, systems integration, post-integration, substantial completion, closeout, final acceptance. The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: The system is ready for owner use, with some deliverables outstanding. Know the order in ANSI/INFOCOMM 10:2013: pre-integration, systems integration, post-integration, substantial completion, closeout, final acceptance. The source citation remains visible on screen for independent review.",
+      "text": "Study review. The best answer is: The system is ready for owner use, with some deliverables outstanding. Substantial completion means the owner can use the system while some items remain. It comes after post-integration, and before closeout and final acceptance. The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: The system is ready for owner use, with some deliverables outstanding. Substantial completion means the owner can use the system while some items remain. It comes after post-integration, and before closeout and final acceptance. The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-i-q1051-review.mp3",
       "segments": [
         {
@@ -48985,7 +48985,7 @@
         },
         {
           "label": "Explanation",
-          "text": "Know the order in ANSI/INFOCOMM 10:2013: pre-integration, systems integration, post-integration, substantial completion, closeout, final acceptance."
+          "text": "Substantial completion means the owner can use the system while some items remain. It comes after post-integration, and before closeout and final acceptance."
         },
         {
           "label": "Source note",
