@@ -1213,7 +1213,7 @@ export default function Home() {
               )}
               {startNotice && <p className="start-notice" role="alert">{startNotice}</p>}
               <div className="session-builder" aria-label="Build a practice session">
-                <div className="builder-heading"><span aria-hidden="true">01</span><div><b>Choose your session</b><small>Start small, use the curated final review, simulate the official pace, or work the complete bank.</small></div></div>
+                <div className="builder-heading"><b>Choose your session</b><small>Start small, use the curated final review, simulate the official pace, or work the complete bank.</small></div>
                 <div className="size-options" role="group" aria-label="Session question count">
                   {SESSION_SIZES.map((size) => <button type="button" key={size} className={sessionSize === size ? "active" : ""} aria-pressed={sessionSize === size} onClick={() => setSessionSize(size)}><b>{size}</b><small>{size === 20 ? "Quick drill" : size === 60 ? "Deep practice" : size === 75 ? "Final cram" : size === 115 ? "Exam simulation" : "Full bank study"}</small></button>)}
                 </div>

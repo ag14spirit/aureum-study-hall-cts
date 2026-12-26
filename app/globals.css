@@ -44,6 +44,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 h1,h2,h3,p { margin-top:0; }
 h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; text-wrap:balance; overflow-wrap:anywhere; }
 p { text-wrap:pretty; }
+::selection { background:#e6ce88; color:#1e291f; }
 .nowrap { white-space:nowrap; }
 .icon { width:1.15em; height:1.15em; flex:0 0 auto; vertical-align:-.2em; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; }
 .icon.filled { fill:currentColor; }
@@ -79,9 +80,7 @@ p { text-wrap:pretty; }
 .resume-card button { min-height:44px; }
 .start-notice { width:min(100%,760px); margin:16px 0 0; padding:12px 14px; border:1px solid rgba(231,207,139,.5); background:rgba(0,0,0,.24); font-size:var(--text-note); line-height:1.45; }
 .session-builder { width:min(100%,760px); margin-top:22px; padding:20px; border:1px solid rgba(231,207,139,.32); background:rgba(0,0,0,.12); box-shadow:inset 0 1px rgba(255,255,255,.04); }
-.builder-heading { display:flex; align-items:center; gap:14px; margin-bottom:15px; }
-.builder-heading>span { width:34px; height:34px; border:1px solid rgba(231,207,139,.48); color:#e7cb7b; display:grid; place-items:center; font:italic var(--text-note) Georgia,serif; }
-.builder-heading>div { display:grid; gap:3px; }
+.builder-heading { display:grid; gap:3px; margin-bottom:15px; }
 .builder-heading b { color:#fff7e5; font:500 var(--text-lead) Georgia,serif; }
 .builder-heading small { color:rgba(255,255,255,.78); font-size:var(--text-note); }
 .size-options { display:grid; grid-template-columns:repeat(5,1fr); gap:7px; }
