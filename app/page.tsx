@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ChangeEvent, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { allQuestions, BaseQuestion, Domain, domainMeta, EXAM_ORDER, ExamConfig, examConfigs, ExamId, examLoaded, finalCramQuestions, loadExams, questions, researchSources } from "./question-bank";
+import { Icon } from "./icon";
 import { NarrationPlayer } from "./narration-player";
 import { rationaleNarrationClips, requestNarrationClip } from "./narration";
 import {
@@ -1220,11 +1221,11 @@ export default function Home() {
                 <div className="session-preview" aria-live="polite"><b>{sessionSize === 300 ? studyCount : timedCount} questions</b>{sessionSize !== 300 && studyCount !== timedCount && <span>{studyCount} in study mode</span>}<span>{sessionSize === 300 ? "Untimed study" : `${formatTime(examSeconds(timedCount))} if timed`}</span><span>{sessionSize === 75 ? "Single-best-answer questions" : sessionDuty === "all" ? "Balanced across all exam areas" : `Exam area ${sessionDuty} only`}</span></div>
               </div>
               <div className="hero-actions">
-                <button type="button" className="primary-btn" onClick={() => requestStart(sessionSize === 300 ? "study" : "exam")}>{sessionSize === 300 ? "Begin full-bank study" : "Begin timed session"} <span aria-hidden="true">→</span></button>
+                <button type="button" className="primary-btn" onClick={() => requestStart(sessionSize === 300 ? "study" : "exam")}>{sessionSize === 300 ? "Begin full-bank study" : "Begin timed session"} <Icon name="arrow" /></button>
                 <button type="button" className="secondary-btn" onClick={() => requestStart("study")}>Open study mode</button>
               </div>
               <button type="button" className={`shuffle-toggle ${shuffleOn ? "active" : ""}`} role="switch" aria-checked={shuffleOn} onClick={() => setShuffleOn((value) => !value)}>
-                <span aria-hidden="true">⇄</span>
+                <span><Icon name="shuffle" /></span>
                 <span><b>Shuffle this session</b><small>{shuffleOn ? "On: questions come in a random order." : "Off: questions follow the standard order."}</small></span>
                 <i aria-hidden="true"><em /></i>
               </button>
@@ -1293,7 +1294,7 @@ export default function Home() {
             <h2>Official concepts. Original practice.</h2>
           </div>
           <p>{activeExam.integrityNote || "AVIXA states that the live CTS exam uses four response alternatives and one best answer. Timed practice now follows that response format."}</p>
-          <button type="button" className="source-link" onClick={() => setShowSources(true)}>Review research sources ↗</button>
+          <button type="button" className="source-link" onClick={() => setShowSources(true)}>Review research sources <Icon name="external" /></button>
         </section>
         {pendingStart && <ReplaceSessionModal saved={pendingStart.saved} onCancel={() => setPendingStart(null)} onResume={() => resume()} onReplace={() => start(pendingStart.mode, pendingStart.forcedOrder)} />}
         {showSources && <SourcesModal exam={activeExam} onClose={() => setShowSources(false)} />}
@@ -1385,7 +1386,7 @@ export default function Home() {
               </div>
             ) : filtered.map((q) => {
               const correct = isCorrect(q, scoredAnswers[q.id]);
-              return <details className={`review-item ${correct ? "right" : "wrong"}`} key={q.id}><summary><span aria-label={correct ? "Correct" : "Needs review"}>{correct ? "✓" : "×"}</span><b>{q.collection === "final-cram" ? `FC${q.legacyId}` : String(q.id).padStart(3, "0")}</b><p>{visiblePrompt(q)}</p><small>{q.topic}</small></summary><div className="review-content">{q.figure && <img className="question-figure" src={q.figure.src} alt={q.figure.alt} width={640} height={260} loading="lazy" />}<div><small>Your response</small><p>{responseLabel(q, scoredAnswers[q.id])}</p></div><div><small>Best answer</small><p>{correctLabel(q)}</p></div><div className="explanation"><small>Why</small><p>{q.explanation}</p><cite>{q.source}</cite></div>{studyTakeaway(q) && <div className="study-takeaway"><small>Study takeaway</small><p>{studyTakeaway(q)}</p></div>}{q.rationales?.length ? <div className="choice-review"><small>Choice-by-choice reasoning</small><ol>{q.rationales.map((_, index) => <li key={index}><b>{letters[index]}. {q.choices?.[index]}</b><p>{reviewRationale(q, index)}</p></li>)}</ol></div> : q.interactionRationale ? <div className="choice-review"><small>Interaction reasoning</small><p>{q.interactionRationale}</p></div> : null}</div></details>;
+              return <details className={`review-item ${correct ? "right" : "wrong"}`} key={q.id}><summary><span role="img" aria-label={correct ? "Correct" : "Needs review"}><Icon name={correct ? "check" : "close"} /></span><b>{q.collection === "final-cram" ? `FC${q.legacyId}` : String(q.id).padStart(3, "0")}</b><p>{visiblePrompt(q)}</p><small>{q.topic}</small></summary><div className="review-content">{q.figure && <img className="question-figure" src={q.figure.src} alt={q.figure.alt} width={640} height={260} loading="lazy" />}<div><small>Your response</small><p>{responseLabel(q, scoredAnswers[q.id])}</p></div><div><small>Best answer</small><p>{correctLabel(q)}</p></div><div className="explanation"><small>Why</small><p>{q.explanation}</p><cite>{q.source}</cite></div>{studyTakeaway(q) && <div className="study-takeaway"><small>Study takeaway</small><p>{studyTakeaway(q)}</p></div>}{q.rationales?.length ? <div className="choice-review"><small>Choice-by-choice reasoning</small><ol>{q.rationales.map((_, index) => <li key={index}><b>{letters[index]}. {q.choices?.[index]}</b><p>{reviewRationale(q, index)}</p></li>)}</ol></div> : q.interactionRationale ? <div className="choice-review"><small>Interaction reasoning</small><p>{q.interactionRationale}</p></div> : null}</div></details>;
             })}
           </div>
           <div className="results-actions">
@@ -1422,7 +1423,7 @@ export default function Home() {
 
       <div className={`exam-layout ${railOpen ? "" : "rail-closed"}`}>
         <aside className="question-meta" aria-label="Question rail">
-          <div className="rail-head"><b>Question rail</b><button type="button" onClick={() => setRailOpen(false)} aria-label="Close question rail">×</button></div>
+          <div className="rail-head"><b>Question rail</b><button type="button" onClick={() => setRailOpen(false)} aria-label="Close question rail"><Icon name="close" /></button></div>
           {mode === "study" && <div className="rail-blueprint">
           <span className="domain-badge large" aria-hidden="true">{question.domain}</span>
           <p className="eyebrow">Exam area {question.domain}</p>
@@ -1449,7 +1450,7 @@ export default function Home() {
           <div className="question-number">
             <span>{String(currentIndex + 1).padStart(3, "0")}</span>
             {mode === "exam" && <b className={`mobile-timer ${timeLeft < 900 ? "urgent" : ""}`} role="timer" aria-label={`Time remaining ${formatTime(timeLeft)}`}>{formatTime(timeLeft)}</b>}
-            <button type="button" className={flagged.includes(question.id) ? "flagged" : ""} aria-pressed={flagged.includes(question.id)} onClick={toggleFlag}>{flagged.includes(question.id) ? "◆ Flagged" : "◇ Flag for review"}</button>
+            <button type="button" className={flagged.includes(question.id) ? "flagged" : ""} aria-pressed={flagged.includes(question.id)} onClick={toggleFlag}><Icon name="flag" filled={flagged.includes(question.id)} />{flagged.includes(question.id) ? "Flagged" : "Flag for review"}</button>
           </div>
           {storageFailed && <p className="storage-warning" role="alert">This browser is not saving your progress. Keep this tab open until you finish.</p>}
           <h1 data-view-heading tabIndex={-1}><span className="sr-only">Question {currentIndex + 1} of {sessionTotal}. </span>{visiblePrompt(question)}</h1>
@@ -1460,7 +1461,7 @@ export default function Home() {
               <span className="desktop-hint-copy">{hasOptions ? (hintLens ? "Answer help is on. Choose an option to see why." : controlHeld ? "Point at an option to see why" : "Hold Control and point at an option to see why") : (hintLens || controlHeld ? "The reasoning is shown below the activity" : "Hold Control to see the reasoning")}</span>
               <span className="touch-hint-copy">{hasOptions ? (hintLens ? "Answer help is on. Tap an option to see why without answering." : <><b>Press and hold</b> any option to see why</>) : (hintLens ? "The reasoning is shown below the activity" : "Use Answer help to see the reasoning")}</span>
             </div>
-            <button type="button" className={`hint-lens-btn ${hintLens ? "active" : ""}`} aria-pressed={hintLens} onClick={() => setHintLens((value) => !value)}><span aria-hidden="true">{hintLens ? "×" : "?"}</span>{hintLens ? "Close answer help" : "Answer help"}</button>
+            <button type="button" className={`hint-lens-btn ${hintLens ? "active" : ""}`} aria-pressed={hintLens} onClick={() => setHintLens((value) => !value)}><span aria-hidden="true">{hintLens ? <Icon name="close" /> : "?"}</span>{hintLens ? "Close answer help" : "Answer help"}</button>
           </div>}
           {question.type !== "single" && <div className="practice-format-note"><b>Study activity</b><span>This interaction teaches the concept in a hands-on format. The {activeExam.code} exam itself uses four choices and one best answer.</span></div>}
           <QuestionInput question={question} response={response} checked={mode === "study" && isChecked} setResponse={setResponse} moveStep={moveStep} answerHelp={mode === "study"} controlHeld={mode === "study" && controlHeld} hintLens={mode === "study" && hintLens} examId={selectedExam} />
@@ -1542,7 +1543,7 @@ function QuestionInput({ question, response, checked, setResponse, moveStep, ans
   }
   if (question.type === "order") {
     const order = (response as string[]) ?? shuffledSteps(question);
-    return <div className={`order-task ${controlHeld || hintLens ? "hints-on" : ""}`} role="group" aria-label="Arrange steps in sequence"><p className="interaction-hint">Use the arrow controls to arrange the steps from first to last.</p>{!Array.isArray(response) && <button type="button" className="secondary-btn compact keep-order" onClick={() => setResponse(order)}>Use this order</button>}{order.map((step, index) => <div className="order-row" key={step}><span>{index + 1}</span><p>{step}</p><div><button type="button" aria-label={`Move step ${index + 1} up: ${step}`} disabled={index === 0} onClick={() => moveStep(index, -1)}>↑</button><button type="button" aria-label={`Move step ${index + 1} down: ${step}`} disabled={index === order.length - 1} onClick={() => moveStep(index, 1)}>↓</button></div></div>)}{answerHelp && <em className="interaction-rationale">{question.interactionRationale}</em>}</div>;
+    return <div className={`order-task ${controlHeld || hintLens ? "hints-on" : ""}`} role="group" aria-label="Arrange steps in sequence"><p className="interaction-hint">Use the arrow controls to arrange the steps from first to last.</p>{!Array.isArray(response) && <button type="button" className="secondary-btn compact keep-order" onClick={() => setResponse(order)}>Use this order</button>}{order.map((step, index) => <div className="order-row" key={step}><span>{index + 1}</span><p>{step}</p><div><button type="button" aria-label={`Move step ${index + 1} up: ${step}`} disabled={index === 0} onClick={() => moveStep(index, -1)}><Icon name="up" /></button><button type="button" aria-label={`Move step ${index + 1} down: ${step}`} disabled={index === order.length - 1} onClick={() => moveStep(index, 1)}><Icon name="down" /></button></div></div>)}{answerHelp && <em className="interaction-rationale">{question.interactionRationale}</em>}</div>;
   }
   if (question.type === "hotspot") return (
     <div className={`hotspot-wrap ${controlHeld ? "hints-on" : ""}`}>
@@ -1577,7 +1578,7 @@ function QuestionInput({ question, response, checked, setResponse, moveStep, ans
 
 function Navigator({ orderedQuestions, current, answers, flagged, onChoose, onClose, onSubmit }: { orderedQuestions: BaseQuestion[]; current: number; answers: Record<number, AnswerValue>; flagged: number[]; onChoose: (index: number) => void; onClose: () => void; onSubmit: () => void }) {
   const { panelRef, onBackdropMouseDown } = useModalDialog(onClose);
-  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="navigator-panel" role="dialog" aria-modal="true" aria-labelledby="navigator-modal-title"><div className="modal-head"><div><p className="eyebrow">Session navigator</p><h2 id="navigator-modal-title">{orderedQuestions.length} questions</h2></div><button type="button" onClick={onClose} aria-label="Close navigator">×</button></div><div className="legend"><span><i className="done" aria-hidden="true" />Answered</span><span><i className="flag" aria-hidden="true" />Flagged</span><span><i aria-hidden="true" />Open</span><span><i className="current" aria-hidden="true" />Current</span></div><div className="question-grid">{orderedQuestions.map((q, index) => <button type="button" key={q.id} aria-current={current === index ? "step" : undefined} className={`${answered(q, answers[q.id]) ? "done" : ""} ${flagged.includes(q.id) ? "flag" : ""} ${current === index ? "current" : ""}`} onClick={() => onChoose(index)} aria-label={`Question ${index + 1}${answered(q, answers[q.id]) ? ", answered" : ", open"}${flagged.includes(q.id) ? ", flagged" : ""}`}>{index + 1}</button>)}</div><div className="navigator-footer"><button type="button" className="secondary-btn compact" onClick={onClose}>Return to question</button><button type="button" className="primary-btn compact" onClick={onSubmit}>End session</button></div></section></div>;
+  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="navigator-panel" role="dialog" aria-modal="true" aria-labelledby="navigator-modal-title"><div className="modal-head"><div><p className="eyebrow">Session navigator</p><h2 id="navigator-modal-title">{orderedQuestions.length} questions</h2></div><button type="button" onClick={onClose} aria-label="Close navigator"><Icon name="close" /></button></div><div className="legend"><span><i className="done" aria-hidden="true" />Answered</span><span><i className="flag" aria-hidden="true" />Flagged</span><span><i aria-hidden="true" />Open</span><span><i className="current" aria-hidden="true" />Current</span></div><div className="question-grid">{orderedQuestions.map((q, index) => <button type="button" key={q.id} aria-current={current === index ? "step" : undefined} className={`${answered(q, answers[q.id]) ? "done" : ""} ${flagged.includes(q.id) ? "flag" : ""} ${current === index ? "current" : ""}`} onClick={() => onChoose(index)} aria-label={`Question ${index + 1}${answered(q, answers[q.id]) ? ", answered" : ", open"}${flagged.includes(q.id) ? ", flagged" : ""}`}>{index + 1}</button>)}</div><div className="navigator-footer"><button type="button" className="secondary-btn compact" onClick={onClose}>Return to question</button><button type="button" className="primary-btn compact" onClick={onSubmit}>End session</button></div></section></div>;
 }
 
 function SubmitModal({ total, answeredCount, flagged, onCancel, onSubmit }: { total: number; answeredCount: number; flagged: number; onCancel: () => void; onSubmit: () => void }) {
@@ -1601,5 +1602,5 @@ function SourcesModal({ exam = examConfigs.cts, onClose }: { exam?: ExamConfig; 
   // Several documents can live on one page, so list each page once with everything it covers.
   const sources = new Map<string, string[]>();
   for (const { url, label } of exam.researchSources ?? researchSources) sources.set(url, [...(sources.get(url) ?? []), label]);
-  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="sources-modal" role="dialog" aria-modal="true" aria-labelledby="sources-modal-title"><div className="modal-head"><div><p className="eyebrow">Research ledger · {exam.code}</p><h2 id="sources-modal-title">Primary confirmation sources</h2></div><button type="button" onClick={onClose} aria-label="Close sources">×</button></div><p className="source-intro">{exam.sourceIntro}</p><div className="source-list">{[...sources].map(([url, labels], index) => <a href={url} target="_blank" rel="noopener noreferrer" key={url}><span>{String(index + 1).padStart(2, "0")}</span><div>{labels.map((label) => <p key={label}>{label}</p>)}</div><b aria-hidden="true">↗</b></a>)}</div><p className="fine-print">Independent study material. Not affiliated with, sponsored by, or endorsed by AVIXA. CTS®, CTS-I®, CTS-D®, and AVIXA® are marks of AVIXA, Inc. No live exam questions are included.</p></section></div>;
+  return <div className="modal-backdrop" onMouseDown={onBackdropMouseDown}><section ref={panelRef} tabIndex={-1} className="sources-modal" role="dialog" aria-modal="true" aria-labelledby="sources-modal-title"><div className="modal-head"><div><p className="eyebrow">Research ledger · {exam.code}</p><h2 id="sources-modal-title">Primary confirmation sources</h2></div><button type="button" onClick={onClose} aria-label="Close sources"><Icon name="close" /></button></div><p className="source-intro">{exam.sourceIntro}</p><div className="source-list">{[...sources].map(([url, labels], index) => <a href={url} target="_blank" rel="noopener noreferrer" key={url}><span>{String(index + 1).padStart(2, "0")}</span><div>{labels.map((label) => <p key={label}>{label}</p>)}</div><b><Icon name="external" /></b></a>)}</div><p className="fine-print">Independent study material. Not affiliated with, sponsored by, or endorsed by AVIXA. CTS®, CTS-I®, CTS-D®, and AVIXA® are marks of AVIXA, Inc. No live exam questions are included.</p></section></div>;
 }

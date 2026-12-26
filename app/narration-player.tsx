@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { BaseQuestion, ExamId } from "./question-bank";
+import { Icon } from "./icon";
 import { NARRATION_PREFERENCES_KEY, PROGRESS_IMPORTED_EVENT } from "./progress-backup";
 import {
   getInterfaceNarrationClips,
@@ -270,13 +271,13 @@ export function NarrationPlayer({ context, question, reviewAvailable = false, an
       <button type="button" ref={triggerRef} className="narrator-trigger" onClick={() => setOpen((value) => !value)} aria-expanded={open}>
         <span className="voice-orb compact-orb" aria-hidden="true"><i /><i /><i /><i /></span>
         <span><b>Read aloud</b><small>{playback === "playing" ? "Reading now" : enabled ? "On" : "Off"}</small></span>
-        <em aria-hidden="true">{open ? "×" : "⌄"}</em>
+        <em aria-hidden="true"><Icon name={open ? "close" : "chevron"} /></em>
       </button>
       {open && (
         <section className="narrator-panel">
           <div className="narrator-head">
             <div><h2>Read aloud</h2></div>
-            <button type="button" className="narrator-close" onClick={closePanel} aria-label="Close read-aloud controls">×</button>
+            <button type="button" className="narrator-close" onClick={closePanel} aria-label="Close read-aloud controls"><Icon name="close" /></button>
           </div>
 
           <button type="button" className="narrator-power" role="switch" aria-checked={enabled} onClick={() => setEnabled((value) => !value)}>
@@ -291,10 +292,10 @@ export function NarrationPlayer({ context, question, reviewAvailable = false, an
           </div>
 
           <div className="narrator-controls">
-            <button type="button" onClick={togglePlayback} disabled={!enabled || !canRead} aria-label={playback === "playing" ? "Pause reading" : "Read this aloud"}>{playback === "playing" ? "Ⅱ" : "▶"}<span>{playback === "playing" ? "Pause" : "Read"}</span></button>
-            <button type="button" onClick={() => void playClip(currentClip, true)} disabled={!enabled || !canRead} aria-label="Restart reading">↺<span>Restart</span></button>
-            {guideClip && <button type="button" onClick={() => void playClip(guideClip, true)} disabled={!enabled || !canRead} aria-label="Read interface guide">◇<span>{context === "exam" ? "Controls" : "Session guide"}</span></button>}
-            {context === "exam" && reviewClip && <button type="button" onClick={() => void playClip(reviewClip, true)} disabled={!enabled || !canRead || !reviewAvailable} aria-label="Read study review">◎<span>Review</span></button>}
+            <button type="button" onClick={togglePlayback} disabled={!enabled || !canRead} aria-label={playback === "playing" ? "Pause reading" : "Read this aloud"}><Icon name={playback === "playing" ? "pause" : "play"} filled /><span>{playback === "playing" ? "Pause" : "Read"}</span></button>
+            <button type="button" onClick={() => void playClip(currentClip, true)} disabled={!enabled || !canRead} aria-label="Restart reading"><Icon name="restart" /><span>Restart</span></button>
+            {guideClip && <button type="button" onClick={() => void playClip(guideClip, true)} disabled={!enabled || !canRead} aria-label="Read interface guide"><Icon name="guide" /><span>{context === "exam" ? "Controls" : "Session guide"}</span></button>}
+            {context === "exam" && reviewClip && <button type="button" onClick={() => void playClip(reviewClip, true)} disabled={!enabled || !canRead || !reviewAvailable} aria-label="Read study review"><Icon name="review" /><span>Review</span></button>}
           </div>
 
           <div className="narrator-settings">
