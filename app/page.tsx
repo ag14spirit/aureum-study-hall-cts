@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ChangeEvent, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from "react";
-import { allQuestions, BaseQuestion, Domain, domainMeta, EXAM_ORDER, ExamConfig, examConfigs, ExamId, finalCramQuestions, questions, researchSources } from "./question-bank";
+import { allQuestions, BaseQuestion, Domain, domainMeta, EXAM_ORDER, ExamConfig, examConfigs, ExamId, examLoaded, finalCramQuestions, loadExams, questions, researchSources } from "./question-bank";
 import { NarrationPlayer } from "./narration-player";
 import { rationaleNarrationClips, requestNarrationClip } from "./narration";
 import {
@@ -601,6 +601,25 @@ export default function Home() {
     syncLocalRecord();
   }, [screen, syncLocalRecord]);
 
+  // Starting or navigating while a bank is still loading cancels the switch that asked for it.
+  const examRequest = useRef(0);
+
+  async function chooseExam(nextExam: ExamId) {
+    const request = ++examRequest.current;
+    if (!examLoaded(nextExam)) {
+      const { code } = examConfigs[nextExam];
+      setStartNotice(`Loading ${code} questions…`);
+      try {
+        await loadExams(nextExam);
+      } catch {
+        if (request === examRequest.current) setStartNotice(`The ${code} questions could not be loaded. Check your connection and try again.`);
+        return;
+      }
+      if (request !== examRequest.current) return;
+    }
+    selectExam(nextExam);
+  }
+
   function selectExam(nextExam: ExamId) {
     setSelectedExam(nextExam);
     const nextConfig = examConfigs[nextExam];
@@ -804,6 +823,7 @@ export default function Home() {
 
   /** The start screen is always the entry beneath a session or report, so Back returns to it. */
   function showScreen(next: "exam" | "results", examId: ExamId, restorable = true) {
+    examRequest.current += 1;
     const entry: HistoryEntry = { aureum: next, examId, restorable };
     const current = readHistoryEntry();
     if (current && current.aureum !== "start") window.history.replaceState(entry, "");
@@ -847,6 +867,8 @@ export default function Home() {
 
   /** Starts right away unless that would erase a saved session with work in it. */
   function requestStart(selectedMode: Mode, forcedOrder?: number[]) {
+    examRequest.current += 1;
+    setStartNotice("");
     let saved: SavedSession | null = null;
     try { saved = readSavedSession(localStorage, activeExam); } catch {}
     // A finished attempt can still be in storage if its report could not be saved.
@@ -914,6 +936,13 @@ export default function Home() {
   const restoreEntryRef = useRef<() => void>(() => {});
   restoreEntryRef.current = () => {
     const entry = readHistoryEntry();
+    const request = ++examRequest.current;
+    if (entry && !examLoaded(entry.examId)) {
+      void loadExams(entry.examId).catch(() => window.history.replaceState(null, "")).then(() => {
+        if (request === examRequest.current) restoreEntryRef.current();
+      });
+      return;
+    }
     closeDialogs();
     setTimeUp(false);
     if (entry?.aureum === "exam" && resume(entry.examId)) return;
@@ -922,7 +951,8 @@ export default function Home() {
     setScreen("start");
   };
   useEffect(() => {
-    const entry = readHistoryEntry();
+    const saved = readHistoryEntry();
+    const entry = saved && examLoaded(saved.examId) ? saved : null;
     // After a refresh, reopen a finished report. A session waits on the start screen with its clock paused.
     if (!(entry?.aureum === "results" && entry.restorable && openSavedReport(entry.examId))) {
       if (entry) setSelectedExam(entry.examId);
@@ -1001,7 +1031,19 @@ export default function Home() {
     window.setTimeout(() => window.print(), 50);
   }
 
-  function exportProgress() {
+  /** Backups cover every exam, and checking one needs that exam's questions. */
+  async function loadAllExams() {
+    try {
+      await loadExams(...EXAM_ORDER);
+      return true;
+    } catch {
+      setProgressNotice({ tone: "error", text: "The question banks could not be loaded. Check your connection and try again." });
+      return false;
+    }
+  }
+
+  async function exportProgress() {
+    if (!await loadAllExams()) return;
     try {
       const backup = buildProgressBackup(localStorage);
       const totalAttempts = EXAM_ORDER.reduce((sum, id) => sum + backup.exams[id].history.length, 0);
@@ -1030,6 +1072,7 @@ export default function Home() {
 
     setPendingBackup(null);
     setImportedCsvSession(null);
+    if (!await loadAllExams()) return;
 
     try {
       const text = await file.text();
@@ -1146,7 +1189,7 @@ export default function Home() {
                     type="button"
                     className={isSelected ? "active" : ""}
                     aria-pressed={isSelected}
-                    onClick={() => selectExam(examId)}
+                    onClick={() => void chooseExam(examId)}
                   >
                     <b><i className={`swatch-${examId}`} aria-hidden="true" />{item.code}®</b>
                     <small>{item.specialty}</small>
@@ -1210,7 +1253,7 @@ export default function Home() {
             <p>No account, analytics, or cloud sync. Attempt history and resume data stay in this browser—export a portable backup to move progress to another device.</p>
             <div className="progress-actions">
               {savedReport && <button type="button" className="secondary-btn compact" onClick={() => openSavedReport()}>View last report</button>}
-              <button type="button" className="secondary-btn compact" onClick={exportProgress}>Export progress (.json)</button>
+              <button type="button" className="secondary-btn compact" onClick={() => void exportProgress()}>Export progress (.json)</button>
               <button type="button" className="secondary-btn compact" onClick={() => importInputRef.current?.click()}>Import progress (.json / .csv)</button>
               <input
                 ref={importInputRef}

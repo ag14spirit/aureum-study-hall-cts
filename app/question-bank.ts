@@ -1,9 +1,5 @@
 import parsed from "./questions.generated.json";
 import parsedFinalCram from "./final-cram.generated.json";
-import parsedCtsi from "./questions-ctsi.generated.json";
-import parsedFinalCramCtsi from "./final-cram-ctsi.generated.json";
-import parsedCtsd from "./questions-ctsd.generated.json";
-import parsedFinalCramCtsd from "./final-cram-ctsd.generated.json";
 
 export type ExamId = "cts" | "cts-i" | "cts-d";
 export type Domain = "A" | "B" | "C" | "D" | "E" | "F";
@@ -1123,13 +1119,38 @@ export const questions: BaseQuestion[] = [...base, ...auditedServiceQuestions];
 export const finalCramQuestions: BaseQuestion[] = parsedFinalCram as BaseQuestion[];
 export const allQuestions: BaseQuestion[] = [...questions, ...finalCramQuestions];
 
-export const ctsiQuestions: BaseQuestion[] = normalizeAdditionalBank(parsedCtsi as BaseQuestion[], "CTS-I cue");
-export const ctsiFinalCramQuestions: BaseQuestion[] = normalizeFinalCramBank(parsedFinalCramCtsi as BaseQuestion[], "CTS-I cue");
-export const ctsiAllQuestions: BaseQuestion[] = [...ctsiQuestions, ...ctsiFinalCramQuestions];
+type Bank = Pick<ExamConfig, "questions" | "finalCramQuestions" | "allQuestions">;
 
-export const ctsdQuestions: BaseQuestion[] = normalizeAdditionalBank(parsedCtsd as BaseQuestion[], "CTS-D cue");
-export const ctsdFinalCramQuestions: BaseQuestion[] = normalizeFinalCramBank(parsedFinalCramCtsd as BaseQuestion[], "CTS-D cue");
-export const ctsdAllQuestions: BaseQuestion[] = [...ctsdQuestions, ...ctsdFinalCramQuestions];
+const banks: Partial<Record<ExamId, Bank>> = { cts: { questions, finalCramQuestions, allQuestions } };
+
+/** The specialty banks load on demand. JSON widens literal types, hence the casts through unknown. */
+const bankFiles = {
+  "cts-i": () => Promise.all([import("./questions-ctsi.generated.json"), import("./final-cram-ctsi.generated.json")]),
+  "cts-d": () => Promise.all([import("./questions-ctsd.generated.json"), import("./final-cram-ctsd.generated.json")]),
+};
+
+export function examLoaded(examId: ExamId) {
+  return Boolean(banks[examId]);
+}
+
+/** Loads the question banks for the given exams. Rejects if one cannot be fetched. */
+export async function loadExams(...examIds: ExamId[]) {
+  await Promise.all(examIds.map(async (examId) => {
+    if (examId === "cts" || banks[examId]) return;
+    const [mastery, finalCram] = await bankFiles[examId]();
+    const cueLabel = `${examConfigs[examId].code} cue`;
+    const masteryBank = normalizeAdditionalBank(mastery.default as unknown as BaseQuestion[], cueLabel);
+    const cramBank = normalizeFinalCramBank(finalCram.default as unknown as BaseQuestion[], cueLabel);
+    banks[examId] ??= { questions: masteryBank, finalCramQuestions: cramBank, allQuestions: [...masteryBank, ...cramBank] };
+  }));
+}
+
+/** Throws when a bank is missing: an empty one would make good saved sessions look damaged. */
+function bank(examId: ExamId): Bank {
+  const loaded = banks[examId];
+  if (!loaded) throw new Error(`The ${examId} question bank has not been loaded`);
+  return loaded;
+}
 
 export const domainMeta: Record<"A" | "B" | "C" | "D", { name: string; weight: string }> = {
   A: { name: "Creating AV Solutions", weight: "35%" },
@@ -1238,9 +1259,9 @@ export const examConfigs: Record<ExamId, ExamConfig> = {
       E: { name: "Perform AV Systems Closeout", weight: "12%", weightNum: 0.12 },
       F: { name: "Conduct Post Project Activities", weight: "8%", weightNum: 0.08 },
     },
-    questions: ctsiQuestions,
-    finalCramQuestions: ctsiFinalCramQuestions,
-    allQuestions: ctsiAllQuestions,
+    get questions() { return bank("cts-i").questions; },
+    get finalCramQuestions() { return bank("cts-i").finalCramQuestions; },
+    get allQuestions() { return bank("cts-i").allQuestions; },
     researchSources: [
       { label: "AVIXA CTS-I Exam Content Outline (2023/2024 JTA)", url: "https://www.avixa.org/certification-section/cts-i" },
       { label: "AVIXA CTS-I Job Task Analysis (2023)", url: "https://www.avixa.org/certification-section/cts-i" },
@@ -1275,9 +1296,9 @@ export const examConfigs: Record<ExamId, ExamConfig> = {
       C: { name: "Develop and Document AV Designs", weight: "38%", weightNum: 0.38 },
       D: { name: "Deploy AV Designs", weight: "14%", weightNum: 0.14 },
     },
-    questions: ctsdQuestions,
-    finalCramQuestions: ctsdFinalCramQuestions,
-    allQuestions: ctsdAllQuestions,
+    get questions() { return bank("cts-d").questions; },
+    get finalCramQuestions() { return bank("cts-d").finalCramQuestions; },
+    get allQuestions() { return bank("cts-d").allQuestions; },
     researchSources: [
       { label: "AVIXA CTS-D Exam Content Outline (2023/2024 JTA)", url: "https://www.avixa.org/certification-section/cts-d" },
       { label: "AVIXA CTS-D Job Task Analysis (2023)", url: "https://www.avixa.org/certification-section/cts-d" },

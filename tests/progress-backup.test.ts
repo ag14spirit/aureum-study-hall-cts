@@ -13,7 +13,7 @@ import {
   readSavedSession,
   reportStorageKey,
 } from "../app/progress-backup";
-import { examConfigs } from "../app/question-bank";
+import { examConfigs, loadExams } from "../app/question-bank";
 
 function createMemoryStorage(initial: Record<string, string> = {}) {
   const map = new Map<string, string>(Object.entries(initial));
@@ -25,6 +25,8 @@ function createMemoryStorage(initial: Record<string, string> = {}) {
     dump: () => Object.fromEntries(map.entries()),
   };
 }
+
+await loadExams("cts-i", "cts-d");
 
 test("exports and validates a multi-exam JSON progress backup", () => {
   const sourceStorage = createMemoryStorage({
