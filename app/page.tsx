@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState, type ChangeEvent, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ChangeEvent, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { allQuestions, BaseQuestion, Domain, domainMeta, EXAM_ORDER, ExamConfig, examConfigs, ExamId, examLoaded, finalCramQuestions, loadExams, questions, researchSources } from "./question-bank";
 import { Icon } from "./icon";
 import { NarrationPlayer } from "./narration-player";
@@ -1499,6 +1499,28 @@ export default function Home() {
   );
 }
 
+/** Joins the two dots wherever they sit, since options grow with their text, verdict or reason. */
+function ConnectionLine({ target }: { target: number }) {
+  const ref = useRef<SVGSVGElement | null>(null);
+  const [line, setLine] = useState<{ x1: number; y1: number; x2: number; y2: number } | null>(null);
+  useLayoutEffect(() => {
+    const board = ref.current!.parentElement!;
+    const list = board.querySelector(".target-list")!;
+    const measure = () => {
+      const origin = ref.current!.getBoundingClientRect();
+      const from = board.querySelector(".source-node i")!.getBoundingClientRect();
+      const to = list.children[target].querySelector("i")!.getBoundingClientRect();
+      setLine({ x1: from.x + from.width / 2 - origin.x, y1: from.y + from.height / 2 - origin.y, x2: to.x + to.width / 2 - origin.x, y2: to.y + to.height / 2 - origin.y });
+    };
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(board);
+    observer.observe(list);
+    return () => observer.disconnect();
+  }, [target]);
+  return <svg ref={ref} aria-hidden="true">{line && <line {...line} />}</svg>;
+}
+
 function QuestionInput({ question, response, checked, setResponse, moveStep, answerHelp, controlHeld, hintLens, examId = "cts" }: { question: BaseQuestion; response: AnswerValue; checked: boolean; setResponse: (value: AnswerValue) => void; moveStep: (index: number, direction: -1 | 1) => void; answerHelp: boolean; controlHeld: boolean; hintLens: boolean; examId?: ExamId }) {
   const [pinnedHint, setPinnedHint] = useState<number | null>(null);
   const spokenRationales = useMemo(() => rationaleNarrationClips(question, examId), [question, examId]);
@@ -1557,12 +1579,11 @@ function QuestionInput({ question, response, checked, setResponse, moveStep, ans
   );
   if (question.type === "connect") {
     const selected = typeof response === "string" ? Number(response) : -1;
-    const targetY = selected >= 0 ? ((selected + 0.5) / (question.choices?.length ?? 4)) * 100 : 50;
     return (
       <div className={`connect-task ${controlHeld ? "hints-on" : ""}`}>
         <p className="interaction-hint">Choose the destination that best matches the prompt. The line is only a study aid.</p>
         <div className="connection-board" role="group" aria-label="Matching destinations">
-          <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">{selected >= 0 && <line x1="27" y1="50" x2="73" y2={targetY} />}</svg>
+          {selected >= 0 && <ConnectionLine key={selected} target={selected} />}
           <div className="source-node" aria-hidden="true"><small>Prompt</small><b>Best match</b><i /></div>
           <div className="target-list">
             {question.choices?.map((choice, index) => (
