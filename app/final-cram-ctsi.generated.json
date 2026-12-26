@@ -439,7 +439,7 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "ANSI/INFOCOMM 2M-2010 Cross-Trade Coordination Standard",
-    "prompt": "Which ANSI/AVIXA standard defines audiovisual system design and coordination processes across project delivery phases?",
+    "prompt": "Which standard defines audiovisual system design and coordination processes across project delivery phases?",
     "choices": [
       "AVIXA F501.01 standard for telecommunications and audiovisual cable labeling",
       "ANSI/AVIXA V201.01 standard for image system contrast ratio verification",
@@ -447,7 +447,7 @@
       "ANSI/AVIXA A102.01 standard for sound system audio coverage uniformity"
     ],
     "answer": 2,
-    "explanation": "ANSI/INFOCOMM 2M-2010 (updated toward D401.01) outlines the standard project phases, stakeholder roles, and allied-trade coordination processes for AV installations.",
+    "explanation": "ANSI/INFOCOMM 2M-2010 (now ANSI/AVIXA D401.01:2023) outlines the standard project phases, stakeholder roles, and allied-trade coordination processes for AV installations.",
     "studyNote": "Match 2M-2010 to Design & Coordination Processes, 10:2013 to Performance Verification, F501.01 to Cable Labeling, and F502.01/02 to Racks.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, p. 34; Appendix B, p. 439",
     "chapter": 3,
@@ -709,22 +709,22 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Conduit Inside Diameter Formula and Fill Factor Thresholds",
-    "prompt": "Which formula calculates minimum conduit inside diameter (ID) for multiple cables, and what fill factor applies for exactly two cables?",
+    "prompt": "Two cables with outer diameters d₁ and d₂ share one conduit. Which formula gives the minimum inside diameter (ID)?",
     "choices": [
-      "`ID = sqrt[ ÷ fp]`; where `fp = 0.31` (31%) for 2 cables (`0.53` for 1 cable, and `0.40` for 3 or more cables)",
-      "ID = [(d1 + d2 + ... + dn) ÷ fp], where fp = 0.53 applies to two cables in commercial installations",
-      "ID = sqrt[(d1² + d2² + ... + dn²) × fp], where fp = 0.40 applies to two cables in branch raceways",
-      "ID = [(d1² + d2² + ... + dn²) ÷ fp], where fp = 0.53 applies to two cables across structured raceways"
+      "ID = √((d₁² + d₂²) ÷ 0.31)",
+      "ID = (d₁ + d₂) ÷ 0.53",
+      "ID = √((d₁² + d₂²) × 0.40)",
+      "ID = (d₁² + d₂²) ÷ 0.53"
     ],
     "answer": 0,
-    "explanation": "Minimum conduit inside diameter is ID = sqrt[(d1² + d2² + … + dn²) ÷ fp], using fp = 0.53 for 1 cable, fp = 0.31 for 2 cables, and fp = 0.40 for 3 or more cables.",
-    "studyNote": "Memorize `ID = sqrt(Σ(d²) / fp)` and the three fill factors: 1 cable = 53% (`0.53`), 2 cables = 31% (`0.31`), 3+ cables = 40% (`0.40`).",
+    "explanation": "Minimum conduit inside diameter is the square root of the sum of the squared cable diameters divided by the fill factor. The fill factor is 0.53 for one cable, 0.31 for two cables, and 0.40 for three or more.",
+    "studyNote": "Memorize ID = √(Σd² ÷ fill) and the three fill factors: 1 cable = 53% (0.53), 2 cables = 31% (0.31), 3 or more cables = 40% (0.40).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 130-132, 151",
     "chapter": 6,
     "rationales": [
-      "Correct: The inside diameter formula uses root sum of squares divided by fill factor, where fp = 0.31 for two cables.",
+      "Correct: Square each diameter, add them, divide by the two-cable fill factor of 0.31, and take the square root.",
       "Not this one: Cable diameters cannot be summed linearly because conduit area scales with the square of the diameter.",
-      "Not this one: The fill factor must divide the squared sum rather than multiply it, and fp = 0.31 applies for two cables.",
+      "Not this one: The fill factor must divide the squared sum rather than multiply it, and 0.40 is the factor for three or more cables.",
       "Not this one: This formula omits the square root operation and uses 0.53, which is the fill factor for a single cable."
     ]
   },
@@ -929,7 +929,7 @@
     "choices": [
       "Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs",
       "Category network signaling frequencies create destructive RF interference with audio shields",
-      "Large voltage differences cause magnetic induction that induces audible hum in microphone cables",
+      "Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller",
       "Thermal radiation from AC conductors degrades microphone audio transformer core permeability"
     ],
     "answer": 2,
@@ -938,10 +938,10 @@
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 8, pp. 197-198",
     "chapter": 8,
     "rationales": [
-      "Not this one: Voltage difference and magnetic induction cause hum, not parasitic capacitive current draw.",
+      "Not this one: The problem is hum induced in the low-level microphone wiring, not extra capacitance at the preamplifier.",
       "Not this one: RF interference from network cables is a separate concern from 50/60 Hz power mains hum induction.",
-      "Correct: The 50,000:1 voltage ratio between mains and mic lines causes magnetic induction if bundled together.",
-      "Not this one: Magnetic induction into low-level conductors causes hum, not thermal degradation of transformers."
+      "Correct: Mains voltage is roughly 50,000 times mic level, so even slight coupling between the bundles becomes audible hum.",
+      "Not this one: The coupling is electrical. Mains wiring in a rack does not heat microphone transformers enough to matter."
     ]
   },
   {
@@ -1168,7 +1168,7 @@
     "domain": "D",
     "task": "Terminate Cables",
     "topic": "Solid-Core vs. Stranded Twisted-Pair Conductor Terminations",
-    "prompt": "Why must solid-core Category cable be terminated onto IDC punch-down blocks instead of standard crimp plugs?",
+    "prompt": "Why should solid-core Category cable be terminated on IDC punch-down blocks rather than in plugs made for stranded wire?",
     "choices": [
       "Solid copper conductors cannot conduct Power over Ethernet current without melting IDC blocks",
       "Standard crimp tangs slip off solid conductors, causing intermittent connections",
@@ -1176,7 +1176,7 @@
       "IDC punch-down blocks are required by fire codes to maintain plenum smoke barrier ratings"
     ],
     "answer": 1,
-    "explanation": "Solid horizontal cable belongs in IDC keystone jacks/patch panels where V-blades grip the solid wire core; stranded cable belongs in flexible patch cords where piercing plug contacts grip the wire strands.",
+    "explanation": "Solid horizontal cable belongs in IDC jacks and patch panels, where V-blades grip the solid conductor. Stranded cable belongs in flexible patch cords, where the plug contacts pierce the strands. Plugs made for solid wire do exist, so always match the plug to the conductor.",
     "studyNote": "Solid-core cable = structured horizontal runs terminated on IDC keystone jacks/patch panels; Stranded cable = flexible equipment patch cords.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 82-85",
     "chapter": 5,
@@ -1356,24 +1356,24 @@
     "type": "single",
     "domain": "D",
     "task": "Test the AV System",
-    "topic": "Three Verification Phases of ANSI/INFOCOMM 10:2013",
-    "prompt": "Under ANSI/INFOCOMM 10:2013, what are the three progressive verification phases?",
+    "topic": "ANSI/INFOCOMM 10:2013 Substantial Completion Milestone",
+    "prompt": "In ANSI/INFOCOMM 10:2013, what does the substantial (practical) completion milestone mean?",
     "choices": [
-      "Architectural Programming Verification, Schematic Design Verification, and Construction Administration Verification",
-      "Rough-In Cable Verification, Structural Anchor Pull Verification, and Closeout Warranty Verification",
-      "Network Switch Configuration Verification, Audio Tuning Verification, and Control Software Verification",
-      "Component Verification, Systems Integration Verification, and Systems Performance Verification"
+      "All documents are delivered and every punch-list item is closed",
+      "The racks are wired, but the system has not yet been powered up",
+      "The contract is signed and the design is approved for installation",
+      "The system is ready for owner use, with some deliverables outstanding"
     ],
     "answer": 3,
-    "explanation": "ANSI/INFOCOMM 10:2013 structures verification into three phases: Component Verification (individual items/cables work), Systems Integration Verification (mounted/wired/labeled safely as a system), and Systems Performance Verification (meets measurable acoustic/visual/functional criteria).",
-    "studyNote": "Memorize the 3 verification tiers in ANSI/INFOCOMM 10:2013: Component Verification -> Systems Integration Verification -> Systems Performance Verification.",
+    "explanation": "Substantial (practical) completion is conditional acceptance at the end of post-integration: the owner can use the system while some deliverables are still outstanding. Final acceptance comes after closeout.",
+    "studyNote": "Substantial completion means the owner can use the system while some items remain. It comes after post-integration, and before closeout and final acceptance.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 263-270",
     "chapter": 11,
     "rationales": [
-      "Not this one: These describe architectural project delivery stages rather than audiovisual performance verification phases.",
-      "Not this one: Rough-in and structural checks are individual task milestones within Systems Integration Verification.",
-      "Not this one: Network, audio, and control checks are sub-tasks within the comprehensive performance verification framework.",
-      "Correct: ANSI/INFOCOMM 10:2013 establishes Component, Systems Integration, and Systems Performance verification phases."
+      "Not this one: That describes final acceptance, the last milestone, which follows closeout.",
+      "Not this one: Wiring racks is part of systems integration, well before the owner can use the system.",
+      "Not this one: Contract award and design approval come before the installation milestones.",
+      "Correct: Substantial completion is conditional acceptance. The owner can use the system while remaining items are finished."
     ]
   },
   {
@@ -1446,15 +1446,15 @@
       "Unity Gain relies on automated pink noise sweeps; System Optimization utilizes manual 10 kHz test tones"
     ],
     "answer": 2,
-    "explanation": "Never feed a continuous full-scale 1 kHz test tone into connected loudspeakers! Unity Gain uses a 1 kHz sine wave and a DMM with amplifiers disconnected to verify 0 dB stage-to-stage unity; System Optimization uses pink noise to maximize signal-to-noise ratio just below clipping at each stage before setting final amplifier sensitivity.",
-    "studyNote": "Exam Distinction: **Unity Gain** = `1 kHz sine wave` + DMM + **Amps DISCONNECTED**. **System Optimization** = `Pink Noise` + `400 Hz` high-passed piezo clip detector to find clip points and back off for headroom.",
+    "explanation": "Unity Gain uses a 1 kHz tone and an RMS meter to keep the level into and out of every stage the same. System Optimization uses a 400 Hz tone with a piezo tweeter or oscilloscope to set each stage just below clipping. Keep the power amplifiers off in both methods and set their gain last. Never feed a full-scale test tone into connected loudspeakers.",
+    "studyNote": "Exam distinction: Unity Gain uses 1 kHz and an RMS meter. System Optimization uses 400 Hz and a piezo tweeter to find each clip point, then backs off. Amplifiers stay off in both.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 329-335",
     "chapter": 14,
     "rationales": [
-      "Not this one: Feeding high-level calibration tones into connected amplifiers during unity gain setup risks destroying speakers.",
+      "Not this one: Neither method runs the amplifiers under load. Keep them off so that test tones cannot damage the loudspeakers.",
       "Not this one: System Optimization maximizes dynamic range and SNR, whereas Unity Gain establishes uniform 1:1 voltage gain.",
       "Correct: Unity Gain establishes 0 dB reference with amps unhooked; System Optimization optimizes dynamic range below clipping.",
-      "Not this one: System Optimization typically uses pink noise and clip detection rather than manual 10 kHz tones."
+      "Not this one: Unity Gain uses a steady 1 kHz tone, and System Optimization uses a 400 Hz tone. Pink noise is for equalization."
     ]
   },
   {
@@ -1950,21 +1950,21 @@
     "type": "single",
     "domain": "F",
     "task": "Repair AV Systems",
-    "topic": "AVIXA 3-Step Troubleshooting Methodology (Analyze -> Isolate -> Repair & Verify)",
-    "prompt": "What are the three steps in the AVIXA troubleshooting methodology, and what is the initial action in Step 1?",
+    "topic": "Three-Step Troubleshooting Method",
+    "prompt": "In the three-step troubleshooting method, what comes first?",
     "choices": [
-      "Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms",
-      "Document, Procure, Replace; start by issuing emergency change orders to purchase replacement rack components",
-      "De-install, Rebuild, Recalibrate; start by disassembling all field wiring connections inside the main equipment rack",
-      "Benchmark, Equalize, Commission; start by running automated pink noise acoustic transfer function sweeps in the room"
+      "Recognize the symptom and establish what normal operation looks like",
+      "Replace the most likely component and see whether the fault clears",
+      "Disassemble the rack wiring and inspect every connection for damage",
+      "Run an acoustic transfer function sweep and compare it to the baseline"
     ],
     "answer": 0,
-    "explanation": "Structured troubleshooting follows three disciplined steps: (1) Analyze (verify/reproduce the symptom, ask what changed, check docs), (2) Isolate (divide the signal chain in half using known-good test generators/monitors, changing only ONE variable at a time), and (3) Repair, Verify full system operation, and Document in the service log.",
-    "studyNote": "Memorize the **3-Step Troubleshooting Process**: **1. Analyze** (reproduce symptom, ask what changed, check docs) -> **2. Isolate** (half-split signal path, change ONE variable at a time) -> **3. Repair, Verify & Document**.",
+    "explanation": "The three steps are (1) recognize and elaborate on the symptom, working out normal and abnormal behavior with the user; (2) list and localize the functions that could be at fault; and (3) analyze the fault and why it happened, so that it does not recur.",
+    "studyNote": "Memorize the three steps: recognize the symptom, localize the faulty function, analyze the fault. Then repair, verify full operation, and record it in the service log.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 388-393",
     "chapter": 16,
     "rationales": [
-      "Correct: The 3-step troubleshooting sequence is Analyze, Isolate, Repair/Verify, beginning with symptom reproduction.",
+      "Correct: Start by confirming the symptom with the user and agreeing on what normal operation looks like.",
       "Not this one: Replacing components before isolating the root cause wastes time and money without diagnosing the problem.",
       "Not this one: Disassembling wiring before testing destroys diagnostic evidence and introduces new cabling faults.",
       "Not this one: Acoustic benchmarking is a commissioning procedure, not the starting point for general fault troubleshooting."

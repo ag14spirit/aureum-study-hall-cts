@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "series": "Aureum Study Hall",
   "project": "CTS-I",
-  "generatedAt": "2026-12-26T05:14:23.095Z",
+  "generatedAt": "2026-12-26T05:56:26.356Z",
   "voiceStatus": "approved",
   "approvedVoice": {
     "provider": "Fish Audio",
@@ -531,8 +531,8 @@
       "kind": "question",
       "label": "Question 4",
       "questionId": 4,
-      "text": "Exam area A. Topic: Architectural Floor Plan Cut Height. At what standard height above the finished floor is a horizontal architectural plan view cut? Choose the single best answer. Option A. 0.15 m (6 in.). Option B. 0.75 m (30 in.). Option C. 1.0 m (48 in.). Option D. 2.7 m (108 in.).",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area A. Topic: Architectural Floor Plan Cut Height. At what standard height above the finished floor is a horizontal architectural plan view cut? Choose the single best answer. Option A. 0.15 m (6 in.). Option B. 0.75 m (30 in.). Option C. 1.0 m (48 in.). Option D. 2.7 m (108 in.).",
+      "text": "Exam area A. Topic: Architectural Floor Plan Cut Height. At what standard height above the finished floor is a horizontal architectural plan view cut? Choose the single best answer. Option A. About 0.15 m (6 in.). Option B. About 0.75 m (30 in.). Option C. About 1 m (4 ft). Option D. About 2.7 m (9 ft).",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area A. Topic: Architectural Floor Plan Cut Height. At what standard height above the finished floor is a horizontal architectural plan view cut? Choose the single best answer. Option A. About 0.15 m (6 in.). Option B. About 0.75 m (30 in.). Option C. About 1 m (4 ft). Option D. About 2.7 m (9 ft).",
       "audioPath": "./audio/narration/clips/cts-i-q004-question.mp3",
       "segments": [
         {
@@ -549,19 +549,19 @@
         },
         {
           "label": "Option A",
-          "text": "Option A. 0.15 m (6 in.)."
+          "text": "Option A. About 0.15 m (6 in.)."
         },
         {
           "label": "Option B",
-          "text": "Option B. 0.75 m (30 in.)."
+          "text": "Option B. About 0.75 m (30 in.)."
         },
         {
           "label": "Option C",
-          "text": "Option C. 1.0 m (48 in.)."
+          "text": "Option C. About 1 m (4 ft)."
         },
         {
           "label": "Option D",
-          "text": "Option D. 2.7 m (108 in.)."
+          "text": "Option D. About 2.7 m (9 ft)."
         }
       ]
     },
@@ -570,17 +570,17 @@
       "kind": "rationale",
       "label": "Question 4, option A rationale",
       "questionId": 4,
-      "text": "Option A. 0.15 m (6 in.). Incorrect. Not this one: \"0.15 m (6 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.).",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. 0.15 m (6 in.). Incorrect. Not this one: \"0.15 m (6 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.).",
+      "text": "Option A. About 0.15 m (6 in.). Incorrect. Not this one: \"About 0.15 m (6 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft).",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. About 0.15 m (6 in.). Incorrect. Not this one: \"About 0.15 m (6 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft).",
       "audioPath": "./audio/narration/clips/cts-i-q004-option-a-rationale.mp3",
       "segments": [
         {
           "label": "Option A",
-          "text": "Option A. 0.15 m (6 in.)."
+          "text": "Option A. About 0.15 m (6 in.)."
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: \"0.15 m (6 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.)."
+          "text": "Incorrect. Not this one: \"About 0.15 m (6 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft)."
         }
       ]
     },
@@ -589,17 +589,17 @@
       "kind": "rationale",
       "label": "Question 4, option B rationale",
       "questionId": 4,
-      "text": "Option B. 0.75 m (30 in.). Incorrect. Not this one: \"0.75 m (30 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.).",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. 0.75 m (30 in.). Incorrect. Not this one: \"0.75 m (30 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.).",
+      "text": "Option B. About 0.75 m (30 in.). Incorrect. Not this one: \"About 0.75 m (30 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft).",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. About 0.75 m (30 in.). Incorrect. Not this one: \"About 0.75 m (30 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft).",
       "audioPath": "./audio/narration/clips/cts-i-q004-option-b-rationale.mp3",
       "segments": [
         {
           "label": "Option B",
-          "text": "Option B. 0.75 m (30 in.)."
+          "text": "Option B. About 0.75 m (30 in.)."
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: \"0.75 m (30 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.)."
+          "text": "Incorrect. Not this one: \"About 0.75 m (30 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft)."
         }
       ]
     },
@@ -608,17 +608,17 @@
       "kind": "rationale",
       "label": "Question 4, option C rationale",
       "questionId": 4,
-      "text": "Option C. 1.0 m (48 in.). Correct. Correct: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. 1.0 m (48 in.). Correct. Correct: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. C T S I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
+      "text": "Option C. About 1 m (4 ft). Correct. Correct: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. About 1 m (4 ft). Correct. Correct: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. C T S I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
       "audioPath": "./audio/narration/clips/cts-i-q004-option-c-rationale.mp3",
       "segments": [
         {
           "label": "Option C",
-          "text": "Option C. 1.0 m (48 in.)."
+          "text": "Option C. About 1 m (4 ft)."
         },
         {
           "label": "Rationale",
-          "text": "Correct. Correct: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
+          "text": "Correct. Correct: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
         }
       ]
     },
@@ -627,17 +627,17 @@
       "kind": "rationale",
       "label": "Question 4, option D rationale",
       "questionId": 4,
-      "text": "Option D. 2.7 m (108 in.). Incorrect. Not this one: \"2.7 m (108 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.).",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. 2.7 m (108 in.). Incorrect. Not this one: \"2.7 m (108 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.).",
+      "text": "Option D. About 2.7 m (9 ft). Incorrect. Not this one: \"About 2.7 m (9 ft)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft).",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. About 2.7 m (9 ft). Incorrect. Not this one: \"About 2.7 m (9 ft)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft).",
       "audioPath": "./audio/narration/clips/cts-i-q004-option-d-rationale.mp3",
       "segments": [
         {
           "label": "Option D",
-          "text": "Option D. 2.7 m (108 in.)."
+          "text": "Option D. About 2.7 m (9 ft)."
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: \"2.7 m (108 in.)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. Best answer: 1.0 m (48 in.)."
+          "text": "Incorrect. Not this one: \"About 2.7 m (9 ft)\" uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. Best answer: About 1 m (4 ft)."
         }
       ]
     },
@@ -646,8 +646,8 @@
       "kind": "review",
       "label": "Question 4 review",
       "questionId": 4,
-      "text": "Study review. The best answer is: 1.0 m (48 in.). An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job. The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: 1.0 m (48 in.). An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. C T S I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job. The source citation remains visible on screen for independent review.",
+      "text": "Study review. The best answer is: About 1 m (4 ft). An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job. The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: About 1 m (4 ft). An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. C T S I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job. The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-i-q004-review.mp3",
       "segments": [
         {
@@ -656,11 +656,11 @@
         },
         {
           "label": "Best answer",
-          "text": "The best answer is: 1.0 m (48 in.)."
+          "text": "The best answer is: About 1 m (4 ft)."
         },
         {
           "label": "Explanation",
-          "text": "An architectural plan view represents a horizontal cut at 1.0 m (48 in. / 4 ft) above the finished floor to show walls, doors, windows, and room relationships. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
+          "text": "An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
         },
         {
           "label": "Source note",
@@ -44028,8 +44028,8 @@
       "kind": "question",
       "label": "Final Cram question 17",
       "questionId": 1017,
-      "text": "Exam area B. Topic: ANSI/INFOCOMM 2M-2010 Cross-Trade Coordination Standard. Which ANSI/AVIXA standard defines audiovisual system design and coordination processes across project delivery phases? Choose the single best answer. Option A. AVIXA F501.01 standard for telecommunications and audiovisual cable labeling. Option B. ANSI/AVIXA V201.01 standard for image system contrast ratio verification. Option C. ANSI/INFOCOMM 2M-2010 (Standard Guide for Audiovisual Systems Design and Coordination Processes). Option D. ANSI/AVIXA A102.01 standard for sound system audio coverage uniformity.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area B. Topic: ANSI/INFOCOMM 2M-2010 Cross-Trade Coordination Standard. Which ANSI/A V I X A standard defines audiovisual system design and coordination processes across project delivery phases? Choose the single best answer. Option A. A V I X A F501.01 standard for telecommunications and audiovisual cable labeling. Option B. ANSI/A V I X A V201.01 standard for image system contrast ratio verification. Option C. ANSI/INFOCOMM 2M-2010 (Standard Guide for Audiovisual Systems Design and Coordination Processes). Option D. ANSI/A V I X A A102.01 standard for sound system audio coverage uniformity.",
+      "text": "Exam area B. Topic: ANSI/INFOCOMM 2M-2010 Cross-Trade Coordination Standard. Which standard defines audiovisual system design and coordination processes across project delivery phases? Choose the single best answer. Option A. AVIXA F501.01 standard for telecommunications and audiovisual cable labeling. Option B. ANSI/AVIXA V201.01 standard for image system contrast ratio verification. Option C. ANSI/INFOCOMM 2M-2010 (Standard Guide for Audiovisual Systems Design and Coordination Processes). Option D. ANSI/AVIXA A102.01 standard for sound system audio coverage uniformity.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area B. Topic: ANSI/INFOCOMM 2M-2010 Cross-Trade Coordination Standard. Which standard defines audiovisual system design and coordination processes across project delivery phases? Choose the single best answer. Option A. A V I X A F501.01 standard for telecommunications and audiovisual cable labeling. Option B. ANSI/A V I X A V201.01 standard for image system contrast ratio verification. Option C. ANSI/INFOCOMM 2M-2010 (Standard Guide for Audiovisual Systems Design and Coordination Processes). Option D. ANSI/A V I X A A102.01 standard for sound system audio coverage uniformity.",
       "audioPath": "./audio/narration/clips/cts-i-q1017-question.mp3",
       "segments": [
         {
@@ -44038,7 +44038,7 @@
         },
         {
           "label": "Question",
-          "text": "Which ANSI/AVIXA standard defines audiovisual system design and coordination processes across project delivery phases?"
+          "text": "Which standard defines audiovisual system design and coordination processes across project delivery phases?"
         },
         {
           "label": "Response instruction",
@@ -45448,8 +45448,8 @@
       "kind": "question",
       "label": "Final Cram question 27",
       "questionId": 1027,
-      "text": "Exam area C. Topic: Conduit Inside Diameter Formula and Fill Factor Thresholds. Which formula calculates minimum conduit inside diameter (ID) for multiple cables, and what fill factor applies for exactly two cables? Choose the single best answer. Option A. ID = sqrt[ ÷ fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables). Option B. ID = [(d1 + d2 + ... + dn) ÷ fp], where fp = 0.53 applies to two cables in commercial installations. Option C. ID = sqrt[(d1² + d2² + ... + dn²) × fp], where fp = 0.40 applies to two cables in branch raceways. Option D. ID = [(d1² + d2² + ... + dn²) ÷ fp], where fp = 0.53 applies to two cables across structured raceways.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area C. Topic: Conduit Inside Diameter Formula and Fill Factor Thresholds. Which formula calculates minimum conduit inside diameter (ID) for multiple cables, and what fill factor applies for exactly two cables? Choose the single best answer. Option A. ID = sqrt[ divided by fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables). Option B. ID = [(d1 + d2 + ... + dn) divided by fp], where fp = 0.53 applies to two cables in commercial installations. Option C. ID = sqrt[(d1² + d2² + ... + dn²) × fp], where fp = 0.40 applies to two cables in branch raceways. Option D. ID = [(d1² + d2² + ... + dn²) divided by fp], where fp = 0.53 applies to two cables across structured raceways.",
+      "text": "Exam area C. Topic: Conduit Inside Diameter Formula and Fill Factor Thresholds. Two cables with outer diameters d₁ and d₂ share one conduit. Which formula gives the minimum inside diameter (ID)? Choose the single best answer. Option A. ID = √((d₁² + d₂²) ÷ 0.31). Option B. ID = (d₁ + d₂) ÷ 0.53. Option C. ID = √((d₁² + d₂²) × 0.40). Option D. ID = (d₁² + d₂²) ÷ 0.53.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area C. Topic: Conduit Inside Diameter Formula and Fill Factor Thresholds. Two cables with outer diameters d₁ and d₂ share one conduit. Which formula gives the minimum inside diameter (ID)? Choose the single best answer. Option A. ID = √((d₁² + d₂²) divided by 0.31). Option B. ID = (d₁ + d₂) divided by 0.53. Option C. ID = √((d₁² + d₂²) × 0.40). Option D. ID = (d₁² + d₂²) divided by 0.53.",
       "audioPath": "./audio/narration/clips/cts-i-q1027-question.mp3",
       "segments": [
         {
@@ -45458,7 +45458,7 @@
         },
         {
           "label": "Question",
-          "text": "Which formula calculates minimum conduit inside diameter (ID) for multiple cables, and what fill factor applies for exactly two cables?"
+          "text": "Two cables with outer diameters d₁ and d₂ share one conduit. Which formula gives the minimum inside diameter (ID)?"
         },
         {
           "label": "Response instruction",
@@ -45466,19 +45466,19 @@
         },
         {
           "label": "Option A",
-          "text": "Option A. ID = sqrt[ ÷ fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables)."
+          "text": "Option A. ID = √((d₁² + d₂²) ÷ 0.31)."
         },
         {
           "label": "Option B",
-          "text": "Option B. ID = [(d1 + d2 + ... + dn) ÷ fp], where fp = 0.53 applies to two cables in commercial installations."
+          "text": "Option B. ID = (d₁ + d₂) ÷ 0.53."
         },
         {
           "label": "Option C",
-          "text": "Option C. ID = sqrt[(d1² + d2² + ... + dn²) × fp], where fp = 0.40 applies to two cables in branch raceways."
+          "text": "Option C. ID = √((d₁² + d₂²) × 0.40)."
         },
         {
           "label": "Option D",
-          "text": "Option D. ID = [(d1² + d2² + ... + dn²) ÷ fp], where fp = 0.53 applies to two cables across structured raceways."
+          "text": "Option D. ID = (d₁² + d₂²) ÷ 0.53."
         }
       ]
     },
@@ -45487,17 +45487,17 @@
       "kind": "rationale",
       "label": "Question 1027, option A rationale",
       "questionId": 1027,
-      "text": "Option A. ID = sqrt[ ÷ fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables). Correct. Correct: The inside diameter formula uses root sum of squares divided by fill factor, where fp = 0.31 for two cables.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. ID = sqrt[ divided by fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables). Correct. Correct: The inside diameter formula uses root sum of squares divided by fill factor, where fp = 0.31 for two cables.",
+      "text": "Option A. ID = √((d₁² + d₂²) ÷ 0.31). Correct. Correct: Square each diameter, add them, divide by the two-cable fill factor of 0.31, and take the square root.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. ID = √((d₁² + d₂²) divided by 0.31). Correct. Correct: Square each diameter, add them, divide by the two-cable fill factor of 0.31, and take the square root.",
       "audioPath": "./audio/narration/clips/cts-i-q1027-option-a-rationale.mp3",
       "segments": [
         {
           "label": "Option A",
-          "text": "Option A. ID = sqrt[ ÷ fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables)."
+          "text": "Option A. ID = √((d₁² + d₂²) ÷ 0.31)."
         },
         {
           "label": "Rationale",
-          "text": "Correct. Correct: The inside diameter formula uses root sum of squares divided by fill factor, where fp = 0.31 for two cables."
+          "text": "Correct. Correct: Square each diameter, add them, divide by the two-cable fill factor of 0.31, and take the square root."
         }
       ]
     },
@@ -45506,13 +45506,13 @@
       "kind": "rationale",
       "label": "Question 1027, option B rationale",
       "questionId": 1027,
-      "text": "Option B. ID = [(d1 + d2 + ... + dn) ÷ fp], where fp = 0.53 applies to two cables in commercial installations. Incorrect. Not this one: Cable diameters cannot be summed linearly because conduit area scales with the square of the diameter.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. ID = [(d1 + d2 + ... + dn) divided by fp], where fp = 0.53 applies to two cables in commercial installations. Incorrect. Not this one: Cable diameters cannot be summed linearly because conduit area scales with the square of the diameter.",
+      "text": "Option B. ID = (d₁ + d₂) ÷ 0.53. Incorrect. Not this one: Cable diameters cannot be summed linearly because conduit area scales with the square of the diameter.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. ID = (d₁ + d₂) divided by 0.53. Incorrect. Not this one: Cable diameters cannot be summed linearly because conduit area scales with the square of the diameter.",
       "audioPath": "./audio/narration/clips/cts-i-q1027-option-b-rationale.mp3",
       "segments": [
         {
           "label": "Option B",
-          "text": "Option B. ID = [(d1 + d2 + ... + dn) ÷ fp], where fp = 0.53 applies to two cables in commercial installations."
+          "text": "Option B. ID = (d₁ + d₂) ÷ 0.53."
         },
         {
           "label": "Rationale",
@@ -45525,17 +45525,17 @@
       "kind": "rationale",
       "label": "Question 1027, option C rationale",
       "questionId": 1027,
-      "text": "Option C. ID = sqrt[(d1² + d2² + ... + dn²) × fp], where fp = 0.40 applies to two cables in branch raceways. Incorrect. Not this one: The fill factor must divide the squared sum rather than multiply it, and fp = 0.31 applies for two cables.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. ID = sqrt[(d1² + d2² + ... + dn²) × fp], where fp = 0.40 applies to two cables in branch raceways. Incorrect. Not this one: The fill factor must divide the squared sum rather than multiply it, and fp = 0.31 applies for two cables.",
+      "text": "Option C. ID = √((d₁² + d₂²) × 0.40). Incorrect. Not this one: The fill factor must divide the squared sum rather than multiply it, and 0.40 is the factor for three or more cables.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. ID = √((d₁² + d₂²) × 0.40). Incorrect. Not this one: The fill factor must divide the squared sum rather than multiply it, and 0.40 is the factor for three or more cables.",
       "audioPath": "./audio/narration/clips/cts-i-q1027-option-c-rationale.mp3",
       "segments": [
         {
           "label": "Option C",
-          "text": "Option C. ID = sqrt[(d1² + d2² + ... + dn²) × fp], where fp = 0.40 applies to two cables in branch raceways."
+          "text": "Option C. ID = √((d₁² + d₂²) × 0.40)."
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: The fill factor must divide the squared sum rather than multiply it, and fp = 0.31 applies for two cables."
+          "text": "Incorrect. Not this one: The fill factor must divide the squared sum rather than multiply it, and 0.40 is the factor for three or more cables."
         }
       ]
     },
@@ -45544,13 +45544,13 @@
       "kind": "rationale",
       "label": "Question 1027, option D rationale",
       "questionId": 1027,
-      "text": "Option D. ID = [(d1² + d2² + ... + dn²) ÷ fp], where fp = 0.53 applies to two cables across structured raceways. Incorrect. Not this one: This formula omits the square root operation and uses 0.53, which is the fill factor for a single cable.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. ID = [(d1² + d2² + ... + dn²) divided by fp], where fp = 0.53 applies to two cables across structured raceways. Incorrect. Not this one: This formula omits the square root operation and uses 0.53, which is the fill factor for a single cable.",
+      "text": "Option D. ID = (d₁² + d₂²) ÷ 0.53. Incorrect. Not this one: This formula omits the square root operation and uses 0.53, which is the fill factor for a single cable.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. ID = (d₁² + d₂²) divided by 0.53. Incorrect. Not this one: This formula omits the square root operation and uses 0.53, which is the fill factor for a single cable.",
       "audioPath": "./audio/narration/clips/cts-i-q1027-option-d-rationale.mp3",
       "segments": [
         {
           "label": "Option D",
-          "text": "Option D. ID = [(d1² + d2² + ... + dn²) ÷ fp], where fp = 0.53 applies to two cables across structured raceways."
+          "text": "Option D. ID = (d₁² + d₂²) ÷ 0.53."
         },
         {
           "label": "Rationale",
@@ -45563,8 +45563,8 @@
       "kind": "review",
       "label": "Final Cram question 27 review",
       "questionId": 1027,
-      "text": "Study review. The best answer is: ID = sqrt[ ÷ fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables). Memorize ID = sqrt(Σ(d²) / fp) and the three fill factors: 1 cable = 53% (0.53), 2 cables = 31% (0.31), 3+ cables = 40% (0.40). The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: ID = sqrt[ divided by fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables). Memorize ID = sqrt(Σ(d²) / fp) and the three fill factors: 1 cable = 53% (0.53), 2 cables = 31% (0.31), 3+ cables = 40% (0.40). The source citation remains visible on screen for independent review.",
+      "text": "Study review. The best answer is: ID = √((d₁² + d₂²) ÷ 0.31). Memorize ID = √(Σd² ÷ fill) and the three fill factors: 1 cable = 53% (0.53), 2 cables = 31% (0.31), 3 or more cables = 40% (0.40). The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: ID = √((d₁² + d₂²) divided by 0.31). Memorize ID = √(Σd² divided by fill) and the three fill factors: 1 cable = 53% (0.53), 2 cables = 31% (0.31), 3 or more cables = 40% (0.40). The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-i-q1027-review.mp3",
       "segments": [
         {
@@ -45573,11 +45573,11 @@
         },
         {
           "label": "Best answer",
-          "text": "The best answer is: ID = sqrt[ ÷ fp]; where fp = 0.31 (31%) for 2 cables (0.53 for 1 cable, and 0.40 for 3 or more cables)."
+          "text": "The best answer is: ID = √((d₁² + d₂²) ÷ 0.31)."
         },
         {
           "label": "Explanation",
-          "text": "Memorize ID = sqrt(Σ(d²) / fp) and the three fill factors: 1 cable = 53% (0.53), 2 cables = 31% (0.31), 3+ cables = 40% (0.40)."
+          "text": "Memorize ID = √(Σd² ÷ fill) and the three fill factors: 1 cable = 53% (0.53), 2 cables = 31% (0.31), 3 or more cables = 40% (0.40)."
         },
         {
           "label": "Source note",
@@ -46584,8 +46584,8 @@
       "kind": "question",
       "label": "Final Cram question 35",
       "questionId": 1035,
-      "text": "Exam area D. Topic: Voltage Ratio Between Mic Level and AC Mains (~50,000:1 / ~94 dB). Why does AVIXA F502.01 mandate opposite-side separation between AC mains and microphone wiring in an equipment rack? Choose the single best answer. Option A. Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs. Option B. Category network signaling frequencies create destructive RF interference with audio shields. Option C. Large voltage differences cause magnetic induction that induces audible hum in microphone cables. Option D. Thermal radiation from AC conductors degrades microphone audio transformer core permeability.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area D. Topic: Voltage Ratio Between Mic Level and A C Mains (~50,000:1 / ~94 decibels). Why does A V I X A F502.01 mandate opposite-side separation between A C mains and microphone wiring in an equipment rack? Choose the single best answer. Option A. Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs. Option B. Category network signaling frequencies create destructive RF interference with audio shields. Option C. Large voltage differences cause magnetic induction that induces audible hum in microphone cables. Option D. Thermal radiation from A C conductors degrades microphone audio transformer core permeability.",
+      "text": "Exam area D. Topic: Voltage Ratio Between Mic Level and AC Mains (~50,000:1 / ~94 dB). Why does AVIXA F502.01 mandate opposite-side separation between AC mains and microphone wiring in an equipment rack? Choose the single best answer. Option A. Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs. Option B. Category network signaling frequencies create destructive RF interference with audio shields. Option C. Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller. Option D. Thermal radiation from AC conductors degrades microphone audio transformer core permeability.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area D. Topic: Voltage Ratio Between Mic Level and A C Mains (~50,000:1 / ~94 decibels). Why does A V I X A F502.01 mandate opposite-side separation between A C mains and microphone wiring in an equipment rack? Choose the single best answer. Option A. Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs. Option B. Category network signaling frequencies create destructive RF interference with audio shields. Option C. Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller. Option D. Thermal radiation from A C conductors degrades microphone audio transformer core permeability.",
       "audioPath": "./audio/narration/clips/cts-i-q1035-question.mp3",
       "segments": [
         {
@@ -46610,7 +46610,7 @@
         },
         {
           "label": "Option C",
-          "text": "Option C. Large voltage differences cause magnetic induction that induces audible hum in microphone cables."
+          "text": "Option C. Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller."
         },
         {
           "label": "Option D",
@@ -46623,8 +46623,8 @@
       "kind": "rationale",
       "label": "Question 1035, option A rationale",
       "questionId": 1035,
-      "text": "Option A. Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs. Incorrect. Not this one: Voltage difference and magnetic induction cause hum, not parasitic capacitive current draw.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs. Incorrect. Not this one: Voltage difference and magnetic induction cause hum, not parasitic capacitive current draw.",
+      "text": "Option A. Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs. Incorrect. Not this one: The problem is hum induced in the low-level microphone wiring, not extra capacitance at the preamplifier.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Microphone preamplifiers draw excessive parasitic capacitance from high-voltage wiring runs. Incorrect. Not this one: The problem is hum induced in the low-level microphone wiring, not extra capacitance at the preamplifier.",
       "audioPath": "./audio/narration/clips/cts-i-q1035-option-a-rationale.mp3",
       "segments": [
         {
@@ -46633,7 +46633,7 @@
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: Voltage difference and magnetic induction cause hum, not parasitic capacitive current draw."
+          "text": "Incorrect. Not this one: The problem is hum induced in the low-level microphone wiring, not extra capacitance at the preamplifier."
         }
       ]
     },
@@ -46661,17 +46661,17 @@
       "kind": "rationale",
       "label": "Question 1035, option C rationale",
       "questionId": 1035,
-      "text": "Option C. Large voltage differences cause magnetic induction that induces audible hum in microphone cables. Correct. Correct: The 50,000:1 voltage ratio between mains and mic lines causes magnetic induction if bundled together.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. Large voltage differences cause magnetic induction that induces audible hum in microphone cables. Correct. Correct: The 50,000:1 voltage ratio between mains and mic lines causes magnetic induction if bundled together.",
+      "text": "Option C. Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller. Correct. Correct: Mains voltage is roughly 50,000 times mic level, so even slight coupling between the bundles becomes audible hum.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller. Correct. Correct: Mains voltage is roughly 50,000 times mic level, so even slight coupling between the bundles becomes audible hum.",
       "audioPath": "./audio/narration/clips/cts-i-q1035-option-c-rationale.mp3",
       "segments": [
         {
           "label": "Option C",
-          "text": "Option C. Large voltage differences cause magnetic induction that induces audible hum in microphone cables."
+          "text": "Option C. Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller."
         },
         {
           "label": "Rationale",
-          "text": "Correct. Correct: The 50,000:1 voltage ratio between mains and mic lines causes magnetic induction if bundled together."
+          "text": "Correct. Correct: Mains voltage is roughly 50,000 times mic level, so even slight coupling between the bundles becomes audible hum."
         }
       ]
     },
@@ -46680,8 +46680,8 @@
       "kind": "rationale",
       "label": "Question 1035, option D rationale",
       "questionId": 1035,
-      "text": "Option D. Thermal radiation from AC conductors degrades microphone audio transformer core permeability. Incorrect. Not this one: Magnetic induction into low-level conductors causes hum, not thermal degradation of transformers.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Thermal radiation from A C conductors degrades microphone audio transformer core permeability. Incorrect. Not this one: Magnetic induction into low-level conductors causes hum, not thermal degradation of transformers.",
+      "text": "Option D. Thermal radiation from AC conductors degrades microphone audio transformer core permeability. Incorrect. Not this one: The coupling is electrical. Mains wiring in a rack does not heat microphone transformers enough to matter.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Thermal radiation from A C conductors degrades microphone audio transformer core permeability. Incorrect. Not this one: The coupling is electrical. Mains wiring in a rack does not heat microphone transformers enough to matter.",
       "audioPath": "./audio/narration/clips/cts-i-q1035-option-d-rationale.mp3",
       "segments": [
         {
@@ -46690,7 +46690,7 @@
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: Magnetic induction into low-level conductors causes hum, not thermal degradation of transformers."
+          "text": "Incorrect. Not this one: The coupling is electrical. Mains wiring in a rack does not heat microphone transformers enough to matter."
         }
       ]
     },
@@ -46699,8 +46699,8 @@
       "kind": "review",
       "label": "Final Cram question 35 review",
       "questionId": 1035,
-      "text": "Study review. The best answer is: Large voltage differences cause magnetic induction that induces audible hum in microphone cables. Mic level (1–10 mV) vs. AC mains (100–240 V) is a 50,000:1 (~94 dB) voltage ratio - keep them on opposite rack rails and cross only at 90°. The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Large voltage differences cause magnetic induction that induces audible hum in microphone cables. Mic level (1–10 mV) vs. A C mains (100–240 V) is a 50,000:1 (~94 decibels) voltage ratio - keep them on opposite rack rails and cross only at 90°. The source citation remains visible on screen for independent review.",
+      "text": "Study review. The best answer is: Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller. Mic level (1–10 mV) vs. AC mains (100–240 V) is a 50,000:1 (~94 dB) voltage ratio - keep them on opposite rack rails and cross only at 90°. The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller. Mic level (1–10 mV) vs. A C mains (100–240 V) is a 50,000:1 (~94 decibels) voltage ratio - keep them on opposite rack rails and cross only at 90°. The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-i-q1035-review.mp3",
       "segments": [
         {
@@ -46709,7 +46709,7 @@
         },
         {
           "label": "Best answer",
-          "text": "The best answer is: Large voltage differences cause magnetic induction that induces audible hum in microphone cables."
+          "text": "The best answer is: Mains wiring can induce audible hum in the far weaker microphone signal, which is thousands of times smaller."
         },
         {
           "label": "Explanation",
@@ -47862,8 +47862,8 @@
       "kind": "question",
       "label": "Final Cram question 44",
       "questionId": 1044,
-      "text": "Exam area D. Topic: Solid-Core vs. Stranded Twisted-Pair Conductor Terminations. Why must solid-core Category cable be terminated onto IDC punch-down blocks instead of standard crimp plugs? Choose the single best answer. Option A. Solid copper conductors cannot conduct Power over Ethernet current without melting IDC blocks. Option B. Standard crimp tangs slip off solid conductors, causing intermittent connections. Option C. Standard crimp plugs introduce excessive near-end crosstalk that violates Category link certification. Option D. IDC punch-down blocks are required by fire codes to maintain plenum smoke barrier ratings.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area D. Topic: Solid-Core vs. Stranded Twisted-Pair Conductor Terminations. Why must solid-core Category cable be terminated onto IDC punch-down blocks instead of standard crimp plugs? Choose the single best answer. Option A. Solid copper conductors cannot conduct Power over Ethernet current without melting IDC blocks. Option B. Standard crimp tangs slip off solid conductors, causing intermittent connections. Option C. Standard crimp plugs introduce excessive near-end crosstalk that violates Category link certification. Option D. IDC punch-down blocks are required by fire codes to maintain plenum smoke barrier ratings.",
+      "text": "Exam area D. Topic: Solid-Core vs. Stranded Twisted-Pair Conductor Terminations. Why should solid-core Category cable be terminated on IDC punch-down blocks rather than in plugs made for stranded wire? Choose the single best answer. Option A. Solid copper conductors cannot conduct Power over Ethernet current without melting IDC blocks. Option B. Standard crimp tangs slip off solid conductors, causing intermittent connections. Option C. Standard crimp plugs introduce excessive near-end crosstalk that violates Category link certification. Option D. IDC punch-down blocks are required by fire codes to maintain plenum smoke barrier ratings.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area D. Topic: Solid-Core vs. Stranded Twisted-Pair Conductor Terminations. Why should solid-core Category cable be terminated on IDC punch-down blocks rather than in plugs made for stranded wire? Choose the single best answer. Option A. Solid copper conductors cannot conduct Power over Ethernet current without melting IDC blocks. Option B. Standard crimp tangs slip off solid conductors, causing intermittent connections. Option C. Standard crimp plugs introduce excessive near-end crosstalk that violates Category link certification. Option D. IDC punch-down blocks are required by fire codes to maintain plenum smoke barrier ratings.",
       "audioPath": "./audio/narration/clips/cts-i-q1044-question.mp3",
       "segments": [
         {
@@ -47872,7 +47872,7 @@
         },
         {
           "label": "Question",
-          "text": "Why must solid-core Category cable be terminated onto IDC punch-down blocks instead of standard crimp plugs?"
+          "text": "Why should solid-core Category cable be terminated on IDC punch-down blocks rather than in plugs made for stranded wire?"
         },
         {
           "label": "Response instruction",
@@ -48856,17 +48856,17 @@
       "kind": "question",
       "label": "Final Cram question 51",
       "questionId": 1051,
-      "text": "Exam area D. Topic: Three Verification Phases of ANSI/INFOCOMM 10:2013. Under ANSI/INFOCOMM 10:2013, what are the three progressive verification phases? Choose the single best answer. Option A. Architectural Programming Verification, Schematic Design Verification, and Construction Administration Verification. Option B. Rough-In Cable Verification, Structural Anchor Pull Verification, and Closeout Warranty Verification. Option C. Network Switch Configuration Verification, Audio Tuning Verification, and Control Software Verification. Option D. Component Verification, Systems Integration Verification, and Systems Performance Verification.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area D. Topic: Three Verification Phases of ANSI/INFOCOMM 10:2013. Under ANSI/INFOCOMM 10:2013, what are the three progressive verification phases? Choose the single best answer. Option A. Architectural Programming Verification, Schematic Design Verification, and Construction Administration Verification. Option B. Rough-In Cable Verification, Structural Anchor Pull Verification, and Closeout Warranty Verification. Option C. Network Switch Configuration Verification, Audio Tuning Verification, and Control Software Verification. Option D. Component Verification, Systems Integration Verification, and Systems Performance Verification.",
+      "text": "Exam area D. Topic: ANSI/INFOCOMM 10:2013 Substantial Completion Milestone. In ANSI/INFOCOMM 10:2013, what does the substantial (practical) completion milestone mean? Choose the single best answer. Option A. All documents are delivered and every punch-list item is closed. Option B. The racks are wired, but the system has not yet been powered up. Option C. The contract is signed and the design is approved for installation. Option D. The system is ready for owner use, with some deliverables outstanding.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area D. Topic: ANSI/INFOCOMM 10:2013 Substantial Completion Milestone. In ANSI/INFOCOMM 10:2013, what does the substantial (practical) completion milestone mean? Choose the single best answer. Option A. All documents are delivered and every punch-list item is closed. Option B. The racks are wired, but the system has not yet been powered up. Option C. The contract is signed and the design is approved for installation. Option D. The system is ready for owner use, with some deliverables outstanding.",
       "audioPath": "./audio/narration/clips/cts-i-q1051-question.mp3",
       "segments": [
         {
           "label": "Context",
-          "text": "Exam area D. Topic: Three Verification Phases of ANSI/INFOCOMM 10:2013."
+          "text": "Exam area D. Topic: ANSI/INFOCOMM 10:2013 Substantial Completion Milestone."
         },
         {
           "label": "Question",
-          "text": "Under ANSI/INFOCOMM 10:2013, what are the three progressive verification phases?"
+          "text": "In ANSI/INFOCOMM 10:2013, what does the substantial (practical) completion milestone mean?"
         },
         {
           "label": "Response instruction",
@@ -48874,19 +48874,19 @@
         },
         {
           "label": "Option A",
-          "text": "Option A. Architectural Programming Verification, Schematic Design Verification, and Construction Administration Verification."
+          "text": "Option A. All documents are delivered and every punch-list item is closed."
         },
         {
           "label": "Option B",
-          "text": "Option B. Rough-In Cable Verification, Structural Anchor Pull Verification, and Closeout Warranty Verification."
+          "text": "Option B. The racks are wired, but the system has not yet been powered up."
         },
         {
           "label": "Option C",
-          "text": "Option C. Network Switch Configuration Verification, Audio Tuning Verification, and Control Software Verification."
+          "text": "Option C. The contract is signed and the design is approved for installation."
         },
         {
           "label": "Option D",
-          "text": "Option D. Component Verification, Systems Integration Verification, and Systems Performance Verification."
+          "text": "Option D. The system is ready for owner use, with some deliverables outstanding."
         }
       ]
     },
@@ -48895,17 +48895,17 @@
       "kind": "rationale",
       "label": "Question 1051, option A rationale",
       "questionId": 1051,
-      "text": "Option A. Architectural Programming Verification, Schematic Design Verification, and Construction Administration Verification. Incorrect. Not this one: These describe architectural project delivery stages rather than audiovisual performance verification phases.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Architectural Programming Verification, Schematic Design Verification, and Construction Administration Verification. Incorrect. Not this one: These describe architectural project delivery stages rather than audiovisual performance verification phases.",
+      "text": "Option A. All documents are delivered and every punch-list item is closed. Incorrect. Not this one: That describes final acceptance, the last milestone, which follows closeout.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. All documents are delivered and every punch-list item is closed. Incorrect. Not this one: That describes final acceptance, the last milestone, which follows closeout.",
       "audioPath": "./audio/narration/clips/cts-i-q1051-option-a-rationale.mp3",
       "segments": [
         {
           "label": "Option A",
-          "text": "Option A. Architectural Programming Verification, Schematic Design Verification, and Construction Administration Verification."
+          "text": "Option A. All documents are delivered and every punch-list item is closed."
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: These describe architectural project delivery stages rather than audiovisual performance verification phases."
+          "text": "Incorrect. Not this one: That describes final acceptance, the last milestone, which follows closeout."
         }
       ]
     },
@@ -48914,17 +48914,17 @@
       "kind": "rationale",
       "label": "Question 1051, option B rationale",
       "questionId": 1051,
-      "text": "Option B. Rough-In Cable Verification, Structural Anchor Pull Verification, and Closeout Warranty Verification. Incorrect. Not this one: Rough-in and structural checks are individual task milestones within Systems Integration Verification.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. Rough-In Cable Verification, Structural Anchor Pull Verification, and Closeout Warranty Verification. Incorrect. Not this one: Rough-in and structural checks are individual task milestones within Systems Integration Verification.",
+      "text": "Option B. The racks are wired, but the system has not yet been powered up. Incorrect. Not this one: Wiring racks is part of systems integration, well before the owner can use the system.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. The racks are wired, but the system has not yet been powered up. Incorrect. Not this one: Wiring racks is part of systems integration, well before the owner can use the system.",
       "audioPath": "./audio/narration/clips/cts-i-q1051-option-b-rationale.mp3",
       "segments": [
         {
           "label": "Option B",
-          "text": "Option B. Rough-In Cable Verification, Structural Anchor Pull Verification, and Closeout Warranty Verification."
+          "text": "Option B. The racks are wired, but the system has not yet been powered up."
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: Rough-in and structural checks are individual task milestones within Systems Integration Verification."
+          "text": "Incorrect. Not this one: Wiring racks is part of systems integration, well before the owner can use the system."
         }
       ]
     },
@@ -48933,17 +48933,17 @@
       "kind": "rationale",
       "label": "Question 1051, option C rationale",
       "questionId": 1051,
-      "text": "Option C. Network Switch Configuration Verification, Audio Tuning Verification, and Control Software Verification. Incorrect. Not this one: Network, audio, and control checks are sub-tasks within the comprehensive performance verification framework.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. Network Switch Configuration Verification, Audio Tuning Verification, and Control Software Verification. Incorrect. Not this one: Network, audio, and control checks are sub-tasks within the comprehensive performance verification framework.",
+      "text": "Option C. The contract is signed and the design is approved for installation. Incorrect. Not this one: Contract award and design approval come before the installation milestones.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. The contract is signed and the design is approved for installation. Incorrect. Not this one: Contract award and design approval come before the installation milestones.",
       "audioPath": "./audio/narration/clips/cts-i-q1051-option-c-rationale.mp3",
       "segments": [
         {
           "label": "Option C",
-          "text": "Option C. Network Switch Configuration Verification, Audio Tuning Verification, and Control Software Verification."
+          "text": "Option C. The contract is signed and the design is approved for installation."
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: Network, audio, and control checks are sub-tasks within the comprehensive performance verification framework."
+          "text": "Incorrect. Not this one: Contract award and design approval come before the installation milestones."
         }
       ]
     },
@@ -48952,17 +48952,17 @@
       "kind": "rationale",
       "label": "Question 1051, option D rationale",
       "questionId": 1051,
-      "text": "Option D. Component Verification, Systems Integration Verification, and Systems Performance Verification. Correct. Correct: ANSI/INFOCOMM 10:2013 establishes Component, Systems Integration, and Systems Performance verification phases.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Component Verification, Systems Integration Verification, and Systems Performance Verification. Correct. Correct: ANSI/INFOCOMM 10:2013 establishes Component, Systems Integration, and Systems Performance verification phases.",
+      "text": "Option D. The system is ready for owner use, with some deliverables outstanding. Correct. Correct: Substantial completion is conditional acceptance. The owner can use the system while remaining items are finished.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. The system is ready for owner use, with some deliverables outstanding. Correct. Correct: Substantial completion is conditional acceptance. The owner can use the system while remaining items are finished.",
       "audioPath": "./audio/narration/clips/cts-i-q1051-option-d-rationale.mp3",
       "segments": [
         {
           "label": "Option D",
-          "text": "Option D. Component Verification, Systems Integration Verification, and Systems Performance Verification."
+          "text": "Option D. The system is ready for owner use, with some deliverables outstanding."
         },
         {
           "label": "Rationale",
-          "text": "Correct. Correct: ANSI/INFOCOMM 10:2013 establishes Component, Systems Integration, and Systems Performance verification phases."
+          "text": "Correct. Correct: Substantial completion is conditional acceptance. The owner can use the system while remaining items are finished."
         }
       ]
     },
@@ -48971,8 +48971,8 @@
       "kind": "review",
       "label": "Final Cram question 51 review",
       "questionId": 1051,
-      "text": "Study review. The best answer is: Component Verification, Systems Integration Verification, and Systems Performance Verification. Memorize the 3 verification tiers in ANSI/INFOCOMM 10:2013: Component Verification -> Systems Integration Verification -> Systems Performance Verification. The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Component Verification, Systems Integration Verification, and Systems Performance Verification. Memorize the 3 verification tiers in ANSI/INFOCOMM 10:2013: Component Verification -> Systems Integration Verification -> Systems Performance Verification. The source citation remains visible on screen for independent review.",
+      "text": "Study review. The best answer is: The system is ready for owner use, with some deliverables outstanding. Know the order in ANSI/INFOCOMM 10:2013: pre-integration, systems integration, post-integration, substantial completion, closeout, final acceptance. The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: The system is ready for owner use, with some deliverables outstanding. Know the order in ANSI/INFOCOMM 10:2013: pre-integration, systems integration, post-integration, substantial completion, closeout, final acceptance. The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-i-q1051-review.mp3",
       "segments": [
         {
@@ -48981,11 +48981,11 @@
         },
         {
           "label": "Best answer",
-          "text": "The best answer is: Component Verification, Systems Integration Verification, and Systems Performance Verification."
+          "text": "The best answer is: The system is ready for owner use, with some deliverables outstanding."
         },
         {
           "label": "Explanation",
-          "text": "Memorize the 3 verification tiers in ANSI/INFOCOMM 10:2013: Component Verification -> Systems Integration Verification -> Systems Performance Verification."
+          "text": "Know the order in ANSI/INFOCOMM 10:2013: pre-integration, systems integration, post-integration, substantial completion, closeout, final acceptance."
         },
         {
           "label": "Source note",
@@ -49321,8 +49321,8 @@
       "kind": "rationale",
       "label": "Question 1054, option A rationale",
       "questionId": 1054,
-      "text": "Option A. Unity Gain requires power amplifiers connected at full load; System Optimization requires dummy load resistors. Incorrect. Not this one: Feeding high-level calibration tones into connected amplifiers during unity gain setup risks destroying speakers.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Unity Gain requires power amplifiers connected at full load; System Optimization requires dummy load resistors. Incorrect. Not this one: Feeding high-level calibration tones into connected amplifiers during unity gain setup risks destroying speakers.",
+      "text": "Option A. Unity Gain requires power amplifiers connected at full load; System Optimization requires dummy load resistors. Incorrect. Not this one: Neither method runs the amplifiers under load. Keep them off so that test tones cannot damage the loudspeakers.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Unity Gain requires power amplifiers connected at full load; System Optimization requires dummy load resistors. Incorrect. Not this one: Neither method runs the amplifiers under load. Keep them off so that test tones cannot damage the loudspeakers.",
       "audioPath": "./audio/narration/clips/cts-i-q1054-option-a-rationale.mp3",
       "segments": [
         {
@@ -49331,7 +49331,7 @@
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: Feeding high-level calibration tones into connected amplifiers during unity gain setup risks destroying speakers."
+          "text": "Incorrect. Not this one: Neither method runs the amplifiers under load. Keep them off so that test tones cannot damage the loudspeakers."
         }
       ]
     },
@@ -49378,8 +49378,8 @@
       "kind": "rationale",
       "label": "Question 1054, option D rationale",
       "questionId": 1054,
-      "text": "Option D. Unity Gain relies on automated pink noise sweeps; System Optimization utilizes manual 10 kHz test tones. Incorrect. Not this one: System Optimization typically uses pink noise and clip detection rather than manual 10 kHz tones.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Unity Gain relies on automated pink noise sweeps; System Optimization utilizes manual 10 kilohertz test tones. Incorrect. Not this one: System Optimization typically uses pink noise and clip detection rather than manual 10 kilohertz tones.",
+      "text": "Option D. Unity Gain relies on automated pink noise sweeps; System Optimization utilizes manual 10 kHz test tones. Incorrect. Not this one: Unity Gain uses a steady 1 kHz tone, and System Optimization uses a 400 Hz tone. Pink noise is for equalization.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Unity Gain relies on automated pink noise sweeps; System Optimization utilizes manual 10 kilohertz test tones. Incorrect. Not this one: Unity Gain uses a steady 1 kilohertz tone, and System Optimization uses a 400 hertz tone. Pink noise is for equalization.",
       "audioPath": "./audio/narration/clips/cts-i-q1054-option-d-rationale.mp3",
       "segments": [
         {
@@ -49388,7 +49388,7 @@
         },
         {
           "label": "Rationale",
-          "text": "Incorrect. Not this one: System Optimization typically uses pink noise and clip detection rather than manual 10 kHz tones."
+          "text": "Incorrect. Not this one: Unity Gain uses a steady 1 kHz tone, and System Optimization uses a 400 Hz tone. Pink noise is for equalization."
         }
       ]
     },
@@ -49397,8 +49397,8 @@
       "kind": "review",
       "label": "Final Cram question 54 review",
       "questionId": 1054,
-      "text": "Study review. The best answer is: Unity Gain sets 1:1 voltage with amps unhooked; System Optimization trims stages below clipping. Exam Distinction: Unity Gain = 1 kHz sine wave + DMM + Amps DISCONNECTED. System Optimization = Pink Noise + 400 Hz high-passed piezo clip detector to find clip points and back off for headroom. The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Unity Gain sets 1:1 voltage with amps unhooked; System Optimization trims stages below clipping. Exam Distinction: Unity Gain = 1 kilohertz sine wave + DMM + Amps DISCONNECTED. System Optimization = Pink Noise + 400 hertz high-passed piezo clip detector to find clip points and back off for headroom. The source citation remains visible on screen for independent review.",
+      "text": "Study review. The best answer is: Unity Gain sets 1:1 voltage with amps unhooked; System Optimization trims stages below clipping. Exam distinction: Unity Gain uses 1 kHz and an RMS meter. System Optimization uses 400 Hz and a piezo tweeter to find each clip point, then backs off. Amplifiers stay off in both. The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Unity Gain sets 1:1 voltage with amps unhooked; System Optimization trims stages below clipping. Exam distinction: Unity Gain uses 1 kilohertz and an RMS meter. System Optimization uses 400 hertz and a piezo tweeter to find each clip point, then backs off. Amplifiers stay off in both. The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-i-q1054-review.mp3",
       "segments": [
         {
@@ -49411,7 +49411,7 @@
         },
         {
           "label": "Explanation",
-          "text": "Exam Distinction: Unity Gain = 1 kHz sine wave + DMM + Amps DISCONNECTED. System Optimization = Pink Noise + 400 Hz high-passed piezo clip detector to find clip points and back off for headroom."
+          "text": "Exam distinction: Unity Gain uses 1 kHz and an RMS meter. System Optimization uses 400 Hz and a piezo tweeter to find each clip point, then backs off. Amplifiers stay off in both."
         },
         {
           "label": "Source note",
@@ -51980,17 +51980,17 @@
       "kind": "question",
       "label": "Final Cram question 73",
       "questionId": 1073,
-      "text": "Exam area F. Topic: AVIXA 3-Step Troubleshooting Methodology (Analyze -> Isolate -> Repair & Verify). What are the three steps in the AVIXA troubleshooting methodology, and what is the initial action in Step 1? Choose the single best answer. Option A. Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms. Option B. Document, Procure, Replace; start by issuing emergency change orders to purchase replacement rack components. Option C. De-install, Rebuild, Recalibrate; start by disassembling all field wiring connections inside the main equipment rack. Option D. Benchmark, Equalize, Commission; start by running automated pink noise acoustic transfer function sweeps in the room.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area F. Topic: A V I X A 3-Step Troubleshooting Methodology (Analyze -> Isolate -> Repair & Verify). What are the three steps in the A V I X A troubleshooting methodology, and what is the initial action in Step 1? Choose the single best answer. Option A. Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms. Option B. Document, Procure, Replace; start by issuing emergency change orders to purchase replacement rack components. Option C. De-install, Rebuild, Recalibrate; start by disassembling all field wiring connections inside the main equipment rack. Option D. Benchmark, Equalize, Commission; start by running automated pink noise acoustic transfer function sweeps in the room.",
+      "text": "Exam area F. Topic: Three-Step Troubleshooting Method. In the three-step troubleshooting method, what comes first? Choose the single best answer. Option A. Recognize the symptom and establish what normal operation looks like. Option B. Replace the most likely component and see whether the fault clears. Option C. Disassemble the rack wiring and inspect every connection for damage. Option D. Run an acoustic transfer function sweep and compare it to the baseline.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Exam area F. Topic: Three-Step Troubleshooting Method. In the three-step troubleshooting method, what comes first? Choose the single best answer. Option A. Recognize the symptom and establish what normal operation looks like. Option B. Replace the most likely component and see whether the fault clears. Option C. Disassemble the rack wiring and inspect every connection for damage. Option D. Run an acoustic transfer function sweep and compare it to the baseline.",
       "audioPath": "./audio/narration/clips/cts-i-q1073-question.mp3",
       "segments": [
         {
           "label": "Context",
-          "text": "Exam area F. Topic: AVIXA 3-Step Troubleshooting Methodology (Analyze -> Isolate -> Repair & Verify)."
+          "text": "Exam area F. Topic: Three-Step Troubleshooting Method."
         },
         {
           "label": "Question",
-          "text": "What are the three steps in the AVIXA troubleshooting methodology, and what is the initial action in Step 1?"
+          "text": "In the three-step troubleshooting method, what comes first?"
         },
         {
           "label": "Response instruction",
@@ -51998,19 +51998,19 @@
         },
         {
           "label": "Option A",
-          "text": "Option A. Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms."
+          "text": "Option A. Recognize the symptom and establish what normal operation looks like."
         },
         {
           "label": "Option B",
-          "text": "Option B. Document, Procure, Replace; start by issuing emergency change orders to purchase replacement rack components."
+          "text": "Option B. Replace the most likely component and see whether the fault clears."
         },
         {
           "label": "Option C",
-          "text": "Option C. De-install, Rebuild, Recalibrate; start by disassembling all field wiring connections inside the main equipment rack."
+          "text": "Option C. Disassemble the rack wiring and inspect every connection for damage."
         },
         {
           "label": "Option D",
-          "text": "Option D. Benchmark, Equalize, Commission; start by running automated pink noise acoustic transfer function sweeps in the room."
+          "text": "Option D. Run an acoustic transfer function sweep and compare it to the baseline."
         }
       ]
     },
@@ -52019,17 +52019,17 @@
       "kind": "rationale",
       "label": "Question 1073, option A rationale",
       "questionId": 1073,
-      "text": "Option A. Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms. Correct. Correct: The 3-step troubleshooting sequence is Analyze, Isolate, Repair/Verify, beginning with symptom reproduction.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms. Correct. Correct: The 3-step troubleshooting sequence is Analyze, Isolate, Repair/Verify, beginning with symptom reproduction.",
+      "text": "Option A. Recognize the symptom and establish what normal operation looks like. Correct. Correct: Start by confirming the symptom with the user and agreeing on what normal operation looks like.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option A. Recognize the symptom and establish what normal operation looks like. Correct. Correct: Start by confirming the symptom with the user and agreeing on what normal operation looks like.",
       "audioPath": "./audio/narration/clips/cts-i-q1073-option-a-rationale.mp3",
       "segments": [
         {
           "label": "Option A",
-          "text": "Option A. Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms."
+          "text": "Option A. Recognize the symptom and establish what normal operation looks like."
         },
         {
           "label": "Rationale",
-          "text": "Correct. Correct: The 3-step troubleshooting sequence is Analyze, Isolate, Repair/Verify, beginning with symptom reproduction."
+          "text": "Correct. Correct: Start by confirming the symptom with the user and agreeing on what normal operation looks like."
         }
       ]
     },
@@ -52038,13 +52038,13 @@
       "kind": "rationale",
       "label": "Question 1073, option B rationale",
       "questionId": 1073,
-      "text": "Option B. Document, Procure, Replace; start by issuing emergency change orders to purchase replacement rack components. Incorrect. Not this one: Replacing components before isolating the root cause wastes time and money without diagnosing the problem.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. Document, Procure, Replace; start by issuing emergency change orders to purchase replacement rack components. Incorrect. Not this one: Replacing components before isolating the root cause wastes time and money without diagnosing the problem.",
+      "text": "Option B. Replace the most likely component and see whether the fault clears. Incorrect. Not this one: Replacing components before isolating the root cause wastes time and money without diagnosing the problem.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option B. Replace the most likely component and see whether the fault clears. Incorrect. Not this one: Replacing components before isolating the root cause wastes time and money without diagnosing the problem.",
       "audioPath": "./audio/narration/clips/cts-i-q1073-option-b-rationale.mp3",
       "segments": [
         {
           "label": "Option B",
-          "text": "Option B. Document, Procure, Replace; start by issuing emergency change orders to purchase replacement rack components."
+          "text": "Option B. Replace the most likely component and see whether the fault clears."
         },
         {
           "label": "Rationale",
@@ -52057,13 +52057,13 @@
       "kind": "rationale",
       "label": "Question 1073, option C rationale",
       "questionId": 1073,
-      "text": "Option C. De-install, Rebuild, Recalibrate; start by disassembling all field wiring connections inside the main equipment rack. Incorrect. Not this one: Disassembling wiring before testing destroys diagnostic evidence and introduces new cabling faults.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. De-install, Rebuild, Recalibrate; start by disassembling all field wiring connections inside the main equipment rack. Incorrect. Not this one: Disassembling wiring before testing destroys diagnostic evidence and introduces new cabling faults.",
+      "text": "Option C. Disassemble the rack wiring and inspect every connection for damage. Incorrect. Not this one: Disassembling wiring before testing destroys diagnostic evidence and introduces new cabling faults.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option C. Disassemble the rack wiring and inspect every connection for damage. Incorrect. Not this one: Disassembling wiring before testing destroys diagnostic evidence and introduces new cabling faults.",
       "audioPath": "./audio/narration/clips/cts-i-q1073-option-c-rationale.mp3",
       "segments": [
         {
           "label": "Option C",
-          "text": "Option C. De-install, Rebuild, Recalibrate; start by disassembling all field wiring connections inside the main equipment rack."
+          "text": "Option C. Disassemble the rack wiring and inspect every connection for damage."
         },
         {
           "label": "Rationale",
@@ -52076,13 +52076,13 @@
       "kind": "rationale",
       "label": "Question 1073, option D rationale",
       "questionId": 1073,
-      "text": "Option D. Benchmark, Equalize, Commission; start by running automated pink noise acoustic transfer function sweeps in the room. Incorrect. Not this one: Acoustic benchmarking is a commissioning procedure, not the starting point for general fault troubleshooting.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Benchmark, Equalize, Commission; start by running automated pink noise acoustic transfer function sweeps in the room. Incorrect. Not this one: Acoustic benchmarking is a commissioning procedure, not the starting point for general fault troubleshooting.",
+      "text": "Option D. Run an acoustic transfer function sweep and compare it to the baseline. Incorrect. Not this one: Acoustic benchmarking is a commissioning procedure, not the starting point for general fault troubleshooting.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Option D. Run an acoustic transfer function sweep and compare it to the baseline. Incorrect. Not this one: Acoustic benchmarking is a commissioning procedure, not the starting point for general fault troubleshooting.",
       "audioPath": "./audio/narration/clips/cts-i-q1073-option-d-rationale.mp3",
       "segments": [
         {
           "label": "Option D",
-          "text": "Option D. Benchmark, Equalize, Commission; start by running automated pink noise acoustic transfer function sweeps in the room."
+          "text": "Option D. Run an acoustic transfer function sweep and compare it to the baseline."
         },
         {
           "label": "Rationale",
@@ -52095,8 +52095,8 @@
       "kind": "review",
       "label": "Final Cram question 73 review",
       "questionId": 1073,
-      "text": "Study review. The best answer is: Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms. Memorize the 3-Step Troubleshooting Process: 1. Analyze (reproduce symptom, ask what changed, check docs) -> 2. Isolate (half-split signal path, change ONE variable at a time) -> 3. Repair, Verify & Document. The source citation remains visible on screen for independent review.",
-      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms. Memorize the 3-Step Troubleshooting Process: 1. Analyze (reproduce symptom, ask what changed, check docs) -> 2. Isolate (half-split signal path, change ONE variable at a time) -> 3. Repair, Verify & Document. The source citation remains visible on screen for independent review.",
+      "text": "Study review. The best answer is: Recognize the symptom and establish what normal operation looks like. Memorize the three steps: recognize the symptom, localize the faulty function, analyze the fault. Then repair, verify full operation, and record it in the service log. The source citation remains visible on screen for independent review.",
+      "ttsText": "[clear, calm, professional instructor; measured pace; warm but precise] Study review. The best answer is: Recognize the symptom and establish what normal operation looks like. Memorize the three steps: recognize the symptom, localize the faulty function, analyze the fault. Then repair, verify full operation, and record it in the service log. The source citation remains visible on screen for independent review.",
       "audioPath": "./audio/narration/clips/cts-i-q1073-review.mp3",
       "segments": [
         {
@@ -52105,11 +52105,11 @@
         },
         {
           "label": "Best answer",
-          "text": "The best answer is: Analyze, Isolate, Repair and Verify; start by interviewing users and reproducing symptoms."
+          "text": "The best answer is: Recognize the symptom and establish what normal operation looks like."
         },
         {
           "label": "Explanation",
-          "text": "Memorize the 3-Step Troubleshooting Process: 1. Analyze (reproduce symptom, ask what changed, check docs) -> 2. Isolate (half-split signal path, change ONE variable at a time) -> 3. Repair, Verify & Document."
+          "text": "Memorize the three steps: recognize the symptom, localize the faulty function, analyze the fault. Then repair, verify full operation, and record it in the service log."
         },
         {
           "label": "Source note",
