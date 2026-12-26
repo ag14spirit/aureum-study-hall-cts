@@ -492,24 +492,24 @@
     "type": "single",
     "domain": "B",
     "task": "Coordinate with structural professionals",
-    "topic": "ADA reach ranges for side approach (15-54 in) vs forward approach (15-48 in)",
-    "prompt": "Under ADA accessibility standards, how do allowable control panel reach ranges differ between side approach and forward-only approach?",
+    "topic": "ADA unobstructed reach range for wall-mounted controls",
+    "prompt": "Under the 2010 ADA Standards, what is the unobstructed reach range for a wall-mounted control panel, whether the approach is from the front or the side?",
     "choices": [
-      "Side approach allows 250 to 1,500 mm AFF; forward approach restricts control mounting to 450 to 1,350 mm AFF",
-      "Side approach allows 400 to 1,600 mm AFF; forward approach restricts control mounting to 500 to 1,400 mm AFF",
-      "Side approach allows 380 to 1,370 mm AFF; forward approach permits 380 to 1,220 mm AFF",
-      "Side approach allows 500 to 1,800 mm AFF; forward approach restricts control mounting to 600 to 1,500 mm AFF"
+      "250 to 1,220 mm (10 to 48 in.) AFF",
+      "380 to 1,370 mm (15 to 54 in.) AFF",
+      "380 to 1,220 mm (15 to 48 in.) AFF",
+      "500 to 1,500 mm (20 to 59 in.) AFF"
     ],
     "answer": 2,
-    "explanation": "Per the ADA guidance, operator controls must sit between 380 mm (15 in.) and 1,370 mm (54 in.) AFF for a side approach, and between 380 mm (15 in.) and 1,220 mm (48 in.) AFF for a forward-only approach.",
-    "studyNote": "ADA control heights: Forward approach = 380–1,220 mm (15–48 in.); Side approach = 380–1,370 mm (15–54 in.); Wall protrusion = ≤100 mm (4 in.); Headroom = ≥2,030 mm (80 in.).",
+    "explanation": "The 2010 ADA Standards set the same unobstructed reach range for forward and side approach: 380 to 1,220 mm (15 to 48 in.) above the finished floor. The exam guide still lists 1,370 mm (54 in.) for side approach, which comes from the 1991 guidelines. Always confirm the local code.",
+    "studyNote": "ADA control heights are 380 to 1,220 mm (15 to 48 in.) for front and side reach. The exam guide still lists 54 in. for side approach. Wall protrusion is at most 100 mm (4 in.), and headroom is at least 2,030 mm (80 in.).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 185-188",
     "chapter": 9,
     "rationales": [
-      "Not this one: The minimum reach height is 380 mm (15 in.), and 1,500 mm exceeds allowable ADA side reach limits.",
-      "Not this one: ADA guidelines specify 380 mm as the lower limit and 1,370 mm (54 in.) as the maximum side reach height.",
-      "Correct: ADA guidelines allow reach heights between 380 mm (15 in.) and 1,370 mm (54 in.) AFF for side approach, and up to 1,220 mm (48 in.) AFF for forward approach.",
-      "Not this one: Maximum forward reach is capped at 1,220 mm (48 in.) AFF, and 1,800 mm is well beyond accessible reach standards."
+      "Not this one: The upper limit is right, but the lower limit is 380 mm (15 in.).",
+      "Not this one: The 1,370 mm (54 in.) side-reach limit comes from the 1991 guidelines. The 2010 Standards lowered it to 1,220 mm (48 in.).",
+      "Correct: The 2010 ADA Standards set 380 to 1,220 mm (15 to 48 in.) for an unobstructed reach from the front or the side.",
+      "Not this one: Both limits are too high for an accessible reach."
     ]
   },
   {
@@ -825,14 +825,14 @@
       "Standard breakers require three-phase neutral current to detect hazardous ground fault leakage conditions"
     ],
     "answer": 2,
-    "explanation": "Overcurrent breakers protect building wiring from overload/short-circuit fires at 15–20 A, whereas a fatal shock through a ~1 kΩ human body requires only ~120 to 230 mA; earth-leakage devices (GFCI/RCD) trip at 10–100 mA within 5–100 ms to save lives.",
-    "studyNote": "Overload breaker protects wire (15–20 A); RCD/GFCI protects people (trips at 10–100 mA in 5–100 ms; 120–230 mA across ~1 kΩ body is fatal).",
+    "explanation": "Breakers protect wiring from overload and short circuits at 15 to 20 A. A fault through a human body of about 1 kΩ draws only about 120 to 230 mA, which can be fatal. Earth-leakage devices (GFCI or RCD) trip on much smaller currents: 10 to 100 mA in the exam guide, and about 6 mA for a U.S. Class A GFCI.",
+    "studyNote": "A breaker protects the wire (15 to 20 A). A GFCI or RCD protects people: the exam guide gives 10 to 100 mA within 5 to 100 ms, and U.S. Class A GFCIs trip at about 6 mA.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 209-212",
     "chapter": 10,
     "rationales": [
       "Not this one: Circuit breakers trip on thermal overload and magnetic overcurrent, not voltage transients.",
       "Not this one: Typical human body resistance is roughly 1 kΩ under shock conditions, allowing lethal current flow.",
-      "Correct: Standard circuit breakers trip at 15–20 A to prevent wire fire; human electrocution is fatal at 120–230 mA, requiring GFCI/RCD protection.",
+      "Correct: A fault through a body of about 1 kΩ draws roughly 120 mA at 120 V or 230 mA at 230 V. That can kill, but it is far below a 15 A or 20 A trip point.",
       "Not this one: Branch breakers operate on single-phase circuits and do not depend on three-phase neutral current balance."
     ]
   },
@@ -879,13 +879,13 @@
       "Removing equipment protective bonding ground pins stops electromagnetic interference on rack PDUs"
     ],
     "answer": 1,
-    "explanation": "Daisy-chaining free-standing power strips is a code violation and overload risk, and tightly bundling high-current power cables traps heat, degrades insulation, and creates a fire hazard.",
+    "explanation": "Plugging one free-standing power strip into another can overload the first strip and is often prohibited by code. Tying power cords together traps heat and makes service harder.",
     "studyNote": "Never daisy-chain free-standing power strips, and keep high-current power cables ventilated rather than tightly bundled.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 213-216, 220",
     "chapter": 10,
     "rationales": [
       "Not this one: Connecting power strips in series violates electrical fire codes and causes branch circuit overloads.",
-      "Correct: Code prohibits daisy-chaining power strips, and tightly bundling AC mains cords traps heat, creating a fire hazard.",
+      "Correct: Daisy-chaining can overload the first strip and is often prohibited, and power cords tied together trap heat.",
       "Not this one: Wrapping mains cords in insulation causes severe thermal buildup and degrades cable insulation.",
       "Not this one: Removing ground pins defeats the fault current return path and creates a hazardous shock risk."
     ]
@@ -925,23 +925,23 @@
     "domain": "B",
     "task": "Coordinate with site or project specific professionals",
     "topic": "ANSI/AVIXA 2M-2010 and D401.01 standard guide for design and coordination",
-    "prompt": "Which AVIXA standard guide defines the four-phase project framework, deliverables, and coordination processes?",
+    "prompt": "Which publication is the standard guide for AV systems design and coordination processes, including project phases and deliverables?",
     "choices": [
-      "ANSI/AVIXA F501.01:2015 Cable Labeling Standard",
-      "ANSI/AVIXA V201.01:2021 Image System Contrast Ratio",
-      "ANSI/AVIXA F502.01:2018 Rack Building Standard",
-      "ANSI/AVIXA 2M-2010 / ANSI/AVIXA D401.01"
+      "AVIXA F501.01-2015",
+      "ANSI/AVIXA V201.01-2021",
+      "AVIXA F502.01-2018",
+      "ANSI/INFOCOMM 2M-2010"
     ],
     "answer": 3,
-    "explanation": "ANSI/AVIXA 2M-2010 (revised as ANSI/AVIXA D401.01) is the Standard Guide for Audiovisual Systems Design and Coordination Processes, defining project phases, deliverables, meetings, and the ~150-item coordination checklist.",
-    "studyNote": "D401.01 (updating 2M-2010) = Standard Guide for AV Systems Design and Coordination Processes (4 phases + 150-item checklist).",
+    "explanation": "ANSI/INFOCOMM 2M-2010 is the Standard Guide for Audiovisual Systems Design and Coordination Processes. It was revised and published as ANSI/AVIXA D401.01:2023, Documentation Requirements for Audiovisual Systems.",
+    "studyNote": "2M-2010 covers design and coordination processes. Its current version is ANSI/AVIXA D401.01:2023, Documentation Requirements for Audiovisual Systems.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, Chapter 7, & Chapter 19, pp. 31-35, 154, 388-392",
     "chapter": 7,
     "rationales": [
-      "Not this one: ANSI/AVIXA F501.01 governs cable labeling specifications, not overall project coordination processes.",
-      "Not this one: ANSI/AVIXA V201.01 standardizes Image System Contrast Ratio (ISCR) measurement and verification.",
-      "Not this one: ANSI/AVIXA F502.01 specifies physical equipment rack design and assembly practices.",
-      "Correct: ANSI/AVIXA 2M-2010 (updated as ANSI/AVIXA D401.01) defines project phases, deliverables, and coordination checklists."
+      "Not this one: F501.01 covers cable labeling.",
+      "Not this one: V201.01 covers image system contrast ratio.",
+      "Not this one: F502.01 covers rack building.",
+      "Correct: 2M-2010 is the guide to AV design and coordination processes. It has been replaced by ANSI/AVIXA D401.01:2023."
     ]
   },
   {
@@ -1143,21 +1143,21 @@
     "topic": "Downward expander hazard in live amplified sound reinforcement",
     "prompt": "Why should audio expanders generally be avoided in live amplified sound reinforcement systems?",
     "choices": [
-      "Expanders convert balanced analog microphone signals into uncompressed multi-channel digital audio",
-      "Expanders restrict total acoustic dynamic range to unity, causing audible distortion across loudspeakers",
-      "Dynamic gain expansion alters acoustic loop gain unpredictably, risking severe acoustic feedback",
-      "Expanders invert electrical polarity on connected power amplifiers, triggering thermal circuit protection"
+      "They add latency that listeners hear as a distinct echo",
+      "They limit peaks so hard that speech sounds distorted",
+      "They change gain as they work, which can cause feedback",
+      "They invert polarity, which cancels sound in the audience"
     ],
     "answer": 2,
-    "explanation": "While expanders (and companders) are useful in recording and wireless/broadcast transmission, using expanders in live sound reinforcement alters loop gain unpredictably and can trigger severe feedback.",
-    "studyNote": "Keep expanders for recording/transmission - avoid expanders in live sound reinforcement because they can trigger sudden feedback.",
+    "explanation": "A downward expander turns the gain down when the signal is quiet and restores it when the signal rises. In a live system, that moving gain changes the acoustic loop and can start feedback. The exam guide recommends expanders mainly for recording and transmission.",
+    "studyNote": "Use expanders mainly for recording and transmission. In live reinforcement, their changing gain can start feedback.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 287-289",
     "chapter": 14,
     "rationales": [
-      "Not this one: Expanders are dynamic audio processors, not analog-to-digital audio converters.",
-      "Not this one: Limiters, not expanders, restrict dynamic range; expanders increase dynamic range below threshold.",
-      "Correct: Expanders dynamically change gain based on signal level, which can destabilize acoustic loop gain in live spaces and trigger feedback.",
-      "Not this one: Signal expansion modifies dynamic amplitude; it does not invert electrical polarity or trip power supplies."
+      "Not this one: The concern is changing gain, not delay.",
+      "Not this one: Limiting peaks is the job of a limiter. A downward expander acts on quiet signals.",
+      "Correct: An expander's gain moves with the signal, so a system that was stable can suddenly feed back.",
+      "Not this one: An expander changes level. It does not invert polarity."
     ]
   },
   {
@@ -1437,24 +1437,24 @@
     "type": "single",
     "domain": "C",
     "task": "Produce final design and drawing package",
-    "topic": "Passive LC crossover networks: series bandpass vs parallel high/low-pass and notch",
-    "prompt": "How do reactive capacitors and inductors behave when combined in passive audio filter networks?",
+    "topic": "Passive LC filters: series bandpass vs parallel notch",
+    "prompt": "In a passive audio filter, how do series and parallel LC circuits behave?",
     "choices": [
-      "Capacitors and inductors maintain identical reactive impedances across all operating audio frequencies",
-      "Series LC forms bandpass filters; parallel combinations form high-pass, low-pass, or notch responses",
-      "Capacitive reactance rises with frequency, while inductive reactance falls toward zero at high frequencies",
-      "Series and parallel reactive circuits require external 240-volt AC power supplies to filter audio signals"
+      "Series LC rejects a band of frequencies; parallel LC passes a band",
+      "Series LC passes a band of frequencies; parallel LC rejects a band",
+      "Series LC passes only high frequencies; parallel LC passes only lows",
+      "Series LC and parallel LC both reduce all frequencies equally"
     ],
     "answer": 1,
-    "explanation": "Because XC falls with frequency and XL rises with frequency, their intersection defines the crossover frequency: series and parallel LC combinations form passive high-pass, low-pass, bandpass, and notch filters.",
-    "studyNote": "XC falls with f; XL rises with f. Their intersection is the crossover/resonant point used in passive crossovers and notch/bandpass filters.",
+    "explanation": "Capacitive reactance falls as frequency rises, and inductive reactance rises. In series, the two let current through only around the frequency where they are equal, which makes a bandpass filter. In parallel, they block that frequency, which makes a notch filter.",
+    "studyNote": "A capacitor alone passes highs, and an inductor alone passes lows. In series they form a bandpass filter, and in parallel a notch filter.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 207-209",
     "chapter": 10,
     "rationales": [
-      "Not this one: Capacitive reactance decreases with frequency, while inductive reactance increases with frequency.",
-      "Correct: Combining L and C creates resonant filtering: series LC circuits create bandpass filters, while parallel networks form notch or crossover slopes.",
-      "Not this one: Capacitive reactance is inversely related to frequency, and inductive reactance is directly related to frequency.",
-      "Not this one: Passive LC filter networks operate on signal power and do not require external AC mains power supplies."
+      "Not this one: This is reversed. Series LC passes a band, and parallel LC rejects one.",
+      "Correct: A series LC circuit passes current only around its crossover frequency (bandpass). A parallel LC circuit blocks it there (notch).",
+      "Not this one: A capacitor alone passes highs and an inductor alone passes lows. Combined, they act on a band.",
+      "Not this one: Reactance changes with frequency, so an LC circuit cannot treat all frequencies the same."
     ]
   },
   {
@@ -1707,24 +1707,24 @@
     "type": "single",
     "domain": "C",
     "task": "Finalize project documentation",
-    "topic": "AVIXA UX701.01 User Experience Design standard four-phase cycle",
-    "prompt": "Which AVIXA standard defines the four-phase user experience process for audiovisual control interfaces?",
+    "topic": "AVIXA UX701.01 User Experience Design",
+    "prompt": "Which AVIXA designation covers designing AV systems and control interfaces around the people who use them?",
     "choices": [
-      "ANSI/AVIXA F501.01 Cable Labeling Standard",
-      "ANSI/AVIXA S601.01 Energy Management Standard",
-      "AVIXA UX701.01 (User Experience Design for Audiovisual Systems)",
-      "ANSI/AVIXA V201.01 Image System Contrast Ratio"
+      "AVIXA F501.01",
+      "ANSI/AVIXA S601.01",
+      "AVIXA UX701.01",
+      "ANSI/AVIXA V201.01"
     ],
     "answer": 2,
-    "explanation": "AVIXA UX701.01 (User Experience Design for Audiovisual Systems) formalizes the user-centered iterative lifecycle - Understand, Plan/Specify, Produce, and Evaluate - for designing intuitive AV control interfaces.",
-    "studyNote": "UX701.01 = User Experience Design for AV Systems (4 iterative phases: Understand → Plan/Specify → Produce → Evaluate).",
+    "explanation": "AVIXA UX701.01 is User Experience Design for Audiovisual Systems. The exam guide lists it as in development. It describes a cycle of understanding users, planning or specifying, producing, and evaluating.",
+    "studyNote": "UX701.01 is User Experience Design for AV Systems, listed in the exam guide as in development. The cycle is understand, plan or specify, produce, evaluate.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15 & Appendix B, pp. 305-308, 419",
     "chapter": 15,
     "rationales": [
-      "Not this one: ANSI/AVIXA F501.01 establishes cable identification and labeling conventions.",
-      "Not this one: ANSI/AVIXA S601.01 standardizes audiovisual system energy management and monitoring.",
-      "Correct: AVIXA UX701.01 formalizes the four-phase UX design cycle: Understand, Plan/Specify, Produce, and Evaluate.",
-      "Not this one: ANSI/AVIXA V201.01 standardizes display Image System Contrast Ratio testing."
+      "Not this one: F501.01 covers cable labeling.",
+      "Not this one: S601.01 covers energy management.",
+      "Correct: UX701.01 covers user experience design for AV systems.",
+      "Not this one: V201.01 covers image system contrast ratio."
     ]
   },
   {
@@ -1843,7 +1843,7 @@
     "domain": "D",
     "task": "Verify system performance",
     "topic": "ISCR 10% failure threshold example for BDM (15:1 -> 13.5:1)",
-    "prompt": "Under a 10% tolerance rule, what reading triggers failure when verifying ISCR for a 15:1 Basic Decision-Making space?",
+    "prompt": "The exam guide allows a 10% tolerance when verifying ISCR. In a 15:1 Basic Decision Making space, which reading fails?",
     "choices": [
       "Any measurement below 10.0:1",
       "Any measurement below 12.0:1",
@@ -1851,8 +1851,8 @@
       "Any measurement below 13.5:1"
     ],
     "answer": 3,
-    "explanation": "For BDM (15:1 target), 10% of 15 is 1.5, so 15 − 1.5 = 13.5:1; per Chapter 19's worked example, any of the five viewing locations measuring below 13.5:1 (>10% below minimum) fails verification (while Chapter 5's strict V201.01 rule requires all five to meet 15:1).",
-    "studyNote": "ISCR 5 positions: nearest L/R, farthest L/R, and center. Ch 5: all 5 must meet minimum (BDM 15:1); Ch 19 worked rule: >10% below minimum (<13.5:1 for BDM) fails.",
+    "explanation": "Ten percent of 15 is 1.5, so in the exam guide's worked example any viewing location below 13.5:1 fails. ANSI/AVIXA V201.01 itself gives no such allowance: all five locations must meet 15:1.",
+    "studyNote": "Exam guide example: more than 10% below the minimum fails, so 13.5:1 is the limit for a 15:1 space. V201.01 itself requires all five locations to meet the full minimum.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5 & Chapter 19, pp. 102-105, 398-401",
     "chapter": 19,
     "rationales": [
@@ -1869,24 +1869,24 @@
     "type": "single",
     "domain": "D",
     "task": "Verify system performance",
-    "topic": "Standards hierarchy for A/V lip-sync verification (ITU-R BT.1359-1, EBU R37, ATSC IS-19)",
-    "prompt": "Which standards hierarchy establishes reference sync tolerances (+15 ms lead to −45 ms lag) for broadcast lip-sync verification?",
+    "topic": "Order of references for audio/video sync limits",
+    "prompt": "Which order of references does the exam guide give for audio/video sync (lip-sync) limits?",
     "choices": [
-      "ITU-R BT.1359-1, followed by EBU Recommendation R37, and ATSC IS-19",
-      "ANSI/AVIXA V201.01, followed by DISCAS V202.01, and S601.01",
-      "IEEE 802.11ax, followed by RFC 1918, and IANA Port Assignment List",
-      "ANSI-J-STD-710, followed by ISO 19650, and National Electrical Code"
+      "ITU-R BT.1359-1, then EBU R37, then ATSC IS-191",
+      "ANSI/AVIXA V201.01, then V202.01, then S601.01",
+      "SMPTE ST 2110, then AES67, then IEEE 1588",
+      "ANSI/J-STD-710, then ISO 19650, then the NEC"
     ],
     "answer": 0,
-    "explanation": "Chapter 19 cites ITU-R BT.1359-1, EBU Recommendation R37, and ATSC IS-19 as the authoritative reference order for audio/video lip-sync tolerances (+15 ms lead / −45 ms lag for television; +40 ms / −60 ms default).",
-    "studyNote": "Lip-sync standards reference order: (1) ITU-R BT.1359-1, (2) EBU R37, (3) ATSC IS-19. Tolerances: TV = +15 / −45 ms; Default AV = +40 / −60 ms.",
+    "explanation": "The order is ITU-R BT.1359-1, EBU R37, then ATSC IS-191, which the exam guide prints as IS-19. For television, audio may lead by at most 15 ms or lag by at most 45 ms. With no project requirement, the limits are 40 ms lead and 60 ms lag.",
+    "studyNote": "Sync references in order: ITU-R BT.1359-1, EBU R37, ATSC IS-191 (printed as IS-19 in the exam guide). Television limits are +15 and −45 ms. Default limits are +40 and −60 ms.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 401-404",
     "chapter": 19,
     "rationales": [
-      "Correct: Broadcast standards establish lip-sync tolerance via ITU-R BT.1359-1, EBU Recommendation R37, and ATSC IS-19.",
-      "Not this one: These are AVIXA standards for contrast ratio, display sizing, and energy management, not audio/video sync.",
-      "Not this one: IEEE 802.11ax and RFC 1918 govern wireless networking and IP addressing, not lip-sync tolerances.",
-      "Not this one: J-STD-710, ISO 19650, and the NEC govern drawing symbols, building information modeling (BIM), and electrical codes."
+      "Correct: The exam guide gives this order of precedence: ITU-R BT.1359-1, EBU R37, and ATSC IS-191.",
+      "Not this one: These cover contrast ratio, image size, and energy management.",
+      "Not this one: These cover media transport and clocking on IP networks, not lip-sync limits.",
+      "Not this one: These cover drawing symbols, building information, and electrical safety."
     ]
   },
   {
