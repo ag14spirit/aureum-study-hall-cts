@@ -86,6 +86,15 @@ function safeSetStorage(key: string, value: string) {
   }
 }
 
+function readHistory(key: string): AttemptSummary[] {
+  try {
+    const saved = JSON.parse(localStorage.getItem(key) ?? "[]");
+    return Array.isArray(saved) ? saved.slice(0, HISTORY_CAP) : [];
+  } catch {
+    return [];
+  }
+}
+
 function safeRemoveStorage(key: string) {
   try {
     localStorage.removeItem(key);
@@ -588,12 +597,10 @@ export default function Home() {
     const config = examConfigs[examId];
     setSavedSession(null);
     setSavedReport(null);
-    setHistory([]);
+    setHistory(readHistory(config.historyKey));
     try {
       setSavedSession(readSavedSession(localStorage, config));
       setSavedReport(readSavedReport(localStorage, config));
-      const savedHistory = JSON.parse(localStorage.getItem(config.historyKey) ?? "[]");
-      if (Array.isArray(savedHistory)) setHistory(savedHistory.slice(0, HISTORY_CAP));
     } catch {}
   }, [selectedExam]);
 
@@ -794,12 +801,13 @@ export default function Home() {
       duty: sessionDuty,
       examId: selectedExam,
     };
-    setHistory((current) => {
-      if (current.some((attempt) => attempt.id === summary.id)) return current;
-      const next = [summary, ...current].slice(0, HISTORY_CAP);
+    // Saved here, not in a state updater, so closing the page right away cannot lose the attempt.
+    const saved = readHistory(activeHistoryKey);
+    if (!saved.some((attempt) => attempt.id === summary.id)) {
+      const next = [summary, ...saved].slice(0, HISTORY_CAP);
       safeSetStorage(activeHistoryKey, JSON.stringify(next));
-      return next;
-    });
+      setHistory(next);
+    }
     const report: SavedReport = {
       examId: selectedExam,
       completedAt: summary.completedAt,
