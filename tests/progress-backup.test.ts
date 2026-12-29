@@ -258,3 +258,12 @@ test("ships every picture a question refers to, and no Markdown markers", () => 
     }
   }
 });
+
+test("CTS-I and CTS-D main banks carry no generated study tips", () => {
+  for (const examId of ["cts-i", "cts-d"] as const) {
+    for (const question of examConfigs[examId].questions) {
+      assert.equal(question.studyNote, question.explanation, `${examId} question ${question.id}`);
+      assert.doesNotMatch(JSON.stringify(question), /CTS(-[ID])? cue:|Work from the governing relationship/);
+    }
+  }
+});

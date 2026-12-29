@@ -950,12 +950,12 @@ function wrongChoiceLesson(question: BaseQuestion, choice: string, correct: stri
   return `Not this one: ${contrast}. Decisive rule: ${why}. Best answer: ${correct}.`;
 }
 
-function studyNote(question: BaseQuestion, cueLabel = "CTS cue") {
+function studyNote(question: BaseQuestion) {
   const why = cleanText(question.explanation).replace(/[.;]+$/, "");
-  return `${why}. ${cueLabel}: ${decisionCue(question)}.`;
+  return `${why}. CTS cue: ${decisionCue(question)}.`;
 }
 
-function buildRationales(question: BaseQuestion, cueLabel = "CTS cue") {
+function buildRationales(question: BaseQuestion) {
   if (!question.choices?.length) return undefined;
   const answerIndexes = question.type === "multi"
     ? ((question.answer as number[]) ?? [])
@@ -964,37 +964,41 @@ function buildRationales(question: BaseQuestion, cueLabel = "CTS cue") {
   const why = cleanText(question.explanation).replace(/[.;]+$/, "");
   return question.choices.map((choice, index) => {
     if (answerIndexes.includes(index)) {
-      return `Correct: ${why}. ${cueLabel}: ${decisionCue(question)}.`;
+      return `Correct: ${why}. CTS cue: ${decisionCue(question)}.`;
     }
     return wrongChoiceLesson(question, choice, correct, why);
   });
 }
 
-function enrichQuestion(question: BaseQuestion, applyCtsTaskMap = true, cueLabel = "CTS cue") {
+function enrichQuestion(question: BaseQuestion, applyCtsTaskMap = true) {
   const task = applyCtsTaskMap ? (taskOverrides[question.id] ?? canonicalTasks[question.task] ?? question.task) : question.task;
   const enriched = { ...question, task, topic: stripMarkup(question.topic) };
-  const note = enriched.studyNote ?? studyNote(enriched, cueLabel);
+  const note = enriched.studyNote ?? studyNote(enriched);
   return {
     ...enriched,
     studyNote: note,
     interactionRationale: enriched.choices?.length ? undefined : (enriched.interactionRationale ?? `Work from the governing relationship or dependency, not from memory alone. ${note}`),
-    rationales: enriched.rationales?.length ? enriched.rationales : buildRationales(enriched, cueLabel),
+    rationales: enriched.rationales?.length ? enriched.rationales : buildRationales(enriched),
   };
 }
 
-function normalizeAdditionalBank(rawQuestions: BaseQuestion[], cueLabel: string): BaseQuestion[] {
+function normalizeAdditionalBank(rawQuestions: BaseQuestion[]): BaseQuestion[] {
   return rawQuestions.map((question) => {
+    const explanation = cleanText(question.explanation);
+    // The explanation is the whole note: these banks carry no generated study tip.
     const changed: BaseQuestion = {
       ...question,
       prompt: cleanText(question.prompt),
-      explanation: cleanText(question.explanation),
+      explanation,
+      studyNote: explanation,
+      interactionRationale: explanation,
       choices: question.choices?.map(cleanText),
     };
     if (changed.type === "numeric" || changed.type === "order") {
-      return enrichQuestion({ ...changed, choices: undefined, answer: undefined, rationales: undefined }, false, cueLabel);
+      return enrichQuestion({ ...changed, choices: undefined, answer: undefined, rationales: undefined }, false);
     }
     if (changed.type === "multi") {
-      return enrichQuestion(changed, false, cueLabel);
+      return enrichQuestion(changed, false);
     }
     if (HOTSPOT_IDS.has(changed.id) && changed.choices && typeof changed.answer === "number") {
       const transformed: BaseQuestion = {
@@ -1008,7 +1012,7 @@ function normalizeAdditionalBank(rawQuestions: BaseQuestion[], cueLabel: string)
           : changed.choices.map((label, index) => ({ id: String(index), label, ...hotspotPositions[index] })),
         answer: String(changed.answer),
       };
-      return enrichQuestion(transformed, false, cueLabel);
+      return enrichQuestion(transformed, false);
     }
     if (CONNECT_IDS.has(changed.id) && changed.choices && typeof changed.answer === "number") {
       const transformed: BaseQuestion = {
@@ -1019,13 +1023,13 @@ function normalizeAdditionalBank(rawQuestions: BaseQuestion[], cueLabel: string)
           : `${changed.prompt} Draw the connection from the prompt node to the best destination.`,
         answer: String(changed.answer),
       };
-      return enrichQuestion(transformed, false, cueLabel);
+      return enrichQuestion(transformed, false);
     }
-    return enrichQuestion(changed, false, cueLabel);
+    return enrichQuestion(changed, false);
   });
 }
 
-function normalizeFinalCramBank(rawQuestions: BaseQuestion[], cueLabel: string): BaseQuestion[] {
+function normalizeFinalCramBank(rawQuestions: BaseQuestion[]): BaseQuestion[] {
   return rawQuestions.map((question) => enrichQuestion({
     ...question,
     collection: "final-cram",
@@ -1034,7 +1038,7 @@ function normalizeFinalCramBank(rawQuestions: BaseQuestion[], cueLabel: string):
     choices: question.choices?.map(cleanText),
     studyNote: question.studyNote && stripMarkup(question.studyNote),
     rationales: question.rationales?.map(stripMarkup),
-  }, false, cueLabel));
+  }, false));
 }
 
 const base = (parsed as BaseQuestion[]).map((question) => {
@@ -1138,9 +1142,8 @@ export async function loadExams(...examIds: ExamId[]) {
   await Promise.all(examIds.map(async (examId) => {
     if (examId === "cts" || banks[examId]) return;
     const [mastery, finalCram] = await bankFiles[examId]();
-    const cueLabel = `${examConfigs[examId].code} cue`;
-    const masteryBank = normalizeAdditionalBank(mastery.default as unknown as BaseQuestion[], cueLabel);
-    const cramBank = normalizeFinalCramBank(finalCram.default as unknown as BaseQuestion[], cueLabel);
+    const masteryBank = normalizeAdditionalBank(mastery.default as unknown as BaseQuestion[]);
+    const cramBank = normalizeFinalCramBank(finalCram.default as unknown as BaseQuestion[]);
     banks[examId] ??= { questions: masteryBank, finalCramQuestions: cramBank, allQuestions: [...masteryBank, ...cramBank] };
   }));
 }
