@@ -7,15 +7,21 @@
     "topic": "Five-step needs analysis sequence",
     "prompt": "What is the primary objective of conducting a formal needs analysis before selecting audiovisual equipment?",
     "choices": [
-      "Lock in final hardware model numbers and wholesale dealer pricing prior to stakeholder interviews",
-      "Generate detailed point-to-point conduit schedules and rack elevation drawings for architectural bidding",
-      "Complete post-integration performance verification test checklists defined by ANSI/AVIXA 10:2013 standards",
-      "Identify the activities end users must perform and define the functional descriptions of systems supporting those activities"
+      "Choose the hardware models and prices before the interviews start",
+      "Produce the conduit schedules and rack drawings for the bid",
+      "Prepare the test checklists for the finished system",
+      "Learn what users must do, and what functions support it"
     ],
     "answer": 3,
     "explanation": "A needs analysis identifies the activities end users must perform with the AV system and develops nontechnical functional descriptions before any equipment is selected.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 31-45",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This is the usual mistake: picking equipment before anyone knows what it must do.",
+      "Not this one: These belong to detailed design, after the needs are agreed.",
+      "Not this one: Verification tests are written from the design, which does not exist yet.",
+      "Correct: A needs analysis identifies the activities end users must perform with the AV system and develops nontechnical functional descriptions before any equipment is selected."
+    ]
   },
   {
     "id": 2,
@@ -28,12 +34,18 @@
       "Instruction",
       "Collaboration",
       "Sensation",
-      "Passive exploration"
+      "Exploration"
     ],
     "answer": 1,
     "explanation": "Collaboration describes an experience where participants interact with material and work together toward a common goal, whereas instruction transfers knowledge to absorbing participants.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 33-36",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Instruction passes knowledge from a teacher to people who absorb it.",
+      "Correct: Collaboration describes an experience where participants interact with material and work together toward a common goal, whereas instruction transfers knowledge to absorbing participants.",
+      "Not this one: Sensation is about the emotional or sensory effect on an audience.",
+      "Not this one: Exploration is a visitor finding things out alone, not a group building something."
+    ]
   },
   {
     "id": 3,
@@ -43,15 +55,21 @@
     "topic": "Open-ended stakeholder interview questions",
     "prompt": "Which interview question style best encourages end users to explain daily workflow frustrations and describe their operational needs?",
     "choices": [
-      "Closed-ended questions confirming specific hardware delivery dates and budget caps",
-      "Open-ended questions such as asking what they would like to see done differently or better",
-      "Directive questions steering participants toward preferred vendor displays and switchers",
-      "Leading questions assuming the existing legacy system topology must be duplicated"
+      "Closed-ended, such as \"How many seats does the room have?\"",
+      "Open-ended, such as \"What would you like to be different?\"",
+      "Directive, such as \"Wouldn't two displays work better in here?\"",
+      "Leading, such as \"You want to keep the present system, don't you?\""
     ],
     "answer": 1,
     "explanation": "Open-ended questions get stakeholders talking and reveal how they work and think, whereas closed-ended questions gather narrow facts and directive questions steer toward a predetermined solution.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 42-44",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This gets a single fact, not an account of the workday.",
+      "Correct: Open-ended questions get stakeholders talking and reveal how they work and think, whereas closed-ended questions gather narrow facts and directive questions steer toward a predetermined solution.",
+      "Not this one: This steers the person toward your answer before you have heard theirs.",
+      "Not this one: This pushes for agreement and hides the frustrations you need to hear."
+    ]
   },
   {
     "id": 4,
@@ -61,15 +79,21 @@
     "topic": "Client versus end-user distinction",
     "prompt": "Why must an AV designer interview daily end users in addition to the project client who funds the installation?",
     "choices": [
-      "End users possess legal authorization to approve structural change orders on site",
-      "Client representatives often do not know actual daily operational workflows",
-      "Interviewing operational staff replaces the contractual requirement for a program report",
-      "End users manage final sign-off for electrical submittals and conduit pathways"
+      "End users have the authority to approve changes to the contract",
+      "The client may not know how the work is done from day to day",
+      "Talking with end users takes the place of the program report",
+      "End users sign off on the electrical and conduit submittals"
     ],
     "answer": 1,
     "explanation": "The client pays for the system, while the end user operates it day to day; excluding end users risks building a system that misses real operational needs and causes dissatisfaction after handover.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 40-43",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Contract changes are approved by the client, not by the daily users.",
+      "Correct: The client pays for the system, while the end user operates it day to day; excluding end users risks building a system that misses real operational needs and causes dissatisfaction after handover.",
+      "Not this one: Interviews supply the content of the report. They do not replace it.",
+      "Not this one: The design team reviews submittals."
+    ]
   },
   {
     "id": 5,
@@ -103,15 +127,21 @@
     "topic": "Basic decision-making viewing category",
     "prompt": "A corporate training room displays spreadsheets and presentations where viewers read text without inspecting individual pixels. Which viewing category applies?",
     "choices": [
-      "Analytical decision-making (ADM)",
+      "Analytical decision-making",
       "Passive viewing",
-      "Home theater full-motion video",
-      "Basic decision-making (BDM)"
+      "Full-motion video",
+      "Basic decision-making"
     ],
     "answer": 3,
     "explanation": "Basic decision-making (BDM) covers the majority of business and educational spaces where viewers read characters, symbols, and graphics to make decisions without inspecting single-pixel details.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 92-98",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: ADM is for viewers who must resolve single pixels, as with medical images.",
+      "Not this one: These viewers must read the text to make decisions, so viewing is not passive.",
+      "Not this one: Spreadsheets and slides are mostly still content that people read.",
+      "Correct: Basic decision-making (BDM) covers the majority of business and educational spaces where viewers read characters, symbols, and graphics to make decisions without inspecting single-pixel details."
+    ]
   },
   {
     "id": 7,
@@ -121,15 +151,21 @@
     "topic": "DISCAS element height definition in BDM",
     "prompt": "Under ANSI/AVIXA V202.01 (DISCAS), what does percent element height (%EH) represent for Basic Decision-Making displays?",
     "choices": [
-      "Ratio of the screen diagonal to the finished ceiling height",
-      "Measurement of the vertical viewing angle from the closest viewer position",
-      "Luminance of the full-white test pattern divided by ambient room illuminance",
-      "Critical element height divided by total displayed image height"
+      "Image height divided by the distance to the farthest viewer",
+      "Element height divided by the diagonal of the screen",
+      "Element height divided by the height of the viewer's eyes",
+      "Element height divided by the height of the whole image"
     ],
     "answer": 3,
     "explanation": "In DISCAS BDM calculations, percent element height (%EH) is the height of the smallest critical element a viewer must read divided by the total height of the displayed image.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 95-101",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: The distance is what you find by using %EH. It is not part of %EH.",
+      "Not this one: DISCAS uses image height, not the diagonal.",
+      "Not this one: Eye height matters for sightlines, not for element size.",
+      "Correct: In DISCAS BDM calculations, percent element height (%EH) is the height of the smallest critical element a viewer must read divided by the total height of the displayed image."
+    ]
   },
   {
     "id": 8,
@@ -147,7 +183,13 @@
     "answer": 1,
     "explanation": "Words and fine detail are recognized within 10 to 20 degrees of the standard line of sight, whereas symbols reach 5 to 30 degrees and color discrimination extends to 30 to 60 degrees.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4, pp. 71-75",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: This is narrower than the real range. Words are still recognized out to 10 to 20 degrees.",
+      "Correct: Words and fine detail are recognized within 10 to 20 degrees of the standard line of sight, whereas symbols reach 5 to 30 degrees and color discrimination extends to 30 to 60 degrees.",
+      "Not this one: This is the range for telling colors apart, not for reading words.",
+      "Not this one: This far to the side, a viewer notices movement but cannot read."
+    ]
   },
   {
     "id": 9,
@@ -157,15 +199,21 @@
     "topic": "Vertical visual field eye rotation limits",
     "prompt": "Why should primary display content sit in the lower visual field rather than near the ceiling?",
     "choices": [
-      "Upward viewing reflects high-angle ambient ceiling luminaires directly into viewers",
-      "Downward eye rotation causes less fatigue than upward rotation",
-      "Seated viewers naturally maintain a line of sight 40 degrees above horizontal",
-      "Human color discrimination degrades significantly when viewing displays below horizontal eye level"
+      "Upward viewing makes colors on the display look less accurate",
+      "Looking down strains the eyes less than looking up",
+      "Seated viewers naturally look about 40 degrees above horizontal",
+      "Displays near the ceiling need a higher luminance to be read"
     ],
     "answer": 1,
     "explanation": "Optimum vertical eye rotation extends 30 degrees below and at most 25 degrees above the standard line of sight; mounting screens higher than 25 degrees above the line of sight causes viewer neck and eye strain.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4, pp. 73-77",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: Color shift depends on the display and the angle to it, not on looking up.",
+      "Correct: Optimum vertical eye rotation extends 30 degrees below and at most 25 degrees above the standard line of sight; mounting screens higher than 25 degrees above the line of sight causes viewer neck and eye strain.",
+      "Not this one: The normal line of sight is slightly below horizontal.",
+      "Not this one: Mounting height does not set the luminance a viewer needs."
+    ]
   },
   {
     "id": 10,
@@ -175,15 +223,21 @@
     "topic": "Population anthropometrics and seated eye height",
     "prompt": "Why is applying a single North American adult average seated eye height to both elementary schools and international venues an error?",
     "choices": [
-      "Elementary school media rooms do not require unobstructed sightlines to screen bottoms",
-      "ANSI/AVIXA V202.01 requires sightlines measured from standing eye height regardless of furniture",
-      "Seated eye height influences room reverberation calculations rather than physical screen elevation",
-      "Seated eye height varies by age and regional population anthropometrics"
+      "Seated eye height does not affect the sightline to a screen",
+      "DISCAS asks for the eye height of a standing viewer in all rooms",
+      "Seated eye height should be measured only from the tallest viewer",
+      "Seated eye height differs with age and between populations"
     ],
     "answer": 3,
     "explanation": "Anthropometric dimensions such as seated eye height vary across populations and age groups (such as children versus 95th-percentile adults), so sightlines must be modeled for the actual occupant population.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4, pp. 78-84",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: Eye height is where every sightline starts.",
+      "Not this one: Use the eye height for how the audience will sit or stand.",
+      "Not this one: Shorter viewers are the ones whose view is blocked first.",
+      "Correct: Anthropometric dimensions such as seated eye height vary across populations and age groups (such as children versus 95th-percentile adults), so sightlines must be modeled for the actual occupant population."
+    ]
   },
   {
     "id": 11,
@@ -193,15 +247,21 @@
     "topic": "Equivalent acoustic distance (EAD) assessment",
     "prompt": "When evaluating speech reinforcement needs for a small seminar room, what does Equivalent Acoustic Distance (EAD) measure?",
     "choices": [
-      "Maximum allowable speaker cable run before resistive line loss exceeds ten percent",
-      "Minimum physical separation distance between adjacent diversity wireless microphone antennas",
-      "Physical separation between ceiling loudspeakers and mechanical return air diffusers",
-      "The farthest distance at which an unamplified talker remains intelligible given the room's background noise level"
+      "The farthest a loudspeaker can be from the listener it serves",
+      "The closest that a microphone can be to a loudspeaker",
+      "The distance at which direct and reverberant sound are equal",
+      "The farthest a listener can be from a talker with no amplification"
     ],
     "answer": 3,
     "explanation": "Equivalent Acoustic Distance (EAD) is the maximum distance at which a talker can be clearly understood without amplification - typically around 1.2 m (4 ft) for normal voice with a 25 dB acoustic signal-to-noise ratio.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 142-146",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: That is a loudspeaker coverage question. EAD has no loudspeaker in it.",
+      "Not this one: That spacing affects feedback and is called D1 in the gain formulas.",
+      "Not this one: That is critical distance.",
+      "Correct: Equivalent Acoustic Distance (EAD) is the maximum distance at which a talker can be clearly understood without amplification - typically around 1.2 m (4 ft) for normal voice with a 25 dB acoustic signal-to-noise ratio."
+    ]
   },
   {
     "id": 12,
@@ -211,15 +271,21 @@
     "topic": "Speech reinforcement SPL and acoustic S/N targets",
     "prompt": "For a corporate lecture hall, what target sound pressure level and acoustic signal-to-noise ratio should the designer establish for speech reinforcement?",
     "choices": [
-      "50 to 55 dB SPL with a 10 dB acoustic S/N ratio",
-      "60 to 65 dB SPL with a 15 dB acoustic S/N ratio",
-      "70 to 75 dB SPL with a 25 dB acoustic S/N ratio",
-      "85 to 90 dB SPL with a 35 dB acoustic S/N ratio"
+      "50 to 55 dB SPL with 10 dB S/N",
+      "60 to 65 dB SPL with 15 dB S/N",
+      "70 to 75 dB SPL with 25 dB S/N",
+      "85 to 90 dB SPL with 35 dB S/N"
     ],
     "answer": 2,
     "explanation": "Speech reinforcement systems normally target an operating range of 70 to 75 dB SPL at listener positions and a 25 dB acoustic signal-to-noise ratio above ambient noise.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 122-128",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: This is quieter than close conversation, and noise would mask consonants.",
+      "Not this one: This is normal talking level. The 15 dB margin is too small for good intelligibility.",
+      "Correct: Speech reinforcement systems normally target an operating range of 70 to 75 dB SPL at listener positions and a 25 dB acoustic signal-to-noise ratio above ambient noise.",
+      "Not this one: This is program or music level, and tiring for speech."
+    ]
   },
   {
     "id": 13,
@@ -232,12 +298,18 @@
       "Hypercardioid",
       "Supercardioid",
       "Omnidirectional",
-      "Bidirectional figure-eight"
+      "Bidirectional"
     ],
     "answer": 2,
     "explanation": "Omnidirectional lavalier microphones pick up sound uniformly from all directions and tolerate careless placement by untrained users, whereas directional cardioid lavaliers lose the talker if aimed sideways.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 137-141",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: This narrow pattern loses the talker when the clip is a little off.",
+      "Not this one: It rejects sound from the side, so aiming still matters.",
+      "Correct: Omnidirectional lavalier microphones pick up sound uniformly from all directions and tolerate careless placement by untrained users, whereas directional cardioid lavaliers lose the talker if aimed sideways.",
+      "Not this one: It rejects sound from the sides, so a turned microphone can miss the voice."
+    ]
   },
   {
     "id": 14,
@@ -247,15 +319,21 @@
     "topic": "Streaming business-case requirement",
     "prompt": "An executive requests uncompressed UHD streaming with reserved priority bandwidth across the corporate WAN. How should the designer evaluate this request?",
     "choices": [
-      "Allocate maximum WAN port capacity immediately without coordinating with enterprise network administrators",
-      "Configure unencrypted public multicast routing across external internet gateways to bypass internal firewalls",
-      "Procure broadcast mezzanine encoders and defer network traffic negotiations until final commissioning",
-      "Require a documented business case linking reserved bandwidth to mission outcomes"
+      "Reserve the bandwidth at once, because an executive asked for it",
+      "Send the stream across the public internet to avoid the WAN limits",
+      "Buy the encoders now and settle the network traffic at commissioning",
+      "Ask for a business case that ties the bandwidth to the mission"
     ],
     "answer": 3,
     "explanation": "Requests for high QoS priority, open UDP ports, or reserved streaming bandwidth must be justified by a business case tied to mission outcomes; if none exists, a lower service target should be agreed and documented.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 345-350",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: Rank is not a reason. Other traffic on the WAN would pay for it.",
+      "Not this one: The internet offers no reserved bandwidth and adds a security risk.",
+      "Not this one: The network limits decide which encoders will work.",
+      "Correct: Requests for high QoS priority, open UDP ports, or reserved streaming bandwidth must be justified by a business case tied to mission outcomes; if none exists, a lower service target should be agreed and documented."
+    ]
   },
   {
     "id": 15,
@@ -265,15 +343,21 @@
     "topic": "Streaming needs analysis five question sets",
     "prompt": "Which five structured questioning areas must an AV designer investigate when gathering functional requirements for an enterprise streaming deployment?",
     "choices": [
-      "Conduit fill, jam ratio, bolt grade, working load, and plenum rating",
-      "Tasks, Audience, End Points, Content, and Storage",
-      "SPL weighting, RT60 decay, Sabin count, Schroeder frequency, and mass law",
-      "Wall reflectance, carpet pile, chair spacing, ceiling grid, and door hardware"
+      "Resolution, frame rate, bit depth, color space, and codec",
+      "Tasks, audience, end points, content, and storage",
+      "Routers, switches, firewalls, servers, and cabling",
+      "Budget, schedule, staffing, permits, and warranty terms"
     ],
     "answer": 1,
     "explanation": "A streaming needs analysis investigates Tasks, Audience, End Points, Content, and Storage to establish latency tolerance, concurrent viewer counts, device compatibility, ingest sources, and retention rules.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 346-349",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: These are technical settings chosen after the needs are known.",
+      "Correct: A streaming needs analysis investigates Tasks, Audience, End Points, Content, and Storage to establish latency tolerance, concurrent viewer counts, device compatibility, ingest sources, and retention rules.",
+      "Not this one: These are network parts, not questions about need.",
+      "Not this one: These are project management topics."
+    ]
   },
   {
     "id": 16,
@@ -283,15 +367,21 @@
     "topic": "Human-centered control UX Understand phase",
     "prompt": "In AVIXA's four-phase user experience (UX) framework for control interfaces, what is the primary focus of the Understand phase?",
     "choices": [
-      "Compiling master control code and loading touch-panel graphical interface layouts",
-      "Terminating RS-232, relay, and digital input-output cabling on the master processor",
-      "Researching users, operational tasks, and interaction success criteria",
-      "Evaluating five-point checkerboard contrast ratios on installed projection screens"
+      "Building the touch panel pages and the control code",
+      "Choosing the layout and writing the specification",
+      "Researching users, their tasks, and what success looks like",
+      "Testing the finished interface with the people who use it"
     ],
     "answer": 2,
     "explanation": "The four UX phases are Understand, Plan/Specify, Produce, and Evaluate; the Understand phase researches the users, stakeholders, tasks, and success criteria before any interface layout is produced.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 304-308",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: This is the Produce phase.",
+      "Not this one: This is the Plan/Specify phase.",
+      "Correct: The four UX phases are Understand, Plan/Specify, Produce, and Evaluate; the Understand phase researches the users, stakeholders, tasks, and success criteria before any interface layout is produced.",
+      "Not this one: This is the Evaluate phase."
+    ]
   },
   {
     "id": 17,
@@ -301,15 +391,21 @@
     "topic": "Control interface accessibility for visually impaired users",
     "prompt": "Stakeholders require that visually impaired instructors operate a lecture hall independently. Which control interface design decision follows?",
     "choices": [
-      "Raise all capacitive touch panels to 1600 mm above finished floor level",
-      "Invert panel background graphics from dark gray to high-contrast cyan",
-      "Lock all room controls inside the equipment rack without a lectern panel",
-      "Provide tactile buttons or accessible assistive control interfaces"
+      "Mount the touch panel higher on the wall for a clearer view",
+      "Use larger icons and high-contrast colors on the touch panel",
+      "Have a technician operate the room controls during each lecture",
+      "Provide tactile buttons or another accessible interface"
     ],
     "answer": 3,
     "explanation": "Standard flat touch screens are rarely usable by profoundly visually impaired operators, so the designer must identify accessibility needs early and provide tactile buttons or appropriate assistive interfaces.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 305-309",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: Height does not help someone who cannot see the screen, and may put it out of reach.",
+      "Not this one: This helps people with low vision, but not those who cannot see a flat screen.",
+      "Not this one: The requirement is independent operation.",
+      "Correct: Standard flat touch screens are rarely usable by profoundly visually impaired operators, so the designer must identify accessibility needs early and provide tactile buttons or appropriate assistive interfaces."
+    ]
   },
   {
     "id": 18,
@@ -320,14 +416,20 @@
     "prompt": "A client states that preventing competitors from intercepting merger discussions in the boardroom is their top priority. Which CIA triad element is prioritized?",
     "choices": [
       "Confidentiality",
-      "System Data Integrity",
-      "High System Availability",
-      "Network Access Accounting"
+      "Integrity",
+      "Availability",
+      "Accountability"
     ],
     "answer": 0,
     "explanation": "The CIA triad consists of Confidentiality (preventing unauthorized disclosure), Integrity (ensuring data is accurate and untampered), and Availability (ensuring authorized users have unimpeded access).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 369-373",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Correct: The CIA triad consists of Confidentiality (preventing unauthorized disclosure), Integrity (ensuring data is accurate and untampered), and Availability (ensuring authorized users have unimpeded access).",
+      "Not this one: Integrity means that data is accurate and has not been changed.",
+      "Not this one: Availability means that authorized users can reach the system when they need it.",
+      "Not this one: Accountability records who did what. It is not part of the CIA triad."
+    ]
   },
   {
     "id": 19,
@@ -337,15 +439,21 @@
     "topic": "Operator control room sightline and monitoring requirements",
     "prompt": "A live auditorium requires technicians to mix audio and switch cameras during events. What functional requirement governs control booth placement?",
     "choices": [
-      "Isolate operators in a basement mechanical space relying on delayed remote IP audio streams",
-      "Provide direct sightlines and accurate acoustic or electronic monitoring of the presentation space",
-      "Place the operator console directly within the primary projector beam in front of the screen",
-      "Rely on consumer wireless headsets for all stage coordination and technical communication"
+      "The operators must be out of sight so that the audience is not distracted",
+      "The operators must be able to see the stage and hear the room accurately",
+      "The operators must sit beside the equipment racks for quick repairs",
+      "The operators must work from a video feed with a short delay"
     ],
     "answer": 1,
     "explanation": "Control areas must give operators a clear view and accurate monitoring of the presentation environment, along with proper task lighting, ventilation, and reliable wired communications.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 45-48",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: A hidden position is useless if the operator cannot see or hear the event.",
+      "Correct: Control areas must give operators a clear view and accurate monitoring of the presentation environment, along with proper task lighting, ventilation, and reliable wired communications.",
+      "Not this one: Rack noise makes mixing harder, and racks can be in another room.",
+      "Not this one: A delay makes camera switching and mixing late."
+    ]
   },
   {
     "id": 20,
@@ -355,15 +463,21 @@
     "topic": "Separating justified needs from unexamined wish lists",
     "prompt": "A department head requests an 8K videowall and broadcast robotics for a small huddle room with a modest budget. How should the designer respond?",
     "choices": [
-      "Incorporate all requested hardware into construction drawings without verifying owner funding allocations",
-      "Bypass the primary client liaison and escalate budget disagreements directly to executive leadership",
-      "Separate justified functional needs from wish-list items that exceed the budget and educate the client on practical trade-offs",
-      "Substitute residential display panels during site installation without notifying project stakeholders"
+      "Draw everything as requested, and let the bids show the real cost",
+      "Go over the department head to the executives about the budget",
+      "Separate real needs from the wish list, and explain trade-offs",
+      "Quietly specify residential displays so that the wish list fits"
     ],
     "answer": 2,
     "explanation": "The designer must evaluate stakeholder wish lists critically against real functional needs and budget constraints, educating the client rather than blindly accepting unaffordable requests or bypassing contacts.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 41-46",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This wastes design time and sets up a disappointed client.",
+      "Not this one: Going around your contact damages trust.",
+      "Correct: The designer must evaluate stakeholder wish lists critically against real functional needs and budget constraints, educating the client rather than blindly accepting unaffordable requests or bypassing contacts.",
+      "Not this one: Hiding a substitution is dishonest, and the products may not suit the use."
+    ]
   },
   {
     "id": 21,
@@ -373,15 +487,21 @@
     "topic": "Benchmarking similar facilities",
     "prompt": "How does conducting a benchmarking tour of comparable AV facilities support developing a client's technology master plan?",
     "choices": [
-      "It duplicates architectural conduit lengths without requiring site surveys of new construction",
-      "It eliminates the contractual requirement for detailed specifications and functional scopes of work",
-      "It transfers legal responsibility for building code compliance to the benchmarked facility owner",
-      "It establishes a realistic shared vision and demonstrates candidate technologies in use"
+      "It replaces the site survey of the client's own building",
+      "It removes the need for a written specification and scope",
+      "It sets the budget by copying what the other owner paid",
+      "It gives everyone a shared picture of what works"
     ],
     "answer": 3,
     "explanation": "Benchmarking visits to similar facilities give the client and design team a common vocabulary and shared reference for what works well, clarifying expectations for the master plan.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 44-46",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Another building cannot tell you about this one.",
+      "Not this one: A tour informs those documents. It does not replace them.",
+      "Not this one: Prices from another project are only a rough guide.",
+      "Correct: Benchmarking visits to similar facilities give the client and design team a common vocabulary and shared reference for what works well, clarifying expectations for the master plan."
+    ]
   },
   {
     "id": 22,
@@ -391,15 +511,21 @@
     "topic": "Reviewing existing documentation and enterprise standards",
     "prompt": "In the five-step needs analysis workflow, what should the AV designer review immediately following initial stakeholder interviews?",
     "choices": [
-      "Existing architectural drawings, campus technology standards, manuals, and budget documents",
-      "Final equipment punch lists and commissioning sign-off forms from unrelated projects",
-      "Promotional marketing brochures supplied by regional hardware distribution representatives",
-      "Post-installation warranty claim logs and service ticketing histories from residential systems"
+      "Existing drawings, technology standards, manuals, and budget documents",
+      "Punch lists and sign-off forms from projects of a similar size",
+      "Product brochures from the manufacturers that the client mentioned",
+      "Test reports from the performance verification of the new system"
     ],
     "answer": 0,
     "explanation": "Step 2 of the needs analysis is reviewing existing documentation - including architectural plans, existing system manuals, organizational technology standards, and budget constraints.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 43-45",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: Step 2 of the needs analysis is reviewing existing documentation - including architectural plans, existing system manuals, organizational technology standards, and budget constraints.",
+      "Not this one: These record how other projects closed, not what this client has.",
+      "Not this one: This starts product selection before the needs are defined.",
+      "Not this one: The new system has not been designed yet."
+    ]
   },
   {
     "id": 23,
@@ -409,15 +535,21 @@
     "topic": "Evaluating owner-furnished equipment (OFE) projectors",
     "prompt": "A master plan proposes reusing existing owner-furnished (OFE) projectors in renovated rooms. What must the designer do before committing them to the design?",
     "choices": [
-      "Assume the units still deliver one hundred percent of their published datasheet lumen rating",
-      "Measure actual light output using the nine-zone ANSI lumen method",
-      "Specify high-gain rear-projection screens without verifying ambient illuminance levels",
-      "Connect power supplies to 277-volt industrial circuits to boost aging lamp illumination"
+      "Use the lumen rating from the datasheet of each projector",
+      "Measure the light output with the nine-zone ANSI method",
+      "Specify high-gain screens to make up for any lost light",
+      "Ask the users whether the image has looked bright enough"
     ],
     "answer": 1,
     "explanation": "Used or owner-furnished projectors lose brightness as lamps and optics age, so their actual output must be measured with the nine-zone ANSI method before they are specified for reuse.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 105-108",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: The datasheet describes a new unit. Lamps and optics lose light with age.",
+      "Correct: Used or owner-furnished projectors lose brightness as lamps and optics age, so their actual output must be measured with the nine-zone ANSI method before they are specified for reuse.",
+      "Not this one: Gain narrows the viewing area, and you still do not know how much light was lost.",
+      "Not this one: Eyes adapt, so opinions are a poor measure of light output."
+    ]
   },
   {
     "id": 24,
@@ -427,15 +559,21 @@
     "topic": "ANSI/AVIXA S601.01 energy management framework",
     "prompt": "Which four core pillars form the foundation of ANSI/AVIXA S601.01-2021 (Audiovisual Systems Energy Management)?",
     "choices": [
-      "Audio equalization, compression, limiting, and signal gating",
-      "User authentication, authorization, accounting, and security auditing",
+      "Design, Installation, Verification, and Service",
+      "Metering, Billing, Auditing, and Certification",
       "Documentation, Automation, Monitoring, and Reporting",
-      "Acoustic absorption, reflection, transmission, and surface diffusion"
+      "Voltage, Current, Power, and Power Factor"
     ],
     "answer": 2,
     "explanation": "ANSI/AVIXA S601.01-2021 structures audiovisual energy management around four pillars: Documentation (energy plan and diagrams), Automation (sensors and actuators for low-energy states), Monitoring, and Reporting.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 199-201",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: These are project stages, not the parts of the energy standard.",
+      "Not this one: The standard asks for monitoring and reporting, but not for billing or certification.",
+      "Correct: ANSI/AVIXA S601.01-2021 structures audiovisual energy management around four pillars: Documentation (energy plan and diagrams), Automation (sensors and actuators for low-energy states), Monitoring, and Reporting.",
+      "Not this one: These are electrical quantities that a meter reads."
+    ]
   },
   {
     "id": 25,
@@ -445,15 +583,21 @@
     "topic": "Standardizing aspect ratio and native resolution across campus",
     "prompt": "Why should an enterprise AV standard establish a consistent aspect ratio and native resolution across all shared switching infrastructure?",
     "choices": [
-      "It eliminates the requirement for HDCP content protection keys on digital source devices",
-      "It allows passive high-speed HDMI cables to run over two hundred meters without active repeaters",
-      "It doubles potential acoustic gain before feedback across interconnected conference spaces",
-      "It prevents EDID negotiation conflicts, aspect distortion, and switching blackouts"
+      "It removes the need for HDCP on protected content",
+      "It lets passive HDMI cables run for longer distances",
+      "It makes every display in the building the same size",
+      "It avoids EDID conflicts and distorted images"
     ],
     "answer": 3,
     "explanation": "Standardizing on one aspect ratio and benchmark native resolution ensures sources and displays negotiate EDID cleanly without rescaling artifacts or switching blackouts.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 266-271",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: HDCP depends on the content and devices, not on the resolution.",
+      "Not this one: Cable length depends on data rate and cable loss.",
+      "Not this one: Displays of any size can share an aspect ratio and resolution.",
+      "Correct: Standardizing on one aspect ratio and benchmark native resolution ensures sources and displays negotiate EDID cleanly without rescaling artifacts or switching blackouts."
+    ]
   },
   {
     "id": 26,
@@ -463,15 +607,21 @@
     "topic": "Planning digital video infrastructure for future 4K/HDR bandwidth",
     "prompt": "A client plans to upgrade meeting spaces from 1080p to 4K HDR and Wide Color Gamut. What infrastructure guidance should the designer provide?",
     "choices": [
-      "Specify cabling and pathway bandwidth sized for the higher data rates of 4K, HDR, and WCG now",
-      "Install standard Category 5 twisted-pair cabling because digital video degrades gracefully over distance",
-      "Standardize on legacy single-link DVI cabling to carry multichannel audio and display control",
-      "Restrict all future display purchases to four-to-three aspect ratios to minimize pixel clock rates"
+      "Install cable now that can carry the higher data rates",
+      "Keep the present cable, because digital video degrades gradually",
+      "Add HDCP to the source devices, because it lowers the data rate",
+      "Wait for 4K sources to arrive, and then test the existing cable"
     ],
     "answer": 0,
     "explanation": "Digital video suffers from the cliff effect as data rates rise with 4K, HDR, WCG, and higher frame rates; specifying adequate cable bandwidth early prevents premature infrastructure replacement.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 257-263",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Correct: Digital video suffers from the cliff effect as data rates rise with 4K, HDR, WCG, and higher frame rates; specifying adequate cable bandwidth early prevents premature infrastructure replacement.",
+      "Not this one: Digital video does not fade. It fails suddenly at the cliff.",
+      "Not this one: HDCP encrypts content. It does not reduce the data rate.",
+      "Not this one: Replacing cable after the walls are closed costs far more."
+    ]
   },
   {
     "id": 27,
@@ -481,15 +631,21 @@
     "topic": "Evaluating cloud-based vs centralized control platforms",
     "prompt": "An enterprise plans to deploy cloud-based AV control across forty branch offices. What primary operational risk must the master plan address?",
     "choices": [
-      "Cloud control processors communicate through infrared emitters and cannot interface with IP networks",
-      "Cloud or WAN outages can disrupt room operations across multiple facilities simultaneously",
-      "Centralized cloud architectures prevent automated off-site backups of system configuration files",
-      "Cloud platforms are prohibited by electrical code from interfacing with lighting and window shades"
+      "Cloud control works only with devices that have infrared ports",
+      "A cloud or WAN outage can affect rooms at many sites at once",
+      "Cloud control prevents backups of the room configurations",
+      "Cloud control cannot be used with lighting and shades"
     ],
     "answer": 1,
     "explanation": "While cloud-based control simplifies multi-site management and backup, a cloud or connectivity failure can be costly and widespread unless business continuity is planned.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 299-302",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: Cloud platforms reach devices through the IP network.",
+      "Correct: While cloud-based control simplifies multi-site management and backup, a cloud or connectivity failure can be costly and widespread unless business continuity is planned.",
+      "Not this one: Easier backup is one of the advantages of cloud control.",
+      "Not this one: It can control these through gateways, as other systems do."
+    ]
   },
   {
     "id": 28,
@@ -513,15 +669,21 @@
     "topic": "Custom-built control software maintenance risk",
     "prompt": "A client proposes developing custom open-source control software to avoid vendor lock-in. What lifecycle requirement must the designer highlight?",
     "choices": [
-      "The client must expect open-source tools to automatically update drivers without maintenance",
-      "The client must deploy open-source platforms without assigning IP addresses or network ports",
-      "The client must commit internal resources to maintain and patch code",
-      "Proprietary code guarantees compliance with ANSI/AVIXA 10:2013 performance standards without verification"
+      "The software will update its own drivers when devices change",
+      "The software will not need IP addresses or open network ports",
+      "The client must have staff to maintain, document, and patch it",
+      "The software will need a license fee for each room that uses it"
     ],
     "answer": 2,
     "explanation": "Custom-built control avoids vendor lock-in, but if the original developer leaves or open-source libraries change, the owner bears full responsibility for ongoing support, debugging, documentation, and security patching.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 300-302",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: Someone has to write, test, and install each update.",
+      "Not this one: Any networked control system needs both.",
+      "Correct: Custom-built control avoids vendor lock-in, but if the original developer leaves or open-source libraries change, the owner bears full responsibility for ongoing support, debugging, documentation, and security patching.",
+      "Not this one: License fees are typical of proprietary systems."
+    ]
   },
   {
     "id": 30,
@@ -533,13 +695,19 @@
     "choices": [
       "ITIL or COBIT",
       "DISCAS or ISCR",
-      "NTSC or PAL",
-      "TMDS or LVDS"
+      "DHCP or DNS",
+      "AES or RSA"
     ],
     "answer": 0,
     "explanation": "Organizations often govern IT and networked systems under frameworks such as ITIL or COBIT (along with ISO 27000 security standards), which dictate how networked AV devices are deployed, audited, and maintained.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 371-374",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Correct: Organizations often govern IT and networked systems under frameworks such as ITIL or COBIT (along with ISO 27000 security standards), which dictate how networked AV devices are deployed, audited, and maintained.",
+      "Not this one: These AVIXA standards cover image size and contrast.",
+      "Not this one: These are network services, not governance frameworks.",
+      "Not this one: These are encryption methods."
+    ]
   },
   {
     "id": 31,
@@ -549,15 +717,21 @@
     "topic": "Single point of failure 20-device limit in network master planning",
     "prompt": "What is the recommended maximum number of networked AV devices that should depend on any single non-redundant point of failure?",
     "choices": [
-      "No more than 20 devices",
-      "Up to 254 devices per unmanaged switch",
-      "Exactly 100 devices per daisy-chained hub",
-      "Up to 512 devices per router interface"
+      "20 devices",
+      "48 devices",
+      "100 devices",
+      "254 devices"
     ],
     "answer": 0,
     "explanation": "Best practice in AV network design is that no more than 20 devices should be affected by any single point of failure, such as a non-redundant switch or centralized processor.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 320-323",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: Best practice in AV network design is that no more than 20 devices should be affected by any single point of failure, such as a non-redundant switch or centralized processor.",
+      "Not this one: This is a common switch port count, not the guideline.",
+      "Not this one: Losing this many devices at once is far beyond the guideline.",
+      "Not this one: This is the number of usable addresses in a /24 subnet."
+    ]
   },
   {
     "id": 32,
@@ -567,15 +741,21 @@
     "topic": "Codec selection factors for enterprise master plans",
     "prompt": "When standardizing on an enterprise streaming codec, which factor must be evaluated alongside resolution, frame rate, latency, and bandwidth?",
     "choices": [
-      "Tensile yield strength of equipment rack mounting rails located in the central server room",
-      "Endpoint playback software approval policies and recurring codec licensing fees",
-      "Light reflectance value of finished carpet installed in corridors outside the production studio",
-      "Nominal voice-coil impedance of distributed 70-volt ceiling loudspeakers in adjacent spaces"
+      "Whether the codec was made by the maker of the displays",
+      "Whether IT allows the player software, and the license cost",
+      "Whether the codec was designed for use without a network",
+      "Whether the codec has the highest version number on the market"
     ],
     "answer": 1,
     "explanation": "Codec selection must account for IT policies (whether required playback software is permitted on managed endpoints), licensing costs, source/output resolution and frame rate, acceptable latency, and network bandwidth.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 12, pp. 251-254",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: Codecs are standards, and any maker can support them.",
+      "Correct: Codec selection must account for IT policies (whether required playback software is permitted on managed endpoints), licensing costs, source/output resolution and frame rate, acceptable latency, and network bandwidth.",
+      "Not this one: Streaming is done over a network.",
+      "Not this one: A newer codec is of no use if the end points cannot decode it."
+    ]
   },
   {
     "id": 33,
@@ -586,14 +766,20 @@
     "prompt": "A broadcast facility uses networked audio equipment from multiple vendors across Dante and RAVENNA platforms. Which standard bridges real-time audio?",
     "choices": [
       "AES67",
-      "RS-485",
-      "CEA-861-B",
-      "ANSI-J-STD-710"
+      "AES3",
+      "HDBaseT",
+      "MADI"
     ],
     "answer": 0,
     "explanation": "AES67 is the layer-3 audio-over-IP interoperability standard that allows high-performance digital audio transport between disparate AoIP ecosystems such as Dante and RAVENNA.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 340-342",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: AES67 is the layer-3 audio-over-IP interoperability standard that allows high-performance digital audio transport between disparate AoIP ecosystems such as Dante and RAVENNA.",
+      "Not this one: AES3 is a point-to-point digital audio connection, not networked audio.",
+      "Not this one: HDBaseT carries AV over category cable between two points.",
+      "Not this one: MADI carries many channels between two devices, but not over an IP network."
+    ]
   },
   {
     "id": 34,
@@ -603,15 +789,21 @@
     "topic": "Directory server integration for enterprise AV access control",
     "prompt": "How should an enterprise AV master plan manage administrator and technician authentication across hundreds of networked AV endpoints?",
     "choices": [
-      "Maintain a single default administrative password labeled on the inside of every lectern door",
-      "Disable endpoint authentication across dedicated AV subnets to simplify remote DSP configuration",
-      "Allow technicians to manage core devices using unencrypted Telnet sessions with guest credentials",
-      "Integrate authentication with directory servers for centralized role management"
+      "Use one strong password for all of the devices",
+      "Turn off logins on the AV network, because it is isolated",
+      "Set up separate local accounts on each of the devices",
+      "Connect the devices to the directory server, with roles"
     ],
     "answer": 3,
     "explanation": "Integrating networked AV devices with the central enterprise directory server enables role-based authorization, individual audit trails for nonrepudiation, and centralized credential revocation.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 375-379",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Not this one: Nobody can tell who used it, and one leak exposes every device.",
+      "Not this one: Isolation can fail, and staff on the inside also need limits.",
+      "Not this one: Hundreds of local accounts cannot be kept current when staff leave.",
+      "Correct: Integrating networked AV devices with the central enterprise directory server enables role-based authorization, individual audit trails for nonrepudiation, and centralized credential revocation."
+    ]
   },
   {
     "id": 35,
@@ -622,14 +814,20 @@
     "prompt": "Which AVIXA resource provides a searchable index of international audio, video, and control standards filterable by publisher and region?",
     "choices": [
       "The AV Standards Clearinghouse",
-      "The TotalTester Certification Examination Portal",
-      "The National Electrical Code Handbook Appendix",
-      "The CIE Chromaticity Reference Specification Chart"
+      "The AVIXA Certification Handbook",
+      "The National Electrical Code index",
+      "The CTS-D exam content outline"
     ],
     "answer": 0,
     "explanation": "The AV Standards Clearinghouse (Appendix C) is AVIXA's searchable database of global audiovisual and allied standards filterable by title, date, publisher, functional category, and region.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Appendix C, pp. 421-422",
-    "chapter": 21
+    "chapter": 21,
+    "rationales": [
+      "Correct: The AV Standards Clearinghouse (Appendix C) is AVIXA's searchable database of global audiovisual and allied standards filterable by title, date, publisher, functional category, and region.",
+      "Not this one: The handbook covers exam rules and applications.",
+      "Not this one: This covers one US code only.",
+      "Not this one: The outline lists exam topics, not published standards."
+    ]
   },
   {
     "id": 36,
@@ -663,15 +861,21 @@
     "topic": "Wi-Fi limitations for high-bitrate AV in master planning",
     "prompt": "A client proposes transmitting primary 4K lecture capture streams over campus Wi-Fi to reduce cabling costs. How should the designer advise the client?",
     "choices": [
-      "IEEE 802.11n Wi-Fi networks provide deterministic sub-millisecond transport for multi-gigabit video",
-      "Wi-Fi HaLow protocols eliminate the necessity of calculating network video compression bit rates",
-      "Shared airtime, interference, and range limits make Wi-Fi unreliable for critical media",
-      "Campus wireless access points guarantee zero packet loss for uncompressed broadcast production feeds"
+      "Wi-Fi gives a fixed delay, so it suits live video on any campus",
+      "Wi-Fi works well if the video is sent with no compression",
+      "Wi-Fi is shared and prone to interference, so use cable here",
+      "Wi-Fi is as reliable as cable when more access points are added"
     ],
     "answer": 2,
     "explanation": "Wi-Fi shares airtime and is vulnerable to interference and congestion, making it suitable for mobile control or light collaboration but unreliable for mission-critical, high-bitrate AV transport.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 327-329",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Delay on Wi-Fi varies, because devices share the airtime.",
+      "Not this one: Uncompressed 4K needs far more bandwidth than Wi-Fi offers.",
+      "Correct: Wi-Fi shares airtime and is vulnerable to interference and congestion, making it suitable for mobile control or light collaboration but unreliable for mission-critical, high-bitrate AV transport.",
+      "Not this one: More access points add capacity, but the airtime is still shared."
+    ]
   },
   {
     "id": 38,
@@ -681,15 +885,21 @@
     "topic": "AI voice assistant control platform risks",
     "prompt": "A client plans to use commercial cloud-based AI voice assistants as the primary control interface in executive boardrooms. What key risk must be raised?",
     "choices": [
-      "Commercial voice engines require dedicated 480-volt three-phase power feeds in conference walls",
-      "Voice assistants interface through contact closure relays rather than transport-layer network commands",
-      "Voice control processors violate ANSI/AVIXA V201.01 image contrast performance standards",
-      "Cloud voice platforms introduce confidentiality, security, and connectivity risks"
+      "Voice assistants need a separate electrical circuit in each room",
+      "Voice assistants can control only lighting and shades, not AV",
+      "Voice assistants break the AVIXA standard for image contrast",
+      "Voice platforms send room audio to an outside cloud service"
     ],
     "answer": 3,
-    "explanation": "Relying solely on cloud-based AI voice assistants raises serious confidentiality, security, platform stability, and business continuity concerns, especially in sensitive meeting environments.",
+    "explanation": "Cloud voice assistants raise confidentiality, security, and business continuity concerns. Room audio leaves the building, and control stops if the cloud service or connection fails. This matters most in sensitive meeting spaces.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 300-303",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: They use ordinary low-power devices.",
+      "Not this one: Many control systems accept voice commands for AV.",
+      "Not this one: That standard is about displays.",
+      "Correct: Cloud voice assistants raise confidentiality, security, and business continuity concerns. Room audio leaves the building, and control stops if the cloud service or connection fails. This matters most in sensitive meeting spaces."
+    ]
   },
   {
     "id": 39,
@@ -699,15 +909,21 @@
     "topic": "Unified building automation integration TR-111.01",
     "prompt": "Which AVIXA technical report guides integrating audiovisual room controls with HVAC, lighting, and Building Automation Systems (BAS)?",
     "choices": [
-      "AVIXA TR-111.01 (Unified Automation for Buildings)",
-      "ANSI/AVIXA F501.01 (Cable Labeling for Audiovisual Systems)",
-      "ANSI/AVIXA A102.01 (Audio Coverage Uniformity in Listener Areas)",
-      "ANSI/NAPM IT7.228 (Projector Illuminance Measurement Methods)"
+      "TR-111, Unified Automation for Buildings",
+      "F501.01, Cable Labeling for Audiovisual Systems",
+      "S601.01, Audiovisual Systems Energy Management",
+      "RP-C303.01, Security in Networked AV Systems"
     ],
     "answer": 0,
     "explanation": "AVIXA TR-111.01:2019 (Unified Automation for Buildings) addresses the integration of audiovisual systems with Building Automation Systems (BAS) into unified smart-building architectures.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Appendix B, pp. 417-419",
-    "chapter": 21
+    "chapter": 21,
+    "rationales": [
+      "Correct: AVIXA TR-111.01:2019 (Unified Automation for Buildings) addresses the integration of audiovisual systems with Building Automation Systems (BAS) into unified smart-building architectures.",
+      "Not this one: This covers cable labels.",
+      "Not this one: This covers the energy use of AV systems, not wider building automation.",
+      "Not this one: This covers network security."
+    ]
   },
   {
     "id": 40,
@@ -717,15 +933,21 @@
     "topic": "DCI 4K versus UHD 4K resolution distinction in client standards",
     "prompt": "A client technology standard specifies \"4K\" for both a cinema screening room and 16:9 conference rooms. What resolution difference between DCI 4K and UHD 4K must the designer address?",
     "choices": [
-      "DCI 4K uses 4:4:4 chroma subsampling, whereas UHD 4K is restricted to 4:2:0",
-      "DCI 4K is 3840 × 2160 (16:9), whereas UHD 4K is 4096 × 2160 (~17:9)",
-      "DCI 4K is 4096 × 2160 (~17:9), whereas UHD 4K is 3840 × 2160 (16:9)",
-      "DCI 4K is 4096 × 2560 (16:10), whereas UHD 4K is 3840 × 2160 (16:9)"
+      "DCI 4K is 3840 × 2160, whereas UHD is 4096 × 2160",
+      "DCI 4K is 4096 × 2304, whereas UHD is 3840 × 2160",
+      "DCI 4K is 4096 × 2160, whereas UHD is 3840 × 2160",
+      "DCI 4K is 4096 × 2160, whereas UHD is 4096 × 2304"
     ],
     "answer": 2,
     "explanation": "Native cinema DCI 4K is 4096 × 2160 (~17:9 aspect ratio), while broadcast/commercial UHD 4K is 3840 × 2160 (16:9); mixing the two causes scaling or letterboxing.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 258-261",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: These are reversed.",
+      "Not this one: 4096 × 2304 is a 16:9 shape that DCI does not use.",
+      "Correct: Native cinema DCI 4K is 4096 × 2160 (~17:9 aspect ratio), while broadcast/commercial UHD 4K is 3840 × 2160 (16:9); mixing the two causes scaling or letterboxing.",
+      "Not this one: The DCI figure is right, but UHD is 3840 pixels wide."
+    ]
   },
   {
     "id": 41,
@@ -735,15 +957,21 @@
     "topic": "Concept design / program report purpose and language",
     "prompt": "What is the primary role of the Concept Design or Program Report produced at the conclusion of the needs analysis phase?",
     "choices": [
-      "A proprietary compilation of wholesale equipment pricing discounts distributed to hardware manufacturers",
-      "A nontechnical functional description and opinion of probable cost guiding detailed design",
-      "A detailed package of schematic wiring diagrams and compiled control code for installation crews",
-      "A formal punch list sign-off certificate executed after substantial completion of construction"
+      "To list the equipment prices that each manufacturer has offered",
+      "To describe the functions and probable cost before design",
+      "To give the installers the wiring diagrams and the control code",
+      "To record that the owner has accepted the completed AV system"
     ],
     "answer": 1,
     "explanation": "The concept design/program report (also called the AV narrative or return brief) translates user needs into a nontechnical functional description and probable cost estimate, serving as the approved scope baseline before detailed engineering.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 46-50",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Prices come after the design. The report names no equipment.",
+      "Correct: The concept design/program report (also called the AV narrative or return brief) translates user needs into a nontechnical functional description and probable cost estimate, serving as the approved scope baseline before detailed engineering.",
+      "Not this one: These are produced during detailed design and installation.",
+      "Not this one: Acceptance is recorded at closeout."
+    ]
   },
   {
     "id": 42,
@@ -753,15 +981,21 @@
     "topic": "Budget terminology ladder: Opinion of Probable Cost vs Quote",
     "prompt": "Why should early project cost projections in a Program Report be designated as an 'Opinion of Probable Cost' rather than a 'Quote'?",
     "choices": [
-      "Opinions of probable cost tabulate sales tax and freight while excluding audiovisual equipment",
-      "A quote is permitted during preliminary facility walk-throughs before meeting project stakeholders",
-      "A quote is an enforceable binding offer, whereas early figures are projections",
-      "Owner budget allocations cannot be established until after physical acceptance testing finishes"
+      "An opinion covers labor only, and a quote covers equipment only",
+      "A quote can be given only by the manufacturer of the equipment",
+      "A quote is binding, and there is no design to base it on",
+      "An opinion is binding on the designer, but a quote is not binding"
     ],
     "answer": 2,
     "explanation": "Cost terminology follows a strict progression: an Opinion of Probable Cost comes before detailed design, an Estimate calculates approximate line items, and a Quote is an enforceable offer based on a completed design package.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 48-51",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Both can cover all of the costs. The difference is how firm they are.",
+      "Not this one: Integrators quote for complete systems.",
+      "Correct: Cost terminology follows a strict progression: an Opinion of Probable Cost comes before detailed design, an Estimate calculates approximate line items, and a Quote is an enforceable offer based on a completed design package.",
+      "Not this one: This is backwards. The quote is the enforceable one."
+    ]
   },
   {
     "id": 43,
@@ -771,15 +1005,21 @@
     "topic": "Confidential distribution of the Program Report",
     "prompt": "Why should distribution of the completed Concept Design / Program Report and budget recommendations be restricted to a need-to-know basis?",
     "choices": [
-      "Sharing the program narrative with project architects violates standard engineering drawing symbology",
-      "The report contains active HDCP encryption keys that expire within twenty-four hours of generation",
-      "Municipal building codes prohibit publishing functional system narratives on commercial job sites",
-      "Releasing budget targets to prospective bidding contractors compromises competitive procurement"
+      "The report holds passwords for the client's present network",
+      "Building codes do not allow descriptions of systems to be shared",
+      "The architect should not see the functions before the design is done",
+      "Bidders who know the budget could price their bids to match it"
     ],
     "answer": 3,
     "explanation": "The Concept Design / Program Report contains the owner's budget expectations and strategic priorities; letting prospective bidding vendors see it compromises competitive tendering.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 49-50",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Passwords do not belong in a program report.",
+      "Not this one: No code restricts this.",
+      "Not this one: The architect needs them early, to plan the space.",
+      "Correct: The Concept Design / Program Report contains the owner's budget expectations and strategic priorities; letting prospective bidding vendors see it compromises competitive tendering."
+    ]
   },
   {
     "id": 44,
@@ -789,15 +1029,21 @@
     "topic": "Program report infrastructure considerations section",
     "prompt": "Which allied-trade requirements must be summarized in the Infrastructure Considerations section of a comprehensive Program Report?",
     "choices": [
-      "Lighting, electrical, mechanical, acoustical, structural, architectural, telecom, and security requirements",
-      "Hexadecimal color codes, vector icons, and font styling specifications for touch-panel navigation buttons",
-      "Vehicle registration numbers, freight driver schedules, and dispatch routes of regional freight delivery carriers",
-      "Educational resumes, sales certifications, and organizational charts of regional equipment manufacturer representatives"
+      "Electrical, lighting, mechanical, structural, acoustical, and data needs",
+      "Touch panel colors, icons, page layouts, fonts, and button names",
+      "Equipment models, serial numbers, firmware versions, and IP addresses",
+      "Bidder names, bid dates, bond amounts, insurance limits, and pay terms"
     ],
     "answer": 0,
     "explanation": "A complete Program Report flags early infrastructure considerations across lighting, electrical, mechanical, acoustical, data/telecom, security, networking, structural, and architectural trades so budgets and spaces are reserved early.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 47-49",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: A complete Program Report flags early infrastructure considerations across lighting, electrical, mechanical, acoustical, data/telecom, security, networking, structural, and architectural trades so budgets and spaces are reserved early.",
+      "Not this one: These are control interface details for a later stage.",
+      "Not this one: These are recorded when the equipment is installed.",
+      "Not this one: These belong in the front-end documents for the bid."
+    ]
   },
   {
     "id": 45,
@@ -831,15 +1077,21 @@
     "topic": "Architectural vs AV definition of programming",
     "prompt": "When reviewing a Program Report with an architect, how should the designer resolve confusion over the term 'programming'?",
     "choices": [
-      "Request that architects discontinue using the term programming during schematic building design coordination meetings",
-      "Assume architectural programming refers to writing software automation scripts for motorized architectural lighting fixtures",
-      "Clarify that architects mean defining spatial needs, whereas AV professionals also mean coding",
-      "Remove all functional room space descriptions from the audiovisual technology program narrative submittal package"
+      "Ask the architect to stop using the word in project meetings",
+      "Assume that the architect means the code for lighting control",
+      "Explain that in AV it can also mean writing code",
+      "Remove the descriptions of the rooms from the program report"
     ],
     "answer": 2,
     "explanation": "In architecture, programming is the discovery phase that defines space and building requirements; in AV, programming also means software configuration of control and DSP hardware. Clarifying context prevents miscommunication.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 32-34",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: The word is standard in architecture.",
+      "Not this one: The architect means defining the spaces and their needs.",
+      "Correct: In architecture, programming is the discovery phase that defines space and building requirements; in AV, programming also means software configuration of control and DSP hardware. Clarifying context prevents miscommunication.",
+      "Not this one: The descriptions are what the architect needs."
+    ]
   },
   {
     "id": 47,
@@ -849,15 +1101,21 @@
     "topic": "Security sign-off criteria in the Program Report and SOW",
     "prompt": "When a client mandates strict security constraints, such as prohibiting non-volatile display memory, when must these requirements be documented?",
     "choices": [
-      "During post-installation commissioning walk-throughs after core hardware has been placed in racks",
-      "During preliminary verbal jobsite discussions with the electrical installation and conduit subcontractor",
-      "In the ongoing maintenance ticketing log six months following facility operational handoff",
-      "In the needs assessment and program report before detailed engineering design begins"
+      "At commissioning, when the equipment can be tested in place",
+      "At the first job site meeting with the electrical contractor",
+      "In the maintenance log, during the first six months of use",
+      "In the needs assessment and program report, before design"
     ],
     "answer": 3,
     "explanation": "Discovering security requirements at commissioning forces expensive redesign; security objectives, posture, and constraints must be documented before design sign-off and tied to statement-of-work acceptance criteria.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 369-374",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Not this one: Finding this out at commissioning can mean replacing equipment.",
+      "Not this one: By then the design is finished, and this trade does not set AV security.",
+      "Not this one: This is too late to choose compliant equipment.",
+      "Correct: Discovering security requirements at commissioning forces expensive redesign; security objectives, posture, and constraints must be documented before design sign-off and tied to statement-of-work acceptance criteria."
+    ]
   },
   {
     "id": 48,
@@ -867,15 +1125,21 @@
     "topic": "Space circulation and table clearance allowances in Program Report",
     "prompt": "What minimum clearance should be maintained between a conference table with seated participants and the nearest wall or obstruction?",
     "choices": [
-      "At least 1220 mm (48 in.) with adequate circulation space",
-      "A maximum of 300 mm (12 in.) from the wall to the chair back",
-      "Exactly 450 mm (18 in.) including wheelchair turning clearance",
-      "A minimum of 2400 mm (95 in.) for every fixed perimeter seating row"
+      "1220 mm (48 in.)",
+      "300 mm (12 in.)",
+      "750 mm (30 in.)",
+      "2400 mm (95 in.)"
     ],
     "answer": 0,
     "explanation": "Ergonomic space planning requires at least 1220 mm (48 in.) from the table edge to the nearest wall or obstruction for seated users, 750 to 900 mm for aisles, and 1.0 to 1.2 m² of circulation space per person.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4, pp. 82-86",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Correct: Ergonomic space planning requires at least 1220 mm (48 in.) from the table edge to the nearest wall or obstruction for seated users, 750 to 900 mm for aisles, and 1.0 to 1.2 m² of circulation space per person.",
+      "Not this one: A person cannot sit down in this space.",
+      "Not this one: This is near the minimum for an aisle, not for a chair plus passing space.",
+      "Not this one: This is about twice the minimum, and wastes floor area."
+    ]
   },
   {
     "id": 49,
@@ -899,15 +1163,21 @@
     "topic": "Design Development go/no-go owner milestone",
     "prompt": "Which architectural project subphase typically serves as the formal go/no-go decision milestone for the building owner?",
     "choices": [
-      "Design Development",
-      "Post-Construction Verification",
-      "Punch List Remediation",
-      "Preventive Maintenance"
+      "Design development",
+      "Conceptual design",
+      "Construction",
+      "Schematic design"
     ],
     "answer": 0,
     "explanation": "Architectural projects progress through Conceptual Design, Schematic Design, Design Development, and Construction; Design Development is commonly the owner's go/no-go milestone before construction documents are finalized.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 34-36",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: Architectural projects progress through Conceptual Design, Schematic Design, Design Development, and Construction; Design Development is commonly the owner's go/no-go milestone before construction documents are finalized.",
+      "Not this one: Costs are still too rough for a final decision.",
+      "Not this one: By this point the owner has already committed.",
+      "Not this one: This sets the general layout. The cost picture is firmer in the next stage."
+    ]
   },
   {
     "id": 51,
@@ -918,14 +1188,20 @@
     "prompt": "In the Content, Space, and Tech model, which component does the client supply as an input to the design?",
     "choices": [
       "Content",
-      "Signal routing hardware",
-      "Loudspeaker coverage angles",
-      "Rack thermal evacuation"
+      "Space",
+      "Tech",
+      "Budget"
     ],
     "answer": 0,
     "explanation": "An AV experience combines Content, Space, and Tech; the AV designer directly controls Tech and influences Space, whereas Content is provided by the client and dictates display and audio targets.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 35-38",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: An AV experience combines Content, Space, and Tech; the AV designer directly controls Tech and influences Space, whereas Content is provided by the client and dictates display and audio targets.",
+      "Not this one: The designer influences the space with the architect.",
+      "Not this one: Tech is the part the AV designer controls directly.",
+      "Not this one: The client sets the budget, but it is not one of the three parts of this model."
+    ]
   },
   {
     "id": 52,
@@ -935,15 +1211,21 @@
     "topic": "Technology programming meeting objectives",
     "prompt": "What is the primary purpose of holding formal Technology Programming meetings with the owner and design team?",
     "choices": [
-      "Terminate Category 6A patch panels and perform channel certification transmission tests",
-      "Perform automated blip-and-flash lip-sync latency tests across all installed flat displays",
-      "Inspect overhead rigging harnesses and verify structural anchor torque with calibrated tools",
-      "Understand goals, assess user sophistication, and set system priorities"
+      "To test the network cabling before the AV equipment arrives",
+      "To choose the AV integrator from the companies that sent bids",
+      "To train the owner's staff to operate the completed system",
+      "To learn the goals and set the priorities for the system"
     ],
     "answer": 3,
     "explanation": "Technology programming meetings bring the owner, stakeholders, and design team together to clarify goals, gauge user technical sophistication, and align priorities before issuing the Program Report.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 44-47",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Cable tests happen during installation.",
+      "Not this one: Selection follows the design and the bid.",
+      "Not this one: Training happens near closeout.",
+      "Correct: Technology programming meetings bring the owner, stakeholders, and design team together to clarify goals, gauge user technical sophistication, and align priorities before issuing the Program Report."
+    ]
   },
   {
     "id": 53,
@@ -954,14 +1236,20 @@
     "prompt": "A designer asks an undecided client, 'Given bright windows, would direct-view LED yield better contrast than projection?' What question type is this?",
     "choices": [
       "Directive question",
-      "Open-ended discovery question",
-      "Purely demographic question",
-      "Unstructured rhetorical question"
+      "Open-ended question",
+      "Closed-ended question",
+      "Follow-up question"
     ],
     "answer": 0,
     "explanation": "Directive questions guide or persuade the stakeholder toward a practical design direction once constraints are understood, complementing open-ended and closed-ended questions.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 42-44",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: Directive questions guide or persuade the stakeholder toward a practical design direction once constraints are understood, complementing open-ended and closed-ended questions.",
+      "Not this one: An open-ended question would let the client describe the need without a suggested answer.",
+      "Not this one: A closed-ended question asks for a fact, such as the number of windows.",
+      "Not this one: This describes when a question is asked, not its type."
+    ]
   },
   {
     "id": 54,
@@ -971,15 +1259,21 @@
     "topic": "Owner's budget definition vs provider estimate",
     "prompt": "In project documentation, what specifically defines the 'Budget' as opposed to an estimate or opinion of probable cost?",
     "choices": [
-      "An educated projection prepared by an installation technician during preliminary walks",
-      "The owner's official financial allocation dedicated to the system or facility",
-      "A published wholesale equipment list price table provided by hardware manufacturers",
-      "The total expenditure for warranty service calls billed during facility operation"
+      "The designer's early guess at what the system will cost",
+      "The amount that the owner has set aside for the system",
+      "The integrator's binding price for the finished design",
+      "The designer's line-by-line total of equipment and labor"
     ],
     "answer": 1,
     "explanation": "The Budget is the owner's financial allocation for a system, trade, or facility, which is informed by the designer's Opinion of Probable Cost or Estimate and later compared against contractor Quotes.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 49-51",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This is an opinion of probable cost.",
+      "Correct: The Budget is the owner's financial allocation for a system, trade, or facility, which is informed by the designer's Opinion of Probable Cost or Estimate and later compared against contractor Quotes.",
+      "Not this one: This is a quote.",
+      "Not this one: This is an estimate."
+    ]
   },
   {
     "id": 55,
@@ -989,15 +1283,21 @@
     "topic": "Site environment RF evaluation for equipment rooms",
     "prompt": "Why should an AV designer avoid specifying wireless control receivers inside closed metal equipment rooms?",
     "choices": [
-      "Radio waves accelerate galvanic corrosion on copper protective-earth grounding busbars",
-      "Equipment rooms are mandated by electrical code to maintain zero relative humidity",
-      "Dense RF noise and metallic shielding make wireless reception unreliable",
-      "High-frequency RF signals increase thermal heat loads of nearby audio amplifiers"
+      "Radio waves speed up corrosion on the copper ground bars",
+      "Codes do not allow radio devices inside equipment rooms",
+      "Metal and electrical noise make the reception unreliable",
+      "Radio receivers add too much heat to a closed equipment room"
     ],
     "answer": 2,
     "explanation": "Control and equipment rooms often have heavy shielding and RF noise that make Wi-Fi, Bluetooth, DECT, cellular, and handheld radios unreliable unless remote antennas are placed in the served space.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 45-47",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Radio signals at these levels do not corrode copper.",
+      "Not this one: There is no general ban. The problem is reception.",
+      "Correct: Control and equipment rooms often have heavy shielding and RF noise that make Wi-Fi, Bluetooth, DECT, cellular, and handheld radios unreliable unless remote antennas are placed in the served space.",
+      "Not this one: A receiver adds very little heat."
+    ]
   },
   {
     "id": 56,
@@ -1007,15 +1307,21 @@
     "topic": "Delivery path and elevator clearance check in site survey",
     "prompt": "Why does an iterative site survey check freight elevator and doorway dimensions before finalizing large display selections?",
     "choices": [
-      "Doorway clearances dictate the required sampling rate for multichannel digital signal processors",
-      "Freight elevator dimensions determine the primary transformer tap wattage for 70-volt ceiling speakers",
-      "Corridor ceiling heights establish the default network subnet mask for audiovisual control processors",
-      "Displays exceeding delivery clearances require modular or rollable options"
+      "The doorway width sets the viewing distance for the display",
+      "The elevator must be large enough to hold the installation crew",
+      "The corridor height sets the mounting height of the display",
+      "A display that cannot reach the room forces a different choice"
     ],
     "answer": 3,
     "explanation": "AV design is iterative; discovering physical access constraints such as small elevators or tight corridors during site review requires looping back to adjust display selection before finalizing the Program Report.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 30-33, 45",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Viewing distance comes from the content and the image size.",
+      "Not this one: The crew can make more than one trip. A display cannot be folded.",
+      "Not this one: Mounting height comes from sightlines in the room.",
+      "Correct: AV design is iterative; discovering physical access constraints such as small elevators or tight corridors during site review requires looping back to adjust display selection before finalizing the Program Report."
+    ]
   },
   {
     "id": 57,
@@ -1025,15 +1331,21 @@
     "topic": "Needs Analysis Pyramid linking tasks, applications, and functions",
     "prompt": "How does the Needs Analysis Pyramid help structure system descriptions in a Program Report?",
     "choices": [
-      "It maps foundational needs to tasks, applications, and system functions",
-      "It ranks structural fastener shear capacities from low-carbon steel to heat-treated alloy",
-      "It calculates harmonic neutral current distortion generated by non-linear power supplies",
-      "It arranges network protocols across the seven layers of the standard OSI model"
+      "It links needs to the tasks and applications that support them",
+      "It ranks the equipment options from lowest to highest in price",
+      "It shows which stakeholder has the final say in each decision",
+      "It lists the project phases in the order in which they happen"
     ],
     "answer": 0,
     "explanation": "The Needs Analysis Pyramid relates high-level user needs to system functionality by mapping the user tasks to be supported and the AV applications required to enable them.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 41-43",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: The Needs Analysis Pyramid relates high-level user needs to system functionality by mapping the user tasks to be supported and the AV applications required to enable them.",
+      "Not this one: The pyramid contains no equipment or prices.",
+      "Not this one: That is a responsibility matrix.",
+      "Not this one: That is a schedule."
+    ]
   },
   {
     "id": 58,
@@ -1043,15 +1355,21 @@
     "topic": "Maintaining client communication chain of command",
     "prompt": "When an AV designer disagrees with a facility manager's proposed scope cut, what communication protocol must be followed?",
     "choices": [
-      "Contact the corporate board of directors to challenge the facility manager's budget decision",
-      "Respect client contacts, document technical impacts, and request introductions",
-      "Direct installation subcontractors to install cut scope items and conceal labor in other trades",
-      "Suspend attendance at coordination meetings until senior management replaces the facility representative"
+      "Take the disagreement straight to the company's board",
+      "Explain the effects in writing, and work through your contact",
+      "Leave the cut item in the drawings and tell only the installer",
+      "Stop attending meetings until the decision has been reversed"
     ],
     "answer": 1,
     "explanation": "Maintaining professional trust requires respecting the client's chain of command: never bypass your designated contact, and ask for introductions when broader stakeholder alignment is needed.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 43-45",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Bypassing your contact damages the relationship.",
+      "Correct: Maintaining professional trust requires respecting the client's chain of command: never bypass your designated contact, and ask for introductions when broader stakeholder alignment is needed.",
+      "Not this one: Hiding scope is dishonest and can break the contract.",
+      "Not this one: Leaving the table hurts the project and changes nothing."
+    ]
   },
   {
     "id": 59,
@@ -1061,15 +1379,21 @@
     "topic": "Training tier identification during program planning",
     "prompt": "When establishing operational training deliverables in project documentation, which distinct stakeholder groups should receive tailored training?",
     "choices": [
-      "General contractor project managers, drywall framing crews, and concrete technicians",
-      "Corporate financial officers, leasing agents, and regional equipment sales representatives",
-      "Technical staff, help desk/support personnel, power users, casual users, and train-the-trainer participants",
-      "Commercial freight logistics handlers, warehouse staging personnel, and courier drivers"
+      "The general contractor, electrician, architect, and owner",
+      "Only the staff who asked for training during the interviews",
+      "Technical staff, help desk, power users, and casual users",
+      "All users together, so that everyone hears the same instructions"
     ],
     "answer": 2,
     "explanation": "Effective training plans segment instruction into distinct tiers - technical staff, help desk/support, power users, casual end users, and train-the-trainer - so each group learns what pertains to its role.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 406-409",
-    "chapter": 19
+    "chapter": 19,
+    "rationales": [
+      "Not this one: These are project team members, not the people who run the system.",
+      "Not this one: Others will also use the room, and will call for help.",
+      "Correct: Effective training plans segment instruction into distinct tiers - technical staff, help desk/support, power users, casual end users, and train-the-trainer - so each group learns what pertains to its role.",
+      "Not this one: One session is too deep for some and too shallow for others."
+    ]
   },
   {
     "id": 60,
@@ -1079,15 +1403,21 @@
     "topic": "Executive Summary role in the Program Report",
     "prompt": "Why does a comprehensive Program Report begin with an Executive Summary before detailing technical room requirements?",
     "choices": [
-      "It replaces architectural floor plans and reflected ceiling drawings during construction",
-      "Electrical contractors use it to calculate parallel loudspeaker circuit impedance loads",
-      "It serves as the primary narrative section distributed to competing hardware bidders",
-      "It provides leadership with a high-level overview of goals, scope, and budget"
+      "To take the place of the floor plans while the building is built",
+      "To give the electrician the loads for each of the AV circuits",
+      "To give bidders a short version of the scope and the budget",
+      "To give leaders a quick view of the goals, scope, and budget"
     ],
     "answer": 3,
     "explanation": "The Executive Summary gives senior stakeholders a concise digest of the vision, scope, and budget recommendations so leadership can approve the project direction quickly.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 47-50",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: A summary contains no drawings.",
+      "Not this one: Loads belong in the infrastructure section.",
+      "Not this one: The report should not go to bidders, because it shows the budget.",
+      "Correct: The Executive Summary gives senior stakeholders a concise digest of the vision, scope, and budget recommendations so leadership can approve the project direction quickly."
+    ]
   },
   {
     "id": 61,
