@@ -107,22 +107,22 @@
     "topic": "Viewing category classification for detailed CAD review",
     "prompt": "An engineering review room displays single-pixel architectural CAD schematics and medical imagery. Which viewing category governs this space? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "Unstructured passive viewing",
-      "Analytical decision-making (ADM)",
-      "Basic decision-making (BDM)",
-      "Standard full-motion video observation"
+      "Passive viewing",
+      "Analytical decision-making",
+      "Basic decision-making",
+      "Full-motion video"
     ],
     "answer": "1",
-    "explanation": "Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, Dense circuit diagrams, or clinical photographic inspection.",
+    "explanation": "Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, dense circuit diagrams, or clinical photographic inspection.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 91-97",
     "chapter": 5,
-    "studyNote": "Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, Dense circuit diagrams, or clinical photographic inspection. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: “Unstructured passive viewing” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, Dense circuit diagrams, or clinical photographic inspection. Best answer: Analytical decision-making (ADM).",
-      "Correct: Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, Dense circuit diagrams, or clinical photographic inspection. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: “Basic decision-making (BDM)” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, Dense circuit diagrams, or clinical photographic inspection. Best answer: Analytical decision-making (ADM).",
-      "Not this one: “Standard full-motion video observation” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, Dense circuit diagrams, or clinical photographic inspection. Best answer: Analytical decision-making (ADM)."
-    ]
+      "Not this one: Passive viewing is for content where fine detail does not matter.",
+      "Correct: Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, dense circuit diagrams, or clinical photographic inspection.",
+      "Not this one: BDM viewers read text and graphics, but they do not need every pixel.",
+      "Not this one: This covers film and video, not the inspection of single-pixel detail."
+    ],
+    "studyNote": "Analytical decision-making (ADM) applies when viewers must resolve the finest pixel-level detail, such as CAD drawings, dense circuit diagrams, or clinical photographic inspection. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 6,
@@ -975,22 +975,22 @@
     "topic": "Building Information Modeling (BIM) ISO 19650 lifecycle role",
     "prompt": "A hospital client requires AV deliverables to participate in Building Information Modeling (BIM) under ISO 19650. What is the fundamental role of BIM?",
     "choices": [
-      "Replacing electrical distribution panels with centralized high-wattage PoE network switches",
-      "Providing a shared digital asset repository supporting collaborative design and operations",
-      "Converting analog stage microphone wiring into uncompressed 24-bit pulse-code modulation streams",
-      "Generating automated room equalization filter curves based on physical wall acoustic absorption"
+      "Replacing the AV drawings with a single 3D picture of the finished room",
+      "Sharing building information for design, construction, and operation",
+      "Giving the general contractor control of the AV budget and schedule",
+      "Storing the control code and the configuration files of each room"
     ],
     "answer": 1,
-    "explanation": "Per ISO 19650:2019, BIM is a shared digital representation of a built asset that serves as a collaborative data repository from early design through construction and long-term facility operations.",
+    "explanation": "Under ISO 19650, BIM is a shared digital representation of a built asset. Teams use it from early design through construction and long-term facility operations.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 62-64",
     "chapter": 3,
-    "studyNote": "Per ISO 19650:2019, BIM is a shared digital representation of a built asset that serves as a collaborative data repository from early design through construction and long-term facility operations. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
     "rationales": [
-      "Not this one: The choice “Replacing electrical distribution panels…PoE network switches” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Per ISO 19650:2019, BIM is a shared digital representation of a built asset that serves as a collaborative data repository from early design through construction and long-term facility operations. Best answer: Providing a shared digital asset repository supporting collaborative design and operations.",
-      "Correct: Per ISO 19650:2019, BIM is a shared digital representation of a built asset that serves as a collaborative data repository from early design through construction and long-term facility operations. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
-      "Not this one: The choice “Converting analog stage microphone wiring…modulation streams” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Per ISO 19650:2019, BIM is a shared digital representation of a built asset that serves as a collaborative data repository from early design through construction and long-term facility operations. Best answer: Providing a shared digital asset repository supporting collaborative design and operations.",
-      "Not this one: The choice “Generating automated room equalization…acoustic absorption” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Per ISO 19650:2019, BIM is a shared digital representation of a built asset that serves as a collaborative data repository from early design through construction and long-term facility operations. Best answer: Providing a shared digital asset repository supporting collaborative design and operations."
-    ]
+      "Not this one: BIM holds data about the building, not only a picture.",
+      "Correct: Under ISO 19650, BIM is a shared digital representation of a built asset. Teams use it from early design through construction and long-term facility operations.",
+      "Not this one: BIM does not change who controls the budget.",
+      "Not this one: These may be linked, but this is not what BIM is for."
+    ],
+    "studyNote": "Under ISO 19650, BIM is a shared digital representation of a built asset. Teams use it from early design through construction and long-term facility operations. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths."
   },
   {
     "id": 37,
@@ -1232,24 +1232,24 @@
     "domain": "A",
     "task": "Generate and/or Review the Program Report",
     "topic": "ANSI/AVIXA D401.01 Concept Design phase boundaries",
-    "prompt": "According to ANSI/AVIXA D401.01, what activity is deliberately avoided during the initial Concept Design / Program phase?",
+    "prompt": "What should the team avoid during the Concept Design / Program phase?",
     "choices": [
-      "Interviewing operational stakeholders regarding daily communication goals, presentation formats, and meeting workflows",
-      "Focusing on specific equipment models and hardware procurement before needs, expectations, and constraints are agreed",
-      "Evaluating facility physical constraints and reviewing existing architectural drawing packages with structural engineers",
-      "Drafting an executive summary and room space-planning narrative for preliminary client and architect alignment"
+      "Interviewing the users about their goals and how they hold meetings",
+      "Choosing equipment models before the needs and limits are agreed",
+      "Studying the building drawings and the physical limits of the site",
+      "Writing a summary that the client and the architect can review"
     ],
     "answer": 1,
-    "explanation": "In ANSI/AVIXA D401.01, the Concept Design / Briefing / Program phase clarifies and documents functional needs, expectations, and constraints without jumping into specific equipment selection or procurement.",
+    "explanation": "The Concept Design / Briefing / Program phase clarifies and documents needs, expectations, and constraints. Equipment selection waits until these are agreed.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 31-35",
     "chapter": 3,
-    "studyNote": "In ANSI/AVIXA D401.01, the Concept Design / Briefing / Program phase clarifies and documents functional needs, expectations, and constraints without jumping into specific equipment selection or procurement. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
     "rationales": [
-      "Not this one: The choice “Interviewing operational stakeholders…and meeting workflows” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: In ANSI/AVIXA D401.01, the Concept Design / Briefing / Program phase clarifies and documents functional needs, expectations, and constraints without jumping into specific equipment selection or procurement. Best answer: Focusing on specific equipment models and hardware procurement before needs, expectations, and constraints are agreed.",
-      "Correct: In ANSI/AVIXA D401.01, the Concept Design / Briefing / Program phase clarifies and documents functional needs, expectations, and constraints without jumping into specific equipment selection or procurement. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
-      "Not this one: The choice “Evaluating facility physical constraints…structural engineers” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: In ANSI/AVIXA D401.01, the Concept Design / Briefing / Program phase clarifies and documents functional needs, expectations, and constraints without jumping into specific equipment selection or procurement. Best answer: Focusing on specific equipment models and hardware procurement before needs, expectations, and constraints are agreed.",
-      "Not this one: The choice “Drafting an executive summary and room…architect alignment” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: In ANSI/AVIXA D401.01, the Concept Design / Briefing / Program phase clarifies and documents functional needs, expectations, and constraints without jumping into specific equipment selection or procurement. Best answer: Focusing on specific equipment models and hardware procurement before needs, expectations, and constraints are agreed."
-    ]
+      "Not this one: These interviews are the main source for the program.",
+      "Correct: The Concept Design / Briefing / Program phase clarifies and documents needs, expectations, and constraints. Equipment selection waits until these are agreed.",
+      "Not this one: The limits of the site shape what is possible.",
+      "Not this one: A readable summary is a key part of the report."
+    ],
+    "studyNote": "The Concept Design / Briefing / Program phase clarifies and documents needs, expectations, and constraints. Equipment selection waits until these are agreed. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths."
   },
   {
     "id": 46,
@@ -1759,22 +1759,22 @@
     "topic": "CRI and correlated color temperature tolerances for video rooms",
     "prompt": "What Color Rendering Index (CRI) and color temperature tolerances should be specified for broadcast and videoconferencing luminaires?",
     "choices": [
-      "A CRI below 50 with mixed 2700 K incandescent and 6500 K fluorescent fixtures",
-      "Any luminaire delivering high lumen-per-watt efficiency regardless of spectral balance",
-      "High-pressure sodium luminaires rated at 1800 K with an approximate CRI rating near 25",
-      "A CRI of at least 80 and a correlated color temperature held within ±200 K of the display white point"
+      "CRI of 60 or more, within ±1000 K of the displays",
+      "CRI of 70 or more, with warm light on the faces only",
+      "CRI of 80 or more, at any color temperature that is on hand",
+      "CRI of 80 or more, within ±200 K of the displays"
     ],
     "answer": 3,
-    "explanation": "Accurate skin tones and camera color rendition require a minimum CRI of 60, 80 recommended for human vision, and >90 preferred for video, with all room light sources matched within ±200 K of the display white point.",
+    "explanation": "A CRI of 80 or more suits human vision, and 90 or more is better for cameras. Cameras struggle below about 60. Keep all light sources within ±200 K of the display white point.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8, pp. 165-170",
     "chapter": 8,
-    "studyNote": "Accurate skin tones and camera color rendition require a minimum CRI of 60, 80 recommended for human vision, and >90 preferred for video, with all room light sources matched within ±200 K of the display white point. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “A CRI below 50 with mixed 2700 K…fluorescent fixtures” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Accurate skin tones and camera color rendition require a minimum CRI of 60, 80 recommended for human vision, and >90 preferred for video, with all room light sources matched within ±200 K of the display white point. Best answer: A CRI of at least 80 and a correlated color temperature held within ±200 K of the display white point.",
-      "Not this one: The choice “Any luminaire delivering high…of spectral balance” relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: Accurate skin tones and camera color rendition require a minimum CRI of 60, 80 recommended for human vision, and >90 preferred for video, with all room light sources matched within ±200 K of the display white point. Best answer: A CRI of at least 80 and a correlated color temperature held within ±200 K of the display white point.",
-      "Not this one: The choice “High-pressure sodium luminaires rated at…CRI rating near 25” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Accurate skin tones and camera color rendition require a minimum CRI of 60, 80 recommended for human vision, and >90 preferred for video, with all room light sources matched within ±200 K of the display white point. Best answer: A CRI of at least 80 and a correlated color temperature held within ±200 K of the display white point.",
-      "Correct: Accurate skin tones and camera color rendition require a minimum CRI of 60, 80 recommended for human vision, and >90 preferred for video, with all room light sources matched within ±200 K of the display white point. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
-    ]
+      "Not this one: Cameras struggle at this CRI, and a 1000 K difference is easy to see.",
+      "Not this one: Mixed color temperatures give the camera two different whites.",
+      "Not this one: The CRI is acceptable, but lights that do not match upset white balance.",
+      "Correct: A CRI of 80 or more suits human vision, and 90 or more is better for cameras. Cameras struggle below about 60. Keep all light sources within ±200 K of the display white point."
+    ],
+    "studyNote": "A CRI of 80 or more suits human vision, and 90 or more is better for cameras. Cameras struggle below about 60. Keep all light sources within ±200 K of the display white point. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 66,
@@ -2093,22 +2093,22 @@
     "topic": "Structural fastener grades ISO 8.8 and ASTM/SAE Grade 5",
     "prompt": "When specifying threaded bolts for overhead structural AV rigging, what minimum mechanical grade or property class must be required?",
     "choices": [
-      "ASTM Grade 2 unrated hardware-store bolts with unmarked heads",
-      "Unthreaded aluminum blind rivets intended for architectural trim",
-      "At least ISO Property Class 8.8 or ASTM Grade 5",
-      "Non-metallic nylon machine screws designed to isolate ground loops"
+      "ISO class 4.6 or SAE Grade 2",
+      "ISO class 5.8 or SAE Grade 2",
+      "ISO class 8.8 or SAE Grade 5",
+      "ISO class 12.9 or SAE Grade 8"
     ],
     "answer": 2,
-    "explanation": "Structural AV mounts require certified high-strength fasteners - at least ISO Property Class 8.8 or ASTM/SAE Grade 5 - rather than unrated Grade 2 general hardware.",
+    "explanation": "Structural AV mounts need certified high-strength fasteners, at least ISO property class 8.8 or SAE Grade 5. Unrated or Grade 2 hardware is not suitable.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 189-192",
     "chapter": 9,
-    "studyNote": "Structural AV mounts require certified high-strength fasteners - at least ISO Property Class 8.8 or ASTM/SAE Grade 5 - rather than unrated Grade 2 general hardware. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
     "rationales": [
-      "Not this one: “ASTM Grade 2 unrated hardware-store bolts with unmarked heads” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Structural AV mounts require certified high-strength fasteners - at least ISO Property Class 8.8 or ASTM/SAE Grade 5 - rather than unrated Grade 2 general hardware. Best answer: At least ISO Property Class 8.8 or ASTM Grade 5.",
-      "Not this one: “Unthreaded aluminum blind rivets intended for architectural trim” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Structural AV mounts require certified high-strength fasteners - at least ISO Property Class 8.8 or ASTM/SAE Grade 5 - rather than unrated Grade 2 general hardware. Best answer: At least ISO Property Class 8.8 or ASTM Grade 5.",
-      "Correct: Structural AV mounts require certified high-strength fasteners - at least ISO Property Class 8.8 or ASTM/SAE Grade 5 - rather than unrated Grade 2 general hardware. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
-      "Not this one: “Non-metallic nylon machine screws designed to isolate ground loops” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Structural AV mounts require certified high-strength fasteners - at least ISO Property Class 8.8 or ASTM/SAE Grade 5 - rather than unrated Grade 2 general hardware. Best answer: At least ISO Property Class 8.8 or ASTM Grade 5."
-    ]
+      "Not this one: These are low-strength general hardware.",
+      "Not this one: Both are below the minimum for overhead mounting.",
+      "Correct: Structural AV mounts need certified high-strength fasteners, at least ISO property class 8.8 or SAE Grade 5. Unrated or Grade 2 hardware is not suitable.",
+      "Not this one: These are stronger than the minimum. They are allowed, but not required."
+    ],
+    "studyNote": "Structural AV mounts need certified high-strength fasteners, at least ISO property class 8.8 or SAE Grade 5. Unrated or Grade 2 hardware is not suitable. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths."
   },
   {
     "id": 78,
@@ -2444,19 +2444,25 @@
     "topic": "Harmonic currents and double-sized neutral conductor specification",
     "prompt": "Why must designers notify electrical engineers when AV systems concentrate switched-mode power supplies and phase-control dimmers on three-phase power? Select the correct labeled region in the diagram.",
     "choices": [
-      "Switched-mode power supplies eliminate neutral current return when phases are loaded",
-      "Third-harmonic currents sum in the neutral, requiring up to double phase capacity",
-      "Phase-control dimmers convert alternating current into 48-volt direct-current phantom power",
-      "Harmonic currents allow electricians to downsize branch-circuit overcurrent breakers by half"
+      "Harmonics cancel in the neutral, so it can be made smaller",
+      "Harmonics add in the neutral, so it may need to be larger",
+      "Harmonics raise the voltage, so breakers must be made smaller",
+      "Harmonics travel in the ground, so the neutral can be removed"
     ],
     "answer": "1",
-    "explanation": "While balanced linear loads cancel in a three-phase neutral, switched-mode supplies and phase-control dimmers create harmonic return currents that can exceed single-phase current, so common practice (and NEC 310.15(B)(4)(c)) sizes the neutral up to double phase capacity.",
+    "explanation": "Balanced linear loads cancel in a three-phase neutral. Switched-mode supplies and phase-control dimmers create third-harmonic currents that add instead, so designers often size the neutral at up to double. The NEC counts such a neutral as a current-carrying conductor. The electrical engineer makes the final decision.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 215-217",
     "chapter": 10,
+    "rationales": [
+      "Not this one: Balanced linear loads cancel. Third harmonics add.",
+      "Correct: Balanced linear loads cancel in a three-phase neutral. Switched-mode supplies and phase-control dimmers create third-harmonic currents that add instead, so designers often size the neutral at up to double. The NEC counts such a neutral as a current-carrying conductor. The electrical engineer makes the final decision.",
+      "Not this one: The problem is current in the neutral.",
+      "Not this one: The neutral carries them, and it cannot be removed."
+    ],
     "hotspots": [
       {
         "id": "0",
-        "label": "Switched-mode power supplies eliminate neutral current return when phases are loaded",
+        "label": "Harmonics cancel in the neutral, so it can be made smaller",
         "x": 5,
         "y": 12,
         "w": 42,
@@ -2464,7 +2470,7 @@
       },
       {
         "id": "1",
-        "label": "Third-harmonic currents sum in the neutral, requiring up to double phase capacity",
+        "label": "Harmonics add in the neutral, so it may need to be larger",
         "x": 53,
         "y": 12,
         "w": 42,
@@ -2472,7 +2478,7 @@
       },
       {
         "id": "2",
-        "label": "Phase-control dimmers convert alternating current into 48-volt direct-current phantom power",
+        "label": "Harmonics raise the voltage, so breakers must be made smaller",
         "x": 5,
         "y": 56,
         "w": 42,
@@ -2480,20 +2486,14 @@
       },
       {
         "id": "3",
-        "label": "Harmonic currents allow electricians to downsize branch-circuit overcurrent breakers by half",
+        "label": "Harmonics travel in the ground, so the neutral can be removed",
         "x": 53,
         "y": 56,
         "w": 42,
         "h": 32
       }
     ],
-    "studyNote": "While balanced linear loads cancel in a three-phase neutral, switched-mode supplies and phase-control dimmers create harmonic return currents that can exceed single-phase current, so common practice (and NEC 310.15(B)(4)(c)) sizes the neutral up to double phase capacity. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
-    "rationales": [
-      "Not this one: The choice “Switched-mode power supplies eliminate…phases are loaded” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: While balanced linear loads cancel in a three-phase neutral, switched-mode supplies and phase-control dimmers create harmonic return currents that can exceed single-phase current, so common practice (and NEC 310.15(B)(4)(c)) sizes the neutral up to double phase capacity. Best answer: Third-harmonic currents sum in the neutral, requiring up to double phase capacity.",
-      "Correct: While balanced linear loads cancel in a three-phase neutral, switched-mode supplies and phase-control dimmers create harmonic return currents that can exceed single-phase current, so common practice (and NEC 310.15(B)(4)(c)) sizes the neutral up to double phase capacity. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
-      "Not this one: The choice “Phase-control dimmers convert alternating…phantom power” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: While balanced linear loads cancel in a three-phase neutral, switched-mode supplies and phase-control dimmers create harmonic return currents that can exceed single-phase current, so common practice (and NEC 310.15(B)(4)(c)) sizes the neutral up to double phase capacity. Best answer: Third-harmonic currents sum in the neutral, requiring up to double phase capacity.",
-      "Not this one: The choice “Harmonic currents allow electricians to…breakers by half” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: While balanced linear loads cancel in a three-phase neutral, switched-mode supplies and phase-control dimmers create harmonic return currents that can exceed single-phase current, so common practice (and NEC 310.15(B)(4)(c)) sizes the neutral up to double phase capacity. Best answer: Third-harmonic currents sum in the neutral, requiring up to double phase capacity."
-    ]
+    "studyNote": "Balanced linear loads cancel in a three-phase neutral. Switched-mode supplies and phase-control dimmers create third-harmonic currents that add instead, so designers often size the neutral at up to double. The NEC counts such a neutral as a current-carrying conductor. The electrical engineer makes the final decision. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority."
   },
   {
     "id": 92,
@@ -2503,22 +2503,22 @@
     "topic": "Avoiding ambiguous IEEE Std 1100 power and grounding slang",
     "prompt": "Under IEEE Std 1100, why should AV designers avoid writing terms like 'clean power' or 'dirty ground' in electrical specifications?",
     "choices": [
-      "IEEE Std 1100 requires electrical specifications to be written in hexadecimal machine code formats",
-      "Commercial electricians are legally barred by electrical codes from installing isolated-ground outlets",
-      "Ambiguous slang causes confusion; precise terms like signal or safety ground are required",
-      "The term clean power refers to industrial motor branch circuits operating at 480 volts three-phase"
+      "Because these terms may be used only by a licensed electrician",
+      "Because these terms apply only to circuits above 480 volts",
+      "Because people read them in different ways, so use exact terms",
+      "Because these terms are trademarks of the power equipment makers"
     ],
     "answer": 2,
-    "explanation": "IEEE Std 1100-2005 explicitly discourages undefined jargon like 'clean power' or 'dirty ground' because engineers and electricians interpret them differently; always specify the exact grounding system and区分 signal, supply, and safety ground.",
+    "explanation": "IEEE Std 1100-2005 discourages undefined terms such as \"clean power\" or \"dirty ground\", because engineers and electricians interpret them differently. Name the exact system: signal ground, supply ground, or safety ground.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 211-214",
     "chapter": 10,
-    "studyNote": "IEEE Std 1100-2005 explicitly discourages undefined jargon like 'clean power' or 'dirty ground' because engineers and electricians interpret them differently; always specify the exact grounding system and区分 signal, supply, and safety ground. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
     "rationales": [
-      "Not this one: The choice “IEEE Std 1100 requires electrical…machine code formats” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: IEEE Std 1100-2005 explicitly discourages undefined jargon like 'clean power' or 'dirty ground' because engineers and electricians interpret them differently; always specify the exact grounding system and区分 signal, supply, and safety ground. Best answer: Ambiguous slang causes confusion; precise terms like signal or safety ground are required.",
-      "Not this one: The choice “Commercial electricians are legally barred…outlets” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: IEEE Std 1100-2005 explicitly discourages undefined jargon like 'clean power' or 'dirty ground' because engineers and electricians interpret them differently; always specify the exact grounding system and区分 signal, supply, and safety ground. Best answer: Ambiguous slang causes confusion; precise terms like signal or safety ground are required.",
-      "Correct: IEEE Std 1100-2005 explicitly discourages undefined jargon like 'clean power' or 'dirty ground' because engineers and electricians interpret them differently; always specify the exact grounding system and区分 signal, supply, and safety ground. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
-      "Not this one: The choice “The term clean power refers to industrial…480 volts three-phase” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: IEEE Std 1100-2005 explicitly discourages undefined jargon like 'clean power' or 'dirty ground' because engineers and electricians interpret them differently; always specify the exact grounding system and区分 signal, supply, and safety ground. Best answer: Ambiguous slang causes confusion; precise terms like signal or safety ground are required."
-    ]
+      "Not this one: Nobody is licensed to use slang.",
+      "Not this one: They have no fixed meaning at any voltage.",
+      "Correct: IEEE Std 1100-2005 discourages undefined terms such as \"clean power\" or \"dirty ground\", because engineers and electricians interpret them differently. Name the exact system: signal ground, supply ground, or safety ground.",
+      "Not this one: They are informal words, not trademarks."
+    ],
+    "studyNote": "IEEE Std 1100-2005 discourages undefined terms such as \"clean power\" or \"dirty ground\", because engineers and electricians interpret them differently. Name the exact system: signal ground, supply ground, or safety ground. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths."
   },
   {
     "id": 93,
@@ -3390,22 +3390,22 @@
     "topic": "Fire suppression systems (wet, dry, chemical, hypoxic) in AV rooms",
     "prompt": "When coordinating fire suppression for an AV equipment room, what operational risk is associated with hypoxic systems?",
     "choices": [
-      "High-pressure water discharge causes physical shock to sensitive optical components",
-      "Chemical residue coats printed circuit boards, preventing subsequent electronic repair",
-      "Reduced oxygen levels present physiological risks that require safety management",
-      "Rapid temperature drops from gas expansion induce condensation on rack equipment"
+      "They release water that ruins the electronics in the racks",
+      "They leave a chemical powder on the circuit boards",
+      "They hold oxygen at a level that can affect people",
+      "They cool the room so fast that water forms on the racks"
     ],
     "answer": 2,
-    "explanation": "Wet and dry pipe systems protect life and structure but destroy electronics; chemical clean-agent/CO2 systems protect electronics but pose asphyxiation hazards, and hypoxic systems hold oxygen at 10–14% continuously.",
+    "explanation": "Sprinklers protect life and the building but damage electronics. Clean-agent and CO2 systems spare electronics, and CO2 can suffocate people. Hypoxic systems hold oxygen low all the time. The exam guide says 10 to 14%, and commercial systems are commonly near 15%. Use the fire engineer's figure.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 191-193",
     "chapter": 9,
-    "studyNote": "Wet and dry pipe systems protect life and structure but destroy electronics; chemical clean-agent/CO2 systems protect electronics but pose asphyxiation hazards, and hypoxic systems hold oxygen at 10–14% continuously. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
     "rationales": [
-      "Not this one: The choice “High-pressure water discharge causes…optical components” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Wet and dry pipe systems protect life and structure but destroy electronics; chemical clean-agent/CO2 systems protect electronics but pose asphyxiation hazards, and hypoxic systems hold oxygen at 10–14% continuously. Best answer: Reduced oxygen levels present physiological risks that require safety management.",
-      "Not this one: The choice “Chemical residue coats printed circuit…electronic repair” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Wet and dry pipe systems protect life and structure but destroy electronics; chemical clean-agent/CO2 systems protect electronics but pose asphyxiation hazards, and hypoxic systems hold oxygen at 10–14% continuously. Best answer: Reduced oxygen levels present physiological risks that require safety management.",
-      "Correct: Wet and dry pipe systems protect life and structure but destroy electronics; chemical clean-agent/CO2 systems protect electronics but pose asphyxiation hazards, and hypoxic systems hold oxygen at 10–14% continuously. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
-      "Not this one: The choice “Rapid temperature drops from gas expansion…on rack equipment” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Wet and dry pipe systems protect life and structure but destroy electronics; chemical clean-agent/CO2 systems protect electronics but pose asphyxiation hazards, and hypoxic systems hold oxygen at 10–14% continuously. Best answer: Reduced oxygen levels present physiological risks that require safety management."
-    ]
+      "Not this one: This describes sprinklers.",
+      "Not this one: This describes dry-chemical extinguishers.",
+      "Correct: Sprinklers protect life and the building but damage electronics. Clean-agent and CO2 systems spare electronics, and CO2 can suffocate people. Hypoxic systems hold oxygen low all the time. The exam guide says 10 to 14%, and commercial systems are commonly near 15%. Use the fire engineer's figure.",
+      "Not this one: They do not release cold gas in a burst."
+    ],
+    "studyNote": "Sprinklers protect life and the building but damage electronics. Clean-agent and CO2 systems spare electronics, and CO2 can suffocate people. Hypoxic systems hold oxygen low all the time. The exam guide says 10 to 14%, and commercial systems are commonly near 15%. Use the fire engineer's figure. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths."
   },
   {
     "id": 126,
@@ -3465,22 +3465,22 @@
     "topic": "Prohibiting three-to-two-pin ground-lifting 'widowmaker' adapters",
     "prompt": "Why do electrical safety standards strictly prohibit using three-to-two-pin ground-lifting adapters on AV equipment?",
     "choices": [
-      "Lifting the pin causes digital video displays to drop high-bandwidth HDCP authentication",
-      "Ground adapters increase source line impedance, causing power supply transformers to saturate",
-      "Two-prong adapters convert single-phase alternating current into unbalanced three-phase feeds",
-      "Lifting safety earth eliminates the fault path, creating lethal chassis shock hazards"
+      "The adapter blocks HDCP, so the display loses its picture",
+      "The adapter raises the line voltage, so power supplies overheat",
+      "The adapter reverses the hot and neutral, so breakers do not trip",
+      "The adapter removes the fault path, which can be fatal"
     ],
     "answer": 3,
-    "explanation": "A ground-lifting adapter defeats the protective-earth safety ground; if an earth fault occurs in any connected device, accessible metal chassis and audio shields can rise to lethal mains potential (where 120–230 mA can be fatal).",
+    "explanation": "A ground-lifting adapter defeats the protective earth. If a fault occurs in any connected device, the metal chassis and the audio shields can rise to mains voltage, and a shock can be fatal.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 209-213",
     "chapter": 10,
-    "studyNote": "A ground-lifting adapter defeats the protective-earth safety ground; if an earth fault occurs in any connected device, accessible metal chassis and audio shields can rise to lethal mains potential (where 120–230 mA can be fatal). CTS-D cue: keep quantity, unit, conductor role, and protective function separate; safety rules override convenience.",
     "rationales": [
-      "Not this one: The choice “Lifting the pin causes digital video…HDCP authentication” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: A ground-lifting adapter defeats the protective-earth safety ground; if an earth fault occurs in any connected device, accessible metal chassis and audio shields can rise to lethal mains potential (where 120–230 mA can be fatal). Best answer: Lifting safety earth eliminates the fault path, creating lethal chassis shock hazards.",
-      "Not this one: The choice “Ground adapters increase source line…to saturate” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: A ground-lifting adapter defeats the protective-earth safety ground; if an earth fault occurs in any connected device, accessible metal chassis and audio shields can rise to lethal mains potential (where 120–230 mA can be fatal). Best answer: Lifting safety earth eliminates the fault path, creating lethal chassis shock hazards.",
-      "Not this one: The choice “Two-prong adapters convert single-phase…three-phase feeds” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: A ground-lifting adapter defeats the protective-earth safety ground; if an earth fault occurs in any connected device, accessible metal chassis and audio shields can rise to lethal mains potential (where 120–230 mA can be fatal). Best answer: Lifting safety earth eliminates the fault path, creating lethal chassis shock hazards.",
-      "Correct: A ground-lifting adapter defeats the protective-earth safety ground; if an earth fault occurs in any connected device, accessible metal chassis and audio shields can rise to lethal mains potential (where 120–230 mA can be fatal). CTS-D cue: keep quantity, unit, conductor role, and protective function separate; safety rules override convenience."
-    ]
+      "Not this one: HDCP travels in the signal cable.",
+      "Not this one: It does not change the voltage.",
+      "Not this one: The polarity stays the same. The ground is what is lost.",
+      "Correct: A ground-lifting adapter defeats the protective earth. If a fault occurs in any connected device, the metal chassis and the audio shields can rise to mains voltage, and a shock can be fatal."
+    ],
+    "studyNote": "A ground-lifting adapter defeats the protective earth. If a fault occurs in any connected device, the metal chassis and the audio shields can rise to mains voltage, and a shock can be fatal. CTS-D cue: keep quantity, unit, conductor role, and protective function separate; safety rules override convenience."
   },
   {
     "id": 129,
@@ -3698,24 +3698,24 @@
     "domain": "B",
     "task": "Coordinate with site or project specific professionals",
     "topic": "ANSI/AVIXA D401.01 checklist Activity Codes and sign-off roles",
-    "prompt": "In the ANSI/AVIXA D401.01 checklist, what do Responsible Party and Accepted By establish?",
+    "prompt": "On the D401.01 checklist described in the CTS-D exam guide, what do \"Responsible Party\" and \"Accepted By\" mean?",
     "choices": [
-      "Responsible Party identifies the equipment vendor, while Accepted By names the shipping carrier",
-      "Responsible Party assigns task execution, while Accepted By names the verifying entity",
-      "Responsible Party designates the facility owner, while Accepted By names the local code inspector",
-      "Responsible Party identifies the site foreman, while Accepted By names the electrical subcontractor"
+      "Who supplied the equipment, and who received the delivery",
+      "Who does the task, and who confirms that it is complete",
+      "Who owns the building, and who inspects it for the code",
+      "Who pays for the task, and who sends the invoice"
     ],
     "answer": 1,
-    "explanation": "The D401.01 checklist tracks applicability, consideration, and completion across ~150 items using Activity Codes (D, C, T, M, O, NA), assigning a contracted Responsible Party and an authorized Accepted By verifier.",
+    "explanation": "Each line on the checklist has an activity code, a Responsible Party who does the work, and an Accepted By party who signs for it. The published standard, D401.01:2023, uses a responsibility assignment matrix instead: Responsible, Accountable, Consulted, and Informed.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 388-392",
     "chapter": 19,
-    "studyNote": "The D401.01 checklist tracks applicability, consideration, and completion across ~150 items using Activity Codes (D, C, T, M, O, NA), assigning a contracted Responsible Party and an authorized Accepted By verifier. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “Responsible Party identifies the equipment…the shipping carrier” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The D401.01 checklist tracks applicability, consideration, and completion across ~150 items using Activity Codes (D, C, T, M, O, NA), assigning a contracted Responsible Party and an authorized Accepted By verifier. Best answer: Responsible Party assigns task execution, while Accepted By names the verifying entity.",
-      "Correct: The D401.01 checklist tracks applicability, consideration, and completion across ~150 items using Activity Codes (D, C, T, M, O, NA), assigning a contracted Responsible Party and an authorized Accepted By verifier. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “Responsible Party designates the facility…local code inspector” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The D401.01 checklist tracks applicability, consideration, and completion across ~150 items using Activity Codes (D, C, T, M, O, NA), assigning a contracted Responsible Party and an authorized Accepted By verifier. Best answer: Responsible Party assigns task execution, while Accepted By names the verifying entity.",
-      "Not this one: The choice “Responsible Party identifies the site…subcontractor” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The D401.01 checklist tracks applicability, consideration, and completion across ~150 items using Activity Codes (D, C, T, M, O, NA), assigning a contracted Responsible Party and an authorized Accepted By verifier. Best answer: Responsible Party assigns task execution, while Accepted By names the verifying entity."
-    ]
+      "Not this one: These would be shipping records.",
+      "Correct: Each line on the checklist has an activity code, a Responsible Party who does the work, and an Accepted By party who signs for it. The published standard, D401.01:2023, uses a responsibility assignment matrix instead: Responsible, Accountable, Consulted, and Informed.",
+      "Not this one: The checklist covers AV project tasks.",
+      "Not this one: Payment is handled in the contract."
+    ],
+    "studyNote": "Each line on the checklist has an activity code, a Responsible Party who does the work, and an Accepted By party who signs for it. The published standard, D401.01:2023, uses a responsibility assignment matrix instead: Responsible, Accountable, Consulted, and Informed. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 139,
@@ -4784,24 +4784,24 @@
     "domain": "C",
     "task": "Revise conceptual design to be compatible with site conditions and/or A&E drawing package",
     "topic": "Minimum Task Lighting Calculation from Projector Lumens",
-    "prompt": "A conceptual projection design delivers 4,500 lumens (LP = 4,500) onto a 6 m² unity-gain screen (A = 6 m²). Using the AVIXA Minimum Task Lighting formula Light_Min = (LP ÷ A) ÷ 3, what is the minimum room task lighting?",
+    "prompt": "A projector delivers 4,500 lumens (LP) onto a 6 m² screen (A). The screen gain (SG) is 1.0, and the derating factor (DR) is 0.75. Using minimum task light = [(LP ÷ A) × SG × DR] ÷ 3, what is the minimum task lighting?",
     "choices": [
+      "63 lux",
       "188 lux",
-      "250 lux",
-      "750 lux",
-      "2,250 lux"
+      "563 lux",
+      "1,688 lux"
     ],
     "answer": 1,
-    "explanation": "Using Light_Min = (LP ÷ A) ÷ 3: screen illuminance is 4,500 ÷ 6 = 750 lux, and dividing by the 3:1 luminance ratio yields 750 ÷ 3 = 250 lux minimum task lighting.",
+    "explanation": "(4,500 ÷ 6) × 1.0 × 0.75 = 562.5 lux on the screen. Dividing by 3 gives 187.5, or about 188 lux.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 107-110",
     "chapter": 5,
-    "studyNote": "Using Light_Min = (LP ÷ A) ÷ 3: screen illuminance is 4,500 ÷ 6 = 750 lux, and dividing by the 3:1 luminance ratio yields 750 ÷ 3 = 250 lux minimum task lighting. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: “188 lux” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Using Light_Min = (LP ÷ A) ÷ 3: screen illuminance is 4,500 ÷ 6 = 750 lux, and dividing by the 3:1 luminance ratio yields 750 ÷ 3 = 250 lux minimum task lighting. Best answer: 250 lux.",
-      "Correct: Using Light_Min = (LP ÷ A) ÷ 3: screen illuminance is 4,500 ÷ 6 = 750 lux, and dividing by the 3:1 luminance ratio yields 750 ÷ 3 = 250 lux minimum task lighting. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: “750 lux” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Using Light_Min = (LP ÷ A) ÷ 3: screen illuminance is 4,500 ÷ 6 = 750 lux, and dividing by the 3:1 luminance ratio yields 750 ÷ 3 = 250 lux minimum task lighting. Best answer: 250 lux.",
-      "Not this one: “2,250 lux” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Using Light_Min = (LP ÷ A) ÷ 3: screen illuminance is 4,500 ÷ 6 = 750 lux, and dividing by the 3:1 luminance ratio yields 750 ÷ 3 = 250 lux minimum task lighting. Best answer: 250 lux."
-    ]
+      "Not this one: This divides by 3 twice.",
+      "Correct: (4,500 ÷ 6) × 1.0 × 0.75 = 562.5 lux on the screen. Dividing by 3 gives 187.5, or about 188 lux.",
+      "Not this one: This is the light on the screen. It still has to be divided by 3.",
+      "Not this one: This multiplies by 3. It is the upper limit for task light."
+    ],
+    "studyNote": "(4,500 ÷ 6) × 1.0 × 0.75 = 562.5 lux on the screen. Dividing by 3 gives 187.5, or about 188 lux. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 181,
@@ -4955,22 +4955,22 @@
     "topic": "Category 6 (55 m at 10 Gbps) vs Category 6A (100 m at 10 Gbps) site revision",
     "prompt": "An AV-over-IP design requires 10 Gbps copper Ethernet links over an 80-meter pathway. Why must Category 6A cabling be specified instead of Category 6?",
     "choices": [
-      "Category 6 cable cannot terminate into standard 8P8C modular network jacks",
-      "Category 6 supports 10 Gbps up to 55 meters due to alien crosstalk",
-      "Category 6 cable cannot support Power over Ethernet for networked AV encoders",
-      "Category 6A cable eliminates the requirement for managed Layer 2 switches"
+      "Category 6 cannot be terminated on an RJ-45 style connector",
+      "Category 6 carries 10 Gbps only up to about 55 m",
+      "Category 6 cannot carry power for the encoders and decoders",
+      "Category 6 carries 10 Gbps only when all runs are shielded"
     ],
     "answer": 1,
-    "explanation": "While Cat 6 (250 MHz) can carry 10 Gbps up to 55 m, runs between 55 m and 100 m at 10 Gbps require at least Cat 6A (500 MHz), which suppresses alien crosstalk across the full 100 m channel.",
+    "explanation": "Cat 6 (250 MHz) can carry 10 Gbps for up to about 55 m, or about 37 m where alien crosstalk is high. Longer runs, up to 100 m, need Cat 6A (500 MHz).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 323-326",
     "chapter": 16,
-    "studyNote": "While Cat 6 (250 MHz) can carry 10 Gbps up to 55 m, runs between 55 m and 100 m at 10 Gbps require at least Cat 6A (500 MHz), which suppresses alien crosstalk across the full 100 m channel. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
     "rationales": [
-      "Not this one: The choice “Category 6 cable cannot terminate into…modular network jacks” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: While Cat 6 (250 MHz) can carry 10 Gbps up to 55 m, runs between 55 m and 100 m at 10 Gbps require at least Cat 6A (500 MHz), which suppresses alien crosstalk across the full 100 m channel. Best answer: Category 6 supports 10 Gbps up to 55 meters due to alien crosstalk.",
-      "Correct: While Cat 6 (250 MHz) can carry 10 Gbps up to 55 m, runs between 55 m and 100 m at 10 Gbps require at least Cat 6A (500 MHz), which suppresses alien crosstalk across the full 100 m channel. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
-      "Not this one: The choice “Category 6 cable cannot support Power over…networked AV encoders” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: While Cat 6 (250 MHz) can carry 10 Gbps up to 55 m, runs between 55 m and 100 m at 10 Gbps require at least Cat 6A (500 MHz), which suppresses alien crosstalk across the full 100 m channel. Best answer: Category 6 supports 10 Gbps up to 55 meters due to alien crosstalk.",
-      "Not this one: The choice “Category 6A cable eliminates the…Layer 2 switches” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: While Cat 6 (250 MHz) can carry 10 Gbps up to 55 m, runs between 55 m and 100 m at 10 Gbps require at least Cat 6A (500 MHz), which suppresses alien crosstalk across the full 100 m channel. Best answer: Category 6 supports 10 Gbps up to 55 meters due to alien crosstalk."
-    ]
+      "Not this one: It uses the same kind of connector.",
+      "Correct: Cat 6 (250 MHz) can carry 10 Gbps for up to about 55 m, or about 37 m where alien crosstalk is high. Longer runs, up to 100 m, need Cat 6A (500 MHz).",
+      "Not this one: Category 6 supports PoE.",
+      "Not this one: Unshielded Category 6 can carry it for short runs."
+    ],
+    "studyNote": "Cat 6 (250 MHz) can carry 10 Gbps for up to about 55 m, or about 37 m where alien crosstalk is high. Longer runs, up to 100 m, need Cat 6A (500 MHz). CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority."
   },
   {
     "id": 188,
@@ -5540,24 +5540,24 @@
     "domain": "C",
     "task": "Produce final design and drawing package",
     "topic": "Rack unit (RU = 1.75 in / 44.45 mm) and 19-inch EIA rack dimensions",
-    "prompt": "Under ANSI/AVIXA F502.02, what are the vertical height of one Rack Unit (1 RU) and the standard internal mounting width?",
+    "prompt": "In rack drawings, how high is one rack unit (1 RU), and how wide is a standard equipment front panel?",
     "choices": [
-      "1.75 inches (44.45 mm) high and 19 inches (482.6 mm) wide",
-      "2.25 inches (57.15 mm) high and 21 inches (533.4 mm) internal rail spacing",
-      "3.50 inches (88.90 mm) high and 24 inches (609.6 mm) internal mounting width",
-      "1.00 inch (25.40 mm) high and 23 inches (584.2 mm) internal mounting clearance"
+      "1.75 in. (44.45 mm) high and 19 in. (482.6 mm) wide",
+      "1.75 in. (44.45 mm) high and 24 in. (609.6 mm) wide",
+      "2.00 in. (50.80 mm) high and 19 in. (482.6 mm) wide",
+      "1.50 in. (38.10 mm) high and 23 in. (584.2 mm) wide"
     ],
     "answer": 0,
-    "explanation": "Standard AV equipment racks have a 19 in. (482.6 mm) internal mounting opening (with 21–25 in. external enclosure width) and measure vertical space in Rack Units of 1.75 in. (44.45 mm) each.",
+    "explanation": "One rack unit is 1.75 in. (44.45 mm) high, and the standard front panel is 19 in. (482.6 mm) wide (IEC 60297). The outside of the rack is wider, usually 21 to 25 in.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 193-195",
     "chapter": 9,
-    "studyNote": "Standard AV equipment racks have a 19 in. (482.6 mm) internal mounting opening (with 21–25 in. external enclosure width) and measure vertical space in Rack Units of 1.75 in. (44.45 mm) each. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Correct: Standard AV equipment racks have a 19 in. (482.6 mm) internal mounting opening (with 21–25 in. external enclosure width) and measure vertical space in Rack Units of 1.75 in. (44.45 mm) each. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “2.25 inches (57.15 mm) high and 21 inches…internal rail spacing” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Standard AV equipment racks have a 19 in. (482.6 mm) internal mounting opening (with 21–25 in. external enclosure width) and measure vertical space in Rack Units of 1.75 in. (44.45 mm) each. Best answer: 1.75 inches (44.45 mm) high and 19 inches (482.6 mm) wide.",
-      "Not this one: The choice “3.50 inches (88.90 mm) high and 24 inches…mounting width” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Standard AV equipment racks have a 19 in. (482.6 mm) internal mounting opening (with 21–25 in. external enclosure width) and measure vertical space in Rack Units of 1.75 in. (44.45 mm) each. Best answer: 1.75 inches (44.45 mm) high and 19 inches (482.6 mm) wide.",
-      "Not this one: The choice “1.00 inch (25.40 mm) high and 23 inches…mounting clearance” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Standard AV equipment racks have a 19 in. (482.6 mm) internal mounting opening (with 21–25 in. external enclosure width) and measure vertical space in Rack Units of 1.75 in. (44.45 mm) each. Best answer: 1.75 inches (44.45 mm) high and 19 inches (482.6 mm) wide."
-    ]
+      "Correct: One rack unit is 1.75 in. (44.45 mm) high, and the standard front panel is 19 in. (482.6 mm) wide (IEC 60297). The outside of the rack is wider, usually 21 to 25 in.",
+      "Not this one: The height is right. 24 in. is a common outside width for a rack.",
+      "Not this one: The width is right, but the height is not.",
+      "Not this one: 23 in. is a telecom rack width."
+    ],
+    "studyNote": "One rack unit is 1.75 in. (44.45 mm) high, and the standard front panel is 19 in. (482.6 mm) wide (IEC 60297). The outside of the rack is wider, usually 21 to 25 in. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 208,
@@ -5724,24 +5724,24 @@
     "domain": "C",
     "task": "Produce final design and drawing package",
     "topic": "Ethernet nomenclature (1000Base-T, 1000Base-S, 1000Base-L)",
-    "prompt": "In the Ethernet standard designations 1000Base-Tand 1000Base-L, what do the three parts of the name indicate?",
+    "prompt": "In the Ethernet names 1000BASE-Tand 1000BASE-LX, what do the three parts of the name mean?",
     "choices": [
-      "Maximum segment length in feet, baseline protocol, and cable shielding classification",
-      "Operating frequency in megahertz, base station addressing, and line impedance",
-      "Speed in Mbps, baseband transmission, and physical medium type",
-      "Maximum host capacity, packet framing format, and physical layer routing protocol"
+      "Maximum length, network type, and shield type",
+      "Frequency, base station, and impedance",
+      "Speed, signaling type, and medium",
+      "Number of hosts, frame type, and routing"
     ],
     "answer": 2,
-    "explanation": "Ethernet naming gives speed first (1000 = 1000 Mbps), then signaling type (Base = baseband), and medium suffix (T = twisted pair, S = short-wavelength multimode fiber, L = long-wavelength single-mode fiber).",
+    "explanation": "The number is the speed in Mbps, BASE means baseband signaling, and the suffix is the medium: Tfor twisted pair, SX for short-wavelength fiber, and LX for long-wavelength fiber.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 323-326",
     "chapter": 16,
-    "studyNote": "Ethernet naming gives speed first (1000 = 1000 Mbps), then signaling type (Base = baseband), and medium suffix (T = twisted pair, S = short-wavelength multimode fiber, L = long-wavelength single-mode fiber). CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
     "rationales": [
-      "Not this one: The choice “Maximum segment length in feet, baseline…classification” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Ethernet naming gives speed first (1000 = 1000 Mbps), then signaling type (Base = baseband), and medium suffix (T = twisted pair, S = short-wavelength multimode fiber, L = long-wavelength single-mode fiber). Best answer: Speed in Mbps, baseband transmission, and physical medium type.",
-      "Not this one: The choice “Operating frequency in megahertz, base…and line impedance” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Ethernet naming gives speed first (1000 = 1000 Mbps), then signaling type (Base = baseband), and medium suffix (T = twisted pair, S = short-wavelength multimode fiber, L = long-wavelength single-mode fiber). Best answer: Speed in Mbps, baseband transmission, and physical medium type.",
-      "Correct: Ethernet naming gives speed first (1000 = 1000 Mbps), then signaling type (Base = baseband), and medium suffix (T = twisted pair, S = short-wavelength multimode fiber, L = long-wavelength single-mode fiber). CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
-      "Not this one: The choice “Maximum host capacity, packet framing…routing protocol” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Ethernet naming gives speed first (1000 = 1000 Mbps), then signaling type (Base = baseband), and medium suffix (T = twisted pair, S = short-wavelength multimode fiber, L = long-wavelength single-mode fiber). Best answer: Speed in Mbps, baseband transmission, and physical medium type."
-    ]
+      "Not this one: The number is speed, not length.",
+      "Not this one: BASE means baseband.",
+      "Correct: The number is the speed in Mbps, BASE means baseband signaling, and the suffix is the medium: T for twisted pair, SX for short-wavelength fiber, and LX for long-wavelength fiber.",
+      "Not this one: None of these is part of the name."
+    ],
+    "studyNote": "The number is the speed in Mbps, BASE means baseband signaling, and the suffix is the medium: Tfor twisted pair, SX for short-wavelength fiber, and LX for long-wavelength fiber. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority."
   },
   {
     "id": 214,
@@ -6326,24 +6326,24 @@
     "domain": "C",
     "task": "Finalize project documentation",
     "topic": "Embedding ANSI/AVIXA 10:2013 verification procedures into final specifications",
-    "prompt": "According to ANSI/AVIXA D401.01, when should ANSI/AVIXA 10:2013 performance verification procedures be written into documentation? Draw the connection from the prompt node to the best destination.",
+    "prompt": "When should the performance verification tests and pass/fail limits be written into the project documentation? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "During the Design phase within finalized written specifications before procurement",
-      "During the commissioning closeout phase immediately prior to conducting final system handover",
-      "After the installing contractor finishes rack fabrication and requests substantial completion inspection",
-      "Only when installed audio or video subsystems fail initial client acceptance testing onsite"
+      "During design, in the specifications, before procurement",
+      "During closeout, just before the system is handed over",
+      "After the racks are built, when the installer asks for tests",
+      "When a test fails, so that the limits match the real system"
     ],
     "answer": "0",
-    "explanation": "ANSI/AVIXA D401.01 requires that ANSI/AVIXA 10:2013 verification procedures, test items, and pass/fail metrics be defined and embedded in the Design phase specifications so contractors bid and build to measurable criteria.",
+    "explanation": "Choose the verification items (ANSI/AVIXA D402.02, formerly 10:2013) and the pass/fail limits during design. Contractors can then bid and build to clear requirements.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3 & Chapter 19, pp. 32-35, 387-391",
     "chapter": 19,
-    "studyNote": "ANSI/AVIXA D401.01 requires that ANSI/AVIXA 10:2013 verification procedures, test items, and pass/fail metrics be defined and embedded in the Design phase specifications so contractors bid and build to measurable criteria. CTS-D cue: separate carrier frequency, modulation, antenna behavior, and receiver diversity, then coordinate frequencies before use.",
     "rationales": [
-      "Correct: ANSI/AVIXA D401.01 requires that ANSI/AVIXA 10:2013 verification procedures, test items, and pass/fail metrics be defined and embedded in the Design phase specifications so contractors bid and build to measurable criteria. CTS-D cue: separate carrier frequency, modulation, antenna behavior, and receiver diversity, then coordinate frequencies before use.",
-      "Not this one: The choice “During the commissioning closeout phase…final system handover” relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: ANSI/AVIXA D401.01 requires that ANSI/AVIXA 10:2013 verification procedures, test items, and pass/fail metrics be defined and embedded in the Design phase specifications so contractors bid and build to measurable criteria. Best answer: During the Design phase within finalized written specifications before procurement.",
-      "Not this one: The choice “After the installing contractor finishes…completion inspection” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ANSI/AVIXA D401.01 requires that ANSI/AVIXA 10:2013 verification procedures, test items, and pass/fail metrics be defined and embedded in the Design phase specifications so contractors bid and build to measurable criteria. Best answer: During the Design phase within finalized written specifications before procurement.",
-      "Not this one: The choice “Only when installed audio or video…testing onsite” relies on an absolute or shortcut that skips required verification, coordination, safety, or documentation. Decisive rule: ANSI/AVIXA D401.01 requires that ANSI/AVIXA 10:2013 verification procedures, test items, and pass/fail metrics be defined and embedded in the Design phase specifications so contractors bid and build to measurable criteria. Best answer: During the Design phase within finalized written specifications before procurement."
-    ]
+      "Correct: Choose the verification items (ANSI/AVIXA D402.02, formerly 10:2013) and the pass/fail limits during design. Contractors can then bid and build to clear requirements.",
+      "Not this one: The contractor would not have known what to meet.",
+      "Not this one: This is after the bid, so new tests can cause disputes.",
+      "Not this one: Limits must be set before testing."
+    ],
+    "studyNote": "Choose the verification items (ANSI/AVIXA D402.02, formerly 10:2013) and the pass/fail limits during design. Contractors can then bid and build to clear requirements. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 234,
@@ -6721,22 +6721,22 @@
     "topic": "MPEG codec evolution (MPEG-2, H.264/AVC, H.265/HEVC, H.266/VVC, EVC, LCEVC)",
     "prompt": "How do video codecs H.264 (AVC), H.265 (HEVC), and H.266 (VVC) progress in data compression efficiency?",
     "choices": [
-      "Each generation doubles transmission bandwidth requirements to support progressive scanning",
-      "H.264 requires half the bandwidth of H.266 while providing superior color subsampling",
-      "H.265 and H.266 operate as uncompressed intraframe mezzanine formats for broadcast editing",
-      "Each generation roughly halves required bit rate for equivalent visual quality"
+      "Each generation doubles the bit rate for the same quality",
+      "Each generation is simpler to decode, at the same bit rate",
+      "Each generation drops interframe compression to cut the delay",
+      "Each generation needs about half the bit rate"
     ],
     "answer": 3,
-    "explanation": "Each MPEG generation roughly halves the required bit rate for equivalent quality: H.264 halves MPEG-2, H.265 halves H.264, and H.266 cuts another 30–50% below H.265 (while MPEG-5 LCEVC adds an enhancement layer over existing base codecs).",
+    "explanation": "H.264 needs about half the bit rate of MPEG-2, and H.265 needs about half that of H.264. H.266 needs about 30 to 50% less than H.265.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 363-366",
     "chapter": 17,
-    "studyNote": "Each MPEG generation roughly halves the required bit rate for equivalent quality: H.264 halves MPEG-2, H.265 halves H.264, and H.266 cuts another 30–50% below H.265 (while MPEG-5 LCEVC adds an enhancement layer over existing base codecs). CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
     "rationales": [
-      "Not this one: The choice “Each generation doubles transmission…progressive scanning” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Each MPEG generation roughly halves the required bit rate for equivalent quality: H.264 halves MPEG-2, H.265 halves H.264, and H.266 cuts another 30–50% below H.265 (while MPEG-5 LCEVC adds an enhancement layer over existing base codecs). Best answer: Each generation roughly halves required bit rate for equivalent visual quality.",
-      "Not this one: The choice “H.264 requires half the bandwidth of H.266…color subsampling” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Each MPEG generation roughly halves the required bit rate for equivalent quality: H.264 halves MPEG-2, H.265 halves H.264, and H.266 cuts another 30–50% below H.265 (while MPEG-5 LCEVC adds an enhancement layer over existing base codecs). Best answer: Each generation roughly halves required bit rate for equivalent visual quality.",
-      "Not this one: The choice “H.265 and H.266 operate as uncompressed…for broadcast editing” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Each MPEG generation roughly halves the required bit rate for equivalent quality: H.264 halves MPEG-2, H.265 halves H.264, and H.266 cuts another 30–50% below H.265 (while MPEG-5 LCEVC adds an enhancement layer over existing base codecs). Best answer: Each generation roughly halves required bit rate for equivalent visual quality.",
-      "Correct: Each MPEG generation roughly halves the required bit rate for equivalent quality: H.264 halves MPEG-2, H.265 halves H.264, and H.266 cuts another 30–50% below H.265 (while MPEG-5 LCEVC adds an enhancement layer over existing base codecs). CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression."
-    ]
+      "Not this one: Newer codecs need less.",
+      "Not this one: Newer codecs need more processing.",
+      "Not this one: All three use interframe compression.",
+      "Correct: H.264 needs about half the bit rate of MPEG-2, and H.265 needs about half that of H.264. H.266 needs about 30 to 50% less than H.265."
+    ],
+    "studyNote": "H.264 needs about half the bit rate of MPEG-2, and H.265 needs about half that of H.264. H.266 needs about 30 to 50% less than H.265. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression."
   },
   {
     "id": 247,
@@ -7448,22 +7448,22 @@
     "topic": "Verification phases as strict project gates before advancing",
     "prompt": "A contractor asks to skip Pre-Integration and Systems Integration verification to begin client training early. What verification gate rule must the CTS-D enforce?",
     "choices": [
-      "Waive verification testing so the installation contractor invoices contract amounts ahead of schedule",
-      "Permit client operational training to proceed over uncommissioned and unverified rack equipment",
-      "Enforce verification phases as strict gates; require completion and sign-off before advancing",
-      "Postpone all system verification inspections until the end of the initial one-year warranty period"
+      "Let the training start, and do the verification during the warranty period",
+      "Let the training start if the contractor promises that the system works",
+      "Do not go on until each phase has been completed and signed off",
+      "Do not go on until the client has paid for the first two phases"
     ],
     "answer": 2,
-    "explanation": "In ANSI/AVIXA 10:2013 and D401.01, verification phases act as quality gates; advancing without completing prior phase reports hides defects that become expensive post-closeout service liabilities.",
+    "explanation": "Treat the verification phases as quality gates. If a phase is skipped, defects stay hidden until later, when they cost much more to fix.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 389-393",
     "chapter": 19,
-    "studyNote": "In ANSI/AVIXA 10:2013 and D401.01, verification phases act as quality gates; advancing without completing prior phase reports hides defects that become expensive post-closeout service liabilities. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “Waive verification testing so the…ahead of schedule” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: In ANSI/AVIXA 10:2013 and D401.01, verification phases act as quality gates; advancing without completing prior phase reports hides defects that become expensive post-closeout service liabilities. Best answer: Enforce verification phases as strict gates; require completion and sign-off before advancing.",
-      "Not this one: The choice “Permit client operational training to…rack equipment” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: In ANSI/AVIXA 10:2013 and D401.01, verification phases act as quality gates; advancing without completing prior phase reports hides defects that become expensive post-closeout service liabilities. Best answer: Enforce verification phases as strict gates; require completion and sign-off before advancing.",
-      "Correct: In ANSI/AVIXA 10:2013 and D401.01, verification phases act as quality gates; advancing without completing prior phase reports hides defects that become expensive post-closeout service liabilities. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Postpone all system verification…warranty period” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: In ANSI/AVIXA 10:2013 and D401.01, verification phases act as quality gates; advancing without completing prior phase reports hides defects that become expensive post-closeout service liabilities. Best answer: Enforce verification phases as strict gates; require completion and sign-off before advancing."
-    ]
+      "Not this one: Defects would then be found by the client.",
+      "Not this one: A promise is not a test record.",
+      "Correct: Treat the verification phases as quality gates. If a phase is skipped, defects stay hidden until later, when they cost much more to fix.",
+      "Not this one: Payment is a contract matter, not a verification gate."
+    ],
+    "studyNote": "Treat the verification phases as quality gates. If a phase is skipped, defects stay hidden until later, when they cost much more to fix. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 272,
@@ -8307,23 +8307,23 @@
     "domain": "D",
     "task": "Conduct project close out activities",
     "topic": "Completing the ANSI/AVIXA D401.01 checklist 'Accepted By' sign-offs",
-    "prompt": "What final action on the ANSI/AVIXA D401.01 checklist confirms that all project deliverables have been satisfied?",
+    "prompt": "On the D401.01 checklist described in the CTS-D exam guide, what shows that a deliverable is complete?",
     "choices": [
-      "Reclassification of all incomplete coordination tasks as not applicable during punch list generation",
-      "Initial submission of draft design development drawings to the local municipal code inspection authority",
-      "Verbal concurrence from the general contractor during a weekly construction site coordination meeting",
-      "Formal sign-off by the authorized stakeholder in the Accepted By column"
+      "The item has been changed to \"not applicable\" on the list",
+      "The draft drawings have been sent to the building official",
+      "The general contractor has agreed to it in a meeting",
+      "The authorized person has signed in the Accepted By column"
     ],
     "answer": 3,
-    "explanation": "Final project completion under ANSI/AVIXA D401.01 is confirmed when every applicable deliverable, coordination activity, task, and meeting has been executed by the Responsible Party and signed off in the 'Accepted By' column.",
+    "explanation": "Each item is finished when the Responsible Party has done the work and the authorized person has signed in the Accepted By column. The published standard, D401.01:2023, uses a responsibility assignment matrix, where the Accountable role gives final approval.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 388-392, 407-409",
     "chapter": 19,
-    "studyNote": "Final project completion under ANSI/AVIXA D401.01 is confirmed when every applicable deliverable, coordination activity, task, and meeting has been executed by the Responsible Party and signed off in the 'Accepted By' column. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “Reclassification of all incomplete…punch list generation” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final project completion under ANSI/AVIXA D401.01 is confirmed when every applicable deliverable, coordination activity, task, and meeting has been executed by the Responsible Party and signed off in the 'Accepted By' column. Best answer: Formal sign-off by the authorized stakeholder in the Accepted By column.",
-      "Not this one: The choice “Initial submission of draft design…inspection authority” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final project completion under ANSI/AVIXA D401.01 is confirmed when every applicable deliverable, coordination activity, task, and meeting has been executed by the Responsible Party and signed off in the 'Accepted By' column. Best answer: Formal sign-off by the authorized stakeholder in the Accepted By column.",
-      "Not this one: The choice “Verbal concurrence from the general…coordination meeting” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final project completion under ANSI/AVIXA D401.01 is confirmed when every applicable deliverable, coordination activity, task, and meeting has been executed by the Responsible Party and signed off in the 'Accepted By' column. Best answer: Formal sign-off by the authorized stakeholder in the Accepted By column.",
-      "Correct: Final project completion under ANSI/AVIXA D401.01 is confirmed when every applicable deliverable, coordination activity, task, and meeting has been executed by the Responsible Party and signed off in the 'Accepted By' column. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
-    ]
+      "Not this one: This removes an item. It does not complete one.",
+      "Not this one: Sending a draft is not acceptance.",
+      "Not this one: Spoken agreement leaves no record.",
+      "Correct: Each item is finished when the Responsible Party has done the work and the authorized person has signed in the Accepted By column. The published standard, D401.01:2023, uses a responsibility assignment matrix, where the Accountable role gives final approval."
+    ],
+    "studyNote": "Each item is finished when the Responsible Party has done the work and the authorized person has signed in the Accepted By column. The published standard, D401.01:2023, uses a responsibility assignment matrix, where the Accountable role gives final approval. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   }
 ]
