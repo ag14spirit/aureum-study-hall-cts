@@ -7080,19 +7080,25 @@
     "topic": "Pre-integration vs systems integration vs post-integration verification phases",
     "prompt": "Under ANSI/AVIXA 10:2013, how do Pre-Integration, Systems Integration, and Post-Integration verification phases differ? Select the correct labeled region in the diagram.",
     "choices": [
-      "Pre-Integration verifies network security; Systems Integration configures DSP presets; Post-Integration pulls structural cables",
-      "Pre-Integration conducts end-user training; Systems Integration terminates field wiring; Post-Integration installs conduit pathways",
-      "Pre-Integration checks site readiness; Systems Integration verifies build; Post-Integration tests performance",
-      "Pre-Integration completes closeout documentation; Systems Integration tests audio coverage; Post-Integration surveys ambient lighting"
+      "Pre-Integration trains users; Systems Integration tests; Post-Integration builds",
+      "Pre-Integration checks the build; Systems Integration checks the site; Post-Integration tests",
+      "Pre-Integration checks the site; Systems Integration checks the build; Post-Integration tests",
+      "Pre-Integration tests; Systems Integration trains users; Post-Integration checks the site"
     ],
     "answer": "2",
     "explanation": "Verification acts as a sequence of phase gates: Pre-Integration checks site/trade readiness, Systems Integration checks fabrication and build quality on and off site, and Post-Integration verifies end-to-end performance against design metrics.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 389-394",
     "chapter": 19,
+    "rationales": [
+      "Not this one: Training is near the end, and testing comes after the build.",
+      "Not this one: The first two are swapped.",
+      "Correct: Verification acts as a sequence of phase gates: Pre-Integration checks site/trade readiness, Systems Integration checks fabrication and build quality on and off site, and Post-Integration verifies end-to-end performance against design metrics.",
+      "Not this one: The site must be checked before work starts."
+    ],
     "hotspots": [
       {
         "id": "0",
-        "label": "Pre-Integration verifies network security; Systems Integration configures DSP presets; Post-Integration pulls structural cables",
+        "label": "Pre-Integration trains users; Systems Integration tests; Post-Integration builds",
         "x": 5,
         "y": 12,
         "w": 42,
@@ -7100,7 +7106,7 @@
       },
       {
         "id": "1",
-        "label": "Pre-Integration conducts end-user training; Systems Integration terminates field wiring; Post-Integration installs conduit pathways",
+        "label": "Pre-Integration checks the build; Systems Integration checks the site; Post-Integration tests",
         "x": 53,
         "y": 12,
         "w": 42,
@@ -7108,7 +7114,7 @@
       },
       {
         "id": "2",
-        "label": "Pre-Integration checks site readiness; Systems Integration verifies build; Post-Integration tests performance",
+        "label": "Pre-Integration checks the site; Systems Integration checks the build; Post-Integration tests",
         "x": 5,
         "y": 56,
         "w": 42,
@@ -7116,20 +7122,14 @@
       },
       {
         "id": "3",
-        "label": "Pre-Integration completes closeout documentation; Systems Integration tests audio coverage; Post-Integration surveys ambient lighting",
+        "label": "Pre-Integration tests; Systems Integration trains users; Post-Integration checks the site",
         "x": 53,
         "y": 56,
         "w": 42,
         "h": 32
       }
     ],
-    "studyNote": "Verification acts as a sequence of phase gates: Pre-Integration checks site/trade readiness, Systems Integration checks fabrication and build quality on and off site, and Post-Integration verifies end-to-end performance against design metrics. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-    "rationales": [
-      "Not this one: The choice “Pre-Integration verifies network security;…structural cables” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Verification acts as a sequence of phase gates: Pre-Integration checks site/trade readiness, Systems Integration checks fabrication and build quality on and off site, and Post-Integration verifies end-to-end performance against design metrics. Best answer: Pre-Integration checks site readiness; Systems Integration verifies build; Post-Integration tests performance.",
-      "Not this one: The choice “Pre-Integration conducts end-user training;…conduit pathways” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Verification acts as a sequence of phase gates: Pre-Integration checks site/trade readiness, Systems Integration checks fabrication and build quality on and off site, and Post-Integration verifies end-to-end performance against design metrics. Best answer: Pre-Integration checks site readiness; Systems Integration verifies build; Post-Integration tests performance.",
-      "Correct: Verification acts as a sequence of phase gates: Pre-Integration checks site/trade readiness, Systems Integration checks fabrication and build quality on and off site, and Post-Integration verifies end-to-end performance against design metrics. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “Pre-Integration completes closeout…ambient lighting” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Verification acts as a sequence of phase gates: Pre-Integration checks site/trade readiness, Systems Integration checks fabrication and build quality on and off site, and Post-Integration verifies end-to-end performance against design metrics. Best answer: Pre-Integration checks site readiness; Systems Integration verifies build; Post-Integration tests performance."
-    ]
+    "studyNote": "Verification acts as a sequence of phase gates: Pre-Integration checks site/trade readiness, Systems Integration checks fabrication and build quality on and off site, and Post-Integration verifies end-to-end performance against design metrics. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 260,
@@ -7139,22 +7139,22 @@
     "topic": "Measuring passive loudspeaker impedance within 10% before amplifier connection",
     "prompt": "What field check must be performed on every passive loudspeaker circuit before connecting it to an amplifier?",
     "choices": [
-      "Inject 120 V AC line voltage across speaker terminals to burn in internal crossover capacitors",
-      "Verify zero ohms DC resistance between positive and negative conductors using a continuity buzzer",
-      "Apply full amplifier output with a 20 kHz sine wave to test voice coil thermal handling",
-      "Measure circuit AC impedance to verify it is within ~10% of design calculations"
+      "Connect 120 V AC to the line, and listen for a hum",
+      "Check that the DC resistance reads zero ohms",
+      "Play a loud 20 kHz tone from the amplifier to test the line",
+      "Measure the impedance, and compare it with the calculated value"
     ],
     "answer": 3,
     "explanation": "Before connecting passive low-impedance or constant-voltage loudspeaker lines to an amplifier, the installer must calculate expected impedance and verify with an impedance meter that the measured load is within ~10% of calculation.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 133-136",
     "chapter": 6,
-    "studyNote": "Before connecting passive low-impedance or constant-voltage loudspeaker lines to an amplifier, the installer must calculate expected impedance and verify with an impedance meter that the measured load is within ~10% of calculation. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “Inject 120 V AC line voltage across speaker…crossover capacitors” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Before connecting passive low-impedance or constant-voltage loudspeaker lines to an amplifier, the installer must calculate expected impedance and verify with an impedance meter that the measured load is within ~10% of calculation. Best answer: Measure circuit AC impedance to verify it is within ~10% of design calculations.",
-      "Not this one: The choice “Verify zero ohms DC resistance between…a continuity buzzer” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Before connecting passive low-impedance or constant-voltage loudspeaker lines to an amplifier, the installer must calculate expected impedance and verify with an impedance meter that the measured load is within ~10% of calculation. Best answer: Measure circuit AC impedance to verify it is within ~10% of design calculations.",
-      "Not this one: The choice “Apply full amplifier output with a 20 kHz…coil thermal handling” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Before connecting passive low-impedance or constant-voltage loudspeaker lines to an amplifier, the installer must calculate expected impedance and verify with an impedance meter that the measured load is within ~10% of calculation. Best answer: Measure circuit AC impedance to verify it is within ~10% of design calculations.",
-      "Correct: Before connecting passive low-impedance or constant-voltage loudspeaker lines to an amplifier, the installer must calculate expected impedance and verify with an impedance meter that the measured load is within ~10% of calculation. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
-    ]
+      "Not this one: Mains voltage would destroy the loudspeakers and is dangerous.",
+      "Not this one: Zero ohms means that the line has a short.",
+      "Not this one: The amplifier is at risk before the load is known.",
+      "Correct: Before connecting passive low-impedance or constant-voltage loudspeaker lines to an amplifier, the installer must calculate expected impedance and verify with an impedance meter that the measured load is within ~10% of calculation."
+    ],
+    "studyNote": "Before connecting passive low-impedance or constant-voltage loudspeaker lines to an amplifier, the installer must calculate expected impedance and verify with an impedance meter that the measured load is within ~10% of calculation. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 261,
@@ -7164,22 +7164,22 @@
     "topic": "Five-step systematic EDID fault-locating procedure",
     "prompt": "In what five-step sequence should a technical team troubleshoot an EDID or digital video switching fault? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "Identify symptoms, elaborate, list probable causes, localize path, and analyze by substitution",
-      "Replace category patch cables, reboot network switches, update display firmware, reflash DSP, and adjust EDID",
-      "Bypass switcher inputs, swap source devices, contact hardware manufacturer, rewire wall plates, and replace displays",
-      "Re-terminate connectors, cycle building power breakers, test cable attenuation, adjust brightness, and reset routers"
+      "Identify, elaborate, list, localize, analyze",
+      "List, analyze, identify, localize, elaborate",
+      "Replace, restart, update, reconfigure, call",
+      "Localize, identify, list, analyze, elaborate"
     ],
     "answer": "0",
     "explanation": "Systematic digital video troubleshooting follows five steps: Identify symptoms, Elaborate (changing only one thing at a time with a written log), List probable faulty functions, Localize (simplify the path), and Analyze by known-good substitution.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 270-273",
     "chapter": 13,
-    "studyNote": "Systematic digital video troubleshooting follows five steps: Identify symptoms, Elaborate (changing only one thing at a time with a written log), List probable faulty functions, Localize (simplify the path), and Analyze by known-good substitution. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
     "rationales": [
-      "Correct: Systematic digital video troubleshooting follows five steps: Identify symptoms, Elaborate (changing only one thing at a time with a written log), List probable faulty functions, Localize (simplify the path), and Analyze by known-good substitution. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
-      "Not this one: The choice “Replace category patch cables, reboot…DSP, and adjust EDID” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Systematic digital video troubleshooting follows five steps: Identify symptoms, Elaborate (changing only one thing at a time with a written log), List probable faulty functions, Localize (simplify the path), and Analyze by known-good substitution. Best answer: Identify symptoms, elaborate, list probable causes, localize path, and analyze by substitution.",
-      "Not this one: The choice “Bypass switcher inputs, swap source…and replace displays” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Systematic digital video troubleshooting follows five steps: Identify symptoms, Elaborate (changing only one thing at a time with a written log), List probable faulty functions, Localize (simplify the path), and Analyze by known-good substitution. Best answer: Identify symptoms, elaborate, list probable causes, localize path, and analyze by substitution.",
-      "Not this one: The choice “Re-terminate connectors, cycle building…and reset routers” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Systematic digital video troubleshooting follows five steps: Identify symptoms, Elaborate (changing only one thing at a time with a written log), List probable faulty functions, Localize (simplify the path), and Analyze by known-good substitution. Best answer: Identify symptoms, elaborate, list probable causes, localize path, and analyze by substitution."
-    ]
+      "Correct: Systematic digital video troubleshooting follows five steps: Identify symptoms, Elaborate (changing only one thing at a time with a written log), List probable faulty functions, Localize (simplify the path), and Analyze by known-good substitution.",
+      "Not this one: You cannot list likely causes before you know the symptoms.",
+      "Not this one: This changes many things and finds no cause.",
+      "Not this one: Symptoms come first. They show where to look."
+    ],
+    "studyNote": "Systematic digital video troubleshooting follows five steps: Identify symptoms, Elaborate (changing only one thing at a time with a written log), List probable faulty functions, Localize (simplify the path), and Analyze by known-good substitution. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression."
   },
   {
     "id": 262,
@@ -7189,22 +7189,22 @@
     "topic": "HDCP four-step authentication and source-to-sink fault isolation",
     "prompt": "What are the four steps of HDCP authentication, and how should field authentication failures be isolated?",
     "choices": [
-      "EDID handshake, clock synchronization, pixel clock alignment, and encryption check; test backward from final display",
-      "Authentication, locality check, session key, repeater check; test forward from source with known-good display",
-      "Device discovery, DHCP lease, port binding, and packet verification; replace all twisted-pair baluns simultaneously",
-      "Preamble negotiation, TMDS leveling, bit depth confirmation, and stream decoding; measure cable continuity with a multimeter"
+      "EDID request, hot plug, clock check, picture; test back from the display",
+      "Authentication, locality check, session key, repeaters; test forward from the source",
+      "Locality check, repeaters, session key, authentication; test back from the display",
+      "Address, port, handshake, session key; test each network switch in the path"
     ],
     "answer": 1,
     "explanation": "No HDCP content flows until all four handshake steps complete; to isolate an HDCP failure, connect a known-good HDCP test monitor directly at the source output and step forward through each cable, switcher, and extender along the chain.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 273-277",
     "chapter": 13,
-    "studyNote": "No HDCP content flows until all four handshake steps complete; to isolate an HDCP failure, connect a known-good HDCP test monitor directly at the source output and step forward through each cable, switcher, and extender along the chain. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “EDID handshake, clock synchronization,…from final display” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: No HDCP content flows until all four handshake steps complete; to isolate an HDCP failure, connect a known-good HDCP test monitor directly at the source output and step forward through each cable, switcher, and extender along the chain. Best answer: Authentication, locality check, session key, repeater check; test forward from source with known-good display.",
-      "Correct: No HDCP content flows until all four handshake steps complete; to isolate an HDCP failure, connect a known-good HDCP test monitor directly at the source output and step forward through each cable, switcher, and extender along the chain. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “Device discovery, DHCP lease, port binding,…baluns simultaneously” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: No HDCP content flows until all four handshake steps complete; to isolate an HDCP failure, connect a known-good HDCP test monitor directly at the source output and step forward through each cable, switcher, and extender along the chain. Best answer: Authentication, locality check, session key, repeater check; test forward from source with known-good display.",
-      "Not this one: The choice “Preamble negotiation, TMDS leveling, bit…with a multimeter” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: No HDCP content flows until all four handshake steps complete; to isolate an HDCP failure, connect a known-good HDCP test monitor directly at the source output and step forward through each cable, switcher, and extender along the chain. Best answer: Authentication, locality check, session key, repeater check; test forward from source with known-good display."
-    ]
+      "Not this one: These belong to EDID and the video link, not to HDCP.",
+      "Correct: No HDCP content flows until all four handshake steps complete; to isolate an HDCP failure, connect a known-good HDCP test monitor directly at the source output and step forward through each cable, switcher, and extender along the chain.",
+      "Not this one: Authentication comes first, and a known-good display is moved out from the source.",
+      "Not this one: These are network steps."
+    ],
+    "studyNote": "No HDCP content flows until all four handshake steps complete; to isolate an HDCP failure, connect a known-good HDCP test monitor directly at the source output and step forward through each cable, switcher, and extender along the chain. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 263,
@@ -7214,22 +7214,22 @@
     "topic": "Matching extender make and model at both ends of a twisted-pair run",
     "prompt": "Why should an integration team avoid mixing different brands or models of twisted-pair video extenders on a link?",
     "choices": [
-      "Intermixing brands doubles DC phantom voltage on category cabling, damaging display receiver circuitry",
-      "Category copper conductors possess directional crystal structures that restrict transmission to single vendors",
-      "Extenders lack universal pinout or telemetry standards; matched pairs ensure link operation",
-      "Dissimilar extender chipsets cause immediate permanent phase cancellation across balanced audio transformers"
+      "Two brands double the voltage on the cable and damage the display",
+      "Category cable works in one direction only, set by its maker",
+      "Makers use different pinouts and signals, so a pair must match",
+      "Two brands add up to a longer delay than viewers can accept"
     ],
     "answer": 2,
     "explanation": "Because proprietary baluns and twisted-pair extenders often use different pinouts, power schemes, and EQ circuits, the same compatible make and model pair must be used at both ends of a run.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 396-398",
     "chapter": 19,
-    "studyNote": "Because proprietary baluns and twisted-pair extenders often use different pinouts, power schemes, and EQ circuits, the same compatible make and model pair must be used at both ends of a run. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “Intermixing brands doubles DC phantom…receiver circuitry” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Because proprietary baluns and twisted-pair extenders often use different pinouts, power schemes, and EQ circuits, the same compatible make and model pair must be used at both ends of a run. Best answer: Extenders lack universal pinout or telemetry standards; matched pairs ensure link operation.",
-      "Not this one: The choice “Category copper conductors possess…to single vendors” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Because proprietary baluns and twisted-pair extenders often use different pinouts, power schemes, and EQ circuits, the same compatible make and model pair must be used at both ends of a run. Best answer: Extenders lack universal pinout or telemetry standards; matched pairs ensure link operation.",
-      "Correct: Because proprietary baluns and twisted-pair extenders often use different pinouts, power schemes, and EQ circuits, the same compatible make and model pair must be used at both ends of a run. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Dissimilar extender chipsets cause…audio transformers” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Because proprietary baluns and twisted-pair extenders often use different pinouts, power schemes, and EQ circuits, the same compatible make and model pair must be used at both ends of a run. Best answer: Extenders lack universal pinout or telemetry standards; matched pairs ensure link operation."
-    ]
+      "Not this one: Power schemes differ, but voltage does not simply double.",
+      "Not this one: Category cable has no direction.",
+      "Correct: Because proprietary baluns and twisted-pair extenders often use different pinouts, power schemes, and EQ circuits, the same compatible make and model pair must be used at both ends of a run.",
+      "Not this one: Delay is not the main risk. The link may not work at all."
+    ],
+    "studyNote": "Because proprietary baluns and twisted-pair extenders often use different pinouts, power schemes, and EQ circuits, the same compatible make and model pair must be used at both ends of a run. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 264,
@@ -7239,22 +7239,22 @@
     "topic": "Resolving lip-sync errors across multiple displays with different processing delays",
     "prompt": "In an auditorium with a stage monitor and a videowall, audio and video exhibit lip-sync errors. What is the proper fix?",
     "choices": [
-      "Enable HDMI EDID auto-lip-sync on the matrix switcher to calculate multi-display average latency offsets",
-      "Reduce digital audio sample rates from 48 kHz to 44.1 kHz to advance acoustic waveform timing",
-      "Relocate auditorium loudspeakers fifty feet farther from audience seating to introduce natural acoustic delay",
-      "Add electronic delay to faster signals so all outputs align with the most-delayed display"
+      "Turn on EDID auto lip-sync, and let the switcher average the delays",
+      "Lower the audio sample rate, so that the sound leaves sooner",
+      "Move the loudspeakers farther away, so that the sound arrives late",
+      "Delay the faster signals to match the display with the most delay"
     ],
     "answer": 3,
     "explanation": "Always delay the faster (less-delayed) signal to match the slowest (most-delayed) signal; because EDID can only report one sink's latency, multi-display systems require dedicated DSP or per-path delay alignment.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 401-404",
     "chapter": 19,
-    "studyNote": "Always delay the faster (less-delayed) signal to match the slowest (most-delayed) signal; because EDID can only report one sink's latency, multi-display systems require dedicated DSP or per-path delay alignment. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “Enable HDMI EDID auto-lip-sync on the…latency offsets” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Always delay the faster (less-delayed) signal to match the slowest (most-delayed) signal; because EDID can only report one sink's latency, multi-display systems require dedicated DSP or per-path delay alignment. Best answer: Add electronic delay to faster signals so all outputs align with the most-delayed display.",
-      "Not this one: The choice “Reduce digital audio sample rates from 48…waveform timing” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Always delay the faster (less-delayed) signal to match the slowest (most-delayed) signal; because EDID can only report one sink's latency, multi-display systems require dedicated DSP or per-path delay alignment. Best answer: Add electronic delay to faster signals so all outputs align with the most-delayed display.",
-      "Not this one: The choice “Relocate auditorium loudspeakers fifty feet…acoustic delay” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Always delay the faster (less-delayed) signal to match the slowest (most-delayed) signal; because EDID can only report one sink's latency, multi-display systems require dedicated DSP or per-path delay alignment. Best answer: Add electronic delay to faster signals so all outputs align with the most-delayed display.",
-      "Correct: Always delay the faster (less-delayed) signal to match the slowest (most-delayed) signal; because EDID can only report one sink's latency, multi-display systems require dedicated DSP or per-path delay alignment. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
-    ]
+      "Not this one: EDID can report the delay of only one display.",
+      "Not this one: Sample rate does not correct sync.",
+      "Not this one: This ruins the coverage and helps only some seats.",
+      "Correct: Always delay the faster (less-delayed) signal to match the slowest (most-delayed) signal; because EDID can only report one sink's latency, multi-display systems require dedicated DSP or per-path delay alignment."
+    ],
+    "studyNote": "Always delay the faster (less-delayed) signal to match the slowest (most-delayed) signal; because EDID can only report one sink's latency, multi-display systems require dedicated DSP or per-path delay alignment. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 265,
@@ -7264,22 +7264,22 @@
     "topic": "Troubleshooting broadband hiss caused by low preamp gain and high amp gain",
     "prompt": "A sound system produces loud constant hiss. Preamp gain is set low while amplifier gain is at maximum. What is the correction?",
     "choices": [
-      "Raise preamp gain to nominal line level and reduce downstream amplifier gain",
-      "Insert a 31-band graphic equalizer after power amplifiers to attenuate high frequencies above 8 kHz",
-      "Replace balanced shielded microphone cables with low-capacitance unshielded twisted-pair loudspeaker wiring",
-      "Lower microphone preamplifier gain by an additional 12 dB to suppress input stage thermal noise"
+      "Raise the preamp gain, and lower the amplifier level",
+      "Lower the preamp gain, and raise the amplifier level",
+      "Add an equalizer after the amplifier to cut the highs",
+      "Replace the shielded microphone cables with unshielded ones"
     ],
     "answer": 0,
     "explanation": "Every electronic stage has an inherent noise floor; starving the input preamp and making up gain at the end of the chain amplifies upstream noise into audible hiss. Set nominal line level at the preamp first.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 281-285",
     "chapter": 14,
-    "studyNote": "Every electronic stage has an inherent noise floor; starving the input preamp and making up gain at the end of the chain amplifies upstream noise into audible hiss. Set nominal line level at the preamp first. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Correct: Every electronic stage has an inherent noise floor; starving the input preamp and making up gain at the end of the chain amplifies upstream noise into audible hiss. Set nominal line level at the preamp first. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “Insert a 31-band graphic equalizer after…above 8 kHz” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Every electronic stage has an inherent noise floor; starving the input preamp and making up gain at the end of the chain amplifies upstream noise into audible hiss. Set nominal line level at the preamp first. Best answer: Raise preamp gain to nominal line level and reduce downstream amplifier gain.",
-      "Not this one: The choice “Replace balanced shielded microphone cables…loudspeaker wiring” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Every electronic stage has an inherent noise floor; starving the input preamp and making up gain at the end of the chain amplifies upstream noise into audible hiss. Set nominal line level at the preamp first. Best answer: Raise preamp gain to nominal line level and reduce downstream amplifier gain.",
-      "Not this one: The choice “Lower microphone preamplifier gain by an…stage thermal noise” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Every electronic stage has an inherent noise floor; starving the input preamp and making up gain at the end of the chain amplifies upstream noise into audible hiss. Set nominal line level at the preamp first. Best answer: Raise preamp gain to nominal line level and reduce downstream amplifier gain."
-    ]
+      "Correct: Every electronic stage has an inherent noise floor; starving the input preamp and making up gain at the end of the chain amplifies upstream noise into audible hiss. Set nominal line level at the preamp first.",
+      "Not this one: This is what caused the hiss.",
+      "Not this one: This dulls the sound, and equalizers go before the amplifier.",
+      "Not this one: This adds noise."
+    ],
+    "studyNote": "Every electronic stage has an inherent noise floor; starving the input preamp and making up gain at the end of the chain amplifies upstream noise into audible hiss. Set nominal line level at the preamp first. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 266,
@@ -7289,19 +7289,25 @@
     "topic": "Correcting camera backlight overexposure by balancing room lighting vs BLC",
     "prompt": "Boardroom participants appear silhouetted against an exterior window. Camera Backlight Compensation (BLC) causes background glare. What should be done? Select the correct labeled region in the diagram.",
     "choices": [
-      "Position high-output floodlights directly against window glass facing inward toward camera optics",
-      "Control window daylight and increase key/fill lighting on participants to balance exposure",
-      "Switch camera acquisition format from progressive scan to interlaced 1080i to compress dynamic range",
-      "Defocus PTZ camera lenses slightly to blur high-contrast specular reflections from exterior glazing"
+      "Point bright lights at the window from inside the room",
+      "Shade the window, and add light on the participants",
+      "Raise the backlight compensation until the faces look right",
+      "Defocus the camera a little to soften the glare from outside"
     ],
     "answer": "1",
     "explanation": "Camera Backlight Compensation (BLC) crudely boosts exposure and overexposes the background; the proper engineering solution is controlling window daylight and balancing subject key/fill light against background luminance.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8 & Chapter 19, pp. 171-175, 397-399",
     "chapter": 19,
+    "rationales": [
+      "Not this one: This makes the background even brighter.",
+      "Correct: Camera Backlight Compensation (BLC) crudely boosts exposure and overexposes the background; the proper engineering solution is controlling window daylight and balancing subject key/fill light against background luminance.",
+      "Not this one: This washes out the background even more.",
+      "Not this one: This makes the faces blurry too."
+    ],
     "hotspots": [
       {
         "id": "0",
-        "label": "Position high-output floodlights directly against window glass facing inward toward camera optics",
+        "label": "Point bright lights at the window from inside the room",
         "x": 5,
         "y": 12,
         "w": 42,
@@ -7309,7 +7315,7 @@
       },
       {
         "id": "1",
-        "label": "Control window daylight and increase key/fill lighting on participants to balance exposure",
+        "label": "Shade the window, and add light on the participants",
         "x": 53,
         "y": 12,
         "w": 42,
@@ -7317,7 +7323,7 @@
       },
       {
         "id": "2",
-        "label": "Switch camera acquisition format from progressive scan to interlaced 1080i to compress dynamic range",
+        "label": "Raise the backlight compensation until the faces look right",
         "x": 5,
         "y": 56,
         "w": 42,
@@ -7325,20 +7331,14 @@
       },
       {
         "id": "3",
-        "label": "Defocus PTZ camera lenses slightly to blur high-contrast specular reflections from exterior glazing",
+        "label": "Defocus the camera a little to soften the glare from outside",
         "x": 53,
         "y": 56,
         "w": 42,
         "h": 32
       }
     ],
-    "studyNote": "Camera Backlight Compensation (BLC) crudely boosts exposure and overexposes the background; the proper engineering solution is controlling window daylight and balancing subject key/fill light against background luminance. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-    "rationales": [
-      "Not this one: The choice “Position high-output floodlights directly…toward camera optics” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Camera Backlight Compensation (BLC) crudely boosts exposure and overexposes the background; the proper engineering solution is controlling window daylight and balancing subject key/fill light against background luminance. Best answer: Control window daylight and increase key/fill lighting on participants to balance exposure.",
-      "Correct: Camera Backlight Compensation (BLC) crudely boosts exposure and overexposes the background; the proper engineering solution is controlling window daylight and balancing subject key/fill light against background luminance. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “Switch camera acquisition format from…dynamic range” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Camera Backlight Compensation (BLC) crudely boosts exposure and overexposes the background; the proper engineering solution is controlling window daylight and balancing subject key/fill light against background luminance. Best answer: Control window daylight and increase key/fill lighting on participants to balance exposure.",
-      "Not this one: The choice “Defocus PTZ camera lenses slightly to blur…from exterior glazing” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Camera Backlight Compensation (BLC) crudely boosts exposure and overexposes the background; the proper engineering solution is controlling window daylight and balancing subject key/fill light against background luminance. Best answer: Control window daylight and increase key/fill lighting on participants to balance exposure."
-    ]
+    "studyNote": "Camera Backlight Compensation (BLC) crudely boosts exposure and overexposes the background; the proper engineering solution is controlling window daylight and balancing subject key/fill light against background luminance. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 267,
@@ -7348,22 +7348,22 @@
     "topic": "Manual camera white balance using a matte white reference card",
     "prompt": "Why does automatic white balance (AWB) fail in presentation rooms, and how should cameras be calibrated?",
     "choices": [
-      "AWB fails under LED sources; calibrate by pointing lenses at polished metallic surfaces in darkness",
-      "AWB shifts color coordinates continuously; calibrate using black velvet fabric targets at maximum zoom",
-      "AWB is fooled by colored surfaces; calibrate using a matte white card under active lighting",
-      "AWB requires daylight lamp fixtures; calibrate against active projection screens displaying white slides"
+      "It fails with LED lights; set it on a mirror in the dark",
+      "It fails when the lens zooms; set it on a black cloth",
+      "It is fooled by colors; set it on a white card under the lights",
+      "It works only in daylight; set it on a white slide on the screen"
     ],
     "answer": 2,
     "explanation": "Automatic white balance is easily misled by non-white or glossy objects and mixed color temperatures; commissioning should use a matte white reference target placed at the subject position under the active lighting preset.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8 & Chapter 19, pp. 168-171, 398-400",
     "chapter": 19,
-    "studyNote": "Automatic white balance is easily misled by non-white or glossy objects and mixed color temperatures; commissioning should use a matte white reference target placed at the subject position under the active lighting preset. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “AWB fails under LED sources; calibrate by…surfaces in darkness” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Automatic white balance is easily misled by non-white or glossy objects and mixed color temperatures; commissioning should use a matte white reference target placed at the subject position under the active lighting preset. Best answer: AWB is fooled by colored surfaces; calibrate using a matte white card under active lighting.",
-      "Not this one: The choice “AWB shifts color coordinates continuously;…at maximum zoom” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Automatic white balance is easily misled by non-white or glossy objects and mixed color temperatures; commissioning should use a matte white reference target placed at the subject position under the active lighting preset. Best answer: AWB is fooled by colored surfaces; calibrate using a matte white card under active lighting.",
-      "Correct: Automatic white balance is easily misled by non-white or glossy objects and mixed color temperatures; commissioning should use a matte white reference target placed at the subject position under the active lighting preset. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “AWB requires daylight lamp fixtures;…white slides” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Automatic white balance is easily misled by non-white or glossy objects and mixed color temperatures; commissioning should use a matte white reference target placed at the subject position under the active lighting preset. Best answer: AWB is fooled by colored surfaces; calibrate using a matte white card under active lighting."
-    ]
+      "Not this one: A mirror is not neutral, and the lights must be on.",
+      "Not this one: Black gives the camera no color to measure.",
+      "Correct: Automatic white balance is easily misled by non-white or glossy objects and mixed color temperatures; commissioning should use a matte white reference target placed at the subject position under the active lighting preset.",
+      "Not this one: The screen has its own color, which differs from the room lights."
+    ],
+    "studyNote": "Automatic white balance is easily misled by non-white or glossy objects and mixed color temperatures; commissioning should use a matte white reference target placed at the subject position under the active lighting preset. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 268,
@@ -7373,22 +7373,22 @@
     "topic": "Calibrating low-frequency audio below the Schroeder frequency by ear and multi-point mic placement",
     "prompt": "A technician boosts 80 Hz by +15 dB from a single room-center microphone to flatten a null. Why is this incorrect? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "Electronic parametric equalization alters sound wave propagation velocity through room boundary drywall",
-      "A single room-center measurement microphone captures diffuse reverberant fields accurately at all frequencies",
-      "Low-frequency standing waves are resolved by increasing high-frequency acoustic absorption across ceilings",
-      "Standing-wave nulls dominate; boosting wastes amplifier power and causes boom at other seats"
+      "EQ changes the speed of sound in the room",
+      "EQ should be set from the seat with the most bass",
+      "EQ below 100 Hz has no effect on loudspeakers",
+      "EQ cannot fill a null, and it makes other seats boom"
     ],
     "answer": "3",
     "explanation": "Below the Schroeder frequency (Fc), acoustic response varies wildly from point to point due to standing waves; equalizing from a single mic sitting in a modal null wastes massive amplifier power and booms at other seats.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11 & Chapter 14, pp. 229-231, 291-294",
     "chapter": 11,
-    "studyNote": "Below the Schroeder frequency (Fc), acoustic response varies wildly from point to point due to standing waves; equalizing from a single mic sitting in a modal null wastes massive amplifier power and booms at other seats. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “Electronic parametric equalization alters…room boundary drywall” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Below the Schroeder frequency (Fc), acoustic response varies wildly from point to point due to standing waves; equalizing from a single mic sitting in a modal null wastes massive amplifier power and booms at other seats. Best answer: Standing-wave nulls dominate; boosting wastes amplifier power and causes boom at other seats.",
-      "Not this one: The choice “A single room-center measurement microphone…at all frequencies” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Below the Schroeder frequency (Fc), acoustic response varies wildly from point to point due to standing waves; equalizing from a single mic sitting in a modal null wastes massive amplifier power and booms at other seats. Best answer: Standing-wave nulls dominate; boosting wastes amplifier power and causes boom at other seats.",
-      "Not this one: The choice “Low-frequency standing waves are resolved…across ceilings” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Below the Schroeder frequency (Fc), acoustic response varies wildly from point to point due to standing waves; equalizing from a single mic sitting in a modal null wastes massive amplifier power and booms at other seats. Best answer: Standing-wave nulls dominate; boosting wastes amplifier power and causes boom at other seats.",
-      "Correct: Below the Schroeder frequency (Fc), acoustic response varies wildly from point to point due to standing waves; equalizing from a single mic sitting in a modal null wastes massive amplifier power and booms at other seats. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
-    ]
+      "Not this one: Speed depends on temperature.",
+      "Not this one: One seat is never enough, whichever one is chosen.",
+      "Not this one: It does affect the level that they produce.",
+      "Correct: Below the Schroeder frequency (Fc), acoustic response varies wildly from point to point due to standing waves; equalizing from a single mic sitting in a modal null wastes massive amplifier power and booms at other seats."
+    ],
+    "studyNote": "Below the Schroeder frequency (Fc), acoustic response varies wildly from point to point due to standing waves; equalizing from a single mic sitting in a modal null wastes massive amplifier power and booms at other seats. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 269,
@@ -7398,22 +7398,22 @@
     "topic": "Understanding ICT (Image Constraint Token) and DOT (Digital-Only Token) flags",
     "prompt": "Which content-protection flags downscale HD video on analog outputs or restrict playback to HDCP-authenticated digital paths?",
     "choices": [
-      "Image Constraint Token (ICT) and Digital-Only Token (DOT)",
-      "Simple Network Management Protocol (SNMP) trap flags and MIB objects",
-      "Spanning Tree Protocol (STP) root bridge flags and cost metrics",
-      "Precision Time Protocol (PTP) grandmaster announce flags and sync packets"
+      "Image Constraint Token and Digital-Only Token",
+      "Hot Plug Detect and Display Data Channel",
+      "Auxiliary Video InfoFrame and Audio InfoFrame",
+      "Certificate Authority and Session Token"
     ],
     "answer": 0,
     "explanation": "Content providers can assert the Image Constraint Token (ICT) or Digital-Only Token (DOT) when HDCP keys are missing or analog outputs are used, down-converting resolution or blocking playback altogether.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 274-276",
     "chapter": 13,
-    "studyNote": "Content providers can assert the Image Constraint Token (ICT) or Digital-Only Token (DOT) when HDCP keys are missing or analog outputs are used, down-converting resolution or blocking playback altogether. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
     "rationales": [
-      "Correct: Content providers can assert the Image Constraint Token (ICT) or Digital-Only Token (DOT) when HDCP keys are missing or analog outputs are used, down-converting resolution or blocking playback altogether. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
-      "Not this one: “Simple Network Management Protocol (SNMP) trap flags and MIB objects” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Content providers can assert the Image Constraint Token (ICT) or Digital-Only Token (DOT) when HDCP keys are missing or analog outputs are used, down-converting resolution or blocking playback altogether. Best answer: Image Constraint Token (ICT) and Digital-Only Token (DOT).",
-      "Not this one: “Spanning Tree Protocol (STP) root bridge flags and cost metrics” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Content providers can assert the Image Constraint Token (ICT) or Digital-Only Token (DOT) when HDCP keys are missing or analog outputs are used, down-converting resolution or blocking playback altogether. Best answer: Image Constraint Token (ICT) and Digital-Only Token (DOT).",
-      "Not this one: The choice “Precision Time Protocol (PTP) grandmaster…and sync packets” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Content providers can assert the Image Constraint Token (ICT) or Digital-Only Token (DOT) when HDCP keys are missing or analog outputs are used, down-converting resolution or blocking playback altogether. Best answer: Image Constraint Token (ICT) and Digital-Only Token (DOT)."
-    ]
+      "Correct: Content providers can assert the Image Constraint Token (ICT) or Digital-Only Token (DOT) when HDCP keys are missing or analog outputs are used, down-converting resolution or blocking playback altogether.",
+      "Not this one: These are part of the HDMI connection and carry EDID.",
+      "Not this one: These describe the signal. They do not restrict it.",
+      "Not this one: These are used for network security."
+    ],
+    "studyNote": "Content providers can assert the Image Constraint Token (ICT) or Digital-Only Token (DOT) when HDCP keys are missing or analog outputs are used, down-converting resolution or blocking playback altogether. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression."
   },
   {
     "id": 270,
@@ -7423,22 +7423,22 @@
     "topic": "Checking rack thermal gradient and opposing fan airflow during integration",
     "prompt": "A video processor overheats because the unit below exhausts hot air where the processor draws intake air. What is the fix?",
     "choices": [
-      "Seal all cabinet ventilation slots with aluminum foil tape to contain internal cold air volume",
-      "Reorder equipment layout and install baffle panels to prevent hot exhaust recirculation",
-      "Remove chassis top covers from active processors to vent trapped internal heat into the rack",
-      "Relocate heavy battery backup modules to the uppermost rack positions to improve overall air exhaust"
+      "Seal the vents of the rack so that the cool air stays inside",
+      "Rearrange the devices, and add baffles to separate the airflow",
+      "Take the covers off the devices so that the heat can escape",
+      "Move the batteries to the top of the rack to improve the airflow"
     ],
     "answer": 1,
     "explanation": "Placing devices with opposite airflow (front-to-back next to back-to-front) creates a local thermal short-circuit that recirculates hot air; systems integration verification checks rack thermal gradients and separates opposing airflows.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9 & Chapter 19, pp. 197-199, 390-392",
     "chapter": 9,
-    "studyNote": "Placing devices with opposite airflow (front-to-back next to back-to-front) creates a local thermal short-circuit that recirculates hot air; systems integration verification checks rack thermal gradients and separates opposing airflows. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “Seal all cabinet ventilation slots with…cold air volume” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Placing devices with opposite airflow (front-to-back next to back-to-front) creates a local thermal short-circuit that recirculates hot air; systems integration verification checks rack thermal gradients and separates opposing airflows. Best answer: Reorder equipment layout and install baffle panels to prevent hot exhaust recirculation.",
-      "Correct: Placing devices with opposite airflow (front-to-back next to back-to-front) creates a local thermal short-circuit that recirculates hot air; systems integration verification checks rack thermal gradients and separates opposing airflows. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Remove chassis top covers from active…heat into the rack” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Placing devices with opposite airflow (front-to-back next to back-to-front) creates a local thermal short-circuit that recirculates hot air; systems integration verification checks rack thermal gradients and separates opposing airflows. Best answer: Reorder equipment layout and install baffle panels to prevent hot exhaust recirculation.",
-      "Not this one: The choice “Relocate heavy battery backup modules to…overall air exhaust” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Placing devices with opposite airflow (front-to-back next to back-to-front) creates a local thermal short-circuit that recirculates hot air; systems integration verification checks rack thermal gradients and separates opposing airflows. Best answer: Reorder equipment layout and install baffle panels to prevent hot exhaust recirculation."
-    ]
+      "Not this one: This traps the heat.",
+      "Correct: Placing devices with opposite airflow (front-to-back next to back-to-front) creates a local thermal short-circuit that recirculates hot air; systems integration verification checks rack thermal gradients and separates opposing airflows.",
+      "Not this one: This breaks the designed airflow and exposes live parts.",
+      "Not this one: This makes the rack top-heavy and leaves the airflow the same."
+    ],
+    "studyNote": "Placing devices with opposite airflow (front-to-back next to back-to-front) creates a local thermal short-circuit that recirculates hot air; systems integration verification checks rack thermal gradients and separates opposing airflows. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 271,
@@ -7473,22 +7473,22 @@
     "topic": "Troubleshooting OSI network layers systematically one layer at a time",
     "prompt": "An AV-over-IP decoder fails to receive video. Applying the OSI model, how should the engineer systematically isolate the fault?",
     "choices": [
-      "Reflash device application firmware across all network decoders before testing physical cable links",
-      "Change IP addresses, subnet masks, and switch VLAN assignments simultaneously to test connectivity",
-      "Replace Category 6A infrastructure wiring with RS-232 serial cables to bypass data link overhead",
-      "Verify one layer at a time, starting at Layer 1 Physical through Layer 4 Transport"
+      "Update the firmware on every decoder, and then check the cables",
+      "Change the address, mask, and VLAN together, and then test again",
+      "Start at the application, and work down to the cable at the end",
+      "Start at the physical layer, and work up one layer at a time"
     ],
     "answer": 3,
     "explanation": "The OSI model serves as a structured data signal-flow checklist: isolating faults layer by layer (Physical → Data Link → Network → Transport) and changing one variable at a time pinpoints network issues quickly.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 317-321",
     "chapter": 16,
-    "studyNote": "The OSI model serves as a structured data signal-flow checklist: isolating faults layer by layer (Physical → Data Link → Network → Transport) and changing one variable at a time pinpoints network issues quickly. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
     "rationales": [
-      "Not this one: The choice “Reflash device application firmware across…physical cable links” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The OSI model serves as a structured data signal-flow checklist: isolating faults layer by layer (Physical → Data Link → Network → Transport) and changing one variable at a time pinpoints network issues quickly. Best answer: Verify one layer at a time, starting at Layer 1 Physical through Layer 4 Transport.",
-      "Not this one: The choice “Change IP addresses, subnet masks, and…to test connectivity” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The OSI model serves as a structured data signal-flow checklist: isolating faults layer by layer (Physical → Data Link → Network → Transport) and changing one variable at a time pinpoints network issues quickly. Best answer: Verify one layer at a time, starting at Layer 1 Physical through Layer 4 Transport.",
-      "Not this one: The choice “Replace Category 6A infrastructure wiring…data link overhead” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The OSI model serves as a structured data signal-flow checklist: isolating faults layer by layer (Physical → Data Link → Network → Transport) and changing one variable at a time pinpoints network issues quickly. Best answer: Verify one layer at a time, starting at Layer 1 Physical through Layer 4 Transport.",
-      "Correct: The OSI model serves as a structured data signal-flow checklist: isolating faults layer by layer (Physical → Data Link → Network → Transport) and changing one variable at a time pinpoints network issues quickly. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority."
-    ]
+      "Not this one: The cable is quicker to check and is at the lowest layer.",
+      "Not this one: You would not know which change mattered.",
+      "Not this one: Most faults are at the lower layers, so start there.",
+      "Correct: The OSI model serves as a structured data signal-flow checklist: isolating faults layer by layer (Physical → Data Link → Network → Transport) and changing one variable at a time pinpoints network issues quickly."
+    ],
+    "studyNote": "The OSI model serves as a structured data signal-flow checklist: isolating faults layer by layer (Physical → Data Link → Network → Transport) and changing one variable at a time pinpoints network issues quickly. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority."
   },
   {
     "id": 273,
@@ -7498,19 +7498,25 @@
     "topic": "ISCR five-position contrast measurement and 16-zone checkerboard / 18% window tests",
     "prompt": "Under ANSI/AVIXA V201.01:2021 (ISCR), at which five locations must contrast luminance be measured, and what is the pass rule? Select the correct labeled region in the diagram.",
     "choices": [
-      "Nearest left/right, farthest left/right, and center; all five must meet minimum contrast",
-      "Measure at one position on screen center; contrast ratio passes if measured value exceeds 15:1",
-      "Measure along four room corners; the installation passes if the mathematical average meets target",
-      "Measure at projector lens output; readings must exceed rated manufacturer specification by 10%"
+      "Two nearest seats, two farthest seats, and the center; all five must pass",
+      "Two nearest seats, two farthest seats, and the center; the average must pass",
+      "Four corners of the screen and its center; all five must pass",
+      "Center seat only; it must exceed the minimum by at least 10%"
     ],
     "answer": "0",
     "explanation": "ISCR requires spot-meter luminance measurements at five defined audience seats (nearest left/right, farthest left/right, and center) under normal operating room light; all five positions must pass for the system to conform.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5 & Chapter 19, pp. 102-105, 398-401",
     "chapter": 19,
+    "rationales": [
+      "Correct: ISCR requires spot-meter luminance measurements at five defined audience seats (nearest left/right, farthest left/right, and center) under normal operating room light; all five positions must pass for the system to conform.",
+      "Not this one: The seats are right, but each one must pass.",
+      "Not this one: The positions are viewing positions, not points on the screen.",
+      "Not this one: One seat does not represent the audience."
+    ],
     "hotspots": [
       {
         "id": "0",
-        "label": "Nearest left/right, farthest left/right, and center; all five must meet minimum contrast",
+        "label": "Two nearest seats, two farthest seats, and the center; all five must pass",
         "x": 5,
         "y": 12,
         "w": 42,
@@ -7518,7 +7524,7 @@
       },
       {
         "id": "1",
-        "label": "Measure at one position on screen center; contrast ratio passes if measured value exceeds 15:1",
+        "label": "Two nearest seats, two farthest seats, and the center; the average must pass",
         "x": 53,
         "y": 12,
         "w": 42,
@@ -7526,7 +7532,7 @@
       },
       {
         "id": "2",
-        "label": "Measure along four room corners; the installation passes if the mathematical average meets target",
+        "label": "Four corners of the screen and its center; all five must pass",
         "x": 5,
         "y": 56,
         "w": 42,
@@ -7534,20 +7540,14 @@
       },
       {
         "id": "3",
-        "label": "Measure at projector lens output; readings must exceed rated manufacturer specification by 10%",
+        "label": "Center seat only; it must exceed the minimum by at least 10%",
         "x": 53,
         "y": 56,
         "w": 42,
         "h": 32
       }
     ],
-    "studyNote": "ISCR requires spot-meter luminance measurements at five defined audience seats (nearest left/right, farthest left/right, and center) under normal operating room light; all five positions must pass for the system to conform. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-    "rationales": [
-      "Correct: ISCR requires spot-meter luminance measurements at five defined audience seats (nearest left/right, farthest left/right, and center) under normal operating room light; all five positions must pass for the system to conform. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “Measure at one position on screen center;…value exceeds 15:1” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ISCR requires spot-meter luminance measurements at five defined audience seats (nearest left/right, farthest left/right, and center) under normal operating room light; all five positions must pass for the system to conform. Best answer: Nearest left/right, farthest left/right, and center; all five must meet minimum contrast.",
-      "Not this one: The choice “Measure along four room corners; the…average meets target” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: ISCR requires spot-meter luminance measurements at five defined audience seats (nearest left/right, farthest left/right, and center) under normal operating room light; all five positions must pass for the system to conform. Best answer: Nearest left/right, farthest left/right, and center; all five must meet minimum contrast.",
-      "Not this one: The choice “Measure at projector lens output; readings…specification by 10%” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: ISCR requires spot-meter luminance measurements at five defined audience seats (nearest left/right, farthest left/right, and center) under normal operating room light; all five positions must pass for the system to conform. Best answer: Nearest left/right, farthest left/right, and center; all five must meet minimum contrast."
-    ]
+    "studyNote": "ISCR requires spot-meter luminance measurements at five defined audience seats (nearest left/right, farthest left/right, and center) under normal operating room light; all five positions must pass for the system to conform. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 274,
@@ -7557,22 +7557,22 @@
     "topic": "Nine-zone ANSI lumens field verification formula",
     "prompt": "In the ANSI nine-zone projector illuminance method, which formula calculates total light output in ANSI lumens?",
     "choices": [
-      "ANSI Lumens = (Zone 1 illuminance * Zone 9 illuminance) / Total Screen Area",
-      "ANSI Lumens = [(Z1 + ... + Z9) / 9] * (Screen Height * Screen Width)",
-      "ANSI Lumens = [(Zone 1 + ... + Zone 9) * 9] / (Screen Height + Screen Width)",
-      "ANSI Lumens = Center Zone Illuminance * Measured Throw Distance in Meters"
+      "(Z1 + ... + Z9) × H × W",
+      "[(Z1 + ... + Z9) ÷ 9] × H × W",
+      "[(Z1 + ... + Z9) ÷ 9] ÷ (H × W)",
+      "Z5 × H × W"
     ],
     "answer": 1,
     "explanation": "The ANSI lumen measurement averages the nine zone incident illuminance readings [(Z1 + … + Z9) ÷ 9] and multiplies by the total image area (SH × SW) using matching units (lux with m², or foot-candles with ft²).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5 & Appendix A, pp. 105-107, 412",
     "chapter": 5,
-    "studyNote": "The ANSI lumen measurement averages the nine zone incident illuminance readings [(Z1 + … + Z9) ÷ 9] and multiplies by the total image area (SH × SW) using matching units (lux with m², or foot-candles with ft²). CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “ANSI Lumens = (Zone 1 illuminance * Zone 9…/ Total Screen Area” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: The ANSI lumen measurement averages the nine zone incident illuminance readings [(Z1 + … + Z9) ÷ 9] and multiplies by the total image area (SH × SW) using matching units (lux with m², or foot-candles with ft²). Best answer: ANSI Lumens = [(Z1 + ... + Z9) / 9] * (Screen Height * Screen Width).",
-      "Correct: The ANSI lumen measurement averages the nine zone incident illuminance readings [(Z1 + … + Z9) ÷ 9] and multiplies by the total image area (SH × SW) using matching units (lux with m², or foot-candles with ft²). CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “ANSI Lumens = [(Zone 1 + ... + Zone 9) * 9]…+ Screen Width)” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: The ANSI lumen measurement averages the nine zone incident illuminance readings [(Z1 + … + Z9) ÷ 9] and multiplies by the total image area (SH × SW) using matching units (lux with m², or foot-candles with ft²). Best answer: ANSI Lumens = [(Z1 + ... + Z9) / 9] * (Screen Height * Screen Width).",
-      "Not this one: The choice “ANSI Lumens = Center Zone Illuminance *…Distance in Meters” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: The ANSI lumen measurement averages the nine zone incident illuminance readings [(Z1 + … + Z9) ÷ 9] and multiplies by the total image area (SH × SW) using matching units (lux with m², or foot-candles with ft²). Best answer: ANSI Lumens = [(Z1 + ... + Z9) / 9] * (Screen Height * Screen Width)."
-    ]
+      "Not this one: The nine readings must be averaged first.",
+      "Correct: The ANSI lumen measurement averages the nine zone incident illuminance readings [(Z1 + … + Z9) ÷ 9] and multiplies by the total image area (SH × SW) using matching units (lux with m², or foot-candles with ft²).",
+      "Not this one: Illuminance is multiplied by area to give lumens, not divided.",
+      "Not this one: The center alone is brighter than the average."
+    ],
+    "studyNote": "The ANSI lumen measurement averages the nine zone incident illuminance readings [(Z1 + … + Z9) ÷ 9] and multiplies by the total image area (SH × SW) using matching units (lux with m², or foot-candles with ft²). CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 275,
@@ -7582,22 +7582,22 @@
     "topic": "SPL meter classes (Type 1/Class 1 vs Type 2/Class 2) for verification",
     "prompt": "Under IEC 61672-1, how do Class 1 (Type 1) and Class 2 (Type 2) sound level meters compare for verification? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "Class 2 meters provide higher precision (+/-0.1 dB) than laboratory-grade Class 1 meters (+/-3.0 dB)",
-      "Class 1 meters measure sound pressure level; Class 2 meters measure electrical line voltage in dBu",
-      "Class 1 offers precision accuracy (~+/-0.7 dB); Class 2 offers field accuracy (~+/-1.0 dB)",
-      "Class 1 instruments evaluate optical illuminance; Class 2 instruments evaluate acoustic reverberation time"
+      "Class 1 is accurate to about ±1.0 dB, and Class 2 to about ±0.7 dB",
+      "Class 1 is for sound level, and Class 2 is for electrical level",
+      "Class 1 is accurate to about ±0.7 dB, and Class 2 to about ±1.0 dB",
+      "Class 1 is for field use, and Class 2 is for laboratory use"
     ],
     "answer": "2",
     "explanation": "Formal AV verification requires a classified sound level meter: Type 1 / Class 1 offers ±0.7 dB precision accuracy, and Type 2 / Class 2 offers ±1.0 dB general field accuracy; unclassified meters are invalid.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 394-396",
     "chapter": 19,
-    "studyNote": "Formal AV verification requires a classified sound level meter: Type 1 / Class 1 offers ±0.7 dB precision accuracy, and Type 2 / Class 2 offers ±1.0 dB general field accuracy; unclassified meters are invalid. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “Class 2 meters provide higher precision…1 meters (+/-3.0 dB)” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Formal AV verification requires a classified sound level meter: Type 1 / Class 1 offers ±0.7 dB precision accuracy, and Type 2 / Class 2 offers ±1.0 dB general field accuracy; unclassified meters are invalid. Best answer: Class 1 offers precision accuracy (~+/-0.7 dB); Class 2 offers field accuracy (~+/-1.0 dB).",
-      "Not this one: The choice “Class 1 meters measure sound pressure…line voltage in dBu” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Formal AV verification requires a classified sound level meter: Type 1 / Class 1 offers ±0.7 dB precision accuracy, and Type 2 / Class 2 offers ±1.0 dB general field accuracy; unclassified meters are invalid. Best answer: Class 1 offers precision accuracy (~+/-0.7 dB); Class 2 offers field accuracy (~+/-1.0 dB).",
-      "Correct: Formal AV verification requires a classified sound level meter: Type 1 / Class 1 offers ±0.7 dB precision accuracy, and Type 2 / Class 2 offers ±1.0 dB general field accuracy; unclassified meters are invalid. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “Class 1 instruments evaluate optical…reverberation time” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Formal AV verification requires a classified sound level meter: Type 1 / Class 1 offers ±0.7 dB precision accuracy, and Type 2 / Class 2 offers ±1.0 dB general field accuracy; unclassified meters are invalid. Best answer: Class 1 offers precision accuracy (~+/-0.7 dB); Class 2 offers field accuracy (~+/-1.0 dB)."
-    ]
+      "Not this one: These are reversed. The lower class number is more precise.",
+      "Not this one: Both are sound level meters.",
+      "Correct: Formal AV verification requires a classified sound level meter: Type 1 / Class 1 offers ±0.7 dB precision accuracy, and Type 2 / Class 2 offers ±1.0 dB general field accuracy; unclassified meters are invalid.",
+      "Not this one: Class 1 suits the laboratory and precise field work. Class 2 is for general use."
+    ],
+    "studyNote": "Formal AV verification requires a classified sound level meter: Type 1 / Class 1 offers ±0.7 dB precision accuracy, and Type 2 / Class 2 offers ±1.0 dB general field accuracy; unclassified meters are invalid. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 276,
@@ -7607,22 +7607,22 @@
     "topic": "SPL frequency weightings: A-weighting vs C-weighting vs Z-weighting",
     "prompt": "How do A-weighting, C-weighting, and Z-weighting differ when configuring a sound level meter?",
     "choices": [
-      "A-weighting is flat across all frequencies; C-weighting filters vocal bands; Z-weighting measures ultrasonic waves",
-      "A-weighting evaluates structural vibration; C-weighting measures intelligibility; Z-weighting tracks amplifier clipping",
-      "A-weighting rolls off high frequencies; C-weighting filters midbands; Z-weighting boosts low bass below 50 Hz",
-      "A filters lows for speech; C tracks high SPL; Z is unweighted flat response"
+      "A is flat, C reduces the lows, and Z follows speech",
+      "A is for loud sound, C is for quiet sound, and Z is for music",
+      "A reduces the highs, C boosts the lows, and Z is an average",
+      "A reduces the lows, C is nearly flat, and Z is flat"
     ],
     "answer": 3,
     "explanation": "Every SPL measurement must state its weighting: A-weighting tracks low-level human hearing (speech/noise floor), C-weighting retains low-frequency energy at high SPL (85–140 dB), and Z-weighting (Zero) is flat from 10 Hz to 20 kHz.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6 & Chapter 19, pp. 121-123, 394-396",
     "chapter": 19,
-    "studyNote": "Every SPL measurement must state its weighting: A-weighting tracks low-level human hearing (speech/noise floor), C-weighting retains low-frequency energy at high SPL (85–140 dB), and Z-weighting (Zero) is flat from 10 Hz to 20 kHz. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “A-weighting is flat across all frequencies;…ultrasonic waves” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Every SPL measurement must state its weighting: A-weighting tracks low-level human hearing (speech/noise floor), C-weighting retains low-frequency energy at high SPL (85–140 dB), and Z-weighting (Zero) is flat from 10 Hz to 20 kHz. Best answer: A filters lows for speech; C tracks high SPL; Z is unweighted flat response.",
-      "Not this one: The choice “A-weighting evaluates structural vibration;…amplifier clipping” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Every SPL measurement must state its weighting: A-weighting tracks low-level human hearing (speech/noise floor), C-weighting retains low-frequency energy at high SPL (85–140 dB), and Z-weighting (Zero) is flat from 10 Hz to 20 kHz. Best answer: A filters lows for speech; C tracks high SPL; Z is unweighted flat response.",
-      "Not this one: The choice “A-weighting rolls off high frequencies;…low bass below 50 Hz” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Every SPL measurement must state its weighting: A-weighting tracks low-level human hearing (speech/noise floor), C-weighting retains low-frequency energy at high SPL (85–140 dB), and Z-weighting (Zero) is flat from 10 Hz to 20 kHz. Best answer: A filters lows for speech; C tracks high SPL; Z is unweighted flat response.",
-      "Correct: Every SPL measurement must state its weighting: A-weighting tracks low-level human hearing (speech/noise floor), C-weighting retains low-frequency energy at high SPL (85–140 dB), and Z-weighting (Zero) is flat from 10 Hz to 20 kHz. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
-    ]
+      "Not this one: Each description belongs to another weighting.",
+      "Not this one: A and C are swapped, and Z is not tied to music.",
+      "Not this one: None of the weightings boosts the lows.",
+      "Correct: Every SPL measurement must state its weighting: A-weighting tracks low-level human hearing (speech/noise floor), C-weighting retains low-frequency energy at high SPL (85–140 dB), and Z-weighting (Zero) is flat from 10 Hz to 20 kHz."
+    ],
+    "studyNote": "Every SPL measurement must state its weighting: A-weighting tracks low-level human hearing (speech/noise floor), C-weighting retains low-frequency energy at high SPL (85–140 dB), and Z-weighting (Zero) is flat from 10 Hz to 20 kHz. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 277,
@@ -7632,22 +7632,22 @@
     "topic": "Audio/video lip-sync tolerances (+40/-60 ms default vs +15/-45 ms television)",
     "prompt": "What are acceptable audio/video lip-sync tolerances for general AV systems versus broadcast television?",
     "choices": [
-      "General AV permits +40/-60 ms; broadcast television tightens tolerance to +15/-45 ms",
-      "General AV permits +200/-300 ms; broadcast television requires audio to lead video by +100 ms",
-      "General AV requires zero tolerance; broadcast television allows audio to lag video by up to -150 ms",
-      "General AV permits -100 ms lag; broadcast television requires audio to arrive before video by +250 ms"
+      "+40 to -60 ms in general, and +15 to -45 ms for broadcast",
+      "+60 to -40 ms in general, and +45 to -15 ms for broadcast",
+      "+15 to -45 ms in general, and +40 to -60 ms for broadcast",
+      "+125 to -185 ms in general, and +90 to -125 ms for broadcast"
     ],
     "answer": 0,
     "explanation": "Because in nature light arrives before sound, human perception tolerates audio lagging slightly more than leading: default chain limits are +40 ms lead / −60 ms lag, tightening to +15 ms lead / −45 ms lag for television.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 401-404",
     "chapter": 19,
-    "studyNote": "Because in nature light arrives before sound, human perception tolerates audio lagging slightly more than leading: default chain limits are +40 ms lead / −60 ms lag, tightening to +15 ms lead / −45 ms lag for television. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Correct: Because in nature light arrives before sound, human perception tolerates audio lagging slightly more than leading: default chain limits are +40 ms lead / −60 ms lag, tightening to +15 ms lead / −45 ms lag for television. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “General AV permits +200/-300 ms; broadcast…lead video by +100 ms” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Because in nature light arrives before sound, human perception tolerates audio lagging slightly more than leading: default chain limits are +40 ms lead / −60 ms lag, tightening to +15 ms lead / −45 ms lag for television. Best answer: General AV permits +40/-60 ms; broadcast television tightens tolerance to +15/-45 ms.",
-      "Not this one: The choice “General AV requires zero tolerance;…by up to -150 ms” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Because in nature light arrives before sound, human perception tolerates audio lagging slightly more than leading: default chain limits are +40 ms lead / −60 ms lag, tightening to +15 ms lead / −45 ms lag for television. Best answer: General AV permits +40/-60 ms; broadcast television tightens tolerance to +15/-45 ms.",
-      "Not this one: The choice “General AV permits -100 ms lag; broadcast…video by +250 ms” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Because in nature light arrives before sound, human perception tolerates audio lagging slightly more than leading: default chain limits are +40 ms lead / −60 ms lag, tightening to +15 ms lead / −45 ms lag for television. Best answer: General AV permits +40/-60 ms; broadcast television tightens tolerance to +15/-45 ms."
-    ]
+      "Correct: Because in nature light arrives before sound, human perception tolerates audio lagging slightly more than leading: default chain limits are +40 ms lead / −60 ms lag, tightening to +15 ms lead / −45 ms lag for television.",
+      "Not this one: The signs are swapped. People accept late sound more easily than early sound.",
+      "Not this one: These are reversed. Broadcast is the tighter one.",
+      "Not this one: Most viewers would notice errors of this size."
+    ],
+    "studyNote": "Because in nature light arrives before sound, human perception tolerates audio lagging slightly more than leading: default chain limits are +40 ms lead / −60 ms lag, tightening to +15 ms lead / −45 ms lag for television. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 278,
@@ -7657,22 +7657,22 @@
     "topic": "Bit Error Rate Tester (BERT) and stress patterns for digital video verification",
     "prompt": "How is a Bit Error Rate Tester (BERT) used during post-integration verification of digital video links?",
     "choices": [
-      "It calculates structural safety factors for ceiling-mounted loudspeaker rigging hardware",
-      "It injects stress patterns to count corrupted bits, verifying transmission margin",
-      "It measures acoustic reverberation decay time across multiple octave bands in auditoriums",
-      "It calibrates correlated color temperature and luminance uniformity for studio lighting"
+      "It measures the length of the cable and the distance to a fault",
+      "It sends test patterns and counts the bits that arrive wrong",
+      "It shows whether the source and display agree on a format",
+      "It measures the brightness and color of the image on screen"
     ],
     "answer": 1,
     "explanation": "Because digital video can appear normal right up to the cliff-effect failure threshold, a Bit Error Rate Tester (BERT) with pathological/stress patterns verifies link bit-error margin across installed cables and extenders.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 257-260, 272",
     "chapter": 13,
-    "studyNote": "Because digital video can appear normal right up to the cliff-effect failure threshold, a Bit Error Rate Tester (BERT) with pathological/stress patterns verifies link bit-error margin across installed cables and extenders. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
     "rationales": [
-      "Not this one: The choice “It calculates structural safety factors for…rigging hardware” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Because digital video can appear normal right up to the cliff-effect failure threshold, a Bit Error Rate Tester (BERT) with pathological/stress patterns verifies link bit-error margin across installed cables and extenders. Best answer: It injects stress patterns to count corrupted bits, verifying transmission margin.",
-      "Correct: Because digital video can appear normal right up to the cliff-effect failure threshold, a Bit Error Rate Tester (BERT) with pathological/stress patterns verifies link bit-error margin across installed cables and extenders. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
-      "Not this one: The choice “It measures acoustic reverberation decay…bands in auditoriums” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Because digital video can appear normal right up to the cliff-effect failure threshold, a Bit Error Rate Tester (BERT) with pathological/stress patterns verifies link bit-error margin across installed cables and extenders. Best answer: It injects stress patterns to count corrupted bits, verifying transmission margin.",
-      "Not this one: The choice “It calibrates correlated color temperature…for studio lighting” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Because digital video can appear normal right up to the cliff-effect failure threshold, a Bit Error Rate Tester (BERT) with pathological/stress patterns verifies link bit-error margin across installed cables and extenders. Best answer: It injects stress patterns to count corrupted bits, verifying transmission margin."
-    ]
+      "Not this one: A time-domain reflectometer does this.",
+      "Correct: Because digital video can appear normal right up to the cliff-effect failure threshold, a Bit Error Rate Tester (BERT) with pathological/stress patterns verifies link bit-error margin across installed cables and extenders.",
+      "Not this one: An EDID or HDMI analyzer does this.",
+      "Not this one: A light or color meter does this."
+    ],
+    "studyNote": "Because digital video can appear normal right up to the cliff-effect failure threshold, a Bit Error Rate Tester (BERT) with pathological/stress patterns verifies link bit-error margin across installed cables and extenders. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression."
   },
   {
     "id": 279,
@@ -7682,22 +7682,22 @@
     "topic": "Reference frequencies for gain verification: 1 kHz (unity) vs 400 Hz (optimization)",
     "prompt": "Which test frequencies are used when verifying gain structure via unity-gain versus system-optimization methods?",
     "choices": [
-      "20 Hz subsonic tone for unity-gain; 20 kHz ultrasonic tone for system-optimization",
-      "60 Hz line-level hum for unity-gain; 10 kHz pink noise for system-optimization",
-      "1 kHz for unity-gain; 400 Hz for system-optimization",
-      "100 Hz warble tone for unity-gain; 1 kHz swept sine wave for system-optimization"
+      "400 Hz for unity gain, and 1 kHz for optimization",
+      "1 kHz for unity gain, and 10 kHz for optimization",
+      "1 kHz for unity gain, and 400 Hz for optimization",
+      "60 Hz for unity gain, and 400 Hz for optimization"
     ],
     "answer": 2,
     "explanation": "Chapter 19 specifies a 1 kHz reference tone for standard unity-gain verification and a 400 Hz reference signal (coupled acoustically via a piezo tweeter) when performing the system-optimization gain method.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 394-396",
     "chapter": 19,
-    "studyNote": "Chapter 19 specifies a 1 kHz reference tone for standard unity-gain verification and a 400 Hz reference signal (coupled acoustically via a piezo tweeter) when performing the system-optimization gain method. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “20 Hz subsonic tone for unity-gain; 20 kHz…system-optimization” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Chapter 19 specifies a 1 kHz reference tone for standard unity-gain verification and a 400 Hz reference signal (coupled acoustically via a piezo tweeter) when performing the system-optimization gain method. Best answer: 1 kHz for unity-gain; 400 Hz for system-optimization.",
-      "Not this one: The choice “60 Hz line-level hum for unity-gain; 10 kHz…system-optimization” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Chapter 19 specifies a 1 kHz reference tone for standard unity-gain verification and a 400 Hz reference signal (coupled acoustically via a piezo tweeter) when performing the system-optimization gain method. Best answer: 1 kHz for unity-gain; 400 Hz for system-optimization.",
-      "Correct: Chapter 19 specifies a 1 kHz reference tone for standard unity-gain verification and a 400 Hz reference signal (coupled acoustically via a piezo tweeter) when performing the system-optimization gain method. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “100 Hz warble tone for unity-gain; 1 kHz…system-optimization” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Chapter 19 specifies a 1 kHz reference tone for standard unity-gain verification and a 400 Hz reference signal (coupled acoustically via a piezo tweeter) when performing the system-optimization gain method. Best answer: 1 kHz for unity-gain; 400 Hz for system-optimization."
-    ]
+      "Not this one: These are reversed.",
+      "Not this one: The first is right. Harmonics of 10 kHz would be too high to hear.",
+      "Correct: Chapter 19 specifies a 1 kHz reference tone for standard unity-gain verification and a 400 Hz reference signal (coupled acoustically via a piezo tweeter) when performing the system-optimization gain method.",
+      "Not this one: The second is right. A 60 Hz tone could be confused with hum."
+    ],
+    "studyNote": "Chapter 19 specifies a 1 kHz reference tone for standard unity-gain verification and a 400 Hz reference signal (coupled acoustically via a piezo tweeter) when performing the system-optimization gain method. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 280,
@@ -7707,19 +7707,25 @@
     "topic": "Incident illuminance meter (lux/fc) vs spot luminance meter (cd/m2 / nit / fL) verification",
     "prompt": "Which instruments and units measure light arriving at a surface versus light emitted or reflected from a screen? Select the correct labeled region in the diagram.",
     "choices": [
-      "Spot meter in foot-candles for illuminance; incident meter in candelas per square meter for luminance",
-      "Colorimeter in Kelvins for illuminance; spectrophotometer in nanometers for emitted screen luminance",
-      "Parabolic lux meter for illuminance; wide-angle pyrometer in lumens per square foot for luminance",
-      "Incident meter in lux/fc for illuminance; spot meter in cd/m2 or fL for luminance"
+      "Spot meter in lux for illuminance; incident meter in cd/m² for luminance",
+      "Incident meter in cd/m² for illuminance; spot meter in lux for luminance",
+      "Incident meter in lumens for illuminance; spot meter in kelvins for luminance",
+      "Incident meter in lux for illuminance; spot meter in cd/m² for luminance"
     ],
     "answer": "3",
     "explanation": "Illuminance (incident light arriving at a desk or screen) is measured with an incident meter in lux or foot-candles (1 fc ≈ 10.76 lx); luminance (light reflected/emitted toward the eye) is measured with a spot meter in cd/m² (nits) or foot-lamberts (1 fL ≈ 3.43 cd/m²).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5 & Chapter 8, pp. 101-106, 163-166",
     "chapter": 5,
+    "rationales": [
+      "Not this one: The units are right, but the meters are swapped.",
+      "Not this one: The meters are right, but the units are swapped.",
+      "Not this one: Lumens measure total light output, and kelvins measure color temperature.",
+      "Correct: Illuminance (incident light arriving at a desk or screen) is measured with an incident meter in lux or foot-candles (1 fc ≈ 10.76 lx); luminance (light reflected/emitted toward the eye) is measured with a spot meter in cd/m² (nits) or foot-lamberts (1 fL ≈ 3.43 cd/m²)."
+    ],
     "hotspots": [
       {
         "id": "0",
-        "label": "Spot meter in foot-candles for illuminance; incident meter in candelas per square meter for luminance",
+        "label": "Spot meter in lux for illuminance; incident meter in cd/m² for luminance",
         "x": 5,
         "y": 12,
         "w": 42,
@@ -7727,7 +7733,7 @@
       },
       {
         "id": "1",
-        "label": "Colorimeter in Kelvins for illuminance; spectrophotometer in nanometers for emitted screen luminance",
+        "label": "Incident meter in cd/m² for illuminance; spot meter in lux for luminance",
         "x": 53,
         "y": 12,
         "w": 42,
@@ -7735,7 +7741,7 @@
       },
       {
         "id": "2",
-        "label": "Parabolic lux meter for illuminance; wide-angle pyrometer in lumens per square foot for luminance",
+        "label": "Incident meter in lumens for illuminance; spot meter in kelvins for luminance",
         "x": 5,
         "y": 56,
         "w": 42,
@@ -7743,20 +7749,14 @@
       },
       {
         "id": "3",
-        "label": "Incident meter in lux/fc for illuminance; spot meter in cd/m2 or fL for luminance",
+        "label": "Incident meter in lux for illuminance; spot meter in cd/m² for luminance",
         "x": 53,
         "y": 56,
         "w": 42,
         "h": 32
       }
     ],
-    "studyNote": "Illuminance (incident light arriving at a desk or screen) is measured with an incident meter in lux or foot-candles (1 fc ≈ 10.76 lx); luminance (light reflected/emitted toward the eye) is measured with a spot meter in cd/m² (nits) or foot-lamberts (1 fL ≈ 3.43 cd/m²). CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-    "rationales": [
-      "Not this one: The choice “Spot meter in foot-candles for illuminance;…meter for luminance” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Illuminance (incident light arriving at a desk or screen) is measured with an incident meter in lux or foot-candles (1 fc ≈ 10.76 lx); luminance (light reflected/emitted toward the eye) is measured with a spot meter in cd/m² (nits) or foot-lamberts (1 fL ≈ 3.43 cd/m²). Best answer: Incident meter in lux/fc for illuminance; spot meter in cd/m2 or fL for luminance.",
-      "Not this one: The choice “Colorimeter in Kelvins for illuminance;…screen luminance” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Illuminance (incident light arriving at a desk or screen) is measured with an incident meter in lux or foot-candles (1 fc ≈ 10.76 lx); luminance (light reflected/emitted toward the eye) is measured with a spot meter in cd/m² (nits) or foot-lamberts (1 fL ≈ 3.43 cd/m²). Best answer: Incident meter in lux/fc for illuminance; spot meter in cd/m2 or fL for luminance.",
-      "Not this one: The choice “Parabolic lux meter for illuminance;…foot for luminance” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Illuminance (incident light arriving at a desk or screen) is measured with an incident meter in lux or foot-candles (1 fc ≈ 10.76 lx); luminance (light reflected/emitted toward the eye) is measured with a spot meter in cd/m² (nits) or foot-lamberts (1 fL ≈ 3.43 cd/m²). Best answer: Incident meter in lux/fc for illuminance; spot meter in cd/m2 or fL for luminance.",
-      "Correct: Illuminance (incident light arriving at a desk or screen) is measured with an incident meter in lux or foot-candles (1 fc ≈ 10.76 lx); luminance (light reflected/emitted toward the eye) is measured with a spot meter in cd/m² (nits) or foot-lamberts (1 fL ≈ 3.43 cd/m²). CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
-    ]
+    "studyNote": "Illuminance (incident light arriving at a desk or screen) is measured with an incident meter in lux or foot-candles (1 fc ≈ 10.76 lx); luminance (light reflected/emitted toward the eye) is measured with a spot meter in cd/m² (nits) or foot-lamberts (1 fL ≈ 3.43 cd/m²). CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 281,
@@ -7766,22 +7766,22 @@
     "topic": "Verifying control system performance against the client narrative and script",
     "prompt": "What documents define pass/fail performance for control verification, and how should passing results be reported?",
     "choices": [
-      "The Control Functions Script and client narrative; document all results in a formal report",
-      "The programmer's unapproved software comments; report results through informal verbal project briefings",
-      "The equipment manufacturer quick-start guide; submit a written report if critical hardware fails",
-      "The architectural electrical floor plan; file reports after initial client warranty complaints"
+      "The approved control functions script; report all results in writing",
+      "The approved control functions script; report only the failures",
+      "The programmer's notes in the code; report all results in writing",
+      "The quick-start guides of the devices; tell the client what failed"
     ],
     "answer": 0,
     "explanation": "Control verification checks every function and user feedback indicator against the approved Control Functions Script and functional narrative, documenting all results in a formal ANSI/AVIXA 10:2013 report even when everything passes.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15 & Chapter 19, pp. 311-314, 390-393",
     "chapter": 15,
-    "studyNote": "Control verification checks every function and user feedback indicator against the approved Control Functions Script and functional narrative, documenting all results in a formal ANSI/AVIXA 10:2013 report even when everything passes. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Correct: Control verification checks every function and user feedback indicator against the approved Control Functions Script and functional narrative, documenting all results in a formal ANSI/AVIXA 10:2013 report even when everything passes. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “The programmer's unapproved software…project briefings” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Control verification checks every function and user feedback indicator against the approved Control Functions Script and functional narrative, documenting all results in a formal ANSI/AVIXA 10:2013 report even when everything passes. Best answer: The Control Functions Script and client narrative; document all results in a formal report.",
-      "Not this one: The choice “The equipment manufacturer quick-start…hardware fails” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Control verification checks every function and user feedback indicator against the approved Control Functions Script and functional narrative, documenting all results in a formal ANSI/AVIXA 10:2013 report even when everything passes. Best answer: The Control Functions Script and client narrative; document all results in a formal report.",
-      "Not this one: The choice “The architectural electrical floor plan;…warranty complaints” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Control verification checks every function and user feedback indicator against the approved Control Functions Script and functional narrative, documenting all results in a formal ANSI/AVIXA 10:2013 report even when everything passes. Best answer: The Control Functions Script and client narrative; document all results in a formal report."
-    ]
+      "Correct: Control verification checks every function and user feedback indicator against the approved Control Functions Script and functional narrative, documenting all results in a formal ANSI/AVIXA 10:2013 report even when everything passes.",
+      "Not this one: The document is right, but passing results must also be on record.",
+      "Not this one: The client never approved the notes in the code.",
+      "Not this one: These guides do not describe the client's system."
+    ],
+    "studyNote": "Control verification checks every function and user feedback indicator against the approved Control Functions Script and functional narrative, documenting all results in a formal ANSI/AVIXA 10:2013 report even when everything passes. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 282,
@@ -7791,22 +7791,22 @@
     "topic": "Verifying stored lighting scenes and manual shade overrides before closeout",
     "prompt": "What lighting verification checks must be performed in an integrated presentation room before final sign-off? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "Confirm that room circuit breakers trip within five seconds when all fixtures activate simultaneously",
-      "Verify preset illuminance levels, camera color balance, and manual shade override operation",
-      "Verify that projection screen wash lighting delivers one thousand lux during video presentation mode",
-      "Ensure wall-mounted override switches are locked out to prevent occupants from altering preset scenes"
+      "Test that the breaker trips when all of the lights are turned on",
+      "Check the presets, the color on camera, and the override",
+      "Check that the screen gets 1,000 lux when the video preset is on",
+      "Lock the manual switches so that nobody can change the presets"
     ],
     "answer": "1",
     "explanation": "Lighting verification confirms that stored preset scenes achieve target lux levels (keeping light off the screen while maintaining 150–320 lux task light), camera color balance holds within ±200 K, and manual/shade overrides work as designed.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8, pp. 174-180",
     "chapter": 8,
-    "studyNote": "Lighting verification confirms that stored preset scenes achieve target lux levels (keeping light off the screen while maintaining 150–320 lux task light), camera color balance holds within ±200 K, and manual/shade overrides work as designed. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “Confirm that room circuit breakers trip…simultaneously” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Lighting verification confirms that stored preset scenes achieve target lux levels (keeping light off the screen while maintaining 150–320 lux task light), camera color balance holds within ±200 K, and manual/shade overrides work as designed. Best answer: Verify preset illuminance levels, camera color balance, and manual shade override operation.",
-      "Correct: Lighting verification confirms that stored preset scenes achieve target lux levels (keeping light off the screen while maintaining 150–320 lux task light), camera color balance holds within ±200 K, and manual/shade overrides work as designed. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Verify that projection screen wash lighting…presentation mode” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Lighting verification confirms that stored preset scenes achieve target lux levels (keeping light off the screen while maintaining 150–320 lux task light), camera color balance holds within ±200 K, and manual/shade overrides work as designed. Best answer: Verify preset illuminance levels, camera color balance, and manual shade override operation.",
-      "Not this one: The choice “Ensure wall-mounted override switches are…preset scenes” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Lighting verification confirms that stored preset scenes achieve target lux levels (keeping light off the screen while maintaining 150–320 lux task light), camera color balance holds within ±200 K, and manual/shade overrides work as designed. Best answer: Verify preset illuminance levels, camera color balance, and manual shade override operation."
-    ]
+      "Not this one: A breaker should not trip under normal load.",
+      "Correct: Lighting verification confirms that stored preset scenes achieve target lux levels (keeping light off the screen while maintaining 150–320 lux task light), camera color balance holds within ±200 K, and manual/shade overrides work as designed.",
+      "Not this one: Light on the screen ruins the contrast.",
+      "Not this one: Users must be able to override the presets."
+    ],
+    "studyNote": "Lighting verification confirms that stored preset scenes achieve target lux levels (keeping light off the screen while maintaining 150–320 lux task light), camera color balance holds within ±200 K, and manual/shade overrides work as designed. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 283,
@@ -7816,22 +7816,22 @@
     "topic": "Verifying digital audio full-scale headroom (-18 to -20 dBFS nominal)",
     "prompt": "Why is nominal digital audio operating level typically aligned to -18 dBFS or -20 dBFS rather than 0 dBFS?",
     "choices": [
-      "Digital signal processors achieve optimal warmth and analog harmonics when driven above 0 dBFS",
-      "Calibrating nominal levels to -20 dBFS reduces digital converter resolution from 24 bits to 8 bits",
-      "0 dBFS is the hard clipping ceiling; alignment preserves 18 to 20 dB of headroom",
-      "Audio converters cannot decode digital bitstreams if peak program signals fall below -12 dBFS"
+      "Levels above 0 dBFS add a warmth that some engineers prefer",
+      "Levels below -20 dBFS cannot be read by most of the converters",
+      "Levels above 0 dBFS clip, so peaks need headroom",
+      "Levels at 0 dBFS use more network bandwidth than lower ones"
     ],
     "answer": 2,
     "explanation": "Unlike analog mixers that have 18–24 dB of headroom above 0 VU (+4 dBu), digital full scale (0 dBFS) clips instantaneously; calibrating nominal level to −18 or −20 dBFS preserves the required 18–20 dB of transient headroom.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 281-285",
     "chapter": 14,
-    "studyNote": "Unlike analog mixers that have 18–24 dB of headroom above 0 VU (+4 dBu), digital full scale (0 dBFS) clips instantaneously; calibrating nominal level to −18 or −20 dBFS preserves the required 18–20 dB of transient headroom. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
     "rationales": [
-      "Not this one: The choice “Digital signal processors achieve optimal…driven above 0 dBFS” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Unlike analog mixers that have 18–24 dB of headroom above 0 VU (+4 dBu), digital full scale (0 dBFS) clips instantaneously; calibrating nominal level to −18 or −20 dBFS preserves the required 18–20 dB of transient headroom. Best answer: 0 dBFS is the hard clipping ceiling; alignment preserves 18 to 20 dB of headroom.",
-      "Not this one: The choice “Calibrating nominal levels to -20 dBFS…24 bits to 8 bits” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Unlike analog mixers that have 18–24 dB of headroom above 0 VU (+4 dBu), digital full scale (0 dBFS) clips instantaneously; calibrating nominal level to −18 or −20 dBFS preserves the required 18–20 dB of transient headroom. Best answer: 0 dBFS is the hard clipping ceiling; alignment preserves 18 to 20 dB of headroom.",
-      "Correct: Unlike analog mixers that have 18–24 dB of headroom above 0 VU (+4 dBu), digital full scale (0 dBFS) clips instantaneously; calibrating nominal level to −18 or −20 dBFS preserves the required 18–20 dB of transient headroom. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression.",
-      "Not this one: The choice “Audio converters cannot decode digital…fall below -12 dBFS” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Unlike analog mixers that have 18–24 dB of headroom above 0 VU (+4 dBu), digital full scale (0 dBFS) clips instantaneously; calibrating nominal level to −18 or −20 dBFS preserves the required 18–20 dB of transient headroom. Best answer: 0 dBFS is the hard clipping ceiling; alignment preserves 18 to 20 dB of headroom."
-    ]
+      "Not this one: Digital audio cannot go above 0 dBFS. It clips.",
+      "Not this one: Converters read far lower levels.",
+      "Correct: Unlike analog mixers that have 18–24 dB of headroom above 0 VU (+4 dBu), digital full scale (0 dBFS) clips instantaneously; calibrating nominal level to −18 or −20 dBFS preserves the required 18–20 dB of transient headroom.",
+      "Not this one: The bit rate does not depend on the level."
+    ],
+    "studyNote": "Unlike analog mixers that have 18–24 dB of headroom above 0 VU (+4 dBu), digital full scale (0 dBFS) clips instantaneously; calibrating nominal level to −18 or −20 dBFS preserves the required 18–20 dB of transient headroom. CTS-D cue: distinguish continuously variable waveforms from discrete encoded states, and separate sampling, bit depth, bit rate, and compression."
   },
   {
     "id": 284,
@@ -7841,22 +7841,22 @@
     "topic": "Verifying UX Evaluate phase against documented user requirements",
     "prompt": "In AVIXA's four-phase UX design process (Understand, Plan/Specify, Produce, Evaluate), what occurs in the Evaluate phase?",
     "choices": [
-      "The designer conducts initial stakeholder interviews to determine core organizational business goals",
-      "The electrical contractor pulls branch-circuit wiring and verifies panel grounding in the equipment room",
-      "The programmer compiles touchpanel graphics templates before reviewing room architectural drawings",
-      "The interface is tested with users against documented requirements, iterating if gaps appear"
+      "The designer interviews the users about their goals and tasks",
+      "The designer chooses the layout and writes the specification",
+      "The programmer builds the touch panel pages and the code",
+      "Users test the interface, and the problems they find are fixed"
     ],
     "answer": 3,
     "explanation": "The Evaluate phase tests the prototype or deployed control interface against the documented user requirements and task metrics, feeding any needed refinements back into the iterative UX loop.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 305-308",
     "chapter": 15,
-    "studyNote": "The Evaluate phase tests the prototype or deployed control interface against the documented user requirements and task metrics, feeding any needed refinements back into the iterative UX loop. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “The designer conducts initial stakeholder…business goals” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The Evaluate phase tests the prototype or deployed control interface against the documented user requirements and task metrics, feeding any needed refinements back into the iterative UX loop. Best answer: The interface is tested with users against documented requirements, iterating if gaps appear.",
-      "Not this one: The choice “The electrical contractor pulls…in the equipment room” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The Evaluate phase tests the prototype or deployed control interface against the documented user requirements and task metrics, feeding any needed refinements back into the iterative UX loop. Best answer: The interface is tested with users against documented requirements, iterating if gaps appear.",
-      "Not this one: The choice “The programmer compiles touchpanel graphics…drawings” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The Evaluate phase tests the prototype or deployed control interface against the documented user requirements and task metrics, feeding any needed refinements back into the iterative UX loop. Best answer: The interface is tested with users against documented requirements, iterating if gaps appear.",
-      "Correct: The Evaluate phase tests the prototype or deployed control interface against the documented user requirements and task metrics, feeding any needed refinements back into the iterative UX loop. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
-    ]
+      "Not this one: This is the Understand phase.",
+      "Not this one: This is the Plan/Specify phase.",
+      "Not this one: This is the Produce phase.",
+      "Correct: The Evaluate phase tests the prototype or deployed control interface against the documented user requirements and task metrics, feeding any needed refinements back into the iterative UX loop."
+    ],
+    "studyNote": "The Evaluate phase tests the prototype or deployed control interface against the documented user requirements and task metrics, feeding any needed refinements back into the iterative UX loop. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 285,
@@ -7866,22 +7866,22 @@
     "topic": "Verifying network QoS, IGMP snooping, and multicast pruning across segments",
     "prompt": "Why must IGMP snooping and DiffServ QoS be verified on every switch and router hop along an AV-over-IP path?",
     "choices": [
-      "Multicast packets automatically bypass Layer 2 managed Ethernet switches lacking IGMP querier functions",
-      "Unconfigured hops cause multicast traffic to flood all ports and break end-to-end QoS priority",
-      "Enabling IGMP snooping at edge switches converts UDP video payloads into balanced analog line audio",
-      "QoS prioritization markings require configuration on destination display HDMI inputs rather than switches"
+      "A switch with no IGMP support drops all multicast, so nothing is received",
+      "A hop that is not set up can flood multicast and ignore priority markings",
+      "A switch with no QoS support turns multicast into separate unicast streams",
+      "A hop that is not set up adds its own markings, which override all the others"
     ],
     "answer": 1,
     "explanation": "Both QoS prioritization and multicast group management (IGMP/MLD and PIM) must operate on every network segment end-to-end; without IGMP, multicast floods LAN segments and saturates endpoints.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 352-355, 359-363",
     "chapter": 17,
-    "studyNote": "Both QoS prioritization and multicast group management (IGMP/MLD and PIM) must operate on every network segment end-to-end; without IGMP, multicast floods LAN segments and saturates endpoints. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
     "rationales": [
-      "Not this one: The choice “Multicast packets automatically bypass…querier functions” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Both QoS prioritization and multicast group management (IGMP/MLD and PIM) must operate on every network segment end-to-end; without IGMP, multicast floods LAN segments and saturates endpoints. Best answer: Unconfigured hops cause multicast traffic to flood all ports and break end-to-end QoS priority.",
-      "Correct: Both QoS prioritization and multicast group management (IGMP/MLD and PIM) must operate on every network segment end-to-end; without IGMP, multicast floods LAN segments and saturates endpoints. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority.",
-      "Not this one: The choice “Enabling IGMP snooping at edge switches…analog line audio” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Both QoS prioritization and multicast group management (IGMP/MLD and PIM) must operate on every network segment end-to-end; without IGMP, multicast floods LAN segments and saturates endpoints. Best answer: Unconfigured hops cause multicast traffic to flood all ports and break end-to-end QoS priority.",
-      "Not this one: The choice “QoS prioritization markings require…rather than switches” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Both QoS prioritization and multicast group management (IGMP/MLD and PIM) must operate on every network segment end-to-end; without IGMP, multicast floods LAN segments and saturates endpoints. Best answer: Unconfigured hops cause multicast traffic to flood all ports and break end-to-end QoS priority."
-    ]
+      "Not this one: It floods multicast instead.",
+      "Correct: Both QoS prioritization and multicast group management (IGMP/MLD and PIM) must operate on every network segment end-to-end; without IGMP, multicast floods LAN segments and saturates endpoints.",
+      "Not this one: Switches do not convert the streams.",
+      "Not this one: It normally ignores or clears the markings."
+    ],
+    "studyNote": "Both QoS prioritization and multicast group management (IGMP/MLD and PIM) must operate on every network segment end-to-end; without IGMP, multicast floods LAN segments and saturates endpoints. CTS-D cue: identify the layer and function being tested, then coordinate addressing and policy with the client's network authority."
   },
   {
     "id": 286,
@@ -7891,22 +7891,22 @@
     "topic": "Verifying acoustic RT60 in large diffuse rooms vs modal behavior in small rooms",
     "prompt": "Why is Reverberation Time (RT60) valid for large auditoriums but not a valid primary metric for small conference rooms?",
     "choices": [
-      "Acoustic sound waves travel significantly faster across small enclosed volumes than in large concert halls",
-      "Small conference rooms exhibit an invariant RT60 of fifteen seconds across all audible acoustic octave bands",
-      "RT60 assumes a diffuse sound field; small rooms are dominated by early reflections and room modes",
-      "RT60 measures physical partition sound transmission loss rather than internal acoustic sound decay time"
+      "Sound travels faster in a small room, so the decay is too short to hear",
+      "Small rooms all have the same reverberation time, so it tells you nothing",
+      "Small rooms have no diffuse sound field, and early reflections dominate",
+      "Small rooms let sound out through the walls, and RT60 measures that loss"
     ],
     "answer": 2,
     "explanation": "RT60 relies on a diffuse reverberant field that exists only in larger volumes; in small rooms, discrete early reflections and standing waves below the Schroeder frequency govern acoustic behavior.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 230-233",
     "chapter": 11,
-    "studyNote": "RT60 relies on a diffuse reverberant field that exists only in larger volumes; in small rooms, discrete early reflections and standing waves below the Schroeder frequency govern acoustic behavior. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “Acoustic sound waves travel significantly…large concert halls” is a valid or plausible practice in this context, so it does not satisfy the stem's requested exception. Decisive rule: RT60 relies on a diffuse reverberant field that exists only in larger volumes; in small rooms, discrete early reflections and standing waves below the Schroeder frequency govern acoustic behavior. Best answer: RT60 assumes a diffuse sound field; small rooms are dominated by early reflections and room modes.",
-      "Not this one: The choice “Small conference rooms exhibit an invariant…acoustic octave bands” is a valid or plausible practice in this context, so it does not satisfy the stem's requested exception. Decisive rule: RT60 relies on a diffuse reverberant field that exists only in larger volumes; in small rooms, discrete early reflections and standing waves below the Schroeder frequency govern acoustic behavior. Best answer: RT60 assumes a diffuse sound field; small rooms are dominated by early reflections and room modes.",
-      "Correct: RT60 relies on a diffuse reverberant field that exists only in larger volumes; in small rooms, discrete early reflections and standing waves below the Schroeder frequency govern acoustic behavior. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “RT60 measures physical partition sound…sound decay time” is a valid or plausible practice in this context, so it does not satisfy the stem's requested exception. Decisive rule: RT60 relies on a diffuse reverberant field that exists only in larger volumes; in small rooms, discrete early reflections and standing waves below the Schroeder frequency govern acoustic behavior. Best answer: RT60 assumes a diffuse sound field; small rooms are dominated by early reflections and room modes."
-    ]
+      "Not this one: The size of the room does not change the speed.",
+      "Not this one: Surfaces and furniture make small rooms differ.",
+      "Correct: RT60 relies on a diffuse reverberant field that exists only in larger volumes; in small rooms, discrete early reflections and standing waves below the Schroeder frequency govern acoustic behavior.",
+      "Not this one: RT60 measures decay inside the room."
+    ],
+    "studyNote": "RT60 relies on a diffuse reverberant field that exists only in larger volumes; in small rooms, discrete early reflections and standing waves below the Schroeder frequency govern acoustic behavior. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 287,
@@ -7916,19 +7916,25 @@
     "topic": "Substantial/practical completion vs Closeout vs Final Acceptance phases",
     "prompt": "In the project lifecycle, what distinguishes Substantial Completion from Final Acceptance? Select the correct labeled region in the diagram.",
     "choices": [
-      "Conditional occupancy during punch resolution versus full contract closeout and final sign-off",
-      "Approval of preliminary schematic designs versus delivery of unconfigured hardware to the project site",
-      "Formal authorization to begin rough-in cabling versus completion of final system commissioning",
-      "Issuance of initial vendor purchase orders versus completion of structural backing coordination"
+      "The room can be used, with small items open; then everything is finished",
+      "The design is approved for bidding; then the contract is signed by the owner",
+      "The cabling is finished; then the equipment has been installed in the racks",
+      "Everything is finished; then the warranty period has come to an end"
     ],
     "answer": "0",
     "explanation": "Substantial (practical) completion grants conditional acceptance when the space can be used despite minor open items; Final Acceptance occurs only after closeout deliverables, punch-list corrections, training, and sign-offs are 100% complete.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 390-393, 405-409",
     "chapter": 19,
+    "rationales": [
+      "Correct: Substantial (practical) completion grants conditional acceptance when the space can be used despite minor open items; Final Acceptance occurs only after closeout deliverables, punch-list corrections, training, and sign-offs are 100% complete.",
+      "Not this one: Both happen before construction.",
+      "Not this one: These are steps during the installation.",
+      "Not this one: The first describes final acceptance."
+    ],
     "hotspots": [
       {
         "id": "0",
-        "label": "Conditional occupancy during punch resolution versus full contract closeout and final sign-off",
+        "label": "The room can be used, with small items open; then everything is finished",
         "x": 5,
         "y": 12,
         "w": 42,
@@ -7936,7 +7942,7 @@
       },
       {
         "id": "1",
-        "label": "Approval of preliminary schematic designs versus delivery of unconfigured hardware to the project site",
+        "label": "The design is approved for bidding; then the contract is signed by the owner",
         "x": 53,
         "y": 12,
         "w": 42,
@@ -7944,7 +7950,7 @@
       },
       {
         "id": "2",
-        "label": "Formal authorization to begin rough-in cabling versus completion of final system commissioning",
+        "label": "The cabling is finished; then the equipment has been installed in the racks",
         "x": 5,
         "y": 56,
         "w": 42,
@@ -7952,20 +7958,14 @@
       },
       {
         "id": "3",
-        "label": "Issuance of initial vendor purchase orders versus completion of structural backing coordination",
+        "label": "Everything is finished; then the warranty period has come to an end",
         "x": 53,
         "y": 56,
         "w": 42,
         "h": 32
       }
     ],
-    "studyNote": "Substantial (practical) completion grants conditional acceptance when the space can be used despite minor open items; Final Acceptance occurs only after closeout deliverables, punch-list corrections, training, and sign-offs are 100% complete. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-    "rationales": [
-      "Correct: Substantial (practical) completion grants conditional acceptance when the space can be used despite minor open items; Final Acceptance occurs only after closeout deliverables, punch-list corrections, training, and sign-offs are 100% complete. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Approval of preliminary schematic designs…to the project site” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Substantial (practical) completion grants conditional acceptance when the space can be used despite minor open items; Final Acceptance occurs only after closeout deliverables, punch-list corrections, training, and sign-offs are 100% complete. Best answer: Conditional occupancy during punch resolution versus full contract closeout and final sign-off.",
-      "Not this one: The choice “Formal authorization to begin rough-in…system commissioning” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Substantial (practical) completion grants conditional acceptance when the space can be used despite minor open items; Final Acceptance occurs only after closeout deliverables, punch-list corrections, training, and sign-offs are 100% complete. Best answer: Conditional occupancy during punch resolution versus full contract closeout and final sign-off.",
-      "Not this one: The choice “Issuance of initial vendor purchase orders…backing coordination” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Substantial (practical) completion grants conditional acceptance when the space can be used despite minor open items; Final Acceptance occurs only after closeout deliverables, punch-list corrections, training, and sign-offs are 100% complete. Best answer: Conditional occupancy during punch resolution versus full contract closeout and final sign-off."
-    ]
+    "studyNote": "Substantial (practical) completion grants conditional acceptance when the space can be used despite minor open items; Final Acceptance occurs only after closeout deliverables, punch-list corrections, training, and sign-offs are 100% complete. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 288,
@@ -7975,22 +7975,22 @@
     "topic": "Drawings of record (as-built drawings) and ANSI/AVIXA 10:2013 DOC-100 to DOC-120",
     "prompt": "Why must complete Drawings of Record be handed over to the client at project closeout?",
     "choices": [
-      "To satisfy preliminary municipal zoning permits required for initial building excavation",
-      "To provide an accurate technical reference of the final installed system",
-      "To document original pre-bid schematic estimates prior to equipment procurement and site staging",
-      "To provide the general contractor with structural shop fabrication schedules for HVAC ducts"
+      "So that the city can approve the building permit",
+      "So that the client knows what was installed",
+      "So that the integrator can prepare the next bid",
+      "So that the designer can choose the equipment"
     ],
     "answer": 1,
     "explanation": "Drawings of record (as-builts) capture every onsite modification, port assignment, cable label, and model number as actually installed; leaving changes undocumented turns future maintenance into costly guesswork.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 404-408",
     "chapter": 19,
-    "studyNote": "Drawings of record (as-builts) capture every onsite modification, port assignment, cable label, and model number as actually installed; leaving changes undocumented turns future maintenance into costly guesswork. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “To satisfy preliminary municipal zoning…building excavation” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Drawings of record (as-builts) capture every onsite modification, port assignment, cable label, and model number as actually installed; leaving changes undocumented turns future maintenance into costly guesswork. Best answer: To provide an accurate technical reference of the final installed system.",
-      "Correct: Drawings of record (as-builts) capture every onsite modification, port assignment, cable label, and model number as actually installed; leaving changes undocumented turns future maintenance into costly guesswork. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “To document original pre-bid schematic…and site staging” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Drawings of record (as-builts) capture every onsite modification, port assignment, cable label, and model number as actually installed; leaving changes undocumented turns future maintenance into costly guesswork. Best answer: To provide an accurate technical reference of the final installed system.",
-      "Not this one: The choice “To provide the general contractor with…for HVAC ducts” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Drawings of record (as-builts) capture every onsite modification, port assignment, cable label, and model number as actually installed; leaving changes undocumented turns future maintenance into costly guesswork. Best answer: To provide an accurate technical reference of the final installed system."
-    ]
+      "Not this one: Permits come before construction.",
+      "Correct: Drawings of record (as-builts) capture every onsite modification, port assignment, cable label, and model number as actually installed; leaving changes undocumented turns future maintenance into costly guesswork.",
+      "Not this one: The drawings serve the owner of this system.",
+      "Not this one: Equipment was chosen long before closeout."
+    ],
+    "studyNote": "Drawings of record (as-builts) capture every onsite modification, port assignment, cable label, and model number as actually installed; leaving changes undocumented turns future maintenance into costly guesswork. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 289,
@@ -8000,22 +8000,22 @@
     "topic": "Four core closeout documentation deliverables",
     "prompt": "Which four core documentation categories must be assembled and delivered during project closeout? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "Conceptual budgets, architectural finish schedules, structural concrete test reports, and millwork shop drawings",
-      "Equipment purchase requisitions, freight delivery receipts, temporary power permits, and employee timesheets",
-      "Drawings of record, operation and maintenance manuals, punch list, and warranties",
-      "Preliminary schematic sketches, unapproved manufacturer submittals, vendor sales brochures, and tax certificates"
+      "Budget, bid documents, contract, and invoices",
+      "Program report, sketches, drafts, and samples",
+      "As-built drawings, manuals, punch list, warranties",
+      "Shipping lists, timesheets, permits, and receipts"
     ],
     "answer": "2",
     "explanation": "The closeout documentation package comprises Drawings of Record, Operational Documentation (manuals, uncompiled source code/configs, credential schedules), the Punch/Snag List record, and Warranties.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 405-408",
     "chapter": 19,
-    "studyNote": "The closeout documentation package comprises Drawings of Record, Operational Documentation (manuals, uncompiled source code/configs, credential schedules), the Punch/Snag List record, and Warranties. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “Conceptual budgets, architectural finish…shop drawings” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The closeout documentation package comprises Drawings of Record, Operational Documentation (manuals, uncompiled source code/configs, credential schedules), the Punch/Snag List record, and Warranties. Best answer: Drawings of record, operation and maintenance manuals, punch list, and warranties.",
-      "Not this one: The choice “Equipment purchase requisitions, freight…employee timesheets” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The closeout documentation package comprises Drawings of Record, Operational Documentation (manuals, uncompiled source code/configs, credential schedules), the Punch/Snag List record, and Warranties. Best answer: Drawings of record, operation and maintenance manuals, punch list, and warranties.",
-      "Correct: The closeout documentation package comprises Drawings of Record, Operational Documentation (manuals, uncompiled source code/configs, credential schedules), the Punch/Snag List record, and Warranties. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Preliminary schematic sketches, unapproved…and tax certificates” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The closeout documentation package comprises Drawings of Record, Operational Documentation (manuals, uncompiled source code/configs, credential schedules), the Punch/Snag List record, and Warranties. Best answer: Drawings of record, operation and maintenance manuals, punch list, and warranties."
-    ]
+      "Not this one: These are business records.",
+      "Not this one: These come from the early design stages.",
+      "Correct: The closeout documentation package comprises Drawings of Record, Operational Documentation (manuals, uncompiled source code/configs, credential schedules), the Punch/Snag List record, and Warranties.",
+      "Not this one: These are the contractor's own records."
+    ],
+    "studyNote": "The closeout documentation package comprises Drawings of Record, Operational Documentation (manuals, uncompiled source code/configs, credential schedules), the Punch/Snag List record, and Warranties. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 290,
@@ -8025,22 +8025,22 @@
     "topic": "Punch / snag / problem list management and owner assignment",
     "prompt": "During the pre-closeout walkthrough, several minor deficiencies are identified. How must these items be managed?",
     "choices": [
-      "Execute a formal deductive change order reducing the total contract value for minor defects",
-      "Issue a revised bill of materials and restart the pre-installation verification process",
-      "Reclassify the unfinished items as optional future additions under a separate service level agreement",
-      "Log each deficiency on a punch list with an assigned party and deadline"
+      "Take their value off the contract, and close the project",
+      "Start the verification process again from the first phase",
+      "Move them to a service agreement that the client pays for",
+      "Put them on a punch list with an owner and a due date"
     ],
     "answer": 3,
     "explanation": "A punch (snag or problem) list formally tracks every incomplete or non-conforming item with an assigned responsible party until verified complete for Final Acceptance.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 405-408",
     "chapter": 19,
-    "studyNote": "A punch (snag or problem) list formally tracks every incomplete or non-conforming item with an assigned responsible party until verified complete for Final Acceptance. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “Execute a formal deductive change order…for minor defects” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: A punch (snag or problem) list formally tracks every incomplete or non-conforming item with an assigned responsible party until verified complete for Final Acceptance. Best answer: Log each deficiency on a punch list with an assigned party and deadline.",
-      "Not this one: The choice “Issue a revised bill of materials and…verification process” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: A punch (snag or problem) list formally tracks every incomplete or non-conforming item with an assigned responsible party until verified complete for Final Acceptance. Best answer: Log each deficiency on a punch list with an assigned party and deadline.",
-      "Not this one: The choice “Reclassify the unfinished items as optional…level agreement” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: A punch (snag or problem) list formally tracks every incomplete or non-conforming item with an assigned responsible party until verified complete for Final Acceptance. Best answer: Log each deficiency on a punch list with an assigned party and deadline.",
-      "Correct: A punch (snag or problem) list formally tracks every incomplete or non-conforming item with an assigned responsible party until verified complete for Final Acceptance. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
-    ]
+      "Not this one: The client is owed a complete system.",
+      "Not this one: Only the affected items need to be checked again.",
+      "Not this one: The client should not pay for unfinished work.",
+      "Correct: A punch (snag or problem) list formally tracks every incomplete or non-conforming item with an assigned responsible party until verified complete for Final Acceptance."
+    ],
+    "studyNote": "A punch (snag or problem) list formally tracks every incomplete or non-conforming item with an assigned responsible party until verified complete for Final Acceptance. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 291,
@@ -8050,22 +8050,22 @@
     "topic": "Scheduling structured end-user and technical training as a dedicated event",
     "prompt": "Why should client training be scheduled as a dedicated session rather than conducted during installation?",
     "choices": [
-      "To deliver structured instruction tailored to specific user roles on verified systems",
-      "To permit technicians to complete rough-in pull testing while end users operate equipment",
-      "To allow the general contractor to verify electrical circuit breaker trip thresholds in person",
-      "To satisfy municipal building occupancy requirements before equipment racks are energized on site"
+      "Each group can learn its own tasks on a system that works",
+      "The technicians can finish their testing while users practice",
+      "The building inspector must watch the training take place",
+      "The warranty does not start until the training is finished"
     ],
     "answer": 0,
     "explanation": "Training must be scheduled as a separate, structured event with a written syllabus tailored to each user tier (casual, power, help desk, technical, train-the-trainer) once the system is fully verified.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 406-409",
     "chapter": 19,
-    "studyNote": "Training must be scheduled as a separate, structured event with a written syllabus tailored to each user tier (casual, power, help desk, technical, train-the-trainer) once the system is fully verified. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Correct: Training must be scheduled as a separate, structured event with a written syllabus tailored to each user tier (casual, power, help desk, technical, train-the-trainer) once the system is fully verified. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “To permit technicians to complete rough-in…operate equipment” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Training must be scheduled as a separate, structured event with a written syllabus tailored to each user tier (casual, power, help desk, technical, train-the-trainer) once the system is fully verified. Best answer: To deliver structured instruction tailored to specific user roles on verified systems.",
-      "Not this one: The choice “To allow the general contractor to verify…thresholds in person” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Training must be scheduled as a separate, structured event with a written syllabus tailored to each user tier (casual, power, help desk, technical, train-the-trainer) once the system is fully verified. Best answer: To deliver structured instruction tailored to specific user roles on verified systems.",
-      "Not this one: The choice “To satisfy municipal building occupancy…are energized on site” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Training must be scheduled as a separate, structured event with a written syllabus tailored to each user tier (casual, power, help desk, technical, train-the-trainer) once the system is fully verified. Best answer: To deliver structured instruction tailored to specific user roles on verified systems."
-    ]
+      "Correct: Training must be scheduled as a separate, structured event with a written syllabus tailored to each user tier (casual, power, help desk, technical, train-the-trainer) once the system is fully verified.",
+      "Not this one: Tests and training get in each other's way.",
+      "Not this one: Inspectors do not oversee AV training.",
+      "Not this one: Warranty dates are set by the contract."
+    ],
+    "studyNote": "Training must be scheduled as a separate, structured event with a written syllabus tailored to each user tier (casual, power, help desk, technical, train-the-trainer) once the system is fully verified. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 292,
@@ -8075,22 +8075,22 @@
     "topic": "Secure handover of administrative credentials and firmware policy at closeout",
     "prompt": "What cybersecurity deliverables must be transferred to the client's technology authority at project closeout?",
     "choices": [
-      "Public DNS records, external penetration testing toolkits, and raw firewall debug scripts",
-      "Administrative credentials, configuration backups, and documented firmware versions",
-      "Factory default login recovery keys, unmanaged switch port maps, and physical padlock master keys",
-      "Source code repositories for third-party cloud applications and commercial streaming provider passwords"
+      "The firewall rules, the public DNS records, and the client's user list",
+      "The admin passwords, configuration backups, and firmware versions",
+      "The default passwords, the packet captures, and the test tools used",
+      "The source code of each cloud service, and the hosting contracts"
     ],
     "answer": 1,
     "explanation": "Closeout security handover requires transferring all non-default administrative credentials securely to the owner (with instructions to change them), along with configuration backups and firmware documentation.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18 & Chapter 19, pp. 379-384, 405-408",
     "chapter": 18,
-    "studyNote": "Closeout security handover requires transferring all non-default administrative credentials securely to the owner (with instructions to change them), along with configuration backups and firmware documentation. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “Public DNS records, external penetration…debug scripts” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closeout security handover requires transferring all non-default administrative credentials securely to the owner (with instructions to change them), along with configuration backups and firmware documentation. Best answer: Administrative credentials, configuration backups, and documented firmware versions.",
-      "Correct: Closeout security handover requires transferring all non-default administrative credentials securely to the owner (with instructions to change them), along with configuration backups and firmware documentation. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Factory default login recovery keys,…padlock master keys” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closeout security handover requires transferring all non-default administrative credentials securely to the owner (with instructions to change them), along with configuration backups and firmware documentation. Best answer: Administrative credentials, configuration backups, and documented firmware versions.",
-      "Not this one: The choice “Source code repositories for third-party…provider passwords” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closeout security handover requires transferring all non-default administrative credentials securely to the owner (with instructions to change them), along with configuration backups and firmware documentation. Best answer: Administrative credentials, configuration backups, and documented firmware versions."
-    ]
+      "Not this one: The client's IT team already controls these.",
+      "Correct: Closeout security handover requires transferring all non-default administrative credentials securely to the owner (with instructions to change them), along with configuration backups and firmware documentation.",
+      "Not this one: Default passwords should no longer work, and the tools belong to the integrator.",
+      "Not this one: The cloud provider owns its code."
+    ],
+    "studyNote": "Closeout security handover requires transferring all non-default administrative credentials securely to the owner (with instructions to change them), along with configuration backups and firmware documentation. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 293,
@@ -8100,22 +8100,22 @@
     "topic": "Transferring uncompiled control source code, DSP files, and software licenses",
     "prompt": "What software and configuration assets must be transferred at closeout for future system maintenance?",
     "choices": [
-      "Compiled binary firmware archives, manufacturer assembly drawings, and proprietary development compiler source",
-      "Temporary diagnostic packet captures, beta operating system install media, and expired security certificates",
-      "DSP configuration files, control source code, EDID tables, and software licenses",
-      "Original tender documentation, rejected concept sketches, sub-tier vendor quotations, and shipping bills"
+      "The compilers, the engineering drawings, and the factory test software",
+      "The packet captures, the beta software, and the expired certificates",
+      "The DSP files, the control source code, the EDID tables, and the licenses",
+      "The bid documents, the rejected sketches, and the shipping records"
     ],
     "answer": 2,
     "explanation": "Closeout requires formal transfer of operational software, final backed-up DSP and control configuration files, license keys, and network/EDID schedules so future maintenance is not locked out.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 405-408",
     "chapter": 19,
-    "studyNote": "Closeout requires formal transfer of operational software, final backed-up DSP and control configuration files, license keys, and network/EDID schedules so future maintenance is not locked out. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
     "rationales": [
-      "Not this one: The choice “Compiled binary firmware archives,…compiler source” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closeout requires formal transfer of operational software, final backed-up DSP and control configuration files, license keys, and network/EDID schedules so future maintenance is not locked out. Best answer: DSP configuration files, control source code, EDID tables, and software licenses.",
-      "Not this one: The choice “Temporary diagnostic packet captures, beta…security certificates” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closeout requires formal transfer of operational software, final backed-up DSP and control configuration files, license keys, and network/EDID schedules so future maintenance is not locked out. Best answer: DSP configuration files, control source code, EDID tables, and software licenses.",
-      "Correct: Closeout requires formal transfer of operational software, final backed-up DSP and control configuration files, license keys, and network/EDID schedules so future maintenance is not locked out. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
-      "Not this one: The choice “Original tender documentation, rejected…and shipping bills” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closeout requires formal transfer of operational software, final backed-up DSP and control configuration files, license keys, and network/EDID schedules so future maintenance is not locked out. Best answer: DSP configuration files, control source code, EDID tables, and software licenses."
-    ]
+      "Not this one: These belong to the manufacturers.",
+      "Not this one: These are leftovers from testing.",
+      "Correct: Closeout requires formal transfer of operational software, final backed-up DSP and control configuration files, license keys, and network/EDID schedules so future maintenance is not locked out.",
+      "Not this one: These are project records, not system files."
+    ],
+    "studyNote": "Closeout requires formal transfer of operational software, final backed-up DSP and control configuration files, license keys, and network/EDID schedules so future maintenance is not locked out. CTS-D cue: distinguish one device function from a programmed sequence and verify both command and feedback paths."
   },
   {
     "id": 294,
@@ -8125,19 +8125,25 @@
     "topic": "Post-construction review meeting with client and stakeholders",
     "prompt": "What is the primary purpose of a post-construction review meeting with the client and project team? Select the correct labeled region in the diagram.",
     "choices": [
-      "To calculate initial equipment power consumption figures for incoming three-phase utility transformers",
-      "To perform preliminary acoustic room measurements prior to selecting wall partition sound isolation assemblies",
-      "To establish baseline architectural sightline angles and determine display mounting heights for construction",
-      "To evaluate project outcomes against objectives, confirm closeout sign-offs, and capture lessons"
+      "To measure the acoustics before the wall type is chosen",
+      "To choose the equipment and agree on the final budget",
+      "To train the users and test the system for the first time",
+      "To compare the results with the goals and record the lessons"
     ],
     "answer": "3",
     "explanation": "The post-construction meeting reviews the completed installation with the client, confirms satisfaction against the original program goals, finalizes closeout sign-off, and transitions the system to operations and maintenance.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3 & Chapter 19, pp. 44-47, 406-409",
     "chapter": 19,
+    "rationales": [
+      "Not this one: This is part of design.",
+      "Not this one: This happens before construction.",
+      "Not this one: Both should be finished by this point.",
+      "Correct: The post-construction meeting reviews the completed installation with the client, confirms satisfaction against the original program goals, finalizes closeout sign-off, and transitions the system to operations and maintenance."
+    ],
     "hotspots": [
       {
         "id": "0",
-        "label": "To calculate initial equipment power consumption figures for incoming three-phase utility transformers",
+        "label": "To measure the acoustics before the wall type is chosen",
         "x": 5,
         "y": 12,
         "w": 42,
@@ -8145,7 +8151,7 @@
       },
       {
         "id": "1",
-        "label": "To perform preliminary acoustic room measurements prior to selecting wall partition sound isolation assemblies",
+        "label": "To choose the equipment and agree on the final budget",
         "x": 53,
         "y": 12,
         "w": 42,
@@ -8153,7 +8159,7 @@
       },
       {
         "id": "2",
-        "label": "To establish baseline architectural sightline angles and determine display mounting heights for construction",
+        "label": "To train the users and test the system for the first time",
         "x": 5,
         "y": 56,
         "w": 42,
@@ -8161,20 +8167,14 @@
       },
       {
         "id": "3",
-        "label": "To evaluate project outcomes against objectives, confirm closeout sign-offs, and capture lessons",
+        "label": "To compare the results with the goals and record the lessons",
         "x": 53,
         "y": 56,
         "w": 42,
         "h": 32
       }
     ],
-    "studyNote": "The post-construction meeting reviews the completed installation with the client, confirms satisfaction against the original program goals, finalizes closeout sign-off, and transitions the system to operations and maintenance. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-    "rationales": [
-      "Not this one: The choice “To calculate initial equipment power…utility transformers” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The post-construction meeting reviews the completed installation with the client, confirms satisfaction against the original program goals, finalizes closeout sign-off, and transitions the system to operations and maintenance. Best answer: To evaluate project outcomes against objectives, confirm closeout sign-offs, and capture lessons.",
-      "Not this one: The choice “To perform preliminary acoustic room…isolation assemblies” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The post-construction meeting reviews the completed installation with the client, confirms satisfaction against the original program goals, finalizes closeout sign-off, and transitions the system to operations and maintenance. Best answer: To evaluate project outcomes against objectives, confirm closeout sign-offs, and capture lessons.",
-      "Not this one: The choice “To establish baseline architectural…for construction” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: The post-construction meeting reviews the completed installation with the client, confirms satisfaction against the original program goals, finalizes closeout sign-off, and transitions the system to operations and maintenance. Best answer: To evaluate project outcomes against objectives, confirm closeout sign-offs, and capture lessons.",
-      "Correct: The post-construction meeting reviews the completed installation with the client, confirms satisfaction against the original program goals, finalizes closeout sign-off, and transitions the system to operations and maintenance. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
-    ]
+    "studyNote": "The post-construction meeting reviews the completed installation with the client, confirms satisfaction against the original program goals, finalizes closeout sign-off, and transitions the system to operations and maintenance. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 295,
@@ -8184,22 +8184,22 @@
     "topic": "Handoff from CTS-D closeout to CTS-I / service and maintenance operations",
     "prompt": "What occurs to project design activity and ongoing system support once Final Acceptance is executed? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "Project design concludes, and the system transitions to operational support and maintenance",
-      "Design engineering restarts from initial programming to accommodate recurring software updates",
-      "The integration contractor assumes direct responsibility for building utility and telecom operating costs",
-      "System hardware reverts to manufacturer escrow ownership until preventative maintenance agreements renew"
+      "The project ends, and operation and maintenance begin",
+      "The design starts again, to prepare for the next upgrade",
+      "The integrator takes over the running costs of the building",
+      "The equipment goes back to the makers until it is paid for"
     ],
     "answer": "0",
     "explanation": "Final Acceptance marks 100% completion of project delivery with no further construction/design activity remaining, handing the verified, documented system over to ongoing operations and maintenance.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 390-392, 407-409",
     "chapter": 19,
-    "studyNote": "Final Acceptance marks 100% completion of project delivery with no further construction/design activity remaining, handing the verified, documented system over to ongoing operations and maintenance. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Correct: Final Acceptance marks 100% completion of project delivery with no further construction/design activity remaining, handing the verified, documented system over to ongoing operations and maintenance. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Design engineering restarts from initial…software updates” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final Acceptance marks 100% completion of project delivery with no further construction/design activity remaining, handing the verified, documented system over to ongoing operations and maintenance. Best answer: Project design concludes, and the system transitions to operational support and maintenance.",
-      "Not this one: The choice “The integration contractor assumes direct…operating costs” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final Acceptance marks 100% completion of project delivery with no further construction/design activity remaining, handing the verified, documented system over to ongoing operations and maintenance. Best answer: Project design concludes, and the system transitions to operational support and maintenance.",
-      "Not this one: The choice “System hardware reverts to manufacturer…agreements renew” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final Acceptance marks 100% completion of project delivery with no further construction/design activity remaining, handing the verified, documented system over to ongoing operations and maintenance. Best answer: Project design concludes, and the system transitions to operational support and maintenance."
-    ]
+      "Correct: Final Acceptance marks 100% completion of project delivery with no further construction/design activity remaining, handing the verified, documented system over to ongoing operations and maintenance.",
+      "Not this one: An upgrade would be a new project.",
+      "Not this one: The owner pays the running costs.",
+      "Not this one: Ownership passes to the client."
+    ],
+    "studyNote": "Final Acceptance marks 100% completion of project delivery with no further construction/design activity remaining, handing the verified, documented system over to ongoing operations and maintenance. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 296,
@@ -8209,22 +8209,22 @@
     "topic": "Punch-List Resolution and Operator Training Before Final Acceptance",
     "prompt": "After Substantial Completion is granted on a courtroom AV project, three minor touch-panel engraving items remain on the punch list. What must occur before the client signs Final Acceptance?",
     "choices": [
-      "Transfer unresolved punch-list hardware defects into a separate paid service contract",
-      "Verify all punch-list items are corrected, closeout documents are delivered, and operator training is completed",
-      "Restart the needs-analysis phase to rewrite the approved functional program report",
-      "Withhold all room operation manuals until the one-year manufacturer warranty expires"
+      "Move the three items to a paid service contract",
+      "Finish the items, the documents, and the training",
+      "Repeat the needs analysis, and update the program report",
+      "Keep the manuals until the warranty year has ended"
     ],
     "answer": 1,
     "explanation": "Final Acceptance occurs after all punch-list deficiencies from Substantial Completion are resolved, as-built closeout documentation is handed over, and required end-user/operator training is completed.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 398-404",
     "chapter": 19,
-    "studyNote": "Final Acceptance occurs after all punch-list deficiencies from Substantial Completion are resolved, as-built closeout documentation is handed over, and required end-user/operator training is completed. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
     "rationales": [
-      "Not this one: The choice “Transfer unresolved punch-list hardware…paid service contract” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final Acceptance occurs after all punch-list deficiencies from Substantial Completion are resolved, as-built closeout documentation is handed over, and required end-user/operator training is completed. Best answer: Verify all punch-list items are corrected, closeout documents are delivered, and operator training is completed.",
-      "Correct: Final Acceptance occurs after all punch-list deficiencies from Substantial Completion are resolved, as-built closeout documentation is handed over, and required end-user/operator training is completed. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits.",
-      "Not this one: The choice “Restart the needs-analysis phase to rewrite…program report” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final Acceptance occurs after all punch-list deficiencies from Substantial Completion are resolved, as-built closeout documentation is handed over, and required end-user/operator training is completed. Best answer: Verify all punch-list items are corrected, closeout documents are delivered, and operator training is completed.",
-      "Not this one: The choice “Withhold all room operation manuals until…warranty expires” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Final Acceptance occurs after all punch-list deficiencies from Substantial Completion are resolved, as-built closeout documentation is handed over, and required end-user/operator training is completed. Best answer: Verify all punch-list items are corrected, closeout documents are delivered, and operator training is completed."
-    ]
+      "Not this one: These items are part of the original contract.",
+      "Correct: Final Acceptance occurs after all punch-list deficiencies from Substantial Completion are resolved, as-built closeout documentation is handed over, and required end-user/operator training is completed.",
+      "Not this one: The engraving does not change the client's needs.",
+      "Not this one: The client needs the manuals now."
+    ],
+    "studyNote": "Final Acceptance occurs after all punch-list deficiencies from Substantial Completion are resolved, as-built closeout documentation is handed over, and required end-user/operator training is completed. CTS-D cue: start with the viewing task and environment, then verify the complete signal path, image geometry, light, and device limits."
   },
   {
     "id": 297,
@@ -8234,22 +8234,22 @@
     "topic": "Auditing Integrator As-Built Drawings Against Design Intent",
     "prompt": "During project closeout, the AV integrator submits final as-built drawings to the CTS-D for review. What is the designer's primary verification responsibility before approving the submittal?",
     "choices": [
-      "Confirm the drawings incorporate all field redlines, approved change orders, and actual IP/cable identifiers",
-      "Replace the integrator's cable-label numbers with the original conceptual block-diagram placeholders",
-      "Verify that manufacturer dealer-cost invoices are stapled to the architectural Reflected Ceiling Plan",
-      "Ensure unapproved equipment substitutions are hidden so the drawings match the original bid list"
+      "That they include the field changes and the real cable and IP labels",
+      "That they match the original design, with no field changes shown",
+      "That they include the dealer prices of the equipment installed",
+      "That they leave out any products that were not in the original bid"
     ],
     "answer": 0,
     "explanation": "During closeout review, the CTS-D verifies that the integrator's as-built package accurately documents the installed system, incorporating approved change orders, field redlines, and final device/cable schedules.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 399-405",
     "chapter": 19,
-    "studyNote": "During closeout review, the CTS-D verifies that the integrator's as-built package accurately documents the installed system, incorporating approved change orders, field redlines, and final device/cable schedules. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Correct: During closeout review, the CTS-D verifies that the integrator's as-built package accurately documents the installed system, incorporating approved change orders, field redlines, and final device/cable schedules. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “Replace the integrator's cable-label…placeholders” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: During closeout review, the CTS-D verifies that the integrator's as-built package accurately documents the installed system, incorporating approved change orders, field redlines, and final device/cable schedules. Best answer: Confirm the drawings incorporate all field redlines, approved change orders, and actual IP/cable identifiers.",
-      "Not this one: The choice “Verify that manufacturer dealer-cost…Ceiling Plan” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: During closeout review, the CTS-D verifies that the integrator's as-built package accurately documents the installed system, incorporating approved change orders, field redlines, and final device/cable schedules. Best answer: Confirm the drawings incorporate all field redlines, approved change orders, and actual IP/cable identifiers.",
-      "Not this one: The choice “Ensure unapproved equipment substitutions…the original bid list” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: During closeout review, the CTS-D verifies that the integrator's as-built package accurately documents the installed system, incorporating approved change orders, field redlines, and final device/cable schedules. Best answer: Confirm the drawings incorporate all field redlines, approved change orders, and actual IP/cable identifiers."
-    ]
+      "Correct: During closeout review, the CTS-D verifies that the integrator's as-built package accurately documents the installed system, incorporating approved change orders, field redlines, and final device/cable schedules.",
+      "Not this one: They must show what was built, not what was planned.",
+      "Not this one: Prices do not belong on as-built drawings.",
+      "Not this one: Hiding a substitution makes the record wrong."
+    ],
+    "studyNote": "During closeout review, the CTS-D verifies that the integrator's as-built package accurately documents the installed system, incorporating approved change orders, field redlines, and final device/cable schedules. CTS-D cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 298,
@@ -8259,22 +8259,22 @@
     "topic": "Verify ANSI/AVIXA S601.01 energy monitoring and reporting handover at closeout",
     "prompt": "Under ANSI/AVIXA S601.01, what operational process must be handed over to facilities at closeout?",
     "choices": [
-      "Continuous maximum-load stress testing procedures designed for emergency power generator branch panels",
-      "The energy management plan, verified automation states, and power consumption reporting tools",
-      "Manual circuit breaker trip schedules for daily end-of-shift disconnection of unmanaged network switches",
-      "Bypass protocols for architectural lighting controls that disable occupancy sensor automation timers"
+      "The full-load test procedure for the emergency generator",
+      "The energy plan, automation settings, and reports",
+      "The list of breakers to switch off by hand every evening",
+      "The method for turning off the occupancy sensors in each room"
     ],
     "answer": 1,
     "explanation": "Closing out an S601.01-compliant system transfers the Energy Management Plan, verified low-power automation triggers, and ongoing consumption monitoring and reporting tools to the owner.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9 & Appendix B, pp. 199-201, 417",
     "chapter": 9,
-    "studyNote": "Closing out an S601.01-compliant system transfers the Energy Management Plan, verified low-power automation triggers, and ongoing consumption monitoring and reporting tools to the owner. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “Continuous maximum-load stress testing…branch panels” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closing out an S601.01-compliant system transfers the Energy Management Plan, verified low-power automation triggers, and ongoing consumption monitoring and reporting tools to the owner. Best answer: The energy management plan, verified automation states, and power consumption reporting tools.",
-      "Correct: Closing out an S601.01-compliant system transfers the Energy Management Plan, verified low-power automation triggers, and ongoing consumption monitoring and reporting tools to the owner. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “Manual circuit breaker trip schedules for…network switches” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closing out an S601.01-compliant system transfers the Energy Management Plan, verified low-power automation triggers, and ongoing consumption monitoring and reporting tools to the owner. Best answer: The energy management plan, verified automation states, and power consumption reporting tools.",
-      "Not this one: The choice “Bypass protocols for architectural lighting…automation timers” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Closing out an S601.01-compliant system transfers the Energy Management Plan, verified low-power automation triggers, and ongoing consumption monitoring and reporting tools to the owner. Best answer: The energy management plan, verified automation states, and power consumption reporting tools."
-    ]
+      "Not this one: This belongs to the electrical contractor.",
+      "Correct: Closing out an S601.01-compliant system transfers the Energy Management Plan, verified low-power automation triggers, and ongoing consumption monitoring and reporting tools to the owner.",
+      "Not this one: The standard is based on automation.",
+      "Not this one: The sensors are what save the energy."
+    ],
+    "studyNote": "Closing out an S601.01-compliant system transfers the Energy Management Plan, verified low-power automation triggers, and ongoing consumption monitoring and reporting tools to the owner. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 299,
@@ -8284,22 +8284,22 @@
     "topic": "Warranty documentation start dates, coverage boundaries, and escalation contacts",
     "prompt": "Why must closeout documentation distinguish manufacturer component warranties from the integrator's workmanship warranty?",
     "choices": [
-      "To transfer structural mounting liability from the general contractor to audiovisual equipment vendors",
-      "To extend factory component warranty start dates backward to the original bid submission date",
-      "To establish separate coverage terms, start dates, and clear issue escalation paths",
-      "To waive integrator responsibility for punch list rectification prior to formal client acceptance"
+      "The manufacturer becomes liable for the work of the integrator",
+      "Both warranties start on the day when the bid was submitted",
+      "The coverage, the start dates, and the contacts are different",
+      "The integrator no longer has to finish the punch list items"
     ],
     "answer": 2,
     "explanation": "Documenting warranty start dates, coverage terms, and escalation contacts at closeout prevents confusion between manufacturer component replacement and integrator system support.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 405-409",
     "chapter": 19,
-    "studyNote": "Documenting warranty start dates, coverage terms, and escalation contacts at closeout prevents confusion between manufacturer component replacement and integrator system support. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “To transfer structural mounting liability…equipment vendors” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Documenting warranty start dates, coverage terms, and escalation contacts at closeout prevents confusion between manufacturer component replacement and integrator system support. Best answer: To establish separate coverage terms, start dates, and clear issue escalation paths.",
-      "Not this one: The choice “To extend factory component warranty start…bid submission date” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Documenting warranty start dates, coverage terms, and escalation contacts at closeout prevents confusion between manufacturer component replacement and integrator system support. Best answer: To establish separate coverage terms, start dates, and clear issue escalation paths.",
-      "Correct: Documenting warranty start dates, coverage terms, and escalation contacts at closeout prevents confusion between manufacturer component replacement and integrator system support. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “To waive integrator responsibility for…client acceptance” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Documenting warranty start dates, coverage terms, and escalation contacts at closeout prevents confusion between manufacturer component replacement and integrator system support. Best answer: To establish separate coverage terms, start dates, and clear issue escalation paths."
-    ]
+      "Not this one: Each is responsible for its own part.",
+      "Not this one: Warranties do not start before the equipment is delivered.",
+      "Correct: Documenting warranty start dates, coverage terms, and escalation contacts at closeout prevents confusion between manufacturer component replacement and integrator system support.",
+      "Not this one: A warranty does not remove open contract work."
+    ],
+    "studyNote": "Documenting warranty start dates, coverage terms, and escalation contacts at closeout prevents confusion between manufacturer component replacement and integrator system support. CTS-D cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 300,
