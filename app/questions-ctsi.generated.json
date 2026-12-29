@@ -7,15 +7,21 @@
     "topic": "Two-Part Scope of Work Structure",
     "prompt": "An integration contract separates the scope of work into deliverable scope and project scope. What distinction separates these two scope components?",
     "choices": [
-      "Deliverable scope lists contractor hardware submittals, while project scope specifies owner preventive maintenance agreements",
-      "Deliverable scope details architectural drawing packages, while project scope outlines DSP programming and network commissioning",
-      "Deliverable scope establishes site safety protocols, while project scope defines system performance verification testing criteria",
-      "Deliverable scope defines product features, while project scope defines required execution work"
+      "Deliverable scope defines the work to be done, while project scope defines the product",
+      "Deliverable scope covers the equipment, while project scope covers only the labor cost",
+      "Deliverable scope is set by the owner, while project scope is set by the integrator",
+      "Deliverable scope defines the product, while project scope defines the work to be done"
     ],
     "answer": 3,
     "explanation": "A complete scope of work includes both the deliverable scope (the features and functions of the product, process, or service delivered) and the project scope (the work that must be accomplished to deliver it), along with explicit in-scope and out-of-scope boundaries.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 33-36",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This swaps the two terms.",
+      "Not this one: Project scope is the work itself, not its cost, and deliverables are more than equipment.",
+      "Not this one: The split is about product and work, not about who writes each part.",
+      "Correct: A complete scope of work includes both the deliverable scope (the features and functions of the product, process, or service delivered) and the project scope (the work that must be accomplished to deliver it), along with explicit in-scope and out-of-scope boundaries."
+    ]
   },
   {
     "id": 2,
@@ -25,15 +31,21 @@
     "topic": "Work Breakdown Structure Noun Convention",
     "prompt": "How are elements formatted in a Work Breakdown Structure compared to activities in a Logic Network Diagram?",
     "choices": [
-      "WBS elements use verb phrases with calendar deadlines, whereas Logic Network elements use cost accounting codes",
-      "WBS elements show room elevation details, whereas Logic Network activities list conduit fill percentages and wire pulls",
-      "WBS elements identify technician labor classifications, whereas Logic Network activities show hourly billing rates and expenses",
-      "WBS elements are stated as nouns representing deliverables, whereas Logic Network activities are stated as verbs connected by dependencies"
+      "WBS elements are verbs with start dates, while network activities are nouns without them",
+      "WBS elements are listed in the order of work, while network activities are listed by cost",
+      "WBS elements name who does each task, while network activities name what is delivered",
+      "WBS elements are nouns that name deliverables, while network activities are linked verbs"
     ],
     "answer": 3,
     "explanation": "A Work Breakdown Structure (WBS) decomposes project deliverables into nouns without specifying who, when, or how much, whereas a Logic Network Diagram sequences activities written as verbs according to predecessor and successor dependencies.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 37-41",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This is reversed. A WBS lists deliverables as nouns and shows no dates.",
+      "Not this one: A WBS breaks down deliverables without a sequence. The network diagram shows the order.",
+      "Not this one: A WBS does not assign people, and network activities describe work, not deliverables.",
+      "Correct: A Work Breakdown Structure (WBS) decomposes project deliverables into nouns without specifying who, when, or how much, whereas a Logic Network Diagram sequences activities written as verbs according to predecessor and successor dependencies."
+    ]
   },
   {
     "id": 3,
@@ -43,15 +55,21 @@
     "topic": "Effort versus Duration Scheduling",
     "prompt": "Why does scheduling an AV installation using effort rather than duration frequently cause project delays?",
     "choices": [
-      "Effort doubles technician headcount allocations across concurrent project tasks",
-      "Duration omits multi-project resource contention and travel time calculations",
-      "Effort calculations require substantial completion sign-off from the general contractor before scheduling starts",
-      "Effort measures labor hours without factoring calendar delays, travel, or competing demands"
+      "Effort counts weekends and holidays, so the schedule looks longer than it is",
+      "Effort can be estimated only after the general contractor has signed off",
+      "Effort includes travel time, so the same hours are counted twice in the plan",
+      "Effort counts labor hours only and leaves out travel and competing work"
     ],
     "answer": 3,
     "explanation": "Effort represents the pure labor time needed to perform a task in isolation, whereas duration reflects the actual calendar time elapsed after factoring in work periods, travel, resource contention across concurrent projects, and non-working days.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 35-37",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Effort leaves out non-working days. That makes the schedule look shorter, not longer.",
+      "Not this one: Effort is estimated during planning. It does not depend on a sign-off.",
+      "Not this one: Effort leaves travel out. Duration is the figure that accounts for it.",
+      "Correct: Effort represents the pure labor time needed to perform a task in isolation, whereas duration reflects the actual calendar time elapsed after factoring in work periods, travel, resource contention across concurrent projects, and non-working days."
+    ]
   },
   {
     "id": 4,
@@ -69,7 +87,13 @@
     "answer": 2,
     "explanation": "An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 58-61",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: A cut this low would pass below windows, counters, and most door hardware.",
+      "Not this one: This is about table height. The cut is made higher so that it passes through windows.",
+      "Correct: An architectural plan view represents a horizontal cut about 1 m above the finished floor (4 ft on U.S. drawings) to show walls, doors, windows, and room relationships.",
+      "Not this one: A cut this high would be near the ceiling and would miss doors and windows."
+    ]
   },
   {
     "id": 5,
@@ -79,15 +103,21 @@
     "topic": "Reflected Ceiling Plan Orientation",
     "prompt": "An installer cross-references a Reflected Ceiling Plan (RCP) with the floor plan to lay out ceiling loudspeakers. How is the RCP oriented relative to the floor plan?",
     "choices": [
-      "Flipped 180 degrees horizontally along the east-west axis",
-      "Rotated 90 degrees clockwise from the floor plan north arrow",
-      "Projected as a vertical cross-section of the ceiling plenum",
-      "Identical left-to-right compass orientation to the floor plan"
+      "Mirrored left to right, as if you were lying on the floor looking up",
+      "Rotated 90 degrees clockwise from the floor plan's north arrow",
+      "Drawn as a vertical cut that shows the space above the ceiling",
+      "Drawn with the same left-to-right orientation as the floor plan"
     ],
     "answer": 3,
     "explanation": "A Reflected Ceiling Plan (RCP) is drawn as if the ceiling were reflected onto a mirror on the floor, preserving the exact left-to-right orientation of the floor plan.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 57-60",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: That is a common mistake. The ceiling is drawn as if reflected in a mirror on the floor, so left stays left.",
+      "Not this one: The two plans share the same orientation, so they can be overlaid.",
+      "Not this one: A vertical cut is a section drawing. An RCP is a plan view.",
+      "Correct: A Reflected Ceiling Plan (RCP) is drawn as if the ceiling were reflected onto a mirror on the floor, preserving the exact left-to-right orientation of the floor plan."
+    ]
   },
   {
     "id": 6,
@@ -97,15 +127,21 @@
     "topic": "Section Drawing versus Elevation View",
     "prompt": "Which architectural drawing slices vertically through walls and ceilings to reveal framing, internal cavities, and plenum clearances?",
     "choices": [
-      "Interior elevation view",
+      "Elevation drawing",
       "Reflected ceiling plan",
-      "System schematic diagram",
+      "Site plan",
       "Section drawing"
     ],
     "answer": 3,
     "explanation": "Whereas an elevation shows the finished vertical exterior of an interior wall, a section drawing cuts vertically through the structure to expose internal framing, cavities, and ceiling plenum space.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 62-64",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: An elevation shows the finished face of a wall, not what is inside it.",
+      "Not this one: An RCP shows the ceiling layout in plan view, not a vertical cut.",
+      "Not this one: A site plan shows the building and its surroundings from above.",
+      "Correct: Whereas an elevation shows the finished vertical exterior of an interior wall, a section drawing cuts vertically through the structure to expose internal framing, cavities, and ceiling plenum space."
+    ]
   },
   {
     "id": 7,
@@ -115,15 +151,21 @@
     "topic": "Architectural Grid Column Line Numbering",
     "prompt": "How are structural column grid axes labeled on architectural floor plans?",
     "choices": [
-      "Vertical lines are lettered top-to-bottom, and horizontal lines are numbered sequentially right-to-left",
-      "Both vertical and horizontal grid lines are numbered outward from the center of the building",
-      "Vertical lines indicate compass bearings in degrees, and horizontal lines designate finished floor elevations",
-      "Vertical lines are numbered left-to-right across the top, and horizontal lines are lettered bottom-to-top up the right side"
+      "Vertical lines are lettered left to right, and horizontal lines are numbered bottom to top",
+      "Vertical lines are numbered right to left, and horizontal lines are lettered top to bottom",
+      "Vertical and horizontal lines are both numbered outward from the center of the building",
+      "Vertical lines are numbered left to right, horizontal lines are lettered bottom to top"
     ],
     "answer": 3,
     "explanation": "Standard architectural grid systems number vertical lines sequentially from left to right along the top and letter horizontal lines from bottom to top along the right edge.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 60-61",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: This swaps letters and numbers.",
+      "Not this one: The letters and numbers are right, but both directions are reversed.",
+      "Not this one: Numbering both ways would give two lines the same name. One set uses letters.",
+      "Correct: Standard architectural grid systems number vertical lines sequentially from left to right along the top and letter horizontal lines from bottom to top along the right edge."
+    ]
   },
   {
     "id": 8,
@@ -141,7 +183,13 @@
     "answer": 2,
     "explanation": "At a 1:200 scale, 13 mm on the drawing equals 13 × 200 = 2,600 mm in the field, which converts to 2.60 m.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 65-67",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: This multiplies by 50 instead of 200.",
+      "Not this one: This multiplies by 100 instead of 200.",
+      "Correct: At a 1:200 scale, 13 mm on the drawing equals 13 × 200 = 2,600 mm in the field, which converts to 2.60 m.",
+      "Not this one: This is 10 times too long, from a slip in converting millimeters to meters."
+    ]
   },
   {
     "id": 9,
@@ -159,7 +207,13 @@
     "answer": 2,
     "explanation": "At 1/8 in. (0.125 in.) per foot, 4.25 in. ÷ 0.125 in./ft = 34.0 ft.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 65-67",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: This uses a scale of 1/4 in. = 1 ft.",
+      "Not this one: This multiplies 4.25 by 6. At 1/8 in. = 1 ft, each inch is 8 ft.",
+      "Correct: At 1/8 in. (0.125 in.) per foot, 4.25 in. ÷ 0.125 in./ft = 34.0 ft.",
+      "Not this one: This multiplies 4.25 by 12. At 1/8 in. = 1 ft, each inch is 8 ft."
+    ]
   },
   {
     "id": 10,
@@ -169,15 +223,21 @@
     "topic": "Written Dimension Precedence Rule",
     "prompt": "On a photocopied floor plan, a wall scales to 5.5 m with a ruler, but the printed dimension line reads 6.0 m. What should the installer do?",
     "choices": [
-      "Lay out the wall to 5.5 m using the scale ruler",
-      "Lay out the wall to 5.75 m by averaging both readings",
-      "Halt layout until the architect re-plots the sheet at 1:1",
-      "Lay out the wall to 6.0 m per the written dimension"
+      "Lay out the wall to 5.5 m, as measured with the scale ruler",
+      "Lay out the wall to 5.75 m, the average of the two readings",
+      "Stop until the architect prints the sheet again at full size",
+      "Lay out the wall to 6.0 m, as written on the dimension line"
     ],
     "answer": 3,
     "explanation": "Photocopying and print scaling distort paper dimensions; written dimension callouts govern over scaled ruler measurements.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 64-66",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: Copying can shrink a print, so a scaled measurement is not reliable.",
+      "Not this one: Averaging a correct number with a distorted one gives another wrong number.",
+      "Not this one: A reprint is not needed. The written dimension already gives the answer.",
+      "Correct: Photocopying and print scaling distort paper dimensions; written dimension callouts govern over scaled ruler measurements."
+    ]
   },
   {
     "id": 11,
@@ -185,17 +245,23 @@
     "domain": "A",
     "task": "Review AV Project Documentation",
     "topic": "ANSI J-STD-710 Drawing Status Modifiers",
-    "prompt": "Under ANSI/J-STD-710 architectural drawing symbols, what do the single-letter status modifiers N, E, C, and O indicate?",
+    "prompt": "In ANSI/J-STD-710 drawing symbols, what do the status letters N, E, C, and O mean?",
     "choices": [
-      "Network, Electrical, Control, and Optical signal transmission pathways",
-      "North, East, Center, and Overhead structural mounting location indicators",
-      "Normal, Emergency, Conditional, and Optional operational power circuit designations",
-      "New, Existing, Contractor-furnished, and Owner-furnished equipment status"
+      "Network, electrical, control, and optical",
+      "North, east, center, and overhead",
+      "Normal, emergency, critical, and optional",
+      "New, existing, contractor, and owner"
     ],
     "answer": 3,
     "explanation": "ANSI/J-STD-710 uses status modifiers such as N (New), E (Existing), C (Contractor), and O (Owner) - often combined as OFOI or OFCI - to clarify responsibility and status on architectural plans.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 68-71; Appendix B, p. 438",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: These name signal types. The status letters say whether an item is new and who furnishes it.",
+      "Not this one: These name positions. The status letters do not describe location.",
+      "Not this one: These name power classes, not equipment status.",
+      "Correct: ANSI/J-STD-710 uses status modifiers such as N (New), E (Existing), C (Contractor), and O (Owner) - often combined as OFOI or OFCI - to clarify responsibility and status on architectural plans."
+    ]
   },
   {
     "id": 12,
@@ -203,17 +269,23 @@
     "domain": "A",
     "task": "Review AV Project Documentation",
     "topic": "Construction-Phase Functional Diagram Details",
-    "prompt": "Which details must appear on a construction-phase AV functional schematic beyond conceptual signal blocks?",
+    "prompt": "What does a construction-phase AV functional diagram show that a conceptual one does not?",
     "choices": [
-      "Room finish schedules, acoustic reverberation times, and luminaire color rendering indices",
-      "Structural concrete mix ratings, seismic anchor pullout values, and HVAC air velocities",
-      "Manufacturer models, connector types and genders, cable part numbers, and unique device IDs",
-      "Technician daily timecard codes, shipping freight bill identifiers, and bill of materials line costs"
+      "Room finishes, reverberation times, and lighting color ratings",
+      "Projector sightlines, screen heights, and seating positions",
+      "Equipment models, connector types, and device IDs",
+      "Task durations, dependencies, and assigned installation staff"
     ],
     "answer": 2,
     "explanation": "Construction-phase functional diagrams add exact manufacturer/model numbers, connector types and genders, cable types/part numbers, cable schedule numbers, and unique device IDs so the system can be wired and verified unambiguously.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 71-74",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: These belong to architectural, acoustic, and lighting documents.",
+      "Not this one: These appear on plans, elevations, and sections, not on a functional diagram.",
+      "Correct: Construction-phase functional diagrams add exact manufacturer/model numbers, connector types and genders, cable types/part numbers, cable schedule numbers, and unique device IDs so the system can be wired and verified unambiguously.",
+      "Not this one: These belong to the project schedule."
+    ]
   },
   {
     "id": 13,
@@ -221,17 +293,23 @@
     "domain": "A",
     "task": "Review AV Project Documentation",
     "topic": "Submittal Routing in Design-Bid-Build",
-    "prompt": "In a Design-Bid-Build delivery model, to whom does the AV integrator submit approved infrastructure shop drawings?",
+    "prompt": "In a design-bid-build project, where does the AV integrator send infrastructure shop drawings?",
     "choices": [
-      "Directly to electrical and mechanical trade subcontractors without designer review",
-      "To the municipal building code inspector for immediate architectural plan stamping",
-      "To specified equipment manufacturers for preliminary factory firmware configuration",
-      "To the design team, which reviews them and forwards infrastructure requirements to the other trades"
+      "Directly to the electrical and mechanical contractors",
+      "To the building inspector, who stamps them for the trades",
+      "To the owner, who passes them to each of the other trades",
+      "To the design team, which passes them to the other trades"
     ],
     "answer": 3,
     "explanation": "In a Design/Bid/Build structure, the integrator submits AV drawings to the design team, which coordinates and distributes infrastructure drawings to allied disciplines; in Design/Build, the integrator submits directly to the other disciplines.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 82-84",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: That is the route in design-build, not in design-bid-build.",
+      "Not this one: Inspectors enforce code. They do not route AV shop drawings.",
+      "Not this one: The owner does not coordinate the trades. The design team does.",
+      "Correct: In a Design/Bid/Build structure, the integrator submits AV drawings to the design team, which coordinates and distributes infrastructure drawings to allied disciplines; in Design/Build, the integrator submits directly to the other disciplines."
+    ]
   },
   {
     "id": 14,
@@ -241,15 +319,21 @@
     "topic": "Elevation Reference Flag Interpretation",
     "prompt": "An interior elevation flag points toward all four walls of a room. In what order are numbered wall elevations presented?",
     "choices": [
-      "Sequentially in clockwise order around the room from the elevation flag",
-      "Counterclockwise starting from the primary egress door location",
-      "In order of descending finished wall surface area on plans",
-      "By structural load-bearing priority established by the structural engineer"
+      "Clockwise around the room",
+      "Counterclockwise around the room",
+      "From the longest wall to the shortest",
+      "From the entry door to the far wall"
     ],
     "answer": 0,
     "explanation": "Interior elevation flags number the wall views sequentially in a clockwise direction around the room.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 61-62",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Correct: Interior elevation flags number the wall views sequentially in a clockwise direction around the room.",
+      "Not this one: The direction is reversed.",
+      "Not this one: Wall length does not set the order.",
+      "Not this one: The order follows a direction around the room, whatever the door position."
+    ]
   },
   {
     "id": 15,
@@ -257,17 +341,23 @@
     "domain": "A",
     "task": "Conduct Site Survey",
     "topic": "First Step of a Technical Site Survey",
-    "prompt": "What is the mandatory first step before traveling to a site for a pre-installation technical site survey?",
+    "prompt": "What is the first step in a pre-installation technical site survey?",
     "choices": [
-      "Order custom wall plates and equipment racks to ensure delivery on survey day",
-      "Disconnect existing client infrastructure to test building circuit breaker trip thresholds safely",
-      "Submit a preliminary architectural punch list to the general contractor for review",
-      "Review project drawings, equipment lists, and locations with the designer and project manager"
+      "Measure the room and note the wall and ceiling materials",
+      "Meet the other trades to agree on access and storage",
+      "Photograph existing damage and send it to the client",
+      "Review the drawings and equipment list with the team"
     ],
     "answer": 3,
     "explanation": "The first step of a technical site survey is reviewing the drawings, equipment lists, and planned locations with the AV designer and/or project manager so the installer knows exactly what must be verified onsite.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 84-86",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Measuring comes on site, once you know what the drawings call for.",
+      "Not this one: Coordination matters, but you must first know what the system needs.",
+      "Not this one: Photographs are taken during the visit, not before the preparation.",
+      "Correct: The first step of a technical site survey is reviewing the drawings, equipment lists, and planned locations with the AV designer and/or project manager so the installer knows exactly what must be verified onsite."
+    ]
   },
   {
     "id": 16,
@@ -275,17 +365,23 @@
     "domain": "A",
     "task": "Conduct Site Survey",
     "topic": "Ceiling Plenum Depth Verification",
-    "prompt": "During a site survey for recessed ceiling speakers and screens, why must the installer measure plenum depth above the suspended grid?",
+    "prompt": "Why should an installer measure the space above the ceiling during a survey for recessed speakers and screens?",
     "choices": [
-      "To calculate the expected reverberation time of the finished listening space",
-      "To establish the required IP subnet mask for networked ceiling room controllers",
-      "To verify clearance for enclosures and detect unmapped mechanical or structural obstructions",
-      "To determine required color rendering index ratings for recessed architectural troffer luminaires"
+      "To work out the reverberation time of the finished room",
+      "To decide which plenum cable rating the project will need",
+      "To confirm clearance and find obstructions not on the drawings",
+      "To set the coverage angle for each recessed loudspeaker"
     ],
     "answer": 2,
     "explanation": "Inspecting above the ceiling tiles confirms the actual plenum clearance between the suspended grid and structural joists/slab and reveals any mechanical ducts, plumbing, or sprinkler pipes blocking planned recessed AV locations.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 85-87",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Reverberation depends on the room's volume and surfaces, not on the space above the grid.",
+      "Not this one: Cable rating depends on whether the space carries return air, not on its depth.",
+      "Correct: Inspecting above the ceiling tiles confirms the actual plenum clearance between the suspended grid and structural joists/slab and reveals any mechanical ducts, plumbing, or sprinkler pipes blocking planned recessed AV locations.",
+      "Not this one: Coverage depends on the listener's distance from the loudspeaker, not on the space above it."
+    ]
   },
   {
     "id": 17,
@@ -295,15 +391,21 @@
     "topic": "Pre-Existing Room Damage Documentation",
     "prompt": "During a retrofit survey, an installer discovers cracked wall paneling and a gouged conference table. What action is required immediately?",
     "choices": [
-      "Repair the architectural woodwork before unloading tools and staging equipment",
-      "Proceed with staging without noting damage unless requested during system commissioning",
-      "Mention the condition during final system closeout walkthroughs with the building owner",
-      "Photograph the damage with permission and report it to the project manager"
+      "Repair the damage before bringing in tools and equipment",
+      "Start work and mention it only if the client asks about it",
+      "Add it to the punch list for review at the final walkthrough",
+      "Photograph it with permission and tell the project manager"
     ],
     "answer": 3,
     "explanation": "Documenting and photographing pre-existing room or furniture damage (with client permission where required) before installation starts protects the integration company from liability claims at closeout.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 86-88",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Repairing it hides the evidence, and it is not the installer's work.",
+      "Not this one: Waiting makes it look as if the installation team caused the damage.",
+      "Not this one: A punch list covers the installer's own open items, so this would accept the blame.",
+      "Correct: Documenting and photographing pre-existing room or furniture damage (with client permission where required) before installation starts protects the integration company from liability claims at closeout."
+    ]
   },
   {
     "id": 18,
@@ -311,17 +413,23 @@
     "domain": "A",
     "task": "Conduct Site Survey",
     "topic": "Site Logistics and Freight Access Survey",
-    "prompt": "When surveying delivery paths for tall racks and long projection screens, which logistics constraints are most critical to record?",
+    "prompt": "Which details matter most when surveying the delivery path for tall racks and long screens?",
     "choices": [
-      "Loading dock clearances, freight elevator dimensions, corridor turn radii, and doorway heights",
-      "Audio sampling rates and Dante network latency limits across existing building paging systems",
-      "Optical throw ratios and keystone distortion boundaries for existing classroom document cameras",
-      "Acoustic reverberation times and mechanical HVAC duct vibration metrics along public entry corridors"
+      "Dock, elevator, corridor, and doorway sizes",
+      "Floor finishes, wall colors, and ceiling tile types",
+      "Outlet locations, network ports, and conduit sizes",
+      "Room occupancy, seating layout, and screen sightlines"
     ],
     "answer": 0,
     "explanation": "A 48 RU rack (~2.1 m / 7 ft tall) and long projection screen cases often exceed standard doorway heights and passenger elevator cabs, making dock hours, freight elevator dimensions/reservations, and doorway/corridor clearances vital survey items.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 87-89; Chapter 8, p. 189",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Correct: A 48 RU rack (~2.1 m / 7 ft tall) and long projection screen cases often exceed standard doorway heights and passenger elevator cabs, making dock hours, freight elevator dimensions/reservations, and doorway/corridor clearances vital survey items.",
+      "Not this one: Finishes may need protection, but they do not decide whether the items fit.",
+      "Not this one: These matter in the room, not along the delivery path.",
+      "Not this one: These affect the design, not the delivery."
+    ]
   },
   {
     "id": 19,
@@ -331,15 +439,21 @@
     "topic": "Benchmarking Existing Systems Before Upgrade",
     "prompt": "A project upgrades video switchers while retaining existing audio amplifiers. What must the installer do with the audio system during survey?",
     "choices": [
-      "Decommission and remove all legacy rack interconnects before testing system signal flow",
-      "Update DSP operating firmware immediately without backing up current field configuration parameters",
-      "Re-terminate analog line-level inputs to balanced shielded pairs to eliminate hum proactively",
-      "Test and benchmark existing performance against standard criteria to document pre-existing faults"
+      "Remove the old rack wiring so that the system can be tested cleanly",
+      "Update the DSP firmware so that it matches the new video equipment",
+      "Replace the audio cables so that any existing hum is eliminated",
+      "Test it and record its performance and any existing faults"
     ],
     "answer": 3,
     "explanation": "Before de-installing or integrating with legacy gear, the installer must test and benchmark the existing system and document any pre-existing faults so the client can address them and the installer is not blamed for prior defects.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 89-91",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Removing wiring first destroys the chance to test the system as it was.",
+      "Not this one: Changing firmware before testing could add a fault and hide the old ones.",
+      "Not this one: That may be out of scope, and it hides faults that should be recorded.",
+      "Correct: Before de-installing or integrating with legacy gear, the installer must test and benchmark the existing system and document any pre-existing faults so the client can address them and the installer is not blamed for prior defects."
+    ]
   },
   {
     "id": 20,
@@ -357,7 +471,13 @@
     "answer": 3,
     "explanation": "ANSI/ASA S12.60 specifies a maximum 1-hour steady background noise level of 35 dB SPL (A-weighted) in learning spaces so that a 60+ dBA speech system achieves at least a 25 dB signal-to-noise ratio.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 326-328",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: At this level, 60 dBA speech would be only 5 dB above the noise.",
+      "Not this one: At this level, 60 dBA speech would be only 12 dB above the noise.",
+      "Not this one: This is close to the speech level itself, not the noise limit.",
+      "Correct: ANSI/ASA S12.60 specifies a maximum 1-hour steady background noise level of 35 dB SPL (A-weighted) in learning spaces so that a 60+ dBA speech system achieves at least a 25 dB signal-to-noise ratio."
+    ]
   },
   {
     "id": 21,
@@ -365,17 +485,23 @@
     "domain": "A",
     "task": "Conduct Site Survey",
     "topic": "Roof HVAC Vibration Check on Bar Joists",
-    "prompt": "A long-throw projector will be suspended from steel bar joists beneath a rooftop air handler. What physical check should the installer perform?",
+    "prompt": "A long-throw projector will hang from steel joists below a rooftop air handler. What should the installer check by hand?",
     "choices": [
-      "Drill a 25 mm test hole through the bottom joist chord to inspect structural integrity",
-      "Measure DC electrical continuity between the steel joist and building ground electrode system",
-      "Feel the joist by hand to detect mechanical HVAC vibration that could blur images",
-      "Suspend a temporary test load from the ceiling grid wire to evaluate structural deflection limits"
+      "Whether the joist carries a ground connection back to the panel",
+      "Whether the ceiling grid wires can support the projector's weight",
+      "Whether the joist vibrates enough to make the image shake",
+      "Whether warm air from the unit collects around the mount"
     ],
     "answer": 2,
     "explanation": "Rooftop HVAC units frequently transmit mechanical vibration into ceiling bar joists, causing projected images to jitter and appear unfocused; installers should hand-check structural members for vibration during the survey.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, pp. 256-258",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: Continuity needs a meter, and it does not affect image stability.",
+      "Not this one: A projector must hang from structure, never from ceiling grid wires.",
+      "Correct: Rooftop HVAC units frequently transmit mechanical vibration into ceiling bar joists, causing projected images to jitter and appear unfocused; installers should hand-check structural members for vibration during the survey.",
+      "Not this one: Rooftop units exhaust outdoors. The risk here is vibration through the steel."
+    ]
   },
   {
     "id": 22,
@@ -383,17 +509,23 @@
     "domain": "A",
     "task": "Evaluate Overall Facility Readiness",
     "topic": "ANSI/INFOCOMM 10:2013 Pre-Integration Verification Phase",
-    "prompt": "In ANSI/INFOCOMM 10:2013, which phase verifies site conditions, backboxes, conduits, and structural blocking before equipment integration begins?",
+    "prompt": "In ANSI/INFOCOMM 10:2013, which phase confirms that backboxes, conduit, and blocking are ready?",
     "choices": [
-      "Systems Integration Verification",
-      "Post-Integration Verification",
-      "Substantial Completion Verification",
-      "Pre-Integration Verification"
+      "Systems integration",
+      "Post-integration",
+      "Closeout",
+      "Pre-integration"
     ],
     "answer": 3,
-    "explanation": "Phase 1, Pre-Integration Verification, occurs prior to system integration to confirm that existing site conditions, device enclosures, conduit, and architectural backing/blocking provided by allied trades are ready.",
+    "explanation": "Pre-integration verification takes place before the system is built. It confirms that site conditions, enclosures, conduit, and blocking provided by other trades are ready.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 265-267",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: This phase covers building and wiring the system, after the site is ready.",
+      "Not this one: This phase tests the finished system.",
+      "Not this one: This phase covers records, training, and handover at the end.",
+      "Correct: Pre-integration verification takes place before the system is built. It confirms that site conditions, enclosures, conduit, and blocking provided by other trades are ready."
+    ]
   },
   {
     "id": 23,
@@ -403,15 +535,21 @@
     "topic": "Dust and Environmental Readiness Before Rack Delivery",
     "prompt": "An installer arrives with pre-wired racks, but drywall sanding and masonry cutting are active without dust containment. What is the correct action?",
     "choices": [
-      "Delay staging sensitive equipment and notify the project manager until conditions are clean",
-      "Unpack and energize equipment racks immediately so internal cooling fans expel airborne drywall dust",
-      "Remove optical intake filters from projectors to prevent debris accumulation during initial commissioning",
-      "Operate portable vacuum units continuously around open racks while technicians terminate patch fields"
+      "Keep the equipment sealed and tell the project manager the room is not ready",
+      "Power up the racks so that their fans blow the dust away from the electronics",
+      "Remove the air filters so that they do not clog while the other trades finish",
+      "Cover the racks with plastic and keep working on terminations inside the room"
     ],
     "answer": 0,
     "explanation": "Construction dust from drywall sanding and masonry cutting fouls optical engines, fans, and connectors; sensitive AV gear must not be uncovered or operated until the room is clean and dust-free.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 86-88, 97-99",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: Construction dust from drywall sanding and masonry cutting fouls optical engines, fans, and connectors; sensitive AV gear must not be uncovered or operated until the room is clean and dust-free.",
+      "Not this one: Fans pull dust into the equipment.",
+      "Not this one: Filters are what keep dust out. Removing them makes the damage worse.",
+      "Not this one: Dust still reaches open connectors, and covered racks cannot be worked on properly."
+    ]
   },
   {
     "id": 24,
@@ -421,15 +559,21 @@
     "topic": "Authority Having Jurisdiction Code Conflict Rule",
     "prompt": "When an internal company safety guideline conflicts with the local municipal building code, which requirement must the installer follow?",
     "choices": [
-      "Follow the least expensive requirement to prevent project cost overruns and delays",
-      "Follow whichever rule the general contractor selects during weekly site coordination",
-      "Follow manufacturer product installation instructions over municipal regulatory requirements",
-      "Follow the local AHJ and the most restrictive applicable standard"
+      "Follow whichever requirement costs the project less to meet",
+      "Follow whichever rule the general contractor prefers on site",
+      "Follow the company guideline, because it covers its own staff",
+      "Follow the most restrictive requirement"
     ],
     "answer": 3,
     "explanation": "Whenever applicable regulatory codes, laws, or standards conflict, the installer must comply with the Authority Having Jurisdiction (AHJ) and follow the most restrictive requirement.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 91-93; Chapter 11, p. 264",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Cost does not decide code compliance.",
+      "Not this one: The general contractor cannot waive the code.",
+      "Not this one: Company rules can add to the code but cannot replace it.",
+      "Correct: Whenever applicable regulatory codes, laws, or standards conflict, the installer must comply with the Authority Having Jurisdiction (AHJ) and follow the most restrictive requirement."
+    ]
   },
   {
     "id": 25,
@@ -437,17 +581,23 @@
     "domain": "A",
     "task": "Evaluate Overall Facility Readiness",
     "topic": "Three-Lamp AC Receptacle Tester Limitation",
-    "prompt": "Which dangerous AC mains wiring fault cannot be detected by a standard three-lamp receptacle tester?",
+    "prompt": "Which receptacle wiring fault can a simple three-lamp tester not detect?",
     "choices": [
-      "Open equipment grounding conductor",
-      "Line-to-neutral conductor reversal",
-      "Neutral-to-ground reversal or bootleg bond",
-      "Disconnected ungrounded line phase conductor"
+      "An open equipment ground",
+      "Line and neutral reversed",
+      "Neutral and ground reversed",
+      "An open line conductor"
     ],
     "answer": 2,
     "explanation": "While a 3-indicator outlet tester detects open conductors and Hot/Neutral or Hot/Ground swaps, it cannot distinguish a Neutral-to-Ground reversal because both conductors return to the same bond point at the main panel.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 276-278",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: The tester shows an open ground with its lamp pattern.",
+      "Not this one: The tester shows this reversal with its lamp pattern.",
+      "Correct: While a 3-indicator outlet tester detects open conductors and Hot/Neutral or Hot/Ground swaps, it cannot distinguish a Neutral-to-Ground reversal because both conductors return to the same bond point at the main panel.",
+      "Not this one: With no line voltage, no lamps light, so the fault is obvious."
+    ]
   },
   {
     "id": 26,
@@ -455,17 +605,23 @@
     "domain": "A",
     "task": "Evaluate Overall Facility Readiness",
     "topic": "Single Distribution Board Power Readiness",
-    "prompt": "Why should interconnected AV equipment racks across multiple rooms originate from a single electrical distribution panel?",
+    "prompt": "Why should interconnected AV racks in several rooms be fed from the same electrical distribution panel?",
     "choices": [
-      "To permit technicians to bypass primary branch circuit breakers during live production events",
-      "To double the AC mains supply frequency from 60 Hz to 120 Hz",
-      "To eliminate the requirement for safety equipment grounding conductors on metallic equipment racks",
-      "To minimize earth ground potential differences that create ground-loop hum"
+      "To let one breaker shut off every rack in an emergency",
+      "To avoid having to ground each of the metal racks separately",
+      "To balance the load evenly across all of the building's phases",
+      "To reduce the ground voltage differences that cause hum"
     ],
     "answer": 3,
     "explanation": "Supplying all interconnected AV equipment from a single electrical distribution panel (and the same phase where practical) minimizes ground-potential differences between racks, preventing ground loops.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 8, p. 199; Chapter 11, pp. 275-277",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Racks on one panel still use separate breakers. The reason is ground potential.",
+      "Not this one: Every rack still needs its safety ground.",
+      "Not this one: AV racks should share one phase where practical, not be spread across phases.",
+      "Correct: Supplying all interconnected AV equipment from a single electrical distribution panel (and the same phase where practical) minimizes ground-potential differences between racks, preventing ground loops."
+    ]
   },
   {
     "id": 27,
@@ -473,17 +629,23 @@
     "domain": "A",
     "task": "Evaluate Overall Facility Readiness",
     "topic": "Wall Blocking Verification Across Studs",
-    "prompt": "Across how many wall studs should display structural blocking span, and how should it be documented before drywall installation?",
+    "prompt": "How many studs should wall blocking for a display span, and how should it be recorded?",
     "choices": [
-      "Three or more studs, photographed and measured before the wall is closed up with drywall",
-      "Span a single central stud, documented only on the shipping delivery slip",
-      "Span two studs using structural construction adhesive without photographic records",
-      "Fasten to horizontal metal furring channels with pop rivets and documented verbally"
+      "Three or more studs, photographed before the wall is closed",
+      "One stud, marked on the finished wall with removable tape",
+      "Two studs, noted on the drawings after the wall is closed",
+      "Two studs, confirmed later with a magnetic stud finder"
     ],
     "answer": 0,
     "explanation": "Load-bearing wood or steel blocking should span across three or more studs and be photographed and dimensioned during pre-integration readiness checks before drywall conceals the framing.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 166-168; Chapter 11, p. 266",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Correct: Load-bearing wood or steel blocking should span across three or more studs and be photographed and dimensioned during pre-integration readiness checks before drywall conceals the framing.",
+      "Not this one: One stud concentrates the load, and tape is easily lost.",
+      "Not this one: Two studs is not enough, and after closing nobody can confirm the position.",
+      "Not this one: Two studs is not enough, and a stud finder may not show wood blocking."
+    ]
   },
   {
     "id": 28,
@@ -515,7 +677,13 @@
     "answer": 1,
     "explanation": "Conduit runs must include a pull box at least every 30 m (100 ft) or whenever cumulative conduit bends reach 180 degrees so pulling tension does not damage cables.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 132-134",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: This is stricter than the guideline, which allows twice this distance and bend.",
+      "Correct: Conduit runs must include a pull box at least every 30 m (100 ft) or whenever cumulative conduit bends reach 180 degrees so pulling tension does not damage cables.",
+      "Not this one: Both figures are too high. Pulling tension could damage the cable.",
+      "Not this one: The NEC allows 360 degrees between pull points, but the guideline for AV and data cable is 180 degrees and 30 m."
+    ]
   },
   {
     "id": 30,
@@ -523,35 +691,47 @@
     "domain": "A",
     "task": "Evaluate Overall Facility Readiness",
     "topic": "Client-Occupied Space Top Priority",
-    "prompt": "When transitioning work into a client-occupied office facility, what is the installation team's highest operational priority?",
+    "prompt": "What is the installation team's top priority when working in an occupied client office?",
     "choices": [
-      "Run pink noise sweeps continuously during business hours to expedite equalization testing",
-      "Use conference room rolling chairs instead of ladders to blend into administrative office areas",
-      "Minimize disruption to client operations by scheduling noisy work and cleaning daily",
-      "Stage bulk cable reels and tool carts in main reception corridors for rapid access"
+      "Finish quickly by running loud test signals during office hours",
+      "Save time by using the client's furniture to reach the ceiling",
+      "Limit disruption by scheduling noisy work and cleaning daily",
+      "Keep tools close by staging the cable and carts in the lobby"
     ],
     "answer": 2,
     "explanation": "In a client-occupied space, the top priority is avoiding disruption to the client's ongoing business by coordinating noisy work, protecting carpets and furniture with drop cloths, never standing on furniture, and cleaning up daily.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 79-82",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Loud tests should be scheduled when they do not disturb people.",
+      "Not this one: Standing on furniture is unsafe and can damage the client's property.",
+      "Correct: In a client-occupied space, the top priority is avoiding disruption to the client's ongoing business by coordinating noisy work, protecting carpets and furniture with drop cloths, never standing on furniture, and cleaning up daily.",
+      "Not this one: Tools in the lobby block access and disturb visitors."
+    ]
   },
   {
     "id": 31,
     "type": "single",
     "domain": "A",
     "task": "Evaluate Overall Facility Readiness",
-    "topic": "Videoconferencing Room Lighting CRI Readiness",
-    "prompt": "Under ANSI/IES/AVIXA RP-38-15, what minimum Color Rendering Index is required for cameras to reproduce accurate skin tones?",
+    "topic": "Minimum CRI for camera color",
+    "prompt": "Below which color rendering index (CRI) do cameras struggle to reproduce color, even after white balancing?",
     "choices": [
-      "CRI of at least 25",
-      "CRI of at least 40",
-      "CRI of at least 60",
-      "CRI of at least 85"
+      "About 20",
+      "About 40",
+      "About 60",
+      "About 95"
     ],
     "answer": 2,
-    "explanation": "Electronic cameras struggle to render accurate colors when room lighting has a Color Rendering Index (CRI) below 60, even after white balancing; a high CRI approaching 100 is preferred.",
+    "explanation": "Cameras struggle to reproduce color when the lighting has a CRI below about 60, even after white balancing. That is a floor, not a target: aim for 90 or more for skin tones on video.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, pp. 239-241; Appendix B, p. 439",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: Color is already poor well above this level.",
+      "Not this one: Cameras struggle well above this level, starting at about 60.",
+      "Correct: Cameras struggle to reproduce color when the lighting has a CRI below about 60, even after white balancing. That is a floor, not a target: aim for 90 or more for skin tones on video.",
+      "Not this one: This is an excellent CRI. Cameras work well at this level."
+    ]
   },
   {
     "id": 32,
@@ -559,17 +739,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "Warehouse Staging and Fragile Freight Inspection",
-    "prompt": "Why should fragile displays and custom millwork be unpacked and inspected immediately upon warehouse delivery?",
+    "prompt": "Why should fragile displays and custom millwork be unpacked and inspected when they reach the warehouse?",
     "choices": [
-      "To discard manufacturer cartons before transporting equipment to the project job site",
-      "To remove factory serial number plates before client representatives inspect the hardware",
-      "To substitute field-fabricated wooden cleats for commercial grade UL-listed mounting hardware",
-      "To discover concealed freight damage early and record serial numbers for closeout"
+      "To throw away the cartons before the equipment goes to the site",
+      "To start the warranty period before the equipment is installed",
+      "To let the equipment adjust to the temperature of the building",
+      "To find freight damage early and record the serial numbers"
     ],
     "answer": 3,
     "explanation": "Unpacking and inspecting gear during warehouse staging catches shipping damage or dead-on-arrival failures before field mobilization, allows recording serial numbers and collecting manuals for closeout, and preserves original packaging for safe transport to the site.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 97-99",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Cartons should be kept, because they protect the equipment on the way to the site.",
+      "Not this one: Starting the warranty early shortens the client's cover.",
+      "Not this one: Temperature matters on site. The reason to inspect early is freight damage.",
+      "Correct: Unpacking and inspecting gear during warehouse staging catches shipping damage or dead-on-arrival failures before field mobilization, allows recording serial numbers and collecting manuals for closeout, and preserves original packaging for safe transport to the site."
+    ]
   },
   {
     "id": 33,
@@ -577,17 +763,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "Drop-Shipped Oversized Equipment Receiving",
-    "prompt": "When oversized equipment is drop-shipped directly to a project site, what must the AV integration firm arrange?",
+    "prompt": "What must the AV company arrange when oversized equipment ships directly to the project site?",
     "choices": [
-      "Assign onsite personnel to receive, inspect for freight damage, and secure the shipment",
-      "Instruct shipping carriers to stage uninspected shipping crates on exterior loading docks",
-      "Rely on client reception personnel to unload, unpack, and verify specialized optical components",
-      "Terminate freight cargo insurance coverage once transport vehicles depart the manufacturing facility"
+      "Someone on site to receive, inspect, and secure the shipment",
+      "A carrier that leaves the crates on the dock for later pickup",
+      "A client employee who unpacks and checks the equipment",
+      "A waiver that ends freight insurance when the truck departs"
     ],
     "answer": 0,
     "explanation": "Because clients rarely have the staff or technical expertise to unload and inspect specialized oversized AV freight, an installer or project manager must be assigned onsite to receive and inspect drop-shipped items.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 98-99",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: Because clients rarely have the staff or technical expertise to unload and inspect specialized oversized AV freight, an installer or project manager must be assigned onsite to receive and inspect drop-shipped items.",
+      "Not this one: Unattended crates can be damaged or stolen, and damage claims become harder.",
+      "Not this one: Clients rarely have the staff or knowledge to inspect AV equipment.",
+      "Not this one: Insurance should cover the shipment until it is received and inspected."
+    ]
   },
   {
     "id": 34,
@@ -597,15 +789,21 @@
     "topic": "Fiberglass Ladder Electrical Safety Requirement",
     "prompt": "Which ladder material is preferred on job sites to prevent shock hazards near ceiling grids and raceways?",
     "choices": [
-      "Anodized aluminum extension ladder",
-      "Non-conductive fiberglass ladder",
-      "Structural steel rolling step platform",
-      "Lightweight welded magnesium stepladder"
+      "Anodized aluminum",
+      "Fiberglass",
+      "Galvanized steel",
+      "Magnesium alloy"
     ],
     "answer": 1,
     "explanation": "Electrically conductive metal or aluminum ladders must never be used on a job site because an electrical fault can energize ceiling grids or ductwork; non-conductive fiberglass ladders are preferred.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 93-95",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Anodizing is a thin coating. The ladder still conducts electricity.",
+      "Correct: Electrically conductive metal or aluminum ladders must never be used on a job site because an electrical fault can energize ceiling grids or ductwork; non-conductive fiberglass ladders are preferred.",
+      "Not this one: Steel conducts electricity.",
+      "Not this one: Magnesium is light, but it conducts electricity."
+    ]
   },
   {
     "id": 35,
@@ -613,17 +811,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "Workshop Firmware Updates and Control Staging",
-    "prompt": "Why should device firmware be updated and control scripts bench-tested in the shop before field delivery?",
+    "prompt": "Why should firmware be updated and control code tested in the shop before delivery?",
     "choices": [
-      "Firmware installations are restricted inside commercial facilities by telecommunications codes",
-      "Control processors require three-phase electrical power to compile operational firmware scripts",
-      "Shop testing with manufacturer support resolves defects faster than field troubleshooting",
-      "Shop staging eliminates the requirement to verify functional button operations during commissioning"
+      "Because firmware cannot be updated once equipment is in a rack",
+      "Because control processors must be registered before shipping",
+      "Because problems are faster to fix there than in the field",
+      "Because shop testing replaces the functional test on site"
     ],
     "answer": 2,
     "explanation": "Upgrading firmware and bench-testing control hardware in the workshop - where internet access, technical support, and programmers are readily available - prevents costly delays in the field.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 13, pp. 315-317",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: It can be updated on site. It is only slower and riskier.",
+      "Not this one: Registration is not the reason. The benefit is finding problems early.",
+      "Correct: Upgrading firmware and bench-testing control hardware in the workshop - where internet access, technical support, and programmers are readily available - prevents costly delays in the field.",
+      "Not this one: The system must still be verified on site after installation."
+    ]
   },
   {
     "id": 36,
@@ -631,17 +835,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "Motorized Roller Screen Transport Orientation",
-    "prompt": "How must an electric roller projection screen be transported to the mounting location to prevent fabric damage?",
+    "prompt": "How should an electric roller screen be carried to its mounting location?",
     "choices": [
-      "Vertically on end so the roller motor housing carries the structural load",
-      "Diagonally across a hand truck with the motor end resting on the floor",
-      "Unrolled completely and carried loosely like an equipment protection tarp",
-      "Horizontally with the screen case slot facing downward"
+      "On end, with the motor at the bottom to keep the weight low",
+      "Level, with the slot facing up so that you can see the fabric",
+      "Unrolled, so that the fabric does not crease on the roller",
+      "Level, with the slot facing down so that the batten cannot jam"
     ],
     "answer": 3,
     "explanation": "Roller projection screens must always be stored and transported horizontally (carrying them vertically causes the fabric to telescope and wrinkle on the tube) and carried with the slot facing down so the bottom batten bar does not jam.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, pp. 247-249",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: Standing it on end lets the fabric slide along the roller and wrinkle.",
+      "Not this one: Level is right, but with the slot up the batten can jam.",
+      "Not this one: Unrolling exposes the fabric to dirt, creases, and tears.",
+      "Correct: Roller projection screens must always be stored and transported horizontally (carrying them vertically causes the fabric to telescope and wrinkle on the tube) and carried with the slot facing down so the bottom batten bar does not jam."
+    ]
   },
   {
     "id": 37,
@@ -649,17 +859,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "Rigid Optical Rear-Projection Screen Transport",
-    "prompt": "In what orientation must a rigid optical rear-projection screen be transported to avoid catastrophic breakage?",
+    "prompt": "How should a rigid rear-projection screen be transported?",
     "choices": [
-      "Vertically on edge inside its crate until positioned",
-      "Flat horizontally across cushioned sawhorses inside the transport truck",
-      "Rolled into a large protective cylinder with optical surfaces outward",
-      "Supported horizontally on moving blankets resting on an open utility trailer"
+      "Upright on its edge, in its crate",
+      "Flat on padded supports, face up",
+      "Rolled up with the coated side out",
+      "Flat on blankets, inside its crate"
     ],
     "answer": 0,
     "explanation": "Rigid glass or acrylic rear-projection screens must always be transported vertically on edge because carrying or bouncing a large rigid sheet flat horizontally causes it to flex and shatter under its own weight.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, pp. 251-252",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Correct: Rigid glass or acrylic rear-projection screens must always be transported vertically on edge because carrying or bouncing a large rigid sheet flat horizontally causes it to flex and shatter under its own weight.",
+      "Not this one: A large sheet laid flat can flex and break under its own weight.",
+      "Not this one: A rigid glass or acrylic screen cannot be rolled.",
+      "Not this one: A crate does not stop a flat sheet from flexing and breaking."
+    ]
   },
   {
     "id": 38,
@@ -675,9 +891,15 @@
       "Approximately 70 kg (155 lb) for any technician wearing steel-toed boots"
     ],
     "answer": 1,
-    "explanation": "Typical safe single-person lifting limits are ~23 kg (50 lb) for males and ~16 kg (35 lb) for females, lifting with the legs, back straight, load centered between the feet, and never twisting.",
+    "explanation": "The exam guide cites about 23 kg (50 lb) for males and 16 kg (35 lb) for females. These are guidelines, not legal limits. Lift with a straight back, keep the load close, and do not twist.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 93-94",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: These limits are well below the guide's figures.",
+      "Correct: The exam guide cites about 23 kg (50 lb) for males and 16 kg (35 lb) for females. These are guidelines, not legal limits. Lift with a straight back, keep the load close, and do not twist.",
+      "Not this one: These weights need a team lift or a mechanical aid.",
+      "Not this one: Boots protect the feet, not the back. This weight needs a mechanical aid."
+    ]
   },
   {
     "id": 39,
@@ -685,17 +907,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "AVIXA Network Device Inventory Preparation",
-    "prompt": "Which six sections belong in the AVIXA-recommended Network Device Inventory shared with an IT department?",
+    "prompt": "Which set of sections belongs in the Network Device Inventory that AV shares with IT?",
     "choices": [
-      "Loudspeaker voice-coil impedance ratings, continuous wattage limits, cabinet birch ply counts, grille paint swatches, and Speakon wiring pinouts",
-      "Projector lamp operating hours, optical throw ratios, ambient contrast metrics, digital keystone offsets, PLUGE test patterns, and color balance data",
-      "Device narrative, interdevice communication, device properties, routing/addressing, conferencing addressing, and passwords",
-      "Paint finishes, drywall thickness, ceiling tile NRC rating, carpet static threshold, door keyways, and shade fabrics"
+      "Rack elevation, cable schedule, power load, heat load, weight, and finish",
+      "Room name, user list, meeting schedule, help contacts, and training dates",
+      "Device narrative, communication, properties, addressing, and passwords",
+      "Purchase price, vendor, warranty, lead time, serial number, and spare parts"
     ],
     "answer": 2,
     "explanation": "The Network Device Inventory documents Device Narrative, Interdevice Communication (TCP/UDP, ports, QoS, unicast/multicast, bandwidth), Device Properties (model, MAC address, firmware), Routing & Addressing, Conferencing Addressing, and Passwords.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, pp. 285-287",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: These describe the physical installation, not how devices use the network.",
+      "Not this one: These help users, but they do not tell IT what the devices need.",
+      "Correct: The Network Device Inventory documents Device Narrative, Interdevice Communication (TCP/UDP, ports, QoS, unicast/multicast, bandwidth), Device Properties (model, MAC address, firmware), Routing & Addressing, Conferencing Addressing, and Passwords.",
+      "Not this one: These belong in the asset and closeout records."
+    ]
   },
   {
     "id": 40,
@@ -703,17 +931,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "Fastener Strength Grade Minimums ISO 8.8 and SAE Grade 5",
-    "prompt": "How does an installer verify that mounting bolts meet minimum strength grades required for structural overhead AV mounting?",
+    "prompt": "How can an installer confirm that a bolt is strong enough for overhead mounting?",
     "choices": [
-      "Select unmarked smooth-headed fasteners to facilitate field cutting and threading",
-      "Confirm fasteners are fabricated from non-metallic nylon to prevent ground loops",
-      "Select self-tapping sheet-metal fasteners rated for structural steel framing attachments",
-      "Verify an ISO 8.8 numeric stamp or three radial lines on the bolt head"
+      "Check for a smooth, unmarked head",
+      "Check for one radial line on the head",
+      "Check for the number 4.6 on the head",
+      "Check for 8.8 or three radial lines on the head"
     ],
     "answer": 3,
     "explanation": "AV structural mounting requires bolts rated at a minimum of ISO 8.8 (numeric head stamp) or ASTM/SAE Grade 5 (identified by three radial raised lines/bumps on the head; smooth heads are soft Grade 2).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 162-164",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: An unmarked head means a low-strength Grade 2 bolt.",
+      "Not this one: One line is weaker than the Grade 5 minimum, which has three.",
+      "Not this one: ISO class 4.6 is a low-strength bolt. The minimum is 8.8.",
+      "Correct: AV structural mounting requires bolts rated at a minimum of ISO 8.8 (numeric head stamp) or ASTM/SAE Grade 5 (identified by three radial raised lines/bumps on the head; smooth heads are soft Grade 2)."
+    ]
   },
   {
     "id": 41,
@@ -721,17 +955,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "Safety Data Sheets (SDS) and Hazardous Materials Prep",
-    "prompt": "Before bringing chemical anchors, solvents, or solder onto a site, what safety documentation must be accessible?",
+    "prompt": "Which documents must be available before bringing adhesives, solvents, or solder to a site?",
     "choices": [
-      "The manufacturer's Safety Data Sheets (SDS) and local Volatile Organic Compound (VOC) / AHJ regulations",
-      "Audio DSP functional schematics and acoustic room equalization curve logs",
-      "Display extended display identification data tables and HDCP key certificates",
-      "Manufacturer published marketing brochures and client corporate annual financial reports"
+      "Safety Data Sheets and the local limits on volatile compounds",
+      "Certificates of insurance and the project's lien waivers",
+      "Product cut sheets and the manufacturer's warranty terms",
+      "Material receipts and the approved equipment submittals"
     ],
     "answer": 0,
     "explanation": "Installers must review and maintain access to Safety Data Sheets (SDS) for any chemical adhesives, solvents, firestops, or solder brought onsite and comply with AHJ and VOC limits.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 92-95; Chapter 16, p. 381",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: Installers must review and maintain access to Safety Data Sheets (SDS) for any chemical adhesives, solvents, firestops, or solder brought onsite and comply with AHJ and VOC limits.",
+      "Not this one: These are contract documents. They say nothing about chemical hazards.",
+      "Not this one: Cut sheets describe performance, not hazards or first aid.",
+      "Not this one: These show what was bought, not how to handle it safely."
+    ]
   },
   {
     "id": 42,
@@ -749,7 +989,13 @@
     "answer": 1,
     "explanation": "Fall protection harnesses and lanyards are typically required whenever working at heights above 2 m (6 ft), or as mandated by the local Authority Having Jurisdiction (AHJ).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, p. 134",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: This is lower than the guide's usual threshold, although some site rules are this strict.",
+      "Correct: Fall protection harnesses and lanyards are typically required whenever working at heights above 2 m (6 ft), or as mandated by the local Authority Having Jurisdiction (AHJ).",
+      "Not this one: Fall protection is needed well below this height.",
+      "Not this one: Fall protection is needed well below this height, whatever the wind."
+    ]
   },
   {
     "id": 43,
@@ -767,7 +1013,13 @@
     "answer": 1,
     "explanation": "When pulling three cables in a conduit, a jam ratio between 2.8 and 3.2 allows the third cable to slip between the other two as the conduit ovals at a bend, jamming the pull; select the next larger conduit size.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 131-132",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: The conduit is too tight for three cables side by side, so they stay in a triangle.",
+      "Correct: When pulling three cables in a conduit, a jam ratio between 2.8 and 3.2 allows the third cable to slip between the other two as the conduit ovals at a bend, jamming the pull; select the next larger conduit size.",
+      "Not this one: The conduit is wide enough that three cables cannot wedge across it.",
+      "Not this one: The conduit is much wider than three cables in a row, so they cannot wedge."
+    ]
   },
   {
     "id": 44,
@@ -775,17 +1027,23 @@
     "domain": "A",
     "task": "Prepare for Installation",
     "topic": "ISO Shielded Twisted-Pair Cable Designation S/FTP",
-    "prompt": "Under the ISO X/YTP cable naming designation, what does the S/FTP marking indicate?",
+    "prompt": "In the ISO X/YTP cable naming system, what does S/FTP mean?",
     "choices": [
-      "Single-mode fiber optical core integrated with an unshielded twisted pair jacket",
-      "Solid copper conductors insulated with foamed polyethylene dielectric jacket layers",
-      "Overall foil shield enclosing unshielded twisted conductor pairs",
-      "Overall braided screen surrounding individually foil-shielded twisted pairs"
+      "Overall foil shield around unshielded pairs",
+      "Overall foil shield around foil-shielded pairs",
+      "Overall braided shield around unshielded pairs",
+      "Overall braided shield around foil-shielded pairs"
     ],
     "answer": 3,
     "explanation": "In the ISO X/YTP designation, the letter before the slash indicates the overall cable shield (S = braided screen) and the letter after the slash indicates the individual pair shield (F = foil tape), followed by TP (twisted pair).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 113-115",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: That is F/UTP.",
+      "Not this one: That is F/FTP.",
+      "Not this one: That is S/UTP.",
+      "Correct: In the ISO X/YTP designation, the letter before the slash indicates the overall cable shield (S = braided screen) and the letter after the slash indicates the individual pair shield (F = foil tape), followed by TP (twisted pair)."
+    ]
   },
   {
     "id": 45,
@@ -827,7 +1085,13 @@
     "answer": 1,
     "explanation": "Dividing 80 mm by 44.45 mm/RU yields 1.80 RU, which rounds up to 2 RU while keeping the rubber feet intact on the shelf for underside ventilation.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 8, pp. 188-193, 204",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Not this one: One rack unit is only 44.45 mm, so an 80 mm player does not fit.",
+      "Correct: Dividing 80 mm by 44.45 mm/RU yields 1.80 RU, which rounds up to 2 RU while keeping the rubber feet intact on the shelf for underside ventilation.",
+      "Not this one: Three units is 133 mm, which wastes a rack space.",
+      "Not this one: Four units is 178 mm, more than twice the height of the player."
+    ]
   },
   {
     "id": 47,
@@ -837,15 +1101,21 @@
     "topic": "Date Format Disambiguation on International Drawings",
     "prompt": "A drawing uses U.S. customary fractional scales and shows a revision date of 04/07/2021. How should this date be interpreted?",
     "choices": [
-      "July 4, 2021, following international engineering documentation standards",
-      "April 7, 2021, following United States calendar conventions",
-      "July 21, 2004, following military archive sequencing standards",
-      "Day 7 of Week 4 in the corporate fiscal calendar"
+      "July 4, 2021, because day comes before month in the U.S.",
+      "April 7, 2021, because month comes before day in the U.S.",
+      "April 7, 2021, because the revision number comes first",
+      "July 21, 2004, because the year comes first on drawings"
     ],
     "answer": 1,
     "explanation": "United States drawings use MM/DD/(YY)YY alongside U.S. customary units and fractional scales, whereas most of Europe, South America, and Oceania use DD/MM/(YY)YY with metric scales.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 56-57",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: Day before month is used in much of Europe, not in the United States.",
+      "Correct: United States drawings use MM/DD/(YY)YY alongside U.S. customary units and fractional scales, whereas most of Europe, South America, and Oceania use DD/MM/(YY)YY with metric scales.",
+      "Not this one: The date is right, but the first number is the month, not a revision.",
+      "Not this one: Year first is the ISO format, which is written 2004-07-21."
+    ]
   },
   {
     "id": 48,
@@ -855,15 +1125,21 @@
     "topic": "Detail Drawing Purpose and Scale",
     "prompt": "Which drawing enlarges a small mechanical assembly that cannot be seen clearly at room scale?",
     "choices": [
-      "Site plan view",
-      "Functional block diagram",
+      "Section drawing",
+      "Functional diagram",
       "Detail drawing",
-      "Reflected ceiling plan"
+      "Elevation drawing"
     ],
     "answer": 2,
     "explanation": "A detail drawing provides an enlarged, close-up view of a specific construction or mounting assembly that would be illegible at standard floor-plan or elevation scales.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, pp. 63-64",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: A section shows a vertical cut through the building, usually at a larger view.",
+      "Not this one: A functional diagram shows signal flow and is not drawn to scale.",
+      "Correct: A detail drawing provides an enlarged, close-up view of a specific construction or mounting assembly that would be illegible at standard floor-plan or elevation scales.",
+      "Not this one: An elevation shows a whole wall face, not a small assembly."
+    ]
   },
   {
     "id": 49,
@@ -885,17 +1161,23 @@
     "domain": "A",
     "task": "Conduct Site Survey",
     "topic": "Checking Allied Trade Provisions During Survey",
-    "prompt": "During a pre-installation site survey, which allied-trade provisions must the CTS-I verify before scheduling equipment delivery?",
+    "prompt": "Which work by other trades must be verified in a pre-installation survey before equipment is delivered?",
     "choices": [
-      "Final DSP room-equalization curves and microphone gain presets",
-      "Wall backing locations, conduit pull strings, and dedicated AC receptacles",
-      "End-user training attendance sheets and manufacturer warranty cards",
-      "Distributor volume-discount tiers on the project bill of materials"
+      "Equalizer settings and microphone gain presets",
+      "Wall blocking, conduit pull strings, and AC outlets",
+      "Training attendance sheets and warranty cards",
+      "Touch panel layouts and control system code"
     ],
     "answer": 1,
     "explanation": "A pre-installation site survey verifies physical provisions installed by allied trades - structural wall backing, conduits with pull strings, millwork cutouts, and AC power receptacles - before AV hardware arrives.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 85-88",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: These are set by the AV team after installation.",
+      "Correct: A pre-installation site survey verifies physical provisions installed by allied trades - structural wall backing, conduits with pull strings, millwork cutouts, and AC power receptacles - before AV hardware arrives.",
+      "Not this one: These belong to closeout.",
+      "Not this one: These are the AV team's own work, not another trade's."
+    ]
   },
   {
     "id": 51,
@@ -905,15 +1187,21 @@
     "topic": "Cable Caddy Spool Dispensing Method",
     "prompt": "How should bulk cable be dispensed from spools to prevent kinks and jacket distortion?",
     "choices": [
-      "Lay the spool flat on the floor and pull loops upward off the top flange",
-      "Unspool the entire cable run onto the deck before beginning the pathway pull",
-      "Pull cable directly against the flange edges using powered mechanical pullers",
-      "Rotate the spool freely on a caddy and pull from the bottom of the reel"
+      "Lay the spool flat and pull loops off the top flange",
+      "Unroll the whole length onto the floor before pulling",
+      "Hold the spool still and pull the cable over its edge",
+      "Let the spool turn on a caddy and pull from the bottom"
     ],
     "answer": 3,
-    "explanation": "Laying a spool flat on its side twists the cable every turn and causes kinks; spools must spin freely on a cable caddy with cable pulled smoothly from the bottom of the drum.",
+    "explanation": "A spool laid on its side twists the cable with every turn and causes kinks. Let the spool turn freely on a caddy and pull the cable smoothly from the bottom.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 135-136",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Each loop pulled off a flat spool adds a twist, which causes kinks.",
+      "Not this one: Loose cable on the floor tangles, kinks, and gets stepped on.",
+      "Not this one: Pulling over the edge twists the cable and scrapes the jacket.",
+      "Correct: A spool laid on its side twists the cable with every turn and causes kinks. Let the spool turn freely on a caddy and pull the cable smoothly from the bottom."
+    ]
   },
   {
     "id": 52,
