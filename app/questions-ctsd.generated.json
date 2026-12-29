@@ -1427,15 +1427,21 @@
     "topic": "30-degree sightline study for minimum viewer distance and max image height",
     "prompt": "In a 30-degree architectural sightline study, which vertical viewing angle must not exceed 30 degrees above horizontal?",
     "choices": [
-      "Farthest viewer's eye to the bottom edge of the displayed image",
-      "Closest viewer's eye to the vertical center of the displayed image",
-      "Closest viewer's eye to the top edge of the displayed image",
-      "Farthest viewer's eye to the top edge of the displayed image"
+      "From the farthest viewer's eye to the bottom of the image",
+      "From the closest viewer's eye to the center of the image",
+      "From the closest viewer's eye to the top of the image",
+      "From the farthest viewer's eye to the top of the image"
     ],
     "answer": 2,
     "explanation": "In a 30-degree sightline study, the line from the closest viewer's eye to the top edge of the image must not exceed 30 degrees above horizontal to prevent neck strain.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4, pp. 77-81",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: This line shows whether heads block the view.",
+      "Not this one: Viewers must look at the whole image, so the top edge sets the limit.",
+      "Correct: In a 30-degree sightline study, the line from the closest viewer's eye to the top edge of the image must not exceed 30 degrees above horizontal to prevent neck strain.",
+      "Not this one: Distance makes this angle smaller, so it is not the worst case."
+    ]
   },
   {
     "id": 62,
@@ -1445,15 +1451,21 @@
     "topic": "Tiered floor and staggered seating coordination",
     "prompt": "An architect proposes a flat floor with aligned seating for 180 viewers. How can the designer prevent head-and-shoulder obstruction?",
     "choices": [
-      "Recommend sloped or tiered flooring combined with staggered seat alignment",
-      "Install high-backed executive swivel chairs positioned directly behind one another",
-      "Elevate the projection screen against the ceiling so front rows view at sixty degrees",
-      "Reduce aisle widths to 300 mm to position all seating rows nearer the stage"
+      "Slope or tier the floor, and stagger the seats between rows",
+      "Keep the flat floor, and choose chairs with higher backs",
+      "Raise the screen until it reaches the ceiling at the front",
+      "Make the aisles narrower so that the rows sit closer to the stage"
     ],
     "answer": 0,
     "explanation": "Aligned seating on a flat floor is the worst configuration for sightlines; combining staggered seating with a sloped or tiered floor lowers far-viewer sightlines and prevents blocking by rows in front.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4, pp. 79-82",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Correct: Aligned seating on a flat floor is the worst configuration for sightlines; combining staggered seating with a sloped or tiered floor lowers far-viewer sightlines and prevents blocking by rows in front.",
+      "Not this one: High backs block more of the view behind.",
+      "Not this one: This helps the back rows but strains the necks of people in front.",
+      "Not this one: The heads still line up, and aisles have a minimum width by code."
+    ]
   },
   {
     "id": 63,
@@ -1463,15 +1475,21 @@
     "topic": "Videoconference room furniture and finish coordination",
     "prompt": "When coordinating furniture and finishes for a videoconferencing room, which specification prevents camera exposure and focus issues?",
     "choices": [
-      "Glossy black glass conference tables paired with polished chrome swivel chairs",
-      "Matte light-colored tabletops paired with non-swiveling matte chairs",
-      "High-contrast houndstooth fabric wall coverings positioned directly behind participants",
-      "Translucent perforated window blinds that induce moiré fringe patterns on camera sensors"
+      "A glossy black tabletop with polished metal swivel chairs",
+      "A matte, light tabletop with chairs that do not swivel",
+      "A light glass tabletop with chairs in a bold, tight pattern",
+      "A matte black tabletop with chairs that swivel and recline"
     ],
     "answer": 1,
     "explanation": "Light matte tabletops reflect subtle fill light under chins without specular glare, non-swiveling chairs prevent fidgeting that triggers camera autofocus and mic noise, and avoiding tight patterns prevents moiré and interframe codec spikes.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4 & Chapter 8, pp. 84-87, 178-181",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: Gloss reflects lights into the camera, and swivel chairs invite movement.",
+      "Correct: Light matte tabletops reflect subtle fill light under chins without specular glare, non-swiveling chairs prevent fidgeting that triggers camera autofocus and mic noise, and avoiding tight patterns prevents moiré and interframe codec spikes.",
+      "Not this one: Glass reflects, and tight patterns cause moiré.",
+      "Not this one: Black reflects no fill light onto faces, and moving chairs distract the camera."
+    ]
   },
   {
     "id": 64,
@@ -1481,15 +1499,21 @@
     "topic": "Four-group videoconference lighting coordination",
     "prompt": "In a four-group videoconferencing lighting design, what is the primary function of wash or dressing light on the background wall?",
     "choices": [
-      "Cast defined dramatic facial shadows across the presenter's nose and eye sockets",
-      "Illuminate the front of the projection screen surface to elevate perceived black levels",
-      "Balance subject-to-background contrast to prevent camera auto-iris exposure errors",
-      "Supply emergency battery egress illumination when facility AC distribution circuits fail"
+      "To shape the presenter's face with highlights and shadows",
+      "To soften the shadows that the main light makes on the face",
+      "To balance the background with the subject for the camera",
+      "To separate the presenter's head and shoulders from the wall"
     ],
     "answer": 2,
     "explanation": "The four functional videoconference lighting groups are key light (models the face), fill light (softens key shadows), backlight (separates shoulders/head from the wall), and wash/dressing light (controls background luminance for camera contrast balance).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8, pp. 171-175",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Not this one: This is the key light.",
+      "Not this one: This is the fill light.",
+      "Correct: The four functional videoconference lighting groups are key light (models the face), fill light (softens key shadows), backlight (separates shoulders/head from the wall), and wash/dressing light (controls background luminance for camera contrast balance).",
+      "Not this one: This is the backlight."
+    ]
   },
   {
     "id": 65,
@@ -1531,7 +1555,13 @@
     "answer": 0,
     "explanation": "For a diffuse matte (Lambertian) surface, luminous exitance M = π × L = E × ρ, so L = (E × LRV) ÷ (100 × π) = (200 × 50) ÷ (100 × 3.1416) ≈ 31.8 cd/m² (32 cd/m²). Specular finishes invalidate this diffuse relationship.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8 & Appendix A, pp. 164-166, 412",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Correct: For a diffuse matte (Lambertian) surface, luminous exitance M = π × L = E × ρ, so L = (E × LRV) ÷ (100 × π) = (200 × 50) ÷ (100 × 3.1416) ≈ 31.8 cd/m² (32 cd/m²). Specular finishes invalidate this diffuse relationship.",
+      "Not this one: This is 200 × 0.5. It leaves out the division by π.",
+      "Not this one: This divides by the 50% reflectance instead of multiplying by it, so it is four times too high.",
+      "Not this one: This multiplies by π instead of dividing by it."
+    ]
   },
   {
     "id": 67,
@@ -1541,15 +1571,21 @@
     "topic": "Luminance ratios in a working environment (3:1 and 10:1 rules)",
     "prompt": "To prevent visual fatigue between desk notes and an adjacent display, what luminance ratio limits should designers maintain?",
     "choices": [
-      "Between 3:1 and 1:3 for adjacent tasks, and within 10:1 for remote areas",
-      "At least 100:1 between the paper task surface and the electronic display",
-      "Zero lux across all participant work surfaces whenever the electronic display is active",
-      "Exactly 50:1 between adjacent conference tabletops and presenter facial illumination"
+      "3:1 for adjacent tasks and 10:1 for remote surfaces",
+      "10:1 for adjacent tasks and 3:1 for remote surfaces",
+      "15:1 for adjacent tasks and 50:1 for remote surfaces",
+      "1:1 for adjacent tasks and 1:1 for remote surfaces"
     ],
     "answer": 0,
     "explanation": "Controlling transient adaptation and disability glare requires keeping the luminance ratio between a paper task and an adjacent display (or immediate dark surround) within 3:1 to 1:3, and remote surfaces within 10:1.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 107-110",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: Controlling transient adaptation and disability glare requires keeping the luminance ratio between a paper task and an adjacent display (or immediate dark surround) within 3:1 to 1:3, and remote surfaces within 10:1.",
+      "Not this one: These are reversed. The tighter limit is for what is close to the display.",
+      "Not this one: These are image contrast ratios, not limits for surfaces in a room.",
+      "Not this one: Perfectly even light is not needed, and it would wash out the image."
+    ]
   },
   {
     "id": 68,
@@ -1559,15 +1595,21 @@
     "topic": "Reflected Ceiling Plan (RCP) coordination across trades",
     "prompt": "Which architectural drawing shows ceiling elements as if mirrored from the floor to coordinate luminaires, diffusers, speakers, and projectors?",
     "choices": [
-      "Structural foundation footing plan",
-      "Reflected ceiling plan (RCP)",
-      "Interior architectural wall elevation",
-      "Mechanical plumbing riser diagram"
+      "Section",
+      "Reflected ceiling plan",
+      "Floor plan",
+      "Interior elevation"
     ],
     "answer": 1,
     "explanation": "A reflected ceiling plan (RCP) shows ceiling-mounted items projected onto the floor plan as if mirrored, enabling early clash detection among AV devices, luminaires, sprinklers, and air diffusers.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3 & Chapter 8, pp. 53-56, 175-177",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: A section is a vertical cut through the building.",
+      "Correct: A reflected ceiling plan (RCP) shows ceiling-mounted items projected onto the floor plan as if mirrored, enabling early clash detection among AV devices, luminaires, sprinklers, and air diffusers.",
+      "Not this one: A floor plan looks down at the room, not up at the ceiling.",
+      "Not this one: An elevation shows the face of one wall."
+    ]
   },
   {
     "id": 69,
@@ -1577,15 +1619,21 @@
     "topic": "ADA protrusion and reach-range coordination for wall panels",
     "prompt": "Under ADA guidelines, what maximum protrusion and forward-approach reach range limits govern wall-mounted touch panels in circulation corridors?",
     "choices": [
-      "Protrusions up to 450 mm (18 in.) with controls mounted at 1800 mm (71 in.) AFF",
-      "Protrusions up to 250 mm (10 in.) with controls placed below 250 mm (10 in.) AFF",
-      "Maximum 100 mm (4 in.) protrusion with controls between 380 and 1220 mm AFF",
-      "Maximum 200 mm (8 in.) protrusion with controls placed between 500 and 1500 mm AFF"
+      "100 mm (4 in.) protrusion, controls from 380 to 1600 mm AFF",
+      "250 mm (10 in.) protrusion, controls from 380 to 1220 mm AFF",
+      "100 mm (4 in.) protrusion, controls from 380 to 1220 mm AFF",
+      "200 mm (8 in.) protrusion, controls from 500 to 1500 mm AFF"
     ],
     "answer": 2,
     "explanation": "Per cited ADA guidance, wall-mounted displays in circulation paths must protrude no more than 100 mm (4 in.), overhead clearance must be at least 2030 mm (80 in.), and operator controls sit 380–1220 mm (15–48 in.) AFF. The exam guide still lists 1370 mm (54 in.) for side approach, but the 2010 ADA Standards lowered that limit to 1220 mm (48 in.).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 185-188",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: The protrusion is right, but 1600 mm is above the reach limit.",
+      "Not this one: The reach range is right, but a cane user could miss a 250 mm protrusion.",
+      "Correct: Per cited ADA guidance, wall-mounted displays in circulation paths must protrude no more than 100 mm (4 in.), overhead clearance must be at least 2030 mm (80 in.), and operator controls sit 380–1220 mm (15–48 in.) AFF. The exam guide still lists 1370 mm (54 in.) for side approach, but the 2010 ADA Standards lowered that limit to 1220 mm (48 in.).",
+      "Not this one: Both figures are outside the ADA limits."
+    ]
   },
   {
     "id": 70,
@@ -1595,15 +1643,21 @@
     "topic": "Rear-projection room matte black surface finishes",
     "prompt": "What interior surface finish specification must be provided for the walls, floor, and hardware inside an enclosed rear-projection booth?",
     "choices": [
-      "High-gloss white enamel paint to maximize internal ambient light bounce",
-      "Polished aluminum wall paneling to reflect heat away from projector lamps",
-      "Acoustic fabric wall baffles in light gray to increase optical clarity",
-      "Matte black finishes on all surfaces to absorb stray light"
+      "Gloss white, to reflect more light onto the back of the screen",
+      "Polished metal, to reflect the heat away from the projector",
+      "Light gray, to match the neutral color of the screen material",
+      "Matte black, to absorb stray light before it reaches the screen"
     ],
     "answer": 3,
     "explanation": "Any light or reflection inside a rear-projection room washes out the projected image and degrades system black level; all interior surfaces and hardware must be finished in matte black.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 113-116",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Stray light lowers contrast. It does not brighten the image evenly.",
+      "Not this one: Metal would throw stray light onto the screen.",
+      "Not this one: Gray still reflects enough light to lift the black level.",
+      "Correct: Any light or reflection inside a rear-projection room washes out the projected image and degrades system black level; all interior surfaces and hardware must be finished in matte black."
+    ]
   },
   {
     "id": 71,
@@ -1613,15 +1667,21 @@
     "topic": "Lighting zone grouping and task-based scene labeling",
     "prompt": "How should presentation room lighting fixtures be zoned, and how should preset scenes be labeled on user control panels?",
     "choices": [
-      "Zone fixtures by functional area and label scenes by intuitive user tasks",
-      "Wire all luminaires to a single non-dimmable circuit labeled by breaker number",
-      "Group fixtures strictly by electrical conduit proximity and lock manual shade controls",
-      "Energize the screen zone at maximum output across all configured presentation presets"
+      "Zone by area of the room, and name scenes after activities",
+      "Put all fixtures in one zone, and name scenes by light level",
+      "Zone by electrical circuit, and name scenes by circuit number",
+      "Zone by type of lamp, and name scenes by the lamps in use"
     ],
     "answer": 0,
     "explanation": "Luminaires should be zoned by functional area (lowering the screen zone while balancing task and presenter zones), scene buttons must use intuitive task names or icons, and users need manual overrides for window treatments.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8, pp. 173-179",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Correct: Luminaires should be zoned by functional area (lowering the screen zone while balancing task and presenter zones), scene buttons must use intuitive task names or icons, and users need manual overrides for window treatments.",
+      "Not this one: One zone cannot dim the screen area alone.",
+      "Not this one: Users do not know the circuit numbers.",
+      "Not this one: Lamp type does not tell a user which scene to choose."
+    ]
   },
   {
     "id": 72,
@@ -1631,15 +1691,21 @@
     "topic": "Hierarchy of Design Consultation for resolving trade conflicts",
     "prompt": "A lighting designer proposes placing a decorative fixture in a projector beam. How does the Hierarchy of Design Consultation resolve this?",
     "choices": [
-      "Assert that the AV designer's aesthetic opinion outranks building codes and standards",
-      "Cite governing authorities starting with building codes, ANSI standards, and practices",
-      "Accept the obstruction and apply 45-degree digital keystone correction to warp the image",
-      "Wait until after installation finishes and submit a warranty claim to the manufacturer"
+      "Insist on the AV layout, because the image is the main purpose",
+      "Refer to codes first, then standards, then practice",
+      "Accept the fixture, and correct the image with digital keystone",
+      "Wait for the installation to show whether there is a problem"
     ],
     "answer": 1,
     "explanation": "The Hierarchy of Design Consultation resolves trade disagreements by appealing to the highest authority: regulatory requirements first, then standards (such as ANSI/AVIXA V201.01 and RP-38), recommended practices, and manufacturer data.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 7, pp. 151-155",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Opinion does not settle a trade conflict.",
+      "Correct: The Hierarchy of Design Consultation resolves trade disagreements by appealing to the highest authority: regulatory requirements first, then standards (such as ANSI/AVIXA V201.01 and RP-38), recommended practices, and manufacturer data.",
+      "Not this one: Keystone changes the shape of the image. It cannot remove a shadow.",
+      "Not this one: Moving a fixture after installation costs far more."
+    ]
   },
   {
     "id": 73,
@@ -1649,15 +1715,21 @@
     "topic": "Five-to-one Safe Working Load (SWL) mounting factor",
     "prompt": "A projector and frame weigh 45 kg (99 lb). Using a 5:1 safety factor, what minimum load rating must mounting components meet?",
     "choices": [
-      "9 kg (20 lb)",
       "45 kg (99 lb)",
       "90 kg (198 lb)",
+      "135 kg (297 lb)",
       "225 kg (495 lb)"
     ],
     "answer": 3,
     "explanation": "Safe Working Load (SWL) equals the component's ultimate load limit divided by a safety factor of 5; therefore a 45 kg total suspended load requires every link in the mounting chain to be rated for at least 5 × 45 = 225 kg.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 187-191",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: This is the load with no safety factor.",
+      "Not this one: This uses a factor of 2.",
+      "Not this one: This uses a factor of 3.",
+      "Correct: Safe Working Load (SWL) equals the component's ultimate load limit divided by a safety factor of 5; therefore a 45 kg total suspended load requires every link in the mounting chain to be rated for at least 5 × 45 = 225 kg."
+    ]
   },
   {
     "id": 74,
@@ -1667,15 +1739,21 @@
     "topic": "Post-tensioned concrete slab drilling hazard",
     "prompt": "When mounting overhead equipment beneath a post-tensioned concrete slab, what critical structural precaution must the AV designer specify?",
     "choices": [
-      "Install standard hammer-drill mechanical expansion anchors across any ceiling location",
-      "Weld heavy steel mounting brackets directly onto the exposed structural concrete surface",
-      "Verify tendon locations before drilling to prevent catastrophic structural failure",
-      "Suspend the entire speaker cluster from acoustic ceiling grid cross tees"
+      "Use shallow anchors, which can go anywhere in the slab",
+      "Weld the mounting brackets to the steel inside the slab",
+      "Find the tendons before drilling into any part of the slab",
+      "Hang the equipment from the ceiling grid instead of the slab"
     ],
     "answer": 2,
     "explanation": "Post-tensioned concrete contains stressed steel tendons under extreme tension; drilling into a tendon can cause catastrophic structural failure and injury, so tendon paths must be verified or X-rayed before anchoring.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 186-189",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Tendons can sit close to the surface.",
+      "Not this one: Heat can weaken tendons that are under tension.",
+      "Correct: Post-tensioned concrete contains stressed steel tendons under extreme tension; drilling into a tendon can cause catastrophic structural failure and injury, so tendon paths must be verified or X-rayed before anchoring.",
+      "Not this one: The grid is made for tiles, not equipment."
+    ]
   },
   {
     "id": 75,
@@ -1685,15 +1763,21 @@
     "topic": "Clamping vs drilling structural steel I-beams",
     "prompt": "Why must an AV designer specify rated beam clamps and channel strut rather than drilling holes through structural steel I-beams?",
     "choices": [
-      "Drilling compromises beam ratings, whereas approved clamps preserve integrity",
-      "Steel I-beams become electrically non-conductive when drilled with high-speed tool bits",
-      "Beam clamps cut the electrical loop impedance of attached speaker wiring by half",
-      "Drilling structural beams violates standard architectural electronic drawing symbology"
+      "Holes weaken the beam, but clamps do not",
+      "Holes let moisture in, and the beam rusts from the inside",
+      "Clamps cost less, but both methods are equally safe",
+      "Clamps isolate the equipment electrically, but holes do not"
     ],
     "answer": 0,
     "explanation": "Never drill into a structural universal beam or I-beam without explicit structural engineer authorization; instead, clamp rated steel channel strut to the beam to preserve its load-bearing integrity.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 188-191",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Correct: Never drill into a structural universal beam or I-beam without explicit structural engineer authorization; instead, clamp rated steel channel strut to the beam to preserve its load-bearing integrity.",
+      "Not this one: Rust is a minor concern. Lost strength is the reason.",
+      "Not this one: They are not equal. Drilling removes steel that carries load.",
+      "Not this one: A metal clamp conducts, and this is not why it is used."
+    ]
   },
   {
     "id": 76,
@@ -1703,15 +1787,21 @@
     "topic": "In-wall wood or steel blocking coordination before drywall closes",
     "prompt": "A heavy flat panel will mount to a metal-stud gypsum wall. What must the designer coordinate with framing contractors before drywall installation?",
     "choices": [
-      "Instruct installers to hang the bracket using hollow-wall plastic drywall toggle anchors",
-      "Specify location, dimensions, and load ratings for in-wall blocking",
-      "Mount an articulating swing-out arm directly to unreinforced 12 mm gypsum board",
-      "Defer all structural wall framing calculations until post-installation commissioning"
+      "The use of toggle anchors, so that the panel can go anywhere",
+      "The location, size, and load of the blocking inside the wall",
+      "The use of two layers of drywall to support the display",
+      "The final wall inspection, once the panel has been mounted"
     ],
     "answer": 1,
     "explanation": "Blocking - load-bearing wood or steel inserted between structural studs before wall finishes are applied - becomes invisible once walls close, so its location and load requirements must be detailed early.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 188-190",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Hollow-wall anchors are not suitable for a heavy panel.",
+      "Correct: Blocking - load-bearing wood or steel inserted between structural studs before wall finishes are applied - becomes invisible once walls close, so its location and load requirements must be detailed early.",
+      "Not this one: Drywall does not carry the load of a mount.",
+      "Not this one: By then the wall is closed, and blocking is hard to add."
+    ]
   },
   {
     "id": 77,
@@ -1745,15 +1835,21 @@
     "topic": "Freestanding rack weight distribution rule (F502.02)",
     "prompt": "Under ANSI/AVIXA F502.02, how must equipment weight be distributed in an unanchored freestanding equipment rack to prevent tipping?",
     "choices": [
-      "Mount at least seventy-five percent of all amplifier weight in the top four rack spaces",
-      "Distribute equipment weight evenly across the rear hinged enclosure door",
-      "Cantilever the heaviest power distribution transformers from the top front rack rails",
-      "Place at least fifty percent of total equipment weight in the bottom third"
+      "At least 75% in the top third",
+      "An equal share in each third",
+      "At least 50% on the rear rails",
+      "At least 50% in the bottom third"
     ],
     "answer": 3,
     "explanation": "To prevent a freestanding rack from becoming top-heavy and tipping over, at least half of the rack's equipment weight (such as UPS batteries, line conditioners, and heavy amplifiers) must sit in the bottom third.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 193-196",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: This makes the rack top-heavy.",
+      "Not this one: This is short of the rule, which puts half in the bottom third.",
+      "Not this one: The rule is about height, not front to back.",
+      "Correct: To prevent a freestanding rack from becoming top-heavy and tipping over, at least half of the rack's equipment weight (such as UPS batteries, line conditioners, and heavy amplifiers) must sit in the bottom third."
+    ]
   },
   {
     "id": 79,
@@ -1763,15 +1859,21 @@
     "topic": "Bolt shear vs pull-out and top-bolt tension on wall brackets",
     "prompt": "When an equipment bracket extends outward from a vertical wall, how do mechanical forces act upon the wall fasteners?",
     "choices": [
-      "Tensile pull-out concentrates on top bolts while downward shear affects all fasteners",
-      "Bottom fasteners absorb all tensile pull-out forces while top fasteners experience zero load",
-      "Extending the bracket farther from the wall surface reduces rotational torque on anchors",
-      "Cantilevered wall brackets cancel out both shear and tensile loads on mounting hardware"
+      "The top fasteners are pulled outward, and all share the shear",
+      "The bottom fasteners are pulled outward, and the top carry none",
+      "All of the fasteners are pulled outward with the same force",
+      "The fasteners carry shear only, because the load hangs straight down"
     ],
     "answer": 0,
     "explanation": "An extended wall bracket acts as a lever arm that tries to rotate away from the wall, concentrating pull-out and tensile stress on the top fasteners while the vertical weight imposes shear stress.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 187-190",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Correct: An extended wall bracket acts as a lever arm that tries to rotate away from the wall, concentrating pull-out and tensile stress on the top fasteners while the vertical weight imposes shear stress.",
+      "Not this one: The bracket tips forward from the top, so this is reversed.",
+      "Not this one: The pull is greatest at the top.",
+      "Not this one: The load hangs away from the wall, so it also pulls outward."
+    ]
   },
   {
     "id": 80,
@@ -1781,15 +1883,21 @@
     "topic": "Weakest-link rule and avoiding unlocked threaded pipe couplings",
     "prompt": "Why should designers avoid multiple unlocked threaded pipe couplings in projector drops, and what determines overall assembly Safe Working Load?",
     "choices": [
-      "Couplings increase Safe Working Load proportionally with each additional threaded joint",
-      "Couplings add failure points, and the weakest component governs total SWL",
-      "Threaded steel pipes are rated for horizontal pulls and cannot support vertical loads",
-      "Assembly Safe Working Load is calculated by averaging the ratings of all components"
+      "Couplings add strength, and the pipe sets the rating of the drop",
+      "Couplings add places to fail, and the weakest part sets the rating",
+      "Couplings are safe if they are tight, and ratings are averaged",
+      "Couplings only add weight, and the strongest part sets the rating"
     ],
     "answer": 1,
     "explanation": "Every joint in a suspension drop is a potential failure point that must be locked against rotation, and the Safe Working Load of any rigging chain is governed strictly by its weakest link.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 189-192",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Couplings add places where the drop can fail.",
+      "Correct: Every joint in a suspension drop is a potential failure point that must be locked against rotation, and the Safe Working Load of any rigging chain is governed strictly by its weakest link.",
+      "Not this one: Joints can unscrew, and ratings are never averaged.",
+      "Not this one: A chain fails at its weakest link, not its strongest."
+    ]
   },
   {
     "id": 81,
@@ -1799,15 +1907,21 @@
     "topic": "Hazardous material disturbance check before structural mounting",
     "prompt": "Before finalizing mounting details in an older facility renovation, which three pre-design mounting questions must the designer investigate?",
     "choices": [
-      "Projector throw ratio, screen optical gain, and category cable gauge",
-      "DiffServ QoS markings, DHCP lease duration, and AV VLAN subnet IDs",
-      "Structural capacity, mount capacity, and hazardous material disturbance",
-      "Microphone sensitivity ratings, preamp gain limits, and phantom power voltage distribution"
+      "Throw ratio, screen gain, and cable gauge",
+      "Conduit size, rack height, and cooling load",
+      "Building load, mount load, and hazardous materials",
+      "Mount color, mount price, and delivery date"
     ],
     "answer": 2,
     "explanation": "Chapter 9 highlights three foundational mounting questions at project start: can the building structure support the load, can the mount system support the load, and will drilling/mounting disturb hazardous materials like asbestos or lead.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 185-187",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: These are design choices for the display, not questions about mounting.",
+      "Not this one: These concern other parts of the infrastructure.",
+      "Correct: Chapter 9 highlights three foundational mounting questions at project start: can the building structure support the load, can the mount system support the load, and will drilling/mounting disturb hazardous materials like asbestos or lead.",
+      "Not this one: These come after safety has been confirmed."
+    ]
   },
   {
     "id": 82,
@@ -1817,15 +1931,21 @@
     "topic": "Floor load capacity for dense multi-bay equipment racks",
     "prompt": "An apparatus room will house twelve fully loaded equipment racks containing heavy UPS units and amplifiers. What must be coordinated with structural engineers?",
     "choices": [
-      "Suspend heavy racks from the ceiling grid to reduce concentrated floor loading",
-      "Disconnect protective-earth ground conductors to reduce overall copper cabling weight in racks",
-      "Calculate room Schroeder frequency to determine if concrete floor slabs will crack under load",
-      "Provide total equipment, battery, and technician weights to verify floor capacity"
+      "The rack heights, so that the engineer can check the ceiling",
+      "The ground conductors, so that their weight can be reduced",
+      "The heat output, so that the engineer can size the slab",
+      "The total weight, so that the engineer can check the floor"
     ],
     "answer": 3,
     "explanation": "Dense multi-bay racks populated with UPS batteries and amplifiers impose substantial point and distributed floor loads that the structural engineer must verify against the slab's rated capacity.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 186-194",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Height is an architectural question.",
+      "Not this one: Safety grounds are never removed, and their weight is small.",
+      "Not this one: Heat goes to the mechanical engineer.",
+      "Correct: Dense multi-bay racks populated with UPS batteries and amplifiers impose substantial point and distributed floor loads that the structural engineer must verify against the slab's rated capacity."
+    ]
   },
   {
     "id": 83,
@@ -1835,15 +1955,21 @@
     "topic": "Including mounting hardware weight in the 5:1 load calculation",
     "prompt": "A designer calculates overhead rigging capacity using only bare display weight, omitting mounting frames, brackets, and cables. Why is this an error?",
     "choices": [
-      "The 5:1 factor must apply to all suspended mass including frames and cabling",
-      "Mounting hardware and brackets become structurally weightless once bolted to building steel",
-      "Mounting brackets require a 1:1 safety factor while electronic displays require a 3:1 factor",
-      "Suspended signal cabling creates upward tension that offsets the physical weight of displays"
+      "Everything that hangs counts toward the 5:1 load",
+      "The mount maker already includes the hardware weight",
+      "The hardware needs a separate factor of 3:1",
+      "The display should be weighed with its packaging"
     ],
     "answer": 0,
     "explanation": "Improper load calculation that omits the weight of mounting frames, brackets, pipes, and cabling is a leading cause of structural failure; the 5× factor applies to the entire suspended mass.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 187-190",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Correct: Improper load calculation that omits the weight of mounting frames, brackets, pipes, and cabling is a leading cause of structural failure; the 5× factor applies to the entire suspended mass.",
+      "Not this one: A mount's rating is what it can hold. The mount itself still hangs from the building.",
+      "Not this one: One factor is applied to the whole load.",
+      "Not this one: Packaging is removed. Mounts and cables stay."
+    ]
   },
   {
     "id": 84,
@@ -1853,15 +1979,21 @@
     "topic": "Detail drawings for custom ceiling projector and screen mounts",
     "prompt": "Which drawing type in an A&E submittal package provides an enlarged view of a custom projector mount or recessed screen housing?",
     "choices": [
-      "Facility campus master site plan (drawn at 1:1000 scale)",
-      "Detail drawing (typically drawn at a larger scale such as 1:10 or 1:20)",
-      "System functional signal flow diagram (drawn not to scale)",
-      "Network IP subnet and transport routing allocation table"
+      "Site plan",
+      "Detail drawing",
+      "Signal flow diagram",
+      "Reflected ceiling plan"
     ],
     "answer": 1,
     "explanation": "Detail drawings present an enlarged view (at scales larger than 1:20, such as 1:10) of structural mounts, custom millwork, or fastening assemblies that cannot be read at standard plan scales.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 55-59",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: A site plan shows the whole property.",
+      "Correct: Detail drawings present an enlarged view (at scales larger than 1:20, such as 1:10) of structural mounts, custom millwork, or fastening assemblies that cannot be read at standard plan scales.",
+      "Not this one: This shows connections and is not drawn to scale.",
+      "Not this one: This shows the ceiling layout at plan scale."
+    ]
   },
   {
     "id": 85,
@@ -1871,7 +2003,7 @@
     "topic": "Heat load conversion from watts to kJ/hr and Btu/hr",
     "prompt": "An AV equipment closet contains non-amplifier processing and switching gear drawing 1,000 W continuously (WE = 1,000 W). Using Total BTU = WE × 3.4, what heat load must the HVAC engineer accommodate?",
     "choices": [
-      "1,360 Btu/hr (1,440 kJ/hr)",
+      "1,000 Btu/hr (1,055 kJ/hr)",
       "2,550 Btu/hr (2,700 kJ/hr)",
       "3,400 Btu/hr (3,600 kJ/hr)",
       "5,100 Btu/hr (5,400 kJ/hr)"
@@ -1879,7 +2011,13 @@
     "answer": 2,
     "explanation": "For non-amplifier AV electronics, Total BTU = WE × 3.4 = 1,000 × 3.4 = 3,400 Btu/hr (and in metric units, 1,000 × 3.6 = 3,600 kJ/hr).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9 & Appendix A, pp. 196-198, 416",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: This treats watts as Btu/hr.",
+      "Not this one: This takes off 25% for efficiency. Processing gear turns all of its power into heat.",
+      "Correct: For non-amplifier AV electronics, Total BTU = WE × 3.4 = 1,000 × 3.4 = 3,400 Btu/hr (and in metric units, 1,000 × 3.6 = 3,600 kJ/hr).",
+      "Not this one: This adds a 50% margin that is not in the formula."
+    ]
   },
   {
     "id": 86,
@@ -1889,15 +2027,21 @@
     "topic": "Rack cooling pressurization vs evacuation methods",
     "prompt": "In equipment rack thermal design, what is the primary advantage of bottom pressurization cooling over simple top-fan evacuation?",
     "choices": [
-      "Pressurization drives hot air downward to heat UPS batteries positioned in the bottom",
-      "Pressurization allows devices with opposing front and rear airflows to mix safely",
-      "Positive pressure minimizes dust infiltration through unsealed rack seams",
-      "Pressurization eliminates the requirement to exhaust rack heat into building HVAC"
+      "It pushes the hot air down and out through the floor",
+      "It lets devices with opposite airflow share a rack",
+      "It keeps dust from entering through the gaps in the rack",
+      "It removes the need for building air conditioning"
     ],
     "answer": 2,
     "explanation": "In pressurization cooling, fans at the bottom push filtered cool air into the rack and exhaust warm air at the top; the resulting positive internal pressure prevents dust from being sucked into equipment through gaps.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 197-199",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Hot air still leaves at the top.",
+      "Not this one: Opposite airflow still needs baffles or separation.",
+      "Correct: In pressurization cooling, fans at the bottom push filtered cool air into the rack and exhaust warm air at the top; the resulting positive internal pressure prevents dust from being sucked into equipment through gaps.",
+      "Not this one: The heat still enters the room and must be removed."
+    ]
   },
   {
     "id": 87,
@@ -1907,15 +2051,21 @@
     "topic": "HVAC diffuser placement relative to projection screens and presenters",
     "prompt": "Why must the AV designer coordinate HVAC supply-air diffuser locations with mechanical engineers in presentation spaces?",
     "choices": [
-      "Supply ducts must discharge directly into open condenser microphones to cool internal preamps",
-      "Mechanical return air grilles must close automatically whenever projector lamps energize",
-      "Air velocity increases the nominal voice-coil impedance of distributed 70-volt speaker lines",
-      "Airflow on hanging screens causes flutter, while diffuser noise disrupts microphones"
+      "Supply air should blow toward the microphones to cool them",
+      "Return air must stop whenever the projector is turned on",
+      "Moving air changes the impedance of the loudspeaker lines",
+      "Moving air can shake a screen and make noise"
     ],
     "answer": 3,
     "explanation": "Poorly placed HVAC diffusers can make projection screens flutter, create aerodynamic noise near ceiling microphones, and chill the audience while leaving the stage or presenter area hot.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 198-200",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Moving air makes noise in a microphone.",
+      "Not this one: The projector adds heat, so airflow is needed more.",
+      "Not this one: Airflow has no useful effect on impedance.",
+      "Correct: Poorly placed HVAC diffusers can make projection screens flutter, create aerodynamic noise near ceiling microphones, and chill the audience while leaving the stage or presenter area hot."
+    ]
   },
   {
     "id": 88,
@@ -1939,7 +2089,14 @@
     ],
     "explanation": "AV electrical drawings should specify dedicated AV-only circuits, single-phase/same-subpanel origin, an uninterrupted protective-earth conductor, and conservative branch circuit loading (≤16 A on a 20 A circuit); ground-lifting adapters are a lethal safety hazard and must never be used.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 208-216",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Correct: Other loads on the same circuit can add noise and use up capacity.",
+      "Correct: One phase and one panel keep ground voltage differences small, which reduces hum.",
+      "Correct: This conductor carries fault current, so that the breaker opens.",
+      "Correct: An 80% load leaves a margin for equipment that runs for hours.",
+      "Not this one: A lifted ground removes shock protection. Fix hum in the signal path instead."
+    ]
   },
   {
     "id": 89,
@@ -1949,15 +2106,21 @@
     "topic": "Three-phase phase-to-neutral vs phase-to-phase voltage relation",
     "prompt": "In a commercial facility supplied by a three-phase wye electrical service, how does phase-to-neutral voltage relate to phase-to-phase voltage?",
     "choices": [
-      "Phase-to-neutral equals phase-to-phase divided by the square root of 3 (1.732)",
-      "Phase-to-neutral voltage is equal to exactly half of the phase-to-phase voltage",
-      "Phase-to-neutral voltage equals phase-to-phase voltage multiplied by a 3.41 factor",
-      "Three-phase wye systems lack neutral conductors and supply 480-volt direct current"
+      "It is the phase-to-phase voltage divided by 1.732",
+      "It is the phase-to-phase voltage divided by 2",
+      "It is the phase-to-phase voltage multiplied by 1.732",
+      "It is the same as the phase-to-phase voltage"
     ],
     "answer": 0,
     "explanation": "In a three-phase wye distribution system, the phase-to-neutral voltage is the phase-to-phase voltage divided by √3 (1.732), yielding 120 V from 208 V in North America or 230 V from 400 V internationally.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 214-216",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Correct: In a three-phase wye distribution system, the phase-to-neutral voltage is the phase-to-phase voltage divided by √3 (1.732), yielding 120 V from 208 V in North America or 230 V from 400 V internationally.",
+      "Not this one: This fits a split-phase supply, where 240 V gives 120 V.",
+      "Not this one: This is the reverse. It finds phase-to-phase from phase-to-neutral.",
+      "Not this one: They differ in a wye system."
+    ]
   },
   {
     "id": 90,
@@ -2032,15 +2195,21 @@
     "topic": "Conduit fill percentages and three-cable jam ratio (2.8 to 3.2)",
     "prompt": "Under NEC rules, what are the maximum conduit fill percentages for 1, 2, and 3+ cables, and what three-cable jam ratio requires upsizing?",
     "choices": [
-      "80% for one cable, 60% for two cables, and 50% for three or more cables; jam ratio of 1.0",
-      "25% fill for all cable counts, with no jam hazard when pulling through 90-degree sweeps",
-      "100% fill for fiber-optic cables and 75% fill for shielded twisted-pair category cabling",
-      "53% for one, 31% for two, 40% for three or more; jam ratio between 2.8 and 3.2"
+      "40% for one, 31% for two, 53% for three or more; 2.8 to 3.2",
+      "53% for one, 40% for two, 31% for three or more; 2.8 to 3.2",
+      "53% for one, 31% for two, 40% for three or more; 1.0 to 1.4",
+      "53% for one, 31% for two, 40% for three or more; 2.8 to 3.2"
     ],
     "answer": 3,
     "explanation": "NEC conduit fill limits are 53% for 1 cable, 31% for 2 cables, and 40% for 3 or more cables; when pulling three cables, a jam ratio between 2.8 and 3.2 causes cables to wedge side-by-side in bends, so the next larger conduit size must be specified.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10 & Appendix A, pp. 221-224, 415",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: The figures for one cable and for three or more are swapped.",
+      "Not this one: The figures for two cables and for three or more are swapped.",
+      "Not this one: The fill is right, but cables jam near a ratio of 3.",
+      "Correct: NEC conduit fill limits are 53% for 1 cable, 31% for 2 cables, and 40% for 3 or more cables; when pulling three cables, a jam ratio between 2.8 and 3.2 causes cables to wedge side-by-side in bends, so the next larger conduit size must be specified."
+    ]
   },
   {
     "id": 94,
@@ -2050,15 +2219,21 @@
     "topic": "Magnetic-field vs electric-field EMI shielding materials",
     "prompt": "Why does wrapping microphone lines in aluminum foil or copper braid fail to block low-frequency magnetic fields near mains electrical feeders?",
     "choices": [
-      "Non-ferrous shields block electric fields; magnetic shielding requires separation or steel conduit",
-      "Aluminum foil shields behave as miniature step-up transformers that amplify low-frequency 60 Hz magnetic fields",
-      "Braided copper shields block magnetic interference when disconnected from equipment ground at both ends",
-      "Rigid plastic non-metallic PVC conduit pathways deliver more than 100 dB of low-frequency magnetic attenuation"
+      "They stop electric fields, but magnetic fields need steel or distance",
+      "They stop magnetic fields, but only when both ends are left open",
+      "They work at 50 and 60 Hz, but only if the cable is under 5 m long",
+      "They stop magnetic fields, but plastic conduit must be added outside"
     ],
     "answer": 0,
     "explanation": "Aluminum and copper shields block capacitive electric-field interference when grounded, but magnetic-field induction requires physical distance, twisted-pair common-mode rejection, and magnetically permeable enclosures such as ferrous steel conduit.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 217-221",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Correct: Aluminum and copper shields block capacitive electric-field interference when grounded, but magnetic-field induction requires physical distance, twisted-pair common-mode rejection, and magnetically permeable enclosures such as ferrous steel conduit.",
+      "Not this one: An unconnected shield does not stop either field well.",
+      "Not this one: Length does not make copper or aluminum magnetic.",
+      "Not this one: Plastic does not block magnetic fields."
+    ]
   },
   {
     "id": 95,
@@ -2068,15 +2243,21 @@
     "topic": "Earth-leakage protection (GFCI/RCD) nuisance tripping coordination",
     "prompt": "How does an RCD or GFCI protect personnel, and why must designers coordinate its implementation with electrical engineers?",
     "choices": [
-      "It monitors equipment rack temperature and interrupts power when branch current exceeds 100 amperes",
-      "It disconnects on current imbalances, risking nuisance trips from cumulative supply leakage",
-      "It injects a 1 kHz tone onto safety grounds to neutralize acoustic hum in unbalanced audio cables",
-      "It breaks the protective-earth conductor while keeping ungrounded phase conductors energized during faults"
+      "It opens when the rack gets too hot, so a fan failure can trip it",
+      "It opens when current leaks to ground, as some gear does normally",
+      "It opens when the load is too high, so large amplifiers can trip it",
+      "It opens when the voltage drops, so long cable runs can trip it"
     ],
     "answer": 1,
     "explanation": "Earth-leakage devices compare outgoing line current with returning neutral current and trip rapidly when leakage to earth occurs; because discharge lamps and switched-mode supplies have small normal leakage currents, circuit grouping must be coordinated to prevent nuisance tripping.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 209-212",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: It responds to current, not temperature.",
+      "Correct: Earth-leakage devices compare outgoing line current with returning neutral current and trip rapidly when leakage to earth occurs; because discharge lamps and switched-mode supplies have small normal leakage currents, circuit grouping must be coordinated to prevent nuisance tripping.",
+      "Not this one: This is what a circuit breaker does.",
+      "Not this one: It compares two currents. It does not watch the voltage."
+    ]
   },
   {
     "id": 96,
@@ -2086,15 +2267,21 @@
     "topic": "Forward vs reverse phase-control and sine-wave dimmer coordination",
     "prompt": "Which architectural dimmer technology produces the least filament hum and electromagnetic interference on nearby audio lines in a recital hall?",
     "choices": [
-      "Reverse phase-control trailing-edge electronic dimmers with passive choke filtering",
-      "Forward phase-control leading-edge silicon-controlled rectifiers with inductive debouncing",
-      "Sine-wave dimmers using insulated-gate bipolar transistor pulse-width modulation",
-      "Magnetic low-voltage core-and-coil dimmers operating on variable tap transformers"
+      "Forward phase-control dimmers",
+      "Reverse phase-control dimmers",
+      "Sine-wave dimmers",
+      "Phase-control dimmers with chokes"
     ],
     "answer": 2,
     "explanation": "Leading-edge (forward phase) and trailing-edge (reverse phase) dimmers chop the AC waveform and create harmonics and filament noise, whereas IGBT sine-wave dimmers scale the sine wave smoothly and are the quietest choice for audio-critical venues.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8, pp. 176-178",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Not this one: Their fast switch-on creates the most noise.",
+      "Not this one: These are quieter than forward phase, but they still chop the waveform.",
+      "Correct: Leading-edge (forward phase) and trailing-edge (reverse phase) dimmers chop the AC waveform and create harmonics and filament noise, whereas IGBT sine-wave dimmers scale the sine wave smoothly and are the quietest choice for audio-critical venues.",
+      "Not this one: Chokes slow the edge and reduce noise. They do not remove it."
+    ]
   },
   {
     "id": 97,
@@ -2104,15 +2291,21 @@
     "topic": "Reserve DHCP vs manual static IP assignment for AV devices",
     "prompt": "An AV processor controls fifteen networked displays on an enterprise LAN. Which IP addressing method represents best coordination practice with IT?",
     "choices": [
-      "Reserve DHCP mapping fixed IP addresses to MAC addresses",
-      "Static IP assignment chosen directly from the enterprise dynamic pool",
-      "Dynamic DHCP leasing using standard default four-hour lease intervals",
-      "Link-local addressing configured across automatic private address blocks"
+      "DHCP reservations that tie each address to a MAC address",
+      "Static addresses picked by the installer from the DHCP pool",
+      "Ordinary DHCP leases that are renewed every few hours",
+      "Link-local addresses that each display assigns to itself"
     ],
     "answer": 0,
     "explanation": "Reserve DHCP assigns a consistent IP address mapped to each device's MAC address from the central DHCP table, ensuring control systems always find the device while preventing the IP conflicts caused by uncoordinated manual static addresses.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 331-334",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: Reserve DHCP assigns a consistent IP address mapped to each device's MAC address from the central DHCP table, ensuring control systems always find the device while preventing the IP conflicts caused by uncoordinated manual static addresses.",
+      "Not this one: The server can give the same address to another device.",
+      "Not this one: An address can change, and control then loses the device.",
+      "Not this one: These are not routed, and show that DHCP failed."
+    ]
   },
   {
     "id": 98,
@@ -2122,15 +2315,21 @@
     "topic": "Streaming bandwidth budget chain (70% available x 30% = ~20% rated)",
     "prompt": "Enterprise network planning models reserve link capacity for overhead. What percentage of a link's rated bandwidth is budgeted for AV streaming?",
     "choices": [
-      "Roughly 5 percent of rated link capacity",
-      "Roughly 10 percent of rated link capacity",
-      "Roughly 20 percent of rated link capacity",
-      "Roughly 50 percent of rated link capacity"
+      "About 5%",
+      "About 10%",
+      "About 20%",
+      "About 50%"
     ],
     "answer": 2,
     "explanation": "Because networks saturate well below nominal speed, available bandwidth is typically 70% of rated capacity, and streaming is budgeted at 30% of available capacity - yielding roughly 21% (~20%) of the rated link speed.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 350-353",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: This is far below the planning figure.",
+      "Not this one: This is half of the planning figure.",
+      "Correct: Because networks saturate well below nominal speed, available bandwidth is typically 70% of rated capacity, and streaming is budgeted at 30% of available capacity - yielding roughly 21% (~20%) of the rated link speed.",
+      "Not this one: This leaves too little for other traffic and for peaks."
+    ]
   },
   {
     "id": 99,
@@ -2140,15 +2339,21 @@
     "topic": "Traffic shaping vs traffic policing coordination with IT",
     "prompt": "An enterprise router faces burst congestion on an AV streaming link. How do traffic shaping and traffic policing handle excess packets?",
     "choices": [
-      "Shaping prioritizes multicast packets while policing encapsulates packets into unicast tunnels",
-      "Shaping applies DiffServ markings while policing strips headers to reduce overall packet overhead",
-      "Shaping drops burst packets immediately while policing buffers packets to preserve stream timing",
-      "Shaping buffers excess packets while policing immediately drops packets that exceed limits"
+      "Shaping drops excess packets, and policing holds them in a buffer",
+      "Shaping marks excess packets, and policing encrypts them",
+      "Shaping sends excess packets by another route, and policing logs them",
+      "Shaping holds excess packets in a buffer, and policing drops them"
     ],
     "answer": 3,
     "explanation": "Shaping queues bursts in a buffer (increasing latency while retaining packets), whereas policing drops packets that exceed the rate limit (maintaining timeliness/low latency while sacrificing media quality).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 354-356",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: These are reversed.",
+      "Not this one: Marking is part of DiffServ, and neither one encrypts.",
+      "Not this one: Routing protocols choose the paths.",
+      "Correct: Shaping queues bursts in a buffer (increasing latency while retaining packets), whereas policing drops packets that exceed the rate limit (maintaining timeliness/low latency while sacrificing media quality)."
+    ]
   },
   {
     "id": 100,
@@ -2158,15 +2363,21 @@
     "topic": "PIM Sparse Mode (PIM-SM) vs PIM Dense Mode multicast routing",
     "prompt": "When routing multicast video streams across subnets, why is PIM Sparse Mode preferred over PIM Dense Mode on corporate networks?",
     "choices": [
-      "PIM-SM forwards streams upon explicit request via rendezvous points rather than flooding all segments",
-      "PIM-SM requires unmanaged Layer 2 switches and routes across public wide-area networks directly",
-      "PIM-SM encapsulates video inside TCP sessions to eliminate packet retransmissions across routers",
-      "PIM-SM converts multicast groups into unicast tunnels at the physical core infrastructure layer"
+      "It sends a stream only to the segments that ask for it",
+      "It sends a stream to every segment, and then prunes some",
+      "It sends a stream over TCP, so that no packets are lost",
+      "It sends a stream as unicast to each of the receivers"
     ],
     "answer": 0,
     "explanation": "PIM Dense Mode floods traffic everywhere and prunes unwanted branches (reflooding every 3 minutes by default), which scales poorly; PIM Sparse Mode uses a Rendezvous Point (RP) and sends streams only where hosts issue IGMP joins.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 361-365",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Correct: PIM Dense Mode floods traffic everywhere and prunes unwanted branches (reflooding every 3 minutes by default), which scales poorly; PIM Sparse Mode uses a Rendezvous Point (RP) and sends streams only where hosts issue IGMP joins.",
+      "Not this one: This is dense mode.",
+      "Not this one: Multicast uses UDP.",
+      "Not this one: This would lose the savings of multicast."
+    ]
   },
   {
     "id": 101,
@@ -2176,15 +2387,21 @@
     "topic": "Triple-A access control framework (Authentication, Authorization, Accounting)",
     "prompt": "Why are Authentication, Authorization, and Accounting required together for administrative access to networked AV systems?",
     "choices": [
-      "They encrypt analog loudspeaker speaker-level lines against electromagnetic induction from lighting circuits",
-      "They establish dynamic multicast groups across Layer 3 boundaries without requiring IGMP queriers",
-      "They negotiate link-layer discovery protocols across heterogeneous AV switch fabrics automatically",
-      "They verify identity, assign permissions, and log user actions to ensure nonrepudiation"
+      "They encrypt the login, the control commands, and the media",
+      "They set the address, the gateway, and the VLAN of each user",
+      "They block, detect, and repair attacks on the control system",
+      "They prove who logged in, limit access, and record the actions"
     ],
     "answer": 3,
     "explanation": "Authentication proves identity, Authorization grants specific permissions, and Accounting records audit logs of actions taken; nonrepudiation (proving who performed an action) requires all three.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 375-378",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Not this one: Encryption is a separate control.",
+      "Not this one: These are network settings.",
+      "Not this one: Firewalls and monitoring tools do this kind of work.",
+      "Correct: Authentication proves identity, Authorization grants specific permissions, and Accounting records audit logs of actions taken; nonrepudiation (proving who performed an action) requires all three."
+    ]
   },
   {
     "id": 102,
@@ -2194,15 +2411,21 @@
     "topic": "Mitigating legacy clear-text Telnet AV devices with VLAN and ACL",
     "prompt": "A legacy display controller accepts IP control commands via unencrypted Telnet. How should network security mitigate clear-text credentials?",
     "choices": [
-      "Route control traffic across the public DMZ subnet using default administrator port assignments",
-      "Enable port mirroring on the core switch to log unencrypted terminal sessions to a local drive",
-      "Isolate the device on a dedicated AV VLAN and restrict access with router access control lists",
-      "Configure dynamic host configuration protocols to generate randomized session credentials hourly"
+      "Change the Telnet port number to one that is less well known",
+      "Use a longer password, and change it at the end of each month",
+      "Put it on an AV VLAN, and block outside Telnet with an ACL",
+      "Send the Telnet traffic through the DMZ to keep it off the LAN"
     ],
     "answer": 2,
     "explanation": "When a device relies on an insecure clear-text protocol like Telnet, isolating the device and its controller on a dedicated AV VLAN and blocking Telnet at the router via an ACL mitigates the snooping risk.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 381-385",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Not this one: A port scan finds it, and the password is still readable.",
+      "Not this one: Telnet sends any password as readable text.",
+      "Correct: When a device relies on an insecure clear-text protocol like Telnet, isolating the device and its controller on a dedicated AV VLAN and blocking Telnet at the router via an ACL mitigates the snooping risk.",
+      "Not this one: A DMZ faces the outside, which raises the exposure."
+    ]
   },
   {
     "id": 103,
@@ -2212,15 +2435,21 @@
     "topic": "DiffServ QoS traffic classes for real-time AV",
     "prompt": "Under DiffServ architecture, which traffic class suits inelastic live broadcast video streams that cannot adjust bitrate during link congestion?",
     "choices": [
-      "Multimedia Conferencing class designed for bidirectional interactive video streams",
-      "Multimedia Streaming class designed for buffered audio and on-demand media playback",
-      "High-Throughput Data class designed for background file transfers and bulk replication",
-      "Broadcast Video class designed for real-time unbuffered and non-elastic media feeds"
+      "Multimedia Conferencing",
+      "Multimedia Streaming",
+      "High-Throughput Data",
+      "Broadcast Video"
     ],
     "answer": 3,
     "explanation": "DiffServ distinguishes traffic behaviors: Broadcast Video serves inelastic live streams, Multimedia Conferencing serves adaptive interactive codecs, Multimedia Streaming serves buffered stored media, and Telephony serves constant-rate VoIP.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 330-333",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: This class is for calls that can lower their bit rate.",
+      "Not this one: This class is for buffered, on-demand media.",
+      "Not this one: This class is for file transfers.",
+      "Correct: DiffServ distinguishes traffic behaviors: Broadcast Video serves inelastic live streams, Multimedia Conferencing serves adaptive interactive codecs, Multimedia Streaming serves buffered stored media, and Telephony serves constant-rate VoIP."
+    ]
   },
   {
     "id": 104,
@@ -2230,15 +2459,21 @@
     "topic": "VPN encapsulation overhead and packet fragmentation",
     "prompt": "Real-time AV streaming traverses an encrypted VPN tunnel between campus sites. What network setting must be adjusted to prevent packet fragmentation?",
     "choices": [
-      "Reduce maximum transmission unit size to accommodate tunnel encapsulation headers",
-      "Increase maximum transmission unit size beyond standard jumbo frame thresholds",
-      "Enable multicast listener discovery snooping across intermediate core switches",
-      "Configure deep packet inspection to bypass stateful inspection firewalls entirely"
+      "Lower the MTU to leave room for the tunnel headers",
+      "Raise the MTU to the size of a jumbo frame",
+      "Turn on IGMP snooping at the tunnel end points",
+      "Turn off the QoS markings before the tunnel"
     ],
     "answer": 0,
     "explanation": "VPN encryption encapsulates packets with additional header bytes; if the payload frame size is not reduced to accommodate that overhead, routers fragment the packets and real-time AV streams suffer severe jitter and loss.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 336-339",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: VPN encryption encapsulates packets with additional header bytes; if the payload frame size is not reduced to accommodate that overhead, routers fragment the packets and real-time AV streams suffer severe jitter and loss.",
+      "Not this one: Larger packets are even more likely to be split.",
+      "Not this one: IGMP snooping controls multicast flooding, not packet size.",
+      "Not this one: Markings do not change the packet size."
+    ]
   },
   {
     "id": 105,
@@ -2265,15 +2500,21 @@
     "topic": "Policy-based QoS when IPsec hides TCP/UDP port numbers",
     "prompt": "IPsec encryption hides transport-layer port numbers from intermediate routers. Which QoS method enforces traffic priority across the network?",
     "choices": [
-      "Port-based prioritization inspecting Layer 4 TCP and UDP socket headers at routers",
-      "Policy-based QoS mapping priority to IP addresses, subnets, or security groups",
-      "Deep packet inspection examining encrypted payload signatures at edge gateways",
-      "Link aggregation control protocol distributing flows across physical trunk bundles"
+      "QoS that reads the TCP and UDP port numbers",
+      "QoS that uses IP addresses or user groups",
+      "QoS that inspects the contents of each packet",
+      "QoS that uses the MAC address of the sender"
     ],
     "answer": 1,
     "explanation": "Because IPsec encrypts packet headers and hides transport ports from routers, policy-based QoS is used to apply traffic priority based on IP addresses, subnets, or user/group policy.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 353-355",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: These are the numbers that IPsec hides.",
+      "Correct: Because IPsec encrypts packet headers and hides transport ports from routers, policy-based QoS is used to apply traffic priority based on IP addresses, subnets, or user/group policy.",
+      "Not this one: Encryption hides the contents too.",
+      "Not this one: MAC addresses change at every router hop."
+    ]
   },
   {
     "id": 107,
@@ -2283,15 +2524,21 @@
     "topic": "Firewall default-deny vs default-allow port documentation",
     "prompt": "Before enterprise network commissioning, what documentation must the AV designer deliver to ensure firewall rules do not block AV communications?",
     "choices": [
-      "A schedule detailing equipment rack thermal dissipation loads and room cooling requirements",
-      "A drawing package showing conduit pathways, pull box dimensions, and junction box placements",
-      "A schedule listing IP addresses, transport protocols, port numbers, and bandwidth",
-      "A single line schematic showing balanced analog wiring, shield grounding, and patch bays"
+      "The heat load and cooling needs of each equipment rack",
+      "The conduit sizes and the location of each pull box",
+      "The IP address, ports, and bandwidth of each device",
+      "The make, model, serial number, and warranty of each device"
     ],
     "answer": 2,
     "explanation": "Whether the firewall is default-allow or default-deny, undocumented AV ports and protocols will be blocked or misrouted unless the designer supplies a complete schedule of ports, protocols, and bandwidth per device.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 334-338",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: This is for the mechanical engineer.",
+      "Not this one: This is for the electrical contractor.",
+      "Correct: Whether the firewall is default-allow or default-deny, undocumented AV ports and protocols will be blocked or misrouted unless the designer supplies a complete schedule of ports, protocols, and bandwidth per device.",
+      "Not this one: These help with inventory, but a firewall rule needs ports and protocols."
+    ]
   },
   {
     "id": 108,
@@ -2301,15 +2548,21 @@
     "topic": "IEEE 802.1 AVB switch qualification and Layer 2 boundary",
     "prompt": "When designing an IEEE 802.1 AVB network deployment, what infrastructure routing constraint must be communicated to the IT department?",
     "choices": [
-      "AVB operates at Layer 3 and requires proprietary border routing gateways on all hops",
-      "AVB operates at Layer 4 and encapsulates media streams within stateful TCP connections",
-      "AVB operates at Layer 1 and requires uncompressed point-to-point coaxial physical media",
-      "AVB operates at Layer 2 and requires AVB-compliant switches across all local hops"
+      "It works at Layer 3, so each router must support multicast",
+      "It works at Layer 4, so the firewall must open its ports",
+      "It works at Layer 1, so it needs a direct cable to each device",
+      "It works at Layer 2, so each switch in the path must support AVB"
     ],
     "answer": 3,
     "explanation": "IEEE 802.1 AVB delivers ultra-low-latency synchronized media at OSI Layer 2, meaning it cannot be routed across Layer 3 routers without a gateway and requires AVB-enabled switches throughout the path.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 340-342",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: AVB does not use routing.",
+      "Not this one: AVB does not use TCP or UDP ports.",
+      "Not this one: It uses switches, but they must support AVB.",
+      "Correct: IEEE 802.1 AVB delivers ultra-low-latency synchronized media at OSI Layer 2, meaning it cannot be routed across Layer 3 routers without a gateway and requires AVB-enabled switches throughout the path."
+    ]
   },
   {
     "id": 109,
@@ -2319,15 +2572,21 @@
     "topic": "Acoustic mass law transmission loss (TL) formula and 6 dB doubling rule",
     "prompt": "According to the single-layer acoustic mass law, how much additional transmission loss is gained by doubling a partition's surface mass?",
     "choices": [
-      "Approximately 3 dB",
-      "Approximately 6 dB",
-      "Approximately 10 dB",
-      "Approximately 20 dB"
+      "About 3 dB",
+      "About 6 dB",
+      "About 10 dB",
+      "About 20 dB"
     ],
     "answer": 1,
     "explanation": "Because the acoustic mass law uses a 20 × log relationship, doubling either surface mass per unit area (ms) or frequency (f) increases transmission loss by approximately 6 dB.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 235-238",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: This would be right for a 10 log relationship. Mass law uses 20 log.",
+      "Correct: Because the acoustic mass law uses a 20 × log relationship, doubling either surface mass per unit area (ms) or frequency (f) increases transmission loss by approximately 6 dB.",
+      "Not this one: This is the change that sounds about twice as loud.",
+      "Not this one: This needs about ten times the mass."
+    ]
   },
   {
     "id": 110,
@@ -2337,15 +2596,21 @@
     "topic": "Porous absorbers vs mass barriers (absorption vs sound isolation)",
     "prompt": "A client wishes to prevent confidential boardroom speech from being overheard in the corridor by adding thin acoustic wall foam. Why does this fail?",
     "choices": [
-      "Porous foam acts as a horn resonator that amplifies voice frequencies directly into wall cavities",
-      "Acoustic foam cancels ambient room noise while boosting sound transmission through partition studs",
-      "Foam absorbs internal reflections but lacks the mass and seal to block transmission",
-      "Surface treatment alters room reverberation time without changing the structural STC rating of glass"
+      "Foam reflects speech back into the room and makes it louder",
+      "Foam works only on low frequencies, and speech is higher",
+      "Foam reduces echo inside the room but does not stop sound",
+      "Foam blocks sound only if it is on both sides of the wall"
     ],
     "answer": 2,
     "explanation": "Surface absorption lowers interior reverberation and reflection energy but does not block transmission through a partition; sound isolation requires mass, decoupled construction, and sealing flanking air leaks.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 231-238",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Foam absorbs sound.",
+      "Not this one: Thin foam absorbs high frequencies best.",
+      "Correct: Surface absorption lowers interior reverberation and reflection energy but does not block transmission through a partition; sound isolation requires mass, decoupled construction, and sealing flanking air leaks.",
+      "Not this one: Two layers of foam still add almost no mass."
+    ]
   },
   {
     "id": 111,
@@ -2355,15 +2620,21 @@
     "topic": "Specifying background noise with NR/NC or RC curves vs A-weighted dB",
     "prompt": "Why should background noise criteria for sensitive audio spaces be specified using NC or RC curves rather than a single dBA value?",
     "choices": [
-      "Curves define octave-band limits to reveal low-frequency rumble and hiss",
-      "Single dBA values measure low-frequency HVAC rumble while ignoring mid-frequency speech noise",
-      "NC curves calculate airborne impact transmission loss through structural floor-ceiling slabs",
-      "RC curves evaluate acoustic reverberation decay times across critical listening positions"
+      "They show the level in each band, so rumble and hiss are visible",
+      "They measure noise only while the HVAC system is switched off",
+      "They give a single number that is easier to compare than dBA",
+      "They show how long noise takes to fade in each of the bands"
     ],
     "answer": 0,
     "explanation": "An A-weighted single number gives no information about spectral balance; NR (or NC) sets octave-band ceilings, and RC specifically evaluates the tonal quality (low-frequency rumble or high-frequency hiss) of HVAC noise.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 238-241",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Correct: An A-weighted single number gives no information about spectral balance; NR (or NC) sets octave-band ceilings, and RC specifically evaluates the tonal quality (low-frequency rumble or high-frequency hiss) of HVAC noise.",
+      "Not this one: They are often used to rate HVAC noise.",
+      "Not this one: dBA is also a single number. The detail by band is the benefit.",
+      "Not this one: This is reverberation time."
+    ]
   },
   {
     "id": 112,
@@ -2373,15 +2644,21 @@
     "topic": "Room proportions and avoiding cubic or integer-multiple dimensions",
     "prompt": "Why should an AV designer advise against cubic or integer-multiple room dimensions for critical listening and telepresence spaces?",
     "choices": [
-      "Integer dimensions reduce low-frequency transmission loss through exterior partition assemblies",
-      "Symmetrical room boundaries shift high-frequency flutter echoes directly into seating planes",
-      "Cubic enclosures prevent wireless microphone radio frequency signals from maintaining diversity",
-      "Axial modes on different dimensions coincide, creating severe acoustic peaks and nulls"
+      "Sound passes more easily through walls that are equal in size",
+      "The room will be too quiet for natural speech in the middle",
+      "Equal walls block the signals from wireless microphones",
+      "Room modes fall at the same frequencies"
     ],
     "answer": 3,
     "explanation": "When room dimensions are equal (a cube) or simple multiples of each other, standing waves (room modes) reinforce at identical frequencies, causing severe low-frequency coloration that equalization cannot fix.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 228-231",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Wall mass controls transmission, not the shape of the room.",
+      "Not this one: The problem is uneven bass.",
+      "Not this one: Room proportions do not block radio.",
+      "Correct: When room dimensions are equal (a cube) or simple multiples of each other, standing waves (room modes) reinforce at identical frequencies, causing severe low-frequency coloration that equalization cannot fix."
+    ]
   },
   {
     "id": 113,
@@ -2391,15 +2668,21 @@
     "topic": "Integration interval for speech (30 ms) vs music (50 ms) and echo threshold",
     "prompt": "How does the human ear process early reflections, and at what delay do reflections degrade speech intelligibility as discrete echoes?",
     "choices": [
-      "Arrivals within 10 ms combine into direct sound, while delays past 20 ms produce flutter echoes",
-      "Arrivals within 30 ms integrate with speech, while delays past 50 ms sound like echoes",
-      "Arrivals within 60 ms enhance articulation, while delays past 120 ms reduce total acoustic level",
-      "Arrivals within 80 ms increase vocal presence, while delays past 180 ms cause audible phase shifts"
+      "Those within 10 ms blend; those after 20 ms are heard as echoes",
+      "Those within 30 ms blend; those after 50 ms are heard as echoes",
+      "Those within 60 ms blend; those after 120 ms are heard as echoes",
+      "Those within 80 ms blend; those after 180 ms are heard as echoes"
     ],
     "answer": 1,
     "explanation": "The ear integrates reflections arriving within roughly 30 ms for speech and 50 ms for music into the direct sound; reflections arriving beyond 50 ms (and especially 50–80 ms at strong levels) are perceived as echoes that ruin speech clarity.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6 & Chapter 11, pp. 124, 227-230",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Speech blends for up to about 30 ms.",
+      "Correct: The ear integrates reflections arriving within roughly 30 ms for speech and 50 ms for music into the direct sound; reflections arriving beyond 50 ms (and especially 50–80 ms at strong levels) are perceived as echoes that ruin speech clarity.",
+      "Not this one: By 60 ms, a strong reflection already disturbs speech.",
+      "Not this one: Reflections this late are clearly separate."
+    ]
   },
   {
     "id": 114,
@@ -2409,15 +2692,21 @@
     "topic": "STC vs IIC ratings and low-frequency limitation of STC",
     "prompt": "When evaluating partition assemblies adjacent to mechanical rooms and busy corridors, what is the core difference between STC and IIC?",
     "choices": [
-      "STC evaluates low-frequency mechanical rumble, while IIC measures mid-frequency vocal transmission",
-      "STC calculates room reverberation decay time, while IIC quantifies boundary absorption performance",
-      "STC measures HVAC duct airflow turbulence, while IIC rates overhead loudspeaker coverage patterns",
-      "STC rates airborne sound isolation, while IIC rates structure-borne impact transmission"
+      "STC rates impact noise, and IIC rates airborne sound",
+      "STC rates echo in the room, and IIC rates absorption",
+      "STC rates walls, and IIC rates doors and windows",
+      "STC rates airborne sound, and IIC rates impact noise"
     ],
     "answer": 3,
     "explanation": "STC evaluates airborne sound isolation across the speech band (125 Hz–4 kHz) and should not be used alone for low-frequency music or mechanical vibration; IIC evaluates structure-borne impact noise through floors.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 236-240",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: These are reversed.",
+      "Not this one: Reverberation time and absorption coefficients do this.",
+      "Not this one: Both walls and doors can have an STC rating.",
+      "Correct: STC evaluates airborne sound isolation across the speech band (125 Hz–4 kHz) and should not be used alone for low-frequency music or mechanical vibration; IIC evaluates structure-borne impact noise through floors."
+    ]
   },
   {
     "id": 115,
@@ -2427,15 +2716,21 @@
     "topic": "Flanking paths and unsealed wall penetrations",
     "prompt": "An acoustician specifies an STC 55 wall between divisible rooms. Why do unsealed conduits and back-to-back junction boxes degrade performance?",
     "choices": [
-      "Air leaks create flanking paths that let sound bypass the partition mass",
-      "Back-to-back boxes create resonant cavities that amplify low frequencies through the wall studs",
-      "Penetrations reduce partition surface mass, shifting the critical coincidence dip into speech bands",
-      "Metallic conduit conducts electrical eddy currents that induce acoustic hum inside the partition"
+      "Sound leaks through the gaps and goes around the wall",
+      "Metal boxes vibrate and make low frequencies louder",
+      "The holes make the wall so light that it no longer blocks bass",
+      "The conduit carries electrical hum that is heard in the room"
     ],
     "answer": 0,
     "explanation": "Even a small air leak or flanking path around conduit, ductwork, or unsealed electrical boxes allows sound energy to bypass the partition mass, ruining its effective STC performance.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 236-239",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Correct: Even a small air leak or flanking path around conduit, ductwork, or unsealed electrical boxes allows sound energy to bypass the partition mass, ruining its effective STC performance.",
+      "Not this one: They can pass sound, but they do not amplify it.",
+      "Not this one: The lost mass is tiny. The open path is the problem.",
+      "Not this one: Electrical noise is not an acoustic leak."
+    ]
   },
   {
     "id": 116,
@@ -2453,7 +2748,13 @@
     "answer": 0,
     "explanation": "The first phase-cancellation notch of a comb filter occurs at f = 1 ÷ (2 × t) = 1 ÷ (2 × 0.001 s) = 500 Hz, with subsequent notches at odd multiples.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 227-229",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Correct: The first phase-cancellation notch of a comb filter occurs at f = 1 ÷ (2 × t) = 1 ÷ (2 × 0.001 s) = 500 Hz, with subsequent notches at odd multiples.",
+      "Not this one: This is 1 ÷ t. It is the first peak, because the two waves arrive one full cycle apart.",
+      "Not this one: This multiplies by 2 instead of dividing. At this frequency the waves add.",
+      "Not this one: This is 1 ÷ (4 × t). The first notch is at half a cycle, not a quarter."
+    ]
   },
   {
     "id": 117,
@@ -2463,15 +2764,21 @@
     "topic": "Porous quarter-wavelength placement vs resonant panel absorbers",
     "prompt": "Why does a thin porous acoustic absorber mounted flush against a rigid wall provide poor low-frequency absorption?",
     "choices": [
-      "Acoustic particle velocity peaks at the boundary while sound pressure drops to zero",
-      "Porous material converts sound energy into heat by compressing under acoustic pressure",
-      "Sound pressure peaks at the boundary while air particle velocity is zero",
-      "Low frequencies reflect off porous surfaces without entering internal fibrous channels"
+      "Air moves fastest at the wall, so the absorber is overloaded",
+      "The wall soaks up the bass before the absorber can reach it",
+      "Air hardly moves at the wall, so there is little friction",
+      "Low frequencies are too weak to enter the porous material"
     ],
     "answer": 2,
     "explanation": "Porous absorbers convert acoustic particle velocity into heat via friction; because velocity is zero at a rigid wall and peaks at a quarter-wavelength (λ/4) away, spacing porous panels off the wall extends absorption to lower frequencies.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 232-235",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Air cannot move at a rigid wall.",
+      "Not this one: A rigid wall reflects bass.",
+      "Correct: Porous absorbers convert acoustic particle velocity into heat via friction; because velocity is zero at a rigid wall and peaks at a quarter-wavelength (λ/4) away, spacing porous panels off the wall extends absorption to lower frequencies.",
+      "Not this one: They enter it easily, but little is absorbed."
+    ]
   },
   {
     "id": 118,
@@ -2481,15 +2788,21 @@
     "topic": "Sound Absorption Average (SAA) vs legacy Noise Reduction Coefficient (NRC)",
     "prompt": "When reviewing acoustic material specifications, how does the Sound Absorption Average improve upon the Noise Reduction Coefficient?",
     "choices": [
-      "SAA evaluates structural impact transmission loss across eighteen third-octave bands",
-      "SAA incorporates room volume and boundary area to calculate total sabin absorption",
-      "SAA weights speech articulation frequency bands to determine vocal intelligibility",
-      "SAA averages twelve one-third-octave bands instead of four octave points"
+      "SAA includes the size of the room, and NRC leaves it out",
+      "SAA measures sound through a wall, and NRC measures echo",
+      "SAA covers only the speech bands, and NRC covers all of them",
+      "SAA averages 12 one-third-octave bands, and NRC averages four"
     ],
     "answer": 3,
     "explanation": "NRC averages absorption at just four octave frequencies (250, 500, 1000, and 2000 Hz), whereas SAA provides higher resolution by averaging twelve one-third-octave bands from 200 Hz to 2.5 kHz.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 232-234",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Both describe the material, not the room.",
+      "Not this one: Both measure absorption.",
+      "Not this one: Neither covers the full range, and SAA is the more detailed one.",
+      "Correct: NRC averages absorption at just four octave frequencies (250, 500, 1000, and 2000 Hz), whereas SAA provides higher resolution by averaging twelve one-third-octave bands from 200 Hz to 2.5 kHz."
+    ]
   },
   {
     "id": 119,
@@ -2499,15 +2812,21 @@
     "topic": "Axial, tangential, and oblique room modes relative energy",
     "prompt": "In a rectangular room below the Schroeder frequency, how do axial, tangential, and oblique room modes compare in acoustic energy?",
     "choices": [
-      "Axial modes involve two surfaces and carry the highest standing-wave energy",
-      "Tangential modes involve four surfaces and exhibit 3 dB higher energy than axial modes",
-      "Oblique modes involve six surfaces and dominate low-frequency room mode behavior",
-      "All room mode classifications carry identical acoustic energy regardless of surface count"
+      "Axial modes use two surfaces and are the strongest",
+      "Tangential modes use four surfaces and are the strongest",
+      "Oblique modes use six surfaces and are the strongest",
+      "All three types of mode are equal in strength"
     ],
     "answer": 0,
     "explanation": "Axial modes bounce between one pair of opposing surfaces and are strongest; tangential modes involve two pairs of surfaces (−3 dB relative to axial), and oblique modes involve all three surface pairs (−6 dB relative to axial).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 228-231",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Correct: Axial modes bounce between one pair of opposing surfaces and are strongest; tangential modes involve two pairs of surfaces (−3 dB relative to axial), and oblique modes involve all three surface pairs (−6 dB relative to axial).",
+      "Not this one: They use four surfaces, but are about 3 dB weaker than axial modes.",
+      "Not this one: They use all six, but are about 6 dB weaker than axial modes.",
+      "Not this one: Energy is lost at each surface, so they differ."
+    ]
   },
   {
     "id": 120,
@@ -2517,15 +2836,21 @@
     "topic": "ANSI/ASA S12.60 classroom background noise limit (35 dBA)",
     "prompt": "Under ANSI/ASA S12.60, what is the maximum continuous background noise level permitted in core learning spaces up to 566 cubic meters?",
     "choices": [
-      "35 dB SPL A-weighted",
-      "55 dB SPL A-weighted",
-      "70 dB SPL C-weighted",
-      "15 dB SPL Z-weighted"
+      "35 dBA",
+      "45 dBA",
+      "55 dBA",
+      "25 dBA"
     ],
     "answer": 0,
     "explanation": "ANSI/ASA S12.60 specifies a maximum background noise level of 35 dB SPL A-weighted in core learning spaces ≤566 m³ so teachers and students can achieve the required 25 dB acoustic signal-to-noise ratio.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6 & Chapter 19, pp. 125-127, 396",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Correct: ANSI/ASA S12.60 specifies a maximum background noise level of 35 dB SPL A-weighted in core learning spaces ≤566 m³ so teachers and students can achieve the required 25 dB acoustic signal-to-noise ratio.",
+      "Not this one: This is 10 dB above the limit.",
+      "Not this one: A teacher's voice would not be 25 dB above this.",
+      "Not this one: The 25 dB figure is the signal-to-noise goal, not the noise limit."
+    ]
   },
   {
     "id": 121,
@@ -2535,15 +2860,21 @@
     "topic": "Fire alarm system integration (mute, emergency override, egress)",
     "prompt": "When coordinating an AV system with the building fire alarm panel, what action must occur automatically upon fire alarm activation?",
     "choices": [
-      "System logs an event notification and lowers program audio level by 12 dB",
-      "Audio switches to local auxiliary microphones to assist building security personnel",
-      "Program audio mutes immediately while emergency notifications take precedence",
-      "System delays shutdown for two minutes to allow automated recording save routines"
+      "Program audio drops by 12 dB, and the show continues",
+      "Program audio waits for the operator to turn it down",
+      "Program audio mutes, and the alarm takes over",
+      "Program audio mutes after a two-minute warning period"
     ],
     "answer": 2,
     "explanation": "Life-safety integration requires the AV system to immediately mute or interrupt program audio upon fire alarm contact closure/trigger, display or pass emergency notifications, and never obstruct exits or alarms.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 191-193, 200",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Program audio must not compete with the alarm.",
+      "Not this one: The mute must be automatic.",
+      "Correct: Life-safety integration requires the AV system to immediately mute or interrupt program audio upon fire alarm contact closure/trigger, display or pass emergency notifications, and never obstruct exits or alarms.",
+      "Not this one: A delay costs time that people need to get out."
+    ]
   },
   {
     "id": 122,
@@ -2553,15 +2884,21 @@
     "topic": "Return air plenum cable fire rating coordination",
     "prompt": "Why must cabling installed in an architectural ceiling return air plenum carry a plenum rating or run inside metallic conduit?",
     "choices": [
-      "Plenum materials restrict flame spread and toxic smoke production during a fire",
-      "Plenum jackets minimize electromagnetic interference from adjacent high-voltage lines",
-      "Plenum insulation reduces high-frequency capacitive attenuation over extended runs",
-      "Plenum construction provides structural tensile strength for unsupported cable spans"
+      "To limit the flame and smoke that a fire could spread",
+      "To block the electrical noise from nearby power lines",
+      "To lower the signal loss on long runs of data cable",
+      "To make the cable strong enough to hang without support"
     ],
     "answer": 0,
     "explanation": "Ceiling spaces used as return air plenums carry air throughout the HVAC system; codes enforced by the AHJ mandate low-smoke, flame-retardant plenum-rated cables (or enclosed metal raceways) to prevent toxic smoke circulation.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9 & Chapter 16, pp. 191-192, 326",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Correct: Ceiling spaces used as return air plenums carry air throughout the HVAC system; codes enforced by the AHJ mandate low-smoke, flame-retardant plenum-rated cables (or enclosed metal raceways) to prevent toxic smoke circulation.",
+      "Not this one: Shielding and distance do this.",
+      "Not this one: The jacket rating is not about signal loss.",
+      "Not this one: Plenum cable still needs supports."
+    ]
   },
   {
     "id": 123,
@@ -2571,15 +2908,21 @@
     "topic": "Sprinkler head clearance and unobstructed life-safety indicators",
     "prompt": "What life-safety clearance requirement governs ceiling-suspended AV equipment, projection screens, and acoustic banners in an auditorium?",
     "choices": [
-      "Assemblies must maintain 300 mm clearance from architectural lighting distribution tracks",
-      "Suspended hardware must attach directly to overhead fire suppression distribution piping",
-      "Overhead equipment must establish structural bonds with mechanical ductwork hangers",
-      "Gear must not obstruct sprinkler spray patterns or obscure life-safety devices"
+      "It must be at least 300 mm from every light fixture",
+      "It must hang from the sprinkler pipes for extra support",
+      "It must be bonded to the ductwork above the ceiling",
+      "It must not block sprinklers, exit signs, or alarms"
     ],
     "answer": 3,
     "explanation": "AV equipment, screens, and drapes must never obstruct fire sprinkler water distribution or obscure exit signs, alarm indicators, or emergency controls.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8 & Chapter 9, pp. 179, 191-193",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: There is no single distance like this in the codes.",
+      "Not this one: Nothing may hang from sprinkler pipes.",
+      "Not this one: Bonding is for electrical safety and does not use ducts.",
+      "Correct: AV equipment, screens, and drapes must never obstruct fire sprinkler water distribution or obscure exit signs, alarm indicators, or emergency controls."
+    ]
   },
   {
     "id": 124,
@@ -2589,15 +2932,21 @@
     "topic": "Illuminated exit sign spill light vs screen placement",
     "prompt": "An illuminated exit sign sits adjacent to a front-projection screen and washes out image contrast. How should the designer resolve this conflict?",
     "choices": [
-      "Connect the exit sign to a control relay to dim the luminaire during presentations",
-      "Coordinate early to relocate the screen or sign away from projection sightlines",
-      "Install polarizing filter films across the sign lens to steer light toward exit corridors",
-      "Switch the exit sign illumination to an intermittent strobe during projection playback"
+      "Connect the exit sign to the control system so it can dim",
+      "Arrange early to move the screen or the sign",
+      "Cover the side of the sign that faces the screen with film",
+      "Use a brighter projector to overcome the light of the sign"
     ],
     "answer": 1,
     "explanation": "Illuminated exit signs are mandatory life-safety devices that cannot be switched off or blocked; the designer must coordinate geometry early so light-sensitive projection surfaces are positioned away from exit-sign spill.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8, pp. 178-180",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Not this one: An exit sign must stay lit.",
+      "Correct: Illuminated exit signs are mandatory life-safety devices that cannot be switched off or blocked; the designer must coordinate geometry early so light-sensitive projection surfaces are positioned away from exit-sign spill.",
+      "Not this one: Changing a listed sign can break the code.",
+      "Not this one: More light does not remove the stray light on the screen."
+    ]
   },
   {
     "id": 125,
@@ -2631,15 +2980,21 @@
     "topic": "Atmospheric fog/haze effects and fire detection coordination",
     "prompt": "Why must theatrical fog and haze systems in performance venues be coordinated directly with the fire protection engineer?",
     "choices": [
-      "Fog fluid residue coats loudspeaker cones, lowering high-frequency acoustic efficiency",
-      "Haze dispersion alters room relative humidity, changing acoustic transmission loss",
-      "Atmospheric glycol vapor corrodes copper electrical wiring inside conduit pathways",
-      "Airborne particulate matter and thermal plumes can trigger optical smoke detectors"
+      "Fog leaves a film on loudspeakers and lowers their output",
+      "Fog makes the air humid and changes the sound of the room",
+      "Fog corrodes the electrical wiring inside metal conduit",
+      "Fog and heat can set off smoke or heat detectors"
     ],
     "answer": 3,
     "explanation": "Atmospheric fog, haze, and pyrotechnics easily trigger standard smoke and heat detectors, causing false evacuations unless coordinated with the fire safety engineer and AHJ.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 192-193",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Film is a maintenance matter.",
+      "Not this one: The effect is small, and not a fire concern.",
+      "Not this one: This is not the reason to call the fire engineer.",
+      "Correct: Atmospheric fog, haze, and pyrotechnics easily trigger standard smoke and heat detectors, causing false evacuations unless coordinated with the fire safety engineer and AHJ."
+    ]
   },
   {
     "id": 127,
@@ -2649,15 +3004,21 @@
     "topic": "Physical security exposure of displays visible from public lobbies",
     "prompt": "A boardroom videowall is visible through an exterior glass wall facing a public lobby. How should this security vulnerability be addressed?",
     "choices": [
-      "Coordinate privacy glass, motorized window shades, or reoriented display placement",
-      "Install enterprise firewall rules on the video processor to restrict streaming packets",
-      "Enable HDCP 2.2 encryption across the switch matrix to protect displayed visual content",
-      "Reduce videowall brightness below 50 nits to eliminate off-axis viewing visibility"
+      "Use shades or privacy glass, or turn the display away",
+      "Add firewall rules for the processor that feeds the videowall",
+      "Turn on HDCP encryption between the sources and the videowall",
+      "Lower the brightness until the image is hard to see outside"
     ],
     "answer": 0,
     "explanation": "Networked AV security includes physical security stakeholders: a display visible through a lobby window leaks confidential visual information regardless of cyber encryption.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 372-375",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Correct: Networked AV security includes physical security stakeholders: a display visible through a lobby window leaks confidential visual information regardless of cyber encryption.",
+      "Not this one: A firewall does not stop people from looking in.",
+      "Not this one: HDCP protects the signal, not the visible picture.",
+      "Not this one: It would also be hard to read in the room."
+    ]
   },
   {
     "id": 128,
@@ -2708,15 +3069,21 @@
     "topic": "Air-gapped AV network physical and wireless isolation",
     "prompt": "A secure briefing room requires an air-gapped AV network. What design condition must be satisfied?",
     "choices": [
-      "The network must share enterprise switching hardware while remaining isolated on a dedicated VLAN",
-      "The network must have zero physical or wireless connectivity to outside infrastructure",
-      "The network may maintain outbound internet access provided inbound firewall ports remain closed",
-      "The network must utilize software-defined wide area networking with end-to-end IPsec tunneling"
+      "It is a separate VLAN on the same switches as the enterprise",
+      "It has no wired or wireless connection to any other network",
+      "It has internet access, but the firewall blocks inbound traffic",
+      "It connects to other sites only through an encrypted tunnel"
     ],
     "answer": 1,
     "explanation": "An air-gapped network is physically and wirelessly isolated from all enterprise and external networks - offering the highest security isolation at the cost of higher complexity and manual maintenance.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 379-382",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Not this one: A VLAN is a logical separation. The hardware is shared.",
+      "Correct: An air-gapped network is physically and wirelessly isolated from all enterprise and external networks - offering the highest security isolation at the cost of higher complexity and manual maintenance.",
+      "Not this one: Any connection means that there is no air gap.",
+      "Not this one: A tunnel is still a connection."
+    ]
   },
   {
     "id": 131,
@@ -2726,15 +3093,21 @@
     "topic": "Fire-rating requirement for acoustic treatment materials",
     "prompt": "When specifying fabric-wrapped acoustic panels in assembly occupancies, what code requirement must be verified?",
     "choices": [
-      "Panels must demonstrate an acoustic absorption coefficient exceeding 0.85 across all speech bands",
-      "Fabric coverings must be treated with conductive coatings to prevent electrostatic charge buildup",
-      "Panels, fabrics, and adhesives must comply with flame-spread and smoke-development standards",
-      "Panel framing must be grounded to technical power raceways using copper bonding conductors"
+      "That they absorb at least 85% of sound in each speech band",
+      "That they are treated to prevent static electricity",
+      "That they meet the limits for flame spread and smoke",
+      "That they are bonded to the technical ground of the system"
     ],
     "answer": 2,
     "explanation": "Non-fire-rated foams and fabrics are a severe fire hazard and code violation in public spaces; all acoustic treatment assemblies must meet the flame-spread and smoke limits enforced by the AHJ.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 233-235",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: This is about performance, not the code.",
+      "Not this one: Static is not the hazard that the code covers here.",
+      "Correct: Non-fire-rated foams and fabrics are a severe fire hazard and code violation in public spaces; all acoustic treatment assemblies must meet the flame-spread and smoke limits enforced by the AHJ.",
+      "Not this one: Fabric panels do not need grounding."
+    ]
   },
   {
     "id": 132,
@@ -2744,15 +3117,21 @@
     "topic": "Two-factor authentication and least-privilege principle for AV control",
     "prompt": "How do least privilege and two-factor authentication protect enterprise AV management systems?",
     "choices": [
-      "They restrict permissions by user role and verify identity with two distinct factors",
-      "They automate password rotation across control processors while disabling diagnostic event logging",
-      "They require biometric verification on room touch panels before initiating videoconference calls",
-      "They restrict network traffic to local subnets while maintaining open administrative telnet ports"
+      "They limit what each user can do, and ask for two kinds of proof",
+      "They change passwords automatically, and log each failed attempt",
+      "They ask for two passwords, and give all users the same rights",
+      "They block outside traffic, and scan each device for malware"
     ],
     "answer": 0,
     "explanation": "Least privilege restricts users to only the permissions needed for their duties, and two-factor authentication combines two of 'something you know, something you have, or something you are' to secure administrative access.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 376-381",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Correct: Least privilege restricts users to only the permissions needed for their duties, and two-factor authentication combines two of 'something you know, something you have, or something you are' to secure administrative access.",
+      "Not this one: These are useful, but they are separate controls.",
+      "Not this one: Two passwords are one kind of proof, and equal rights break least privilege.",
+      "Not this one: Firewalls and malware scanners do this."
+    ]
   },
   {
     "id": 133,
@@ -2762,15 +3141,21 @@
     "topic": "Work Breakdown Structure (WBS) nouns vs Logic Network verbs",
     "prompt": "What is the structural difference between a Work Breakdown Structure and a Logic Network Diagram?",
     "choices": [
-      "A WBS shows chronological timeline bars, while a logic diagram outlines financial billing milestones",
-      "A WBS defines deliverables as nouns, while a logic diagram sequences tasks as verbs",
-      "A WBS details labor wage allocations, while a logic diagram displays equipment thermal loads",
-      "A WBS schedules technical staffing assignments, while a logic diagram details cable run lengths"
+      "A WBS shows dates as bars, and a logic diagram shows the costs",
+      "A WBS lists deliverables, and a logic diagram puts tasks in order",
+      "A WBS puts tasks in order, and a logic diagram lists deliverables",
+      "A WBS assigns people to tasks, and a logic diagram shows hours"
     ],
     "answer": 1,
     "explanation": "In project coordination, a WBS decomposes deliverables using nouns (without stating who, when, or how much), whereas a logic network diagram sequences activities (verbs) by predecessor/successor dependencies.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 7, pp. 155-159",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: A Gantt chart shows dates as bars.",
+      "Correct: In project coordination, a WBS decomposes deliverables using nouns (without stating who, when, or how much), whereas a logic network diagram sequences activities (verbs) by predecessor/successor dependencies.",
+      "Not this one: These are reversed.",
+      "Not this one: A resource plan or a responsibility matrix does this."
+    ]
   },
   {
     "id": 134,
@@ -2780,15 +3165,21 @@
     "topic": "Estimating activity duration vs optimistic effort in construction schedules",
     "prompt": "Why must AV project managers submit activity duration rather than work effort to the general contractor's schedule?",
     "choices": [
-      "Duration measures active on-site technician hours, while effort includes freight shipping transit",
-      "Duration calculates equipment lead times, while effort tracks electrical subcontractor progress",
-      "Duration reflects elapsed calendar time, while effort measures active labor hours",
-      "Duration determines code-mandated work windows, while effort serves internal job cost accounting"
+      "Duration counts only labor, and effort also counts shipping time",
+      "Duration is set by the building code, and effort by the company",
+      "Duration counts calendar time, and effort counts only labor hours",
+      "Duration is always shorter than effort, so the schedule looks better"
     ],
     "answer": 2,
     "explanation": "Basing schedule commitments on optimistic best-case 'effort' causes missed milestones and underbidding; 'duration' reflects actual elapsed time including calendars, logistics, and multi-project resource allocation.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 7, pp. 157-160",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Effort is labor only. Duration covers more.",
+      "Not this one: Neither one comes from the code.",
+      "Correct: Basing schedule commitments on optimistic best-case 'effort' causes missed milestones and underbidding; 'duration' reflects actual elapsed time including calendars, logistics, and multi-project resource allocation.",
+      "Not this one: Duration is often longer, because work has gaps."
+    ]
   },
   {
     "id": 135,
@@ -2812,15 +3203,21 @@
     "topic": "Scheduling AV installation after dust-generating construction completes",
     "prompt": "When should sensitive electronic and optical AV hardware be installed on a construction site?",
     "choices": [
-      "During conduit rough-in to verify pathway dimensions and junction box clearances",
-      "Before mechanical duct installation to coordinate shared ceiling space allocations",
-      "Before drywall finishing to route loudspeaker and control wiring through wall studs",
-      "After dust-producing drywall sanding, ceiling tile work, and painting are complete"
+      "During rough-in, so that the conduit can be checked against it",
+      "Before the ducts go in, so that AV has the first choice of space",
+      "After the drywall is hung, but before it has been sanded",
+      "After the sanding, ceiling, and painting work is finished"
     ],
     "answer": 3,
     "explanation": "Installing sensitive optical and electronic AV hardware while construction trades are still generating dust, paint overspray, and physical vibration risks severe equipment damage.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 7, pp. 156-160",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Drawings are enough for this check.",
+      "Not this one: Coordination drawings settle the space.",
+      "Not this one: Sanding makes the most dust.",
+      "Correct: Installing sensitive optical and electronic AV hardware while construction trades are still generating dust, paint overspray, and physical vibration risks severe equipment damage."
+    ]
   },
   {
     "id": 137,
@@ -2830,15 +3227,21 @@
     "topic": "Weekly onsite progress meetings to catch trade collocation conflicts",
     "prompt": "What is the primary benefit of the AV representative attending weekly onsite construction progress meetings?",
     "choices": [
-      "To identify pathway clashes before architectural finishes enclose ceiling spaces",
-      "To authorize field change orders directly with electrical apprentices without engineering review",
-      "To perform acoustic pink-noise equalization tests while structural concrete pours proceed",
-      "To submit final system commissioning documentation to the local building authority"
+      "To find conflicts while the ceiling is still open",
+      "To approve change orders directly with the other trades",
+      "To tune the sound system while the walls are being built",
+      "To hand the commissioning reports to the building official"
     ],
     "answer": 0,
     "explanation": "Field trades sometimes deviate from drawings; attending weekly progress meetings catches collocation clashes (HVAC, sprinklers, plumbing vs. projector and speaker locations) while they can still be corrected.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 7, pp. 158-161",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Correct: Field trades sometimes deviate from drawings; attending weekly progress meetings catches collocation clashes (HVAC, sprinklers, plumbing vs. projector and speaker locations) while they can still be corrected.",
+      "Not this one: Changes go through the contract process.",
+      "Not this one: Tuning needs a finished, quiet room.",
+      "Not this one: There is nothing to commission yet."
+    ]
   },
   {
     "id": 138,
@@ -2872,15 +3275,21 @@
     "topic": "Custom lectern and millwork drawings for cabinetmakers",
     "prompt": "When coordinating custom courtroom millwork with a cabinetmaker, what information must the AV designer provide?",
     "choices": [
-      "Loudspeaker crossover slopes, amplifier damping factors, and constant-voltage line ratings",
-      "Subnet masks, router access control lists, and firewall transport protocol schedules",
-      "Cut-out dimensions, ventilation paths, service access, and user sightlines",
-      "Reverberation decay targets, partition transmission loss ratings, and room noise criteria"
+      "The crossover settings and the amplifier power for each loudspeaker",
+      "The IP addresses and the firewall ports for each device",
+      "The cutouts, ventilation, service access, and sightlines",
+      "The reverberation time and the noise limit for the room"
     ],
     "answer": 2,
     "explanation": "Never assume artisans or trades will infer AV requirements; custom furniture and millwork must be fully detailed with dimensions, thermal ventilation, service access, and sightline clearances in the AV package.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4 & Chapter 7, pp. 85-87, 152-155",
-    "chapter": 4
+    "chapter": 4,
+    "rationales": [
+      "Not this one: A cabinetmaker does not need audio settings.",
+      "Not this one: This is for the IT team.",
+      "Correct: Never assume artisans or trades will infer AV requirements; custom furniture and millwork must be fully detailed with dimensions, thermal ventilation, service access, and sightline clearances in the AV package.",
+      "Not this one: These are for the acoustician and architect."
+    ]
   },
   {
     "id": 140,
@@ -2890,15 +3299,21 @@
     "topic": "Performance standards vs technical standards in trade coordination",
     "prompt": "What is the distinction between a performance standard and a technical standard in AV systems design?",
     "choices": [
-      "Performance standards specify mechanical interface dimensions, while technical standards assess acoustic room quality",
-      "Performance standards measure operational outcomes, while technical standards define product parameters",
-      "Performance standards govern contractor installation methods, while technical standards determine trade labor wage rates",
-      "Performance standards define life-safety compliance protocols, while technical standards govern millwork finish tolerances"
+      "Performance standards set prices, and technical standards set quality",
+      "Performance standards cover results, and technical ones cover products",
+      "Performance standards cover products, and technical ones cover results",
+      "Performance standards are law, and technical standards are optional"
     ],
     "answer": 1,
     "explanation": "Technical standards define interface and product parameters for interoperability, while AVIXA performance standards ensure that the integrated system achieves measurable user outcomes in the room.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 7, pp. 153-155",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Standards do not set prices.",
+      "Correct: Technical standards define interface and product parameters for interoperability, while AVIXA performance standards ensure that the integrated system achieves measurable user outcomes in the room.",
+      "Not this one: These are reversed.",
+      "Not this one: Either type is voluntary until a code or contract requires it."
+    ]
   },
   {
     "id": 141,
@@ -2908,15 +3323,21 @@
     "topic": "Pre-bid and pre-construction coordination meeting purpose",
     "prompt": "What is the primary objective of holding pre-bid and pre-construction meetings with prospective or awarded contractors?",
     "choices": [
-      "Align contractors on scope boundaries, site conditions, and milestone schedules",
-      "Negotiate post-warranty preventative maintenance service agreements with facility operators",
-      "Finalize room acoustic absorption coefficients and HVAC duct noise ratings",
-      "Perform initial open-ended programming interviews with departmental client executives"
+      "To agree on the scope, site conditions, and schedule",
+      "To sell the client a service agreement for later years",
+      "To measure the noise and reverberation of the room",
+      "To interview the users about how they will use the room"
     ],
     "answer": 0,
     "explanation": "Pre-bid and pre-construction meetings align the client, AV designer, general contractor, and allied trades on scope boundaries, schedule dependencies, and site rules before installation starts.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 44-47",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: Pre-bid and pre-construction meetings align the client, AV designer, general contractor, and allied trades on scope boundaries, schedule dependencies, and site rules before installation starts.",
+      "Not this one: Service agreements are a separate discussion.",
+      "Not this one: Measurements are made on site, not in these meetings.",
+      "Not this one: User needs are settled long before the bid."
+    ]
   },
   {
     "id": 142,
@@ -2926,15 +3347,21 @@
     "topic": "Resource plan coordination to prevent multi-project bottlenecks",
     "prompt": "How does maintaining a formal resource plan assist an AV integration team across concurrent projects?",
     "choices": [
-      "It tracks wholesale copper pricing fluctuations to optimize raw bulk wire procurement",
-      "It schedules personnel and specialized test tools to resolve bottlenecks early",
-      "It replaces network logic diagrams by tracking project milestone dependencies directly",
-      "It calculates structural floor loading capacities for heavy equipment rack installations"
+      "It follows the price of copper so cable can be bought cheaply",
+      "It shows early when people or tools are needed in two places",
+      "It takes the place of the logic network diagram for each project",
+      "It records the punch list items that each project still has open"
     ],
     "answer": 1,
     "explanation": "A resource plan schedules personnel, specialized tools, test gear, and vehicles across concurrent projects so bottlenecks are identified and resolved before they delay construction milestones.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 7, pp. 158-160",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Purchasing does this.",
+      "Correct: A resource plan schedules personnel, specialized tools, test gear, and vehicles across concurrent projects so bottlenecks are identified and resolved before they delay construction milestones.",
+      "Not this one: The logic network shows dependencies. Both are needed.",
+      "Not this one: A punch list belongs to one project's closeout."
+    ]
   },
   {
     "id": 143,
@@ -2944,15 +3371,21 @@
     "topic": "Legitimate HDCP-free capture coordination for courtrooms and lecture halls",
     "prompt": "A client must record legal proceedings that include protected media sources. What technical guidance should the designer provide?",
     "choices": [
-      "Install inline hardware decryption adapters within lecterns to strip digital handshake keys",
-      "Convert HDMI signals to 3G-SDI video using unauthenticated broadcast distribution amplifiers",
-      "Specify licensed sources and compliant hardware with authorized unencrypted capture ports",
-      "Configure core network switches to filter high-bandwidth digital copy protection data packets"
+      "Add a device that removes the HDCP from each source",
+      "Convert the HDMI to SDI, because SDI ignores HDCP",
+      "Use licensed content and approved recording equipment",
+      "Record the protected content, but keep the files private"
     ],
     "answer": 2,
     "explanation": "Circumventing HDCP content protection is unlawful; where courtroom or lecture capture is required, the designer must coordinate licensed content workflows and compliant hardware that manages HDCP legally.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 274-277",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: Removing content protection is unlawful in many places.",
+      "Not this one: A compliant converter will not pass protected content.",
+      "Correct: Circumventing HDCP content protection is unlawful; where courtroom or lecture capture is required, the designer must coordinate licensed content workflows and compliant hardware that manages HDCP legally.",
+      "Not this one: Keeping a copy private does not make it lawful."
+    ]
   },
   {
     "id": 144,
@@ -2962,15 +3395,21 @@
     "topic": "International drawing date format ambiguity (YYYY/MM/DD)",
     "prompt": "Which date format on drawing title blocks prevents ambiguity across international project teams?",
     "choices": [
-      "Two-digit month and two-digit day without year notation",
-      "Numeric month-first format MM/DD/YYYY",
-      "Numeric day-first format DD/MM/YYYY",
-      "Year-first format: (YY)YY/MM/DD (e.g., 2026/11/06)"
+      "Day first, such as 06/11/2026",
+      "Month first, such as 11/06/2026",
+      "Two digits only, such as 06/11/26",
+      "Year first, such as 2026/11/06"
     ],
     "answer": 3,
     "explanation": "Because MM/DD/YY (used in the U.S.) and DD/MM/YY (used in most of the world) are easily confused when both numbers are 12 or less, the year-first format (YYYY/MM/DD) is the least ambiguous on international drawings.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 60-62",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: A US reader sees June 11.",
+      "Not this one: Most of the world reads this as 11 June.",
+      "Not this one: This can be read in three ways.",
+      "Correct: Because MM/DD/YY (used in the U.S.) and DD/MM/YY (used in most of the world) are easily confused when both numbers are 12 or less, the year-first format (YYYY/MM/DD) is the least ambiguous on international drawings."
+    ]
   },
   {
     "id": 145,
