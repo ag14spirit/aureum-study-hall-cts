@@ -2073,13 +2073,13 @@
     "domain": "C",
     "task": "Deinstallation of Existing Equipment and Cabling",
     "topic": "Existing System Deinstallation and Reuse Checklist",
-    "prompt": "Select the four mandatory actions a CTS-I installer must perform when de-installing an existing AV system during a room upgrade project.",
+    "prompt": "You are removing an existing AV system during a room upgrade. Which four actions should you take?",
     "choices": [
-      "Benchmark and test the existing system before disassembly to document any pre-existing faults",
-      "Sort removed equipment into customer-retained versus recyclable/disposable items according to the client's written salvage list",
-      "Remove all unused/abandoned connecting cables from walls, ceilings, and raceways to prevent fire hazards and code violations",
-      "Label and thoroughly test any legacy cables or components slated for reuse to verify compatibility with the new system",
-      "Leave all disconnected legacy copper cables abandoned loosely on top of the drop-ceiling tiles as spare fuel load"
+      "Test the old system first and record any existing faults",
+      "Sort equipment by the client's written keep-or-discard list",
+      "Remove unused cable from walls, ceilings, and raceways",
+      "Label and test any cable or equipment that will be reused",
+      "Leave unused cable above the ceiling for later projects"
     ],
     "answer": [
       0,
@@ -2087,9 +2087,16 @@
       2,
       3
     ],
-    "explanation": "Proper de-installation requires benchmarking the old system first, sorting gear per the client's salvage list, removing all abandoned cables (which are a fire/code hazard), and labeling/testing any items slated for reuse.",
+    "explanation": "Test the old system first, sort equipment by the client's list, remove abandoned cable, and label and test anything that will be reused.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 89-91; Chapter 16, p. 381",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: Do this before anything is disconnected, so that old faults are not blamed on your work.",
+      "Correct: The equipment belongs to the client, so the client decides what happens to it.",
+      "Correct: Abandoned cable adds fuel and smoke in a fire, and codes require its removal.",
+      "Correct: Reused parts must be identified, and they must work with the new system.",
+      "Not this one: Abandoned cable is a fire hazard and a code violation."
+    ]
   },
   {
     "id": 89,
@@ -2097,17 +2104,23 @@
     "domain": "C",
     "task": "Deinstallation of Existing Equipment and Cabling",
     "topic": "Abandoned Cable Fire and Code Hazard",
-    "prompt": "Why do electrical and fire codes prohibit leaving abandoned cables in ceiling plenums following a system de-installation?",
+    "prompt": "Why do codes prohibit leaving abandoned cable above a ceiling after a system is removed?",
     "choices": [
-      "Abandoned cables increase combustible fuel load, generate toxic smoke, and restrict airflow",
-      "Abandoned copper conductors increase acoustic reverberation decay times in occupied spaces below",
-      "Disconnected low-voltage wiring broadcasts unauthorized wireless network identifiers across the facility",
-      "Unused plenum cabling decreases optical throw ratios of ceiling-mounted projection display systems"
+      "It adds fuel and smoke in a fire and can block airflow",
+      "It picks up radio signals and interferes with the new system",
+      "It can still carry voltage from the equipment that was removed",
+      "It adds weight that the ceiling grid was not designed to hold"
     ],
     "answer": 0,
     "explanation": "Unused cables left behind after de-installation ('abandoned cable') create a serious fire and toxic smoke hazard in plenums and violate building/electrical codes; they must be removed completely.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 90-91",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: Unused cables left behind after de-installation ('abandoned cable') create a serious fire and toxic smoke hazard in plenums and violate building/electrical codes; they must be removed completely.",
+      "Not this one: Unused cable can act as an antenna, but the codes are about fire safety.",
+      "Not this one: Disconnected signal cable carries no voltage. The hazard is fire.",
+      "Not this one: Cable must not rest on the grid, but the codes are about fire safety."
+    ]
   },
   {
     "id": 90,
@@ -2132,17 +2145,23 @@
     "domain": "C",
     "task": "Deinstallation of Existing Equipment and Cabling",
     "topic": "Hazardous E-Waste Disposal for Projector Lamps and Batteries",
-    "prompt": "How must spent discharge lamps and UPS batteries be handled during system de-installation?",
+    "prompt": "How should used projector lamps and UPS batteries be disposed of?",
     "choices": [
-      "Crush mercury discharge lamps in standard office municipal waste containers",
-      "Recycle hazardous e-waste through certified environmental disposal channels",
-      "Dispose of sealed lead-acid batteries in general construction masonry dumpsters",
-      "Store expired battery units inside return-air ceiling plenums indefinitely"
+      "In the site's general waste, once they are wrapped and labeled",
+      "Through an approved hazardous or electronic waste recycler",
+      "In the metal recycling bin, with the scrap cable and racks",
+      "In the client's storage room, until the warranty period ends"
     ],
     "answer": 1,
     "explanation": "Projector discharge lamps (which contain mercury under pressure), batteries, and older leaded electronics are regulated hazardous e-waste and must be recycled or disposed of through approved environmental channels.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 380-382",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Wrapping does not make mercury or lead safe for general waste.",
+      "Correct: Projector discharge lamps (which contain mercury under pressure), batteries, and older leaded electronics are regulated hazardous e-waste and must be recycled or disposed of through approved environmental channels.",
+      "Not this one: Lamps contain mercury and batteries contain acid, so they need special handling.",
+      "Not this one: Storing them only delays disposal and leaves a hazard on site."
+    ]
   },
   {
     "id": 92,
@@ -2150,17 +2169,23 @@
     "domain": "C",
     "task": "Deinstallation of Existing Equipment and Cabling",
     "topic": "Contractual Salvage Rights for Removed Equipment",
-    "prompt": "Before removing de-installed equipment and scrap cabling from a site, what detail must the installer confirm?",
+    "prompt": "Before taking old equipment and scrap cable off site, what must the installer confirm?",
     "choices": [
-      "The acoustic reverberation critical distance and room absorption of the integration warehouse",
-      "The optical aspect ratio and image sensor frame rate of delivery vehicle cameras",
-      "Contractual salvage rights and the client written equipment disposition instructions",
-      "The eutectic solder alloy melting temperature of legacy balanced line-level audio connectors"
+      "The replacement value of each item",
+      "The date when each item was installed",
+      "Who owns it and what the client wants done",
+      "Whether the new system can still use it"
     ],
     "answer": 2,
     "explanation": "De-installed equipment and copper belong to the client unless the contract transfers salvage rights; installers must follow the customer's written disposition list.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, p. 90; Chapter 16, p. 381",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Value may matter to the owner, but it does not say who owns the item.",
+      "Not this one: Age does not give the installer the right to remove it.",
+      "Correct: De-installed equipment and copper belong to the client unless the contract transfers salvage rights; installers must follow the customer's written disposition list.",
+      "Not this one: That is decided earlier, during design and survey."
+    ]
   },
   {
     "id": 93,
@@ -2168,17 +2193,23 @@
     "domain": "C",
     "task": "Deinstallation of Existing Equipment and Cabling",
     "topic": "Restoring Disturbed Firestopping After Cable Removal",
-    "prompt": "Existing firestop putty is removed from a 2-hour wall sleeve during cable replacement. What must be done after new cables are pulled?",
+    "prompt": "Firestop was removed from a sleeve in a 2-hour wall to add cable. What must be done after the new cable is pulled?",
     "choices": [
-      "Pack combustible cardboard into the sleeve and paint the surface with red acrylic primer",
-      "Leave the sleeve penetration open to allow cooling airflow between adjacent equipment rooms",
-      "Seal sleeve openings using standard expandable polyurethane thermal acoustic insulation foam",
-      "Reseal the penetration with an approved intumescent firestop system matching wall ratings"
+      "Fill the sleeve with mineral wool and paint over it",
+      "Leave it open until the final building inspection",
+      "Fill the sleeve with expanding polyurethane foam",
+      "Reseal it with an approved system that matches the wall rating"
     ],
     "answer": 3,
     "explanation": "Any penetration through a fire-rated wall, floor, or ceiling barrier where existing firestop is disturbed must be restored immediately with an approved intumescent firestopping system.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, p. 139; Chapter 7, p. 170",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Mineral wool alone is not a complete, rated firestop system.",
+      "Not this one: The opening lets fire and smoke through. Reseal it right away.",
+      "Not this one: Ordinary foam burns. It is not a rated firestop.",
+      "Correct: Any penetration through a fire-rated wall, floor, or ceiling barrier where existing firestop is disturbed must be restored immediately with an approved intumescent firestopping system."
+    ]
   },
   {
     "id": 94,
@@ -2196,7 +2227,13 @@
     "answer": 3,
     "explanation": "Combined suspended load = 82 kg + 14 kg = 96 kg. Applying the 5:1 safety factor requires 96 kg × 5 = 480 kg minimum substructure capacity.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 157-159, 181",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: This is the total weight without the 5:1 safety factor.",
+      "Not this one: This multiplies only the loudspeaker by 5 and leaves out the hardware.",
+      "Not this one: This adds the hardware after multiplying by 5. Hardware is part of the load.",
+      "Correct: Combined suspended load = 82 kg + 14 kg = 96 kg. Applying the 5:1 safety factor requires 96 kg × 5 = 480 kg minimum substructure capacity."
+    ]
   },
   {
     "id": 95,
@@ -2204,17 +2241,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Weakest-Link Rule in Overhead Rigging Assemblies",
-    "prompt": "A mount is rated for 150 kg, pipe for 200 kg, and concrete anchors for 45 kg. What is the maximum safe working load?",
+    "prompt": "A mount is rated for 150 kg, its pipe for 200 kg, and the concrete anchors for 45 kg. What is the rating of the assembly?",
     "choices": [
-      "45 kg, determined by the lowest-rated component in the assembly",
-      "131.7 kg, calculated by averaging all component structural load ratings",
-      "200 kg, established by the highest-rated structural element in the chain",
-      "395 kg, calculated by summing all individual component load ratings together"
+      "45 kg, the lowest rating",
+      "131.7 kg, the average rating",
+      "200 kg, the highest rating",
+      "395 kg, the sum of the ratings"
     ],
     "answer": 0,
     "explanation": "A mount's published rating applies only to the bracket itself; every bolt, pipe, coupling, and anchor has its own rating, and the weakest part determines the maximum safe load of the entire assembly.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 158-160",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Correct: A mount's published rating applies only to the bracket itself; every bolt, pipe, coupling, and anchor has its own rating, and the weakest part determines the maximum safe load of the entire assembly.",
+      "Not this one: An average hides the weakest part, which is the part that fails.",
+      "Not this one: The strongest part does not help if the anchors pull out.",
+      "Not this one: Parts in a chain each carry the full load, so ratings do not add up."
+    ]
   },
   {
     "id": 96,
@@ -2222,17 +2265,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Prohibition on Drilling Steel I-Beams / RSJs",
-    "prompt": "What is the mandatory rule when attaching an AV substructure to a structural steel I-beam?",
+    "prompt": "How should AV support steel be attached to a structural I-beam?",
     "choices": [
-      "Drill 20 mm mounting holes through the bottom flange of the beam every 300 mm",
-      "Use rated beam clamps or certified welding; never drill structural steel",
-      "Cut a structural clearance notch into the vertical web of the beam with a torch",
-      "Fasten strut channels directly into steel beam flanges using self-drilling screws"
+      "Drill through the bottom flange and use rated bolts",
+      "Use rated beam clamps or an approved weld",
+      "Cut a notch in the web and hang the strut from it",
+      "Use self-drilling screws through the strut and flange"
     ],
     "answer": 1,
     "explanation": "Drilling into a structural steel I-beam (RSJ) weakens its load-bearing integrity and is strictly prohibited; always clamp or weld steel-channel strut (such as Unistrut) to the beam.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 169-170",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Drilling a beam weakens it.",
+      "Correct: Drilling into a structural steel I-beam (RSJ) weakens its load-bearing integrity and is strictly prohibited; always clamp or weld steel-channel strut (such as Unistrut) to the beam.",
+      "Not this one: Cutting a beam weakens it.",
+      "Not this one: Self-drilling screws still make holes in the beam."
+    ]
   },
   {
     "id": 97,
@@ -2240,17 +2289,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Continuous Black-Iron Pipe versus Coupled Pipe Weak Points",
-    "prompt": "Why should an installer use a continuous length of black-iron pipe for a projector drop rather than joining two pipes with a coupling?",
+    "prompt": "Why is one continuous pipe better than two joined pipes for a projector drop?",
     "choices": [
-      "Threaded couplings restrict the minimum bend radius of internal power cables",
-      "Couplings introduce additional mechanical weak points and unscrewing hazards",
-      "Couplings increase the acoustic resonant frequency of the structural ceiling mount",
-      "National electrical codes restrict all pipe couplings in commercial drop ceilings"
+      "A coupling narrows the pipe and limits how many cables fit",
+      "A coupling adds weak points and can unscrew",
+      "A coupling carries vibration to the projector and blurs images",
+      "A coupling is not permitted above a suspended ceiling"
     ],
     "answer": 1,
     "explanation": "Joining two pipes with a coupling creates two new mechanical weak points; installers should use a single continuous length of scheduled black-iron pipe and lock all threaded junctions with setscrews or through-bolts.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 164-165",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Couplings join on the outside. The concern is strength.",
+      "Correct: Joining two pipes with a coupling creates two new mechanical weak points; installers should use a single continuous length of scheduled black-iron pipe and lock all threaded junctions with setscrews or through-bolts.",
+      "Not this one: Vibration comes from the structure, with or without a coupling.",
+      "Not this one: There is no such general rule. The concern is strength."
+    ]
   },
   {
     "id": 98,
@@ -2258,17 +2313,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Threaded Rod Vertical-Only Load Restriction",
-    "prompt": "For which load orientation is threaded steel rod rated and permitted in audiovisual substructure rigging?",
+    "prompt": "For which kind of load may threaded rod be used?",
     "choices": [
-      "Vertical suspension loads in axial tension",
-      "Horizontal cantilevered spans resisting rotational torque",
-      "Lateral cross-bracing subjected to diagonal shear forces",
-      "Dynamic radial loads on articulated wall brackets"
+      "Vertical loads that hang straight down",
+      "Horizontal loads that extend out from a wall",
+      "Diagonal loads that brace a frame against sway",
+      "Moving loads on an articulated wall arm"
     ],
     "answer": 0,
     "explanation": "Threaded rod (all-thread) has high axial tensile strength but bends easily under side loads; it must be used only for vertical suspension mounts.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, p. 164",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Correct: Threaded rod (all-thread) has high axial tensile strength but bends easily under side loads; it must be used only for vertical suspension mounts.",
+      "Not this one: Threaded rod bends easily when it is loaded from the side.",
+      "Not this one: Side loads can bend the rod. Use rated bracing.",
+      "Not this one: A moving arm loads the rod from the side."
+    ]
   },
   {
     "id": 99,
@@ -2276,17 +2337,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Cantilevered Wall Bracket Top-Bolt Pull-Out Stress",
-    "prompt": "When mounting an articulated flat-panel arm on a vertical wall bracket, which fasteners experience the greatest pull-out leverage stress?",
+    "prompt": "A flat panel hangs on an articulated wall arm. Which fasteners are most likely to pull out of the wall?",
     "choices": [
-      "The bottom row of bolts resisting downward shear stress",
-      "The center alignment pins stabilizing horizontal rotation",
-      "The top row of mounting fasteners",
-      "All fasteners equally distribute the cantilevered tensile load"
+      "The bottom row",
+      "The center row",
+      "The top row",
+      "All rows equally"
     ],
     "answer": 2,
     "explanation": "Gravity acting on a cantilevered wall bracket creates a lever moment that tries to pry the top of the bracket away from the wall, placing maximum pull-out stress on the top bolts and anchors.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 159-161",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: The bottom of the bracket is pushed against the wall, not pulled away.",
+      "Not this one: The pull-out force is highest at the top, not at the center.",
+      "Correct: Gravity acting on a cantilevered wall bracket creates a lever moment that tries to pry the top of the bracket away from the wall, placing maximum pull-out stress on the top bolts and anchors.",
+      "Not this one: The arm acts as a lever, so the load is not shared equally."
+    ]
   },
   {
     "id": 100,
@@ -2294,17 +2361,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Concrete Expansion Anchor Hole Cleaning Requirement",
-    "prompt": "After drilling into a solid concrete slab for an expansion anchor, what step is required before inserting the anchor?",
+    "prompt": "You have drilled a hole in a concrete slab for an expansion anchor. What must you do before inserting the anchor?",
     "choices": [
-      "Coat the interior walls with silicone cable pulling lubricant",
-      "Enlarge the entrance diameter using an oversized reaming tool",
-      "Insert a treated wooden expansion dowel to seat the threads",
-      "Remove all pulverized concrete dust from the hole"
+      "Lubricate the hole so that the anchor slides in",
+      "Widen the top of the hole so that the anchor sits flush",
+      "Wet the hole so that the dust sticks to the sides",
+      "Clean the concrete dust out of the hole"
     ],
     "answer": 3,
     "explanation": "Concrete dust left inside a drilled hole acts as a dry lubricant and prevents mechanical wedges or chemical epoxies from bonding to the concrete wall, drastically reducing pull-out strength.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 171-172",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: An expansion anchor holds by friction. Lubricant makes it slip.",
+      "Not this one: The hole must match the anchor's specified diameter.",
+      "Not this one: Dust left in the hole reduces grip. Remove it.",
+      "Correct: Concrete dust left inside a drilled hole acts as a dry lubricant and prevents mechanical wedges or chemical epoxies from bonding to the concrete wall, drastically reducing pull-out strength."
+    ]
   },
   {
     "id": 101,
@@ -2312,17 +2385,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Concrete Ceiling Strut Bridge Layout for 70 kg Projector",
-    "prompt": "When installing a two-tier channel strut grid on concrete for a 70 kg projector, what is required on each upper 1.2 m rail?",
+    "prompt": "A 70 kg projector will hang from two 1.2 m strut rails on a concrete ceiling. What is the minimum number of anchors for each rail?",
     "choices": [
-      "At least three rated concrete anchors per rail",
-      "A single heavy-duty hollow-wall toggle bolt at mid-span",
-      "Two standard plastic expansion anchors spaced near the ends",
-      "Four spring-loaded beam clamps secured to adjacent metal studs"
+      "Three rated concrete anchors",
+      "One rated anchor at the center",
+      "Two rated anchors, one at each end",
+      "Two plastic anchors, one at each end"
     ],
     "answer": 0,
     "explanation": "In the standard heavy-projector concrete ceiling suspension layout, each of the two parallel 1.2 m (48 in.) upper steel-channel strut rails is anchored to the slab at a minimum of three points using ISO 8.8 / Grade 5 fasteners.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 173-176",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Correct: In the standard heavy-projector concrete ceiling suspension layout, each of the two parallel 1.2 m (48 in.) upper steel-channel strut rails is anchored to the slab at a minimum of three points using ISO 8.8 / Grade 5 fasteners.",
+      "Not this one: One anchor gives no backup, and the rail can turn.",
+      "Not this one: The usual method needs at least three points on each upper rail.",
+      "Not this one: Plastic anchors are not rated for overhead loads."
+    ]
   },
   {
     "id": 102,
@@ -2330,17 +2409,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Safe Drop-Ceiling Tile Opening Technique",
-    "prompt": "When lifting an acoustic ceiling tile during initial overhead inspection, why should the installer tilt the tile away from their face?",
+    "prompt": "Why should you tilt a ceiling tile away from your face when you lift it to look above the ceiling?",
     "choices": [
-      "To maintain balanced air return pressure across adjacent acoustic plenum tiles",
-      "To deflect loose dust, metal shavings, and debris away from their eyes",
-      "To avoid scratching the painted lower flange of the suspended ceiling grid",
-      "To allow overhead fire sprinkler sensors to detect temperature shifts rapidly"
+      "To keep the plenum's air pressure balanced",
+      "To send loose dust and debris away from your eyes",
+      "To avoid scratching the ceiling grid and the tile",
+      "To see the space above without removing the tile"
     ],
     "answer": 1,
     "explanation": "The top of a drop-ceiling tile often holds accumulated construction debris, metal shavings, or loose hardware left by other trades; tilting the tile away while wearing eye protection prevents facial and eye injuries.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 170-171",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: Tilting a tile does not control air pressure.",
+      "Correct: The top of a drop-ceiling tile often holds accumulated construction debris, metal shavings, or loose hardware left by other trades; tilting the tile away while wearing eye protection prevents facial and eye injuries.",
+      "Not this one: Care is good, but the reason is to protect your eyes.",
+      "Not this one: You can see either way. The reason is falling debris."
+    ]
   },
   {
     "id": 103,
@@ -2358,7 +2443,13 @@
     "answer": 2,
     "explanation": "Standard NEC/AHJ conduit fill limits allow 53% fill for a single cable, drop to 31% for two cables (which form a rigid flat profile that binds easily), and allow 40% fill for three or more cables.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 130-131; Appendix A, p. 431",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: 40% applies only to three or more cables.",
+      "Not this one: These figures are not in the NEC table.",
+      "Correct: Standard NEC/AHJ conduit fill limits allow 53% fill for a single cable, drop to 31% for two cables (which form a rigid flat profile that binds easily), and allow 40% fill for three or more cables.",
+      "Not this one: The two-cable limit is lower than the limit for three or more, not higher."
+    ]
   },
   {
     "id": 104,
@@ -2366,17 +2457,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Staggered Cable Snout Construction Rules",
-    "prompt": "When constructing a staggered cable snout to pull a multi-cable bundle through conduit, how should the cables be arranged?",
+    "prompt": "How should cables be arranged in a staggered snout for pulling a bundle through conduit?",
     "choices": [
-      "Place the thinnest optical fiber in lead and tape all copper jackets flush at the tip",
-      "Align all cable ends flush at the tip and wrap them with high-friction rubber tape",
-      "Position the shortest coaxial cable in lead and space the remaining jackets 300 mm apart",
-      "Place the largest cable in lead and stagger remaining cables 75 to 100 mm back"
+      "Smallest cable first, with the others level behind it",
+      "All cable ends level, wrapped tightly with tape",
+      "Shortest cable first, with the others 300 mm apart",
+      "Largest cable first, with the others stepped back 75 to 100 mm"
     ],
     "answer": 3,
     "explanation": "A proper cable snout places the longest, heaviest-gauge cable in the lead, staggers remaining cables in 75–100 mm (3–4 in.) steps, anchors the pull string with a slip knot 600 mm (2 ft) from the tip plus 3–4 half-hitches, and wraps stretched tape into a smooth, flexible cone.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 136-138",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: The lead cable takes the most force, so it should be the strongest.",
+      "Not this one: Level ends make a blunt front that catches at bends and joints.",
+      "Not this one: The lead cable is the longest and strongest, and steps are 75 to 100 mm.",
+      "Correct: A proper cable snout places the longest, heaviest-gauge cable in the lead, staggers remaining cables in 75–100 mm (3–4 in.) steps, anchors the pull string with a slip knot 600 mm (2 ft) from the tip plus 3–4 half-hitches, and wraps stretched tape into a smooth, flexible cone."
+    ]
   },
   {
     "id": 105,
@@ -2401,17 +2498,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Temporary Cable Label Placement Distance from End",
-    "prompt": "Why should temporary cable labels be applied roughly 600 mm (2 ft) back from the ends prior to building a pull snout?",
+    "prompt": "Why are temporary cable labels placed about 600 mm (2 ft) from the end of the cable?",
     "choices": [
-      "To prevent labels from being torn off or cut away during snout termination",
-      "To satisfy ANSI/AVIXA F501.01 requirements for permanent hidden pathway identification",
-      "To maintain balanced capacitive reactance across high-speed twisted conductor pairs",
-      "To ensure technician inspection stamps remain legible inside conduit junction fittings"
+      "So that they are not torn off or cut off",
+      "So that they meet the rule for permanent labels",
+      "So that they do not affect the cable's signal",
+      "So that they can be read inside a junction box"
     ],
     "answer": 0,
     "explanation": "Placing temporary labels ~600 mm (2 ft) from the cable ends keeps them clear of the tapered snout tape and ensures they survive cutting and jacket stripping at termination time.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 134-135",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Correct: Placing temporary labels ~600 mm (2 ft) from the cable ends keeps them clear of the tapered snout tape and ensures they survive cutting and jacket stripping at termination time.",
+      "Not this one: Permanent labels go 25 to 300 mm from the connector.",
+      "Not this one: A label does not affect the signal.",
+      "Not this one: The reason is to keep them clear of the snout and the cut end."
+    ]
   },
   {
     "id": 107,
@@ -2443,9 +2546,9 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Two-Cable Conduit Minimum Inside Diameter Calculation",
-    "prompt": "Two Category 6A trunk cables, each with an outer diameter of 8 mm, must be pulled together through one dedicated conduit. Using the 31% two-cable fill limit, ID > √((OD₁² + OD₂²) ÷ 0.31), what is the minimum whole-millimeter conduit inside diameter?",
+    "prompt": "Two Category 6A cables, each 8 mm in diameter, share one conduit. Using ID > √((OD₁² + OD₂²) ÷ 0.31), what is the smallest whole-millimeter conduit inside diameter?",
     "choices": [
-      "15 mm",
+      "16 mm",
       "18 mm",
       "21 mm",
       "29 mm"
@@ -2453,7 +2556,13 @@
     "answer": 2,
     "explanation": "For two cables (31% fill factor), ID > √((8² + 8²) ÷ 0.31) = √(128 ÷ 0.31) = √412.9 = 20.32 mm, requiring at least a 21 mm inside diameter.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 120-124",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: This uses the 53% limit for a single cable.",
+      "Not this one: This uses the 40% limit for three or more cables.",
+      "Correct: For two cables (31% fill factor), ID > √((8² + 8²) ÷ 0.31) = √(128 ÷ 0.31) = √412.9 = 20.32 mm, requiring at least a 21 mm inside diameter.",
+      "Not this one: This adds the diameters before squaring them."
+    ]
   },
   {
     "id": 109,
@@ -2461,17 +2570,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Overhead Cable Support with Bridle Rings and J-Hooks",
-    "prompt": "When routing horizontal audiovisual cables above a suspended ceiling without conduit or cable tray, how must the cables be supported?",
+    "prompt": "Cable must run above a suspended ceiling without conduit or tray. How should it be supported?",
     "choices": [
-      "Lay cables directly across ceiling tiles along primary acoustic grid support runners",
-      "Suspend cables from building structure using J-hooks spaced 1.2 to 1.5 m apart",
-      "Attach cables to fire-protection sprinkler pipes using plenum-rated nylon zip ties",
-      "Rest cables across fluorescent lighting troffers to maintain straight pathway alignment"
+      "On the ceiling tiles, next to the main grid runners",
+      "On J-hooks fixed to the structure every 1.2 to 1.5 m",
+      "On the sprinkler pipes, with plenum-rated cable ties",
+      "On the grid's support wires, with a tie every 600 mm"
     ],
     "answer": 1,
     "explanation": "Cables must never rest on ceiling tiles or hang from sprinkler pipes or ceiling grid wires; they must be supported every 1.2–1.5 m (4–5 ft) on J-hooks, bridle rings, or cable trays anchored to the building structure.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 129-130",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Tiles must not carry cable.",
+      "Correct: Cables must never rest on ceiling tiles or hang from sprinkler pipes or ceiling grid wires; they must be supported every 1.2–1.5 m (4–5 ft) on J-hooks, bridle rings, or cable trays anchored to the building structure.",
+      "Not this one: Nothing may be attached to sprinkler pipes.",
+      "Not this one: Those wires hold the ceiling, not cable."
+    ]
   },
   {
     "id": 110,
@@ -2479,17 +2594,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Pneumatic Mouse / Rat Kit for Long Feeder Conduits",
-    "prompt": "Which tool uses compressed air or vacuum to propel a pull line through sealed conduit exceeding 60 m (200 ft)?",
+    "prompt": "Which tool uses air pressure or a vacuum to carry a pull line through a long, sealed conduit?",
     "choices": [
-      "A mouse or rat kit",
-      "An optical time-domain reflectometer (OTDR)",
-      "A rotary coaxial stripping cassette",
-      "A piezo tweeter"
+      "A mouse, or rat",
+      "A fish tape",
+      "A cable caddy",
+      "A cable puller"
     ],
     "answer": 0,
     "explanation": "For long, continuous sealed conduits exceeding 60 m (200 ft) without open intermediate pull boxes, a pneumatic 'mouse' or 'rat' foam piston is blown or vacuumed through the conduit to pull the initial line.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 133-134",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Correct: For long, continuous sealed conduits exceeding 60 m (200 ft) without open intermediate pull boxes, a pneumatic 'mouse' or 'rat' foam piston is blown or vacuumed through the conduit to pull the initial line.",
+      "Not this one: A fish tape is pushed through by hand and suits shorter runs.",
+      "Not this one: A caddy holds the spools during a pull.",
+      "Not this one: A puller is a winch. It needs a line already in the conduit."
+    ]
   },
   {
     "id": 111,
@@ -2497,17 +2618,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Pulling Optical Fiber by Kevlar Aramid Strength Member",
-    "prompt": "When pulling fiber-optic cable through conduit, to which component must the pulling grip be attached?",
+    "prompt": "When you pull fiber-optic cable through conduit, which part should take the pulling force?",
     "choices": [
-      "Directly to the outer acrylate buffer coating",
-      "To the central silica glass core and cladding",
-      "To the pre-polished ceramic connector ferrules",
-      "To the Kevlar aramid strength members"
+      "The outer jacket",
+      "The glass core",
+      "The connectors",
+      "The aramid yarn"
     ],
     "answer": 3,
     "explanation": "Optical fiber cables contain Kevlar aramid yarn (or fiberglass rod) strength members specifically designed to bear pulling tension so the delicate glass core and cladding are never stretched.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 116-119, 137",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: The jacket can stretch and pass the force to the glass.",
+      "Not this one: The core is glass, and tension can break it.",
+      "Not this one: Connectors are not made to carry pulling force.",
+      "Correct: Optical fiber cables contain Kevlar aramid yarn (or fiberglass rod) strength members specifically designed to bear pulling tension so the delicate glass core and cladding are never stretched."
+    ]
   },
   {
     "id": 112,
@@ -2515,17 +2642,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Crossing AC Power and Signal Cables at 90 Degrees",
-    "prompt": "When routing low-voltage signal cables near AC power lines, what rule minimizes 50/60 Hz inductive coupling?",
+    "prompt": "How should signal cable be routed near AC power cable to reduce 50 or 60 Hz hum?",
     "choices": [
-      "Bundle audio and AC power lines tightly together inside common metal conduit",
-      "Strip the cable shields where conductors cross commercial electrical raceways",
-      "Separate parallel runs and cross AC lines at 90-degree right angles",
-      "Terminate low-voltage signal drain wires directly to the branch circuit neutral"
+      "Bundle them together so that they share one path",
+      "Twist them around each other so that the fields cancel",
+      "Keep parallel runs apart, and cross at 90 degrees",
+      "Ground the signal shield to the AC neutral at each end"
     ],
     "answer": 2,
     "explanation": "Alternating magnetic fields around AC mains conductors induce 50/60 Hz hum into parallel signal cables; maintain physical separation and cross AC power lines strictly at a 90-degree angle.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, p. 129; Chapter 8, p. 198",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Running them side by side increases the pickup.",
+      "Not this one: Twisting helps within one circuit, not between power and signal.",
+      "Correct: Alternating magnetic fields around AC mains conductors induce 50/60 Hz hum into parallel signal cables; maintain physical separation and cross AC power lines strictly at a 90-degree angle.",
+      "Not this one: A shield must never be connected to the AC neutral."
+    ]
   },
   {
     "id": 113,
@@ -2533,17 +2666,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Solid versus Stranded Conductors for Infrastructure Pulling",
-    "prompt": "Why is solid-core copper preferred for permanent conduit pulls while stranded copper is preferred for patch cords?",
+    "prompt": "Why is solid conductor cable used in walls and conduit, and stranded cable used for patch cords?",
     "choices": [
-      "Solid wire terminates faster in modular plugs, while stranded wire lowers DC loop resistance",
-      "Solid wire resists pulling tension, while stranded wire provides flex life",
-      "Solid wire reduces capacitive reactance on short runs, while stranded wire shields against RF",
-      "Solid wire supports higher phantom power voltages, while stranded wire eliminates skin effect"
+      "Solid is easier to shield, and stranded is easier to label",
+      "Solid has lower loss and pulls well, and stranded flexes well",
+      "Solid bends more often without breaking, and stranded is stiffer",
+      "Solid carries power as well as signal, and stranded only signal"
     ],
     "answer": 1,
     "explanation": "Solid conductors handle greater tensile pulling strain and have lower cost and attenuation for fixed infrastructure, while stranded conductors provide high flex life for movable patch cables and live events.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 107-109",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Shielding and labeling do not depend on the type of conductor.",
+      "Correct: Solid conductors handle greater tensile pulling strain and have lower cost and attenuation for fixed infrastructure, while stranded conductors provide high flex life for movable patch cables and live events.",
+      "Not this one: This is reversed.",
+      "Not this one: Both types can carry power and signal."
+    ]
   },
   {
     "id": 114,
@@ -2575,17 +2714,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Minimum Bend Radius Protection During Pulling",
-    "prompt": "What damage occurs when pulling copper or fiber-optic cable past its minimum bend radius around a sharp corner?",
+    "prompt": "What happens when copper or fiber cable is bent more tightly than its minimum radius?",
     "choices": [
-      "Permanent jacket color fading in copper, or loss of laser modulation wavelength in fiber",
-      "Elevated ground-loop current in copper, or premature dispersion shift across single-mode fiber",
-      "Excessive DC loop resistance in copper, or complete reversal of optical polarization in fiber",
-      "Impedance mismatch and reflections in copper, or attenuation and cracking in fiber"
+      "Copper picks up more hum, and fiber changes to another wavelength",
+      "Copper gains DC resistance, and fiber reverses its polarity",
+      "Copper loses its shield ground, and fiber loses its cladding",
+      "Copper reflects signal, and fiber loses light or cracks"
     ],
     "answer": 3,
     "explanation": "Exceeding minimum bend radius deforms the dielectric spacing and pair geometry in copper cables (altering characteristic impedance and causing reflections) and fractures or leaks light from optical fiber cores.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 109, 118, 138",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Bending does not change the wavelength of the light.",
+      "Not this one: Resistance hardly changes, and fiber polarity depends on how strands are connected.",
+      "Not this one: A bend changes the cable's geometry. It does not remove these parts.",
+      "Correct: Exceeding minimum bend radius deforms the dielectric spacing and pair geometry in copper cables (altering characteristic impedance and causing reflections) and fractures or leaks light from optical fiber cores."
+    ]
   },
   {
     "id": 116,
@@ -2593,17 +2738,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Cleaning Pulling Lubricant Off Exposed Service Loops",
-    "prompt": "Why must excess cable-pulling lubricant be wiped off exposed service loops at junction boxes and equipment racks?",
+    "prompt": "Why should cable-pulling lubricant be wiped off cable in boxes and racks?",
     "choices": [
-      "Dry lubricant chemically reacts with copper jackets to produce flammable gas",
-      "Evaporating lubricant residue degrades common-mode noise rejection across audio pairs",
-      "Residual lubricant attracts airborne dust and dirt that fouls terminations",
-      "Excess lubricant increases conductor capacitance, altering characteristic impedance"
+      "It can burn if it is left near warm equipment",
+      "It can shrink the jacket as it dries out",
+      "It collects dust and dirt that foul terminations",
+      "It can change the impedance of the cable"
     ],
     "answer": 2,
     "explanation": "While pulling lubricant reduces friction inside long conduits, any residue left on exposed service loops attracts dust and grime that contaminates connectors and makes future servicing messy.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 137-138",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Dust is the concern. Lubricant approved for cable is not a fire risk in this use.",
+      "Not this one: Approved lubricant does not harm the jacket.",
+      "Correct: While pulling lubricant reduces friction inside long conduits, any residue left on exposed service loops attracts dust and grime that contaminates connectors and makes future servicing messy.",
+      "Not this one: Lubricant on the jacket does not change the impedance."
+    ]
   },
   {
     "id": 117,
@@ -2611,17 +2762,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Multimode versus Single-Mode Fiber Distance Limits",
-    "prompt": "What are the typical maximum transmission distances for audiovisual signals over multimode versus single-mode optical fiber?",
+    "prompt": "According to the CTS-I exam guide, how far can multimode and single-mode fiber carry a signal?",
     "choices": [
-      "Up to ~50 m for multimode, and up to ~500 m for single-mode",
-      "Up to ~100 m for multimode, and up to ~2 km for single-mode",
-      "Up to ~2 km for multimode, and up to ~200 km for single-mode",
-      "Up to ~10 km for multimode, and up to ~400 km for single-mode"
+      "Up to 50 m multimode, 500 m single-mode",
+      "Up to 100 m multimode, 2 km single-mode",
+      "Up to 2 km multimode, 200 km single-mode",
+      "Up to 10 km multimode, 400 km single-mode"
     ],
     "answer": 2,
-    "explanation": "Multimode fiber has a wider core where multiple light paths cause modal dispersion (bandwidth-limited to ~2 km / 6,560 ft), whereas single-mode fiber carries a single straight path (loss-limited up to ~200 km / 124 mi).",
+    "explanation": "Light takes many paths in multimode fiber, which limits its bandwidth and distance to about 2 km. Single-mode carries one path and is limited by loss. The exam guide gives up to 200 km. In practice, reach depends on the optics and is usually 10 to 80 km.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 117-119, 150",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Both figures are far too short.",
+      "Not this one: 100 m is the limit for copper Ethernet. Multimode reaches about 2 km.",
+      "Correct: Light takes many paths in multimode fiber, which limits its bandwidth and distance to about 2 km. Single-mode carries one path and is limited by loss. The exam guide gives up to 200 km. In practice, reach depends on the optics and is usually 10 to 80 km.",
+      "Not this one: Modal dispersion limits multimode to about 2 km."
+    ]
   },
   {
     "id": 118,
@@ -2631,15 +2788,21 @@
     "topic": "Hybrid versus Composite Optical Fiber Cable Construction",
     "prompt": "In optical trunk cabling, what distinguishes a hybrid fiber cable from a composite fiber cable?",
     "choices": [
-      "Hybrid combines fiber with copper conductors; composite combines single-mode and multimode fibers",
-      "Hybrid combines plastic with glass optical cores; composite combines indoor with outdoor fire jackets",
-      "Hybrid combines armored metal conduit with glass; composite combines tight-buffered with loose-tube fibers",
-      "Hybrid combines coaxial video lines with twisted pairs; composite combines balanced audio lines with fiber"
+      "Hybrid has fiber and copper; composite has two fiber modes",
+      "Hybrid has both fiber modes; composite has fiber and copper",
+      "Hybrid is for indoor use; composite is for outdoor use",
+      "Hybrid has loose tubes; composite has tight-buffered fiber"
     ],
     "answer": 0,
-    "explanation": "In AV/broadcast cabling, a hybrid cable bundles optical fibers together with copper electrical power conductors, while a composite cable bundles both single-mode and multimode fibers inside one sheath.",
+    "explanation": "In the exam guide, hybrid cable combines fiber with copper, and composite cable combines single-mode with multimode fiber. Some manufacturers use the terms differently, so check the data sheet.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 118-119",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Correct: In the exam guide, hybrid cable combines fiber with copper, and composite cable combines single-mode with multimode fiber. Some manufacturers use the terms differently, so check the data sheet.",
+      "Not this one: This reverses the exam guide's definitions.",
+      "Not this one: The terms describe what is inside, not where the cable is used.",
+      "Not this one: These describe how fiber is protected inside the cable."
+    ]
   },
   {
     "id": 119,
@@ -2647,17 +2810,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Leaving Spare Pull String Inside Populated Conduit",
-    "prompt": "After pulling a cable bundle through a conduit pathway, what item should be pulled in and tied off at both ends?",
+    "prompt": "What should be pulled into a conduit along with the cable and tied off at both ends?",
     "choices": [
-      "A calibrated copper grounding bond for conduit continuity",
-      "A spare pull line for future cable installations",
-      "A flexible fiberglass fish tape stored permanently in the run",
-      "An unjacketed drain wire to dissipate electrostatic charges"
+      "A bare ground wire for the conduit",
+      "A spare pull line for later use",
+      "A fish tape for later use",
+      "A tracer wire for finding the conduit"
     ],
     "answer": 1,
     "explanation": "Pulling a fresh spare pull string in alongside the cable bundle and tying it off at each junction box allows future cables to be added without having to re-fish the conduit.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 133-138",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Conduit bonding is the electrician's work. A pull does not add it.",
+      "Correct: Pulling a fresh spare pull string in alongside the cable bundle and tying it off at each junction box allows future cables to be added without having to re-fish the conduit.",
+      "Not this one: Fish tape is a reusable tool. Do not leave it in the conduit.",
+      "Not this one: Tracer wire helps find buried conduit. Indoors, leave a pull line."
+    ]
   },
   {
     "id": 120,
@@ -2665,17 +2834,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Drilling Finished Wood Surfaces Without Exit Splintering",
-    "prompt": "When drilling a through-hole in a finished architectural wood panel, how should an installer prevent exit splintering?",
+    "prompt": "How can you prevent splintering when you drill through a finished wood panel?",
     "choices": [
-      "Operate a masonry hammer drill at maximum forward rotational speed",
-      "Apply high-viscosity lubricating oil to cool the spinning bit tip",
-      "Drive a hardened steel punch through the panel before drilling",
-      "Drill from the finished face toward the unfinished rear surface"
+      "Drill at top speed with a hammer drill",
+      "Drill from the back toward the finished face",
+      "Oil the bit so that it cuts more smoothly",
+      "Drill from the finished face toward the back"
     ],
     "answer": 3,
     "explanation": "Drill bits splinter wood as they exit the back of a workpiece; always drill from the finished face toward the hidden back, or drill a small pilot hole and bore inward from both faces if both sides are visible.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 170-172",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: A hammer drill is for masonry and makes splintering worse.",
+      "Not this one: Wood splinters where the bit comes out, so this damages the finished face.",
+      "Not this one: Oil stains the wood and does not prevent splintering.",
+      "Correct: Drill bits splinter wood as they exit the back of a workpiece; always drill from the finished face toward the hidden back, or drill a small pilot hole and bore inward from both faces if both sides are visible."
+    ]
   },
   {
     "id": 121,
@@ -2683,17 +2858,23 @@
     "domain": "C",
     "task": "Mount Substructure and Rigging",
     "topic": "Awl Center-Punch Dimple Before Drilling Hard Metal",
-    "prompt": "Before drilling a pilot hole into hard steel during substructure rough-in, how should an installer prevent the bit from skating?",
+    "prompt": "How can you stop a drill bit from wandering when you start a hole in steel?",
     "choices": [
-      "Create a starter dimple with a center punch and hammer",
-      "Apply heavy mechanical grease across the marked drill point",
-      "Run the drill motor in reverse under maximum downward pressure",
-      "Hold the drill chuck at a 45-degree angle until cutting starts"
+      "Mark the spot with a center punch first",
+      "Put grease on the spot before drilling",
+      "Start the drill in reverse at high pressure",
+      "Start with the drill held at 45 degrees"
     ],
     "answer": 0,
     "explanation": "Punching a small dimple into hard metal with an awl/center punch and hammer seats the tip of the HSS drill bit so it starts straight without skating off the mark.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 170-171",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Correct: Punching a small dimple into hard metal with an awl/center punch and hammer seats the tip of the HSS drill bit so it starts straight without skating off the mark.",
+      "Not this one: Grease makes the bit slide more.",
+      "Not this one: A bit does not cut in reverse.",
+      "Not this one: An angled bit slides and may break."
+    ]
   },
   {
     "id": 122,
@@ -2725,17 +2906,23 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Category 7 and 7A Non-Recognition by TIA/EIA",
-    "prompt": "Which statement accurately describes Category 7 and Category 7A twisted-pair cabling standards?",
+    "prompt": "Which statement about Category 7 and Category 7A cable is correct?",
     "choices": [
-      "They are recognized by TIA/EIA as standard unshielded patch cords",
-      "They specify multimode optical glass cores encased in PVC jackets",
-      "They are not recognized by TIA/EIA and require non-8P8C connectors",
-      "They operate on standard 75-ohm coaxial BNC compression connectors"
+      "TIA recognizes them, and they use RJ-45 plugs",
+      "TIA recognizes them, and they are unshielded",
+      "TIA does not recognize them, and they do not use RJ-45",
+      "They are fiber types that replace OM3 and OM4"
     ],
     "answer": 2,
     "explanation": "Category 7 and Category 7A S/FTP cables are ISO/IEC classes that are not recognized by TIA/EIA and use proprietary non-RJ-45 (GG45/TERA) connectors rather than standard 8P8C modular plugs.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 115-116",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: TIA does not recognize them, and they were designed for other connectors.",
+      "Not this one: TIA does not recognize them, and both have shielded pairs.",
+      "Correct: Category 7 and Category 7A S/FTP cables are ISO/IEC classes that are not recognized by TIA/EIA and use proprietary non-RJ-45 (GG45/TERA) connectors rather than standard 8P8C modular plugs.",
+      "Not this one: They are copper twisted-pair cables."
+    ]
   },
   {
     "id": 124,
