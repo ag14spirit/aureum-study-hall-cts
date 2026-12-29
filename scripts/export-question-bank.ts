@@ -1,5 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
-import { ctsdQuestions, ctsiQuestions, questions } from "../app/question-bank";
+import { examConfigs, loadExams, questions } from "../app/question-bank";
+
+await loadExams("cts-i", "cts-d");
+const ctsiQuestions = examConfigs["cts-i"].questions;
+const ctsdQuestions = examConfigs["cts-d"].questions;
 
 mkdirSync("audits", { recursive: true });
 writeFileSync("audits/questions.release.json", `${JSON.stringify(questions, null, 2)}\n`, "utf8");

@@ -6316,6 +6316,10 @@
     "explanation": "The termination depicted in the picture is an example of a BNC connection.",
     "source": "Official CTS Exam Guide, 3rd ed., Chapter 17, pp. 367-413",
     "chapter": 17,
+    "figure": {
+      "src": "./figures/q232-termination.svg",
+      "alt": "Side and end views of a cable connector. A round metal collar has a curved slot cut into it, and a single pin sits in the center of the open end."
+    },
     "studyNote": "The termination depicted in the picture is an example of a BNC connection. CTS cue: follow approved documentation and ratings, protect the installation, then terminate, configure, inspect, and test systematically.",
     "rationales": [
       "Not this one: “XLR” is commonly used for professional balanced audio, not 75-ohm SDI coax or Ethernet. Decisive rule: The termination depicted in the picture is an example of a BNC connection. Best answer: BNC.",

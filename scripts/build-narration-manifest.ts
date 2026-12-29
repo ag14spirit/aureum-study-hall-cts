@@ -2,13 +2,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { buildNarrationManifest } from "../app/narration";
 import {
   allQuestions,
-  ctsdAllQuestions,
-  ctsdFinalCramQuestions,
-  ctsdQuestions,
-  ctsiAllQuestions,
-  ctsiFinalCramQuestions,
-  ctsiQuestions,
+  examConfigs,
   finalCramQuestions,
+  loadExams,
   questions,
 } from "../app/question-bank";
 
@@ -66,9 +62,12 @@ function buildExamPlan(project: string, examId: "cts" | "cts-i" | "cts-d", allBa
   return { manifest, audit };
 }
 
+await loadExams("cts-i", "cts-d");
+const ctsi = examConfigs["cts-i"];
+const ctsd = examConfigs["cts-d"];
 const ctsPlan = buildExamPlan("CTS", "cts", allQuestions, questions, finalCramQuestions);
-const ctsiPlan = buildExamPlan("CTS-I", "cts-i", ctsiAllQuestions, ctsiQuestions, ctsiFinalCramQuestions);
-const ctsdPlan = buildExamPlan("CTS-D", "cts-d", ctsdAllQuestions, ctsdQuestions, ctsdFinalCramQuestions);
+const ctsiPlan = buildExamPlan("CTS-I", "cts-i", ctsi.allQuestions, ctsi.questions, ctsi.finalCramQuestions);
+const ctsdPlan = buildExamPlan("CTS-D", "cts-d", ctsd.allQuestions, ctsd.questions, ctsd.finalCramQuestions);
 
 mkdirSync("public/audio/narration", { recursive: true });
 mkdirSync("audits", { recursive: true });

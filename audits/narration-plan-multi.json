@@ -1,6 +1,6 @@
 {
   "cts": {
-    "generatedAt": "2026-11-13T21:51:27.383Z",
+    "generatedAt": "2026-12-29T22:48:30.782Z",
     "questionCount": 375,
     "masteryBankQuestionCount": 300,
     "finalCramQuestionCount": 75,
@@ -33,7 +33,7 @@
     }
   },
   "cts-i": {
-    "generatedAt": "2026-11-13T21:51:27.430Z",
+    "generatedAt": "2026-12-29T22:48:30.830Z",
     "questionCount": 375,
     "masteryBankQuestionCount": 300,
     "finalCramQuestionCount": 75,
@@ -44,14 +44,14 @@
       "rationale": 1457,
       "review": 375
     },
-    "totalUtf8Bytes": 1254403,
-    "estimatedWords": 185916,
-    "estimatedMinutesAt145Wpm": 1282.2,
-    "estimatedMp3MegabytesAt64Kbps": 615.4,
+    "totalUtf8Bytes": 727591,
+    "estimatedWords": 113501,
+    "estimatedMinutesAt145Wpm": 782.8,
+    "estimatedMp3MegabytesAt64Kbps": 375.7,
     "priceEstimate": {
       "basis": "Fish Audio public pricing checked 2026-07-22; verify again before generation",
       "usdPerMillionUtf8Bytes": 15,
-      "estimatedUsd": 18.82
+      "estimatedUsd": 10.91
     },
     "safety": {
       "apiKeyInManifest": false,
@@ -66,7 +66,7 @@
     }
   },
   "cts-d": {
-    "generatedAt": "2026-11-13T21:51:27.483Z",
+    "generatedAt": "2026-12-29T22:48:30.877Z",
     "questionCount": 375,
     "masteryBankQuestionCount": 300,
     "finalCramQuestionCount": 75,
@@ -77,14 +77,14 @@
       "rationale": 1457,
       "review": 375
     },
-    "totalUtf8Bytes": 1283321,
-    "estimatedWords": 187284,
-    "estimatedMinutesAt145Wpm": 1291.6,
-    "estimatedMp3MegabytesAt64Kbps": 620,
+    "totalUtf8Bytes": 745209,
+    "estimatedWords": 115914,
+    "estimatedMinutesAt145Wpm": 799.4,
+    "estimatedMp3MegabytesAt64Kbps": 383.7,
     "priceEstimate": {
       "basis": "Fish Audio public pricing checked 2026-07-22; verify again before generation",
       "usdPerMillionUtf8Bytes": 15,
-      "estimatedUsd": 19.25
+      "estimatedUsd": 11.18
     },
     "safety": {
       "apiKeyInManifest": false,

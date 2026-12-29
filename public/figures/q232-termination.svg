@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" fill="none" stroke="#20241f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="640" height="260" fill="#fffdf7" stroke="none"/>
+  <!-- side view: cable, crimp sleeve, body, locking collar with bayonet slot, center pin -->
+  <rect x="20" y="112" width="110" height="36" fill="#3a3f39"/>
+  <rect x="130" y="102" width="70" height="56" rx="3" fill="#d9d5c8"/>
+  <path d="M146 102v56M184 102v56"/>
+  <path d="M200 92h34v76h-34z" fill="#c9c4b4"/>
+  <path d="M234 72h32v116h-32z" fill="#b9b4a3"/>
+  <path d="M234 84h32M234 96h32M234 108h32M234 120h32M234 132h32M234 144h32M234 156h32M234 168h32M234 180h32" stroke-width="1.5"/>
+  <path d="M266 80h104v100H266z" fill="#e4e0d3"/>
+  <path d="M370 124h20c4 0 6 3 6 6s-2 6-6 6h-20z" fill="#cba44b"/>
+  <path d="M370 104c-22 0-26 4-36 18s-18 20-32 20" stroke="#fffdf7" stroke-width="19"/>
+  <path d="M370 94c-26 0-32 6-44 22-8 11-14 16-24 16a10 10 0 0 0 0 20c18 0 29-8 40-23 9-13 12-15 28-15" />
+  <!-- end view -->
+  <circle cx="530" cy="130" r="72" fill="#b9b4a3"/>
+  <circle cx="530" cy="130" r="58" fill="#e4e0d3"/>
+  <circle cx="530" cy="130" r="42" fill="#fffdf7"/>
+  <circle cx="530" cy="130" r="27" fill="#f1ede4"/>
+  <circle cx="530" cy="130" r="6" fill="#cba44b"/>
+  <path d="M523 73v16h14V73M523 187v-16h14v16" fill="#fffdf7"/>
+</svg>
