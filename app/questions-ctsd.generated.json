@@ -3419,15 +3419,21 @@
     "topic": "Four actions of the design process (Think it, Draw it, Calculate it, Detail it)",
     "prompt": "What is the correct sequence of the four iterative actions in the AV design process?",
     "choices": [
-      "Think it, Draw it, Calculate it, Detail it",
-      "Survey it, Estimate it, Build it, Commission it",
-      "Specify it, Program it, Wire it, Certify it",
-      "Concept it, Budget it, Purchase it, Install it"
+      "Think it, draw it, calculate it, detail it",
+      "Draw it, calculate it, think it, detail it",
+      "Think it, detail it, draw it, calculate it",
+      "Calculate it, think it, draw it, detail it"
     ],
     "answer": 0,
     "explanation": "The working summary of the iterative design process is: Think it (learn client needs), Draw it (sketch and confirm the concept), Calculate it (verify math, sightlines, SPL, lumens, heat), and Detail it (produce formal installer/trade documents).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 29-32",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: The working summary of the iterative design process is: Think it (learn client needs), Draw it (sketch and confirm the concept), Calculate it (verify math, sightlines, SPL, lumens, heat), and Detail it (produce formal installer/trade documents).",
+      "Not this one: Drawing starts too early here. Learn the client's needs first.",
+      "Not this one: Details come last, after the math has been checked.",
+      "Not this one: There is nothing to calculate until there is a concept."
+    ]
   },
   {
     "id": 146,
@@ -3454,15 +3460,21 @@
     "topic": "ISCR minimum contrast ratios by viewing category (7:1, 15:1, 50:1, 80:1)",
     "prompt": "Under ANSI/AVIXA V201.01, what are the minimum contrast ratios for Passive, Basic Decision-Making, Analytical Decision-Making, and Full-Motion Video?",
     "choices": [
-      "3:1 for Passive, 7:1 for Basic, 25:1 for Analytical, and 50:1 for Full-Motion Video",
-      "7:1 for Passive, 15:1 for Basic, 50:1 for Analytical, and 80:1 for Full-Motion Video",
-      "10:1 for Passive, 20:1 for Basic, 40:1 for Analytical, and 100:1 for Full-Motion Video",
-      "15:1 for Passive, 30:1 for Basic, 60:1 for Analytical, and 120:1 for Full-Motion Video"
+      "3:1 passive, 7:1 basic, 25:1 analytical, 50:1 full-motion",
+      "7:1 passive, 15:1 basic, 50:1 analytical, 80:1 full-motion",
+      "7:1 passive, 15:1 basic, 80:1 analytical, 50:1 full-motion",
+      "15:1 passive, 30:1 basic, 60:1 analytical, 100:1 full-motion"
     ],
     "answer": 1,
     "explanation": "ANSI/AVIXA V201.01:2021 specifies minimum image system contrast ratios of 7:1 (passive), 15:1 (basic decision-making), 50:1 (analytical decision-making), and 80:1 (full-motion video / home theater).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5 & Chapter 19, pp. 102-105, 398-400",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Each value is below the minimum in V201.01.",
+      "Correct: ANSI/AVIXA V201.01:2021 specifies minimum image system contrast ratios of 7:1 (passive), 15:1 (basic decision-making), 50:1 (analytical decision-making), and 80:1 (full-motion video / home theater).",
+      "Not this one: The last two are swapped. Full-motion video needs the most contrast.",
+      "Not this one: Each value is higher than the standard requires."
+    ]
   },
   {
     "id": 148,
@@ -3472,15 +3484,21 @@
     "topic": "DISCAS horizontal viewing arc (60 degrees) and vertical angle rules",
     "prompt": "In ANSI/AVIXA V202.01 (DISCAS), what viewing angles govern Basic Decision-Making displays?",
     "choices": [
-      "A 45-degree horizontal arc from center screen and 15 degrees maximum vertical elevation",
-      "A 90-degree horizontal arc from screen center and 45 degrees maximum vertical elevation",
-      "A 60-degree horizontal arc from far edge and 30 degrees maximum vertical elevation",
-      "A 30-degree horizontal arc from the far edge and no recommended vertical elevation limit"
+      "Within 45° of the center of the image, and 15° up to its top edge",
+      "Within 90° of the far edge of the image, and 45° up to its top edge",
+      "Within 60° of the far edge of the image, and 30° up to its top edge",
+      "Within 60° of the far edge of the image, and no limit on the height"
     ],
     "answer": 2,
     "explanation": "Under DISCAS, both BDM and ADM place viewers within a 60° horizontal arc measured from the far edge of the image; BDM caps vertical viewing at ≤30° to the top of the image from the closest eye, whereas ADM specifies no vertical limit.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 96-101",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Neither angle is the DISCAS limit.",
+      "Not this one: Both angles are too wide for reading text.",
+      "Correct: Under DISCAS, both BDM and ADM place viewers within a 60° horizontal arc measured from the far edge of the image; BDM caps vertical viewing at ≤30° to the top of the image from the closest eye, whereas ADM specifies no vertical limit.",
+      "Not this one: This fits analytical decision-making. Basic decision-making has a vertical limit."
+    ]
   },
   {
     "id": 149,
@@ -3490,15 +3508,21 @@
     "topic": "Screen gain trade-off: narrowing viewing cone and hot spotting",
     "prompt": "What optical trade-off occurs when selecting a high-gain front-projection screen over a unity-gain screen?",
     "choices": [
-      "It widens horizontal dispersion angles while lowering perceived on-axis contrast",
-      "It improves ambient light rejection while shifting correlated color temperature",
-      "It introduces optical keystone distortion while softening fine pixel resolution",
-      "It narrows the viewing cone and increases center hot-spotting risk"
+      "A wider viewing area, but lower contrast on axis",
+      "Better color accuracy, but more ambient light on screen",
+      "A sharper image, but more keystone distortion",
+      "A brighter image on axis, but a narrower viewing area"
     ],
     "answer": 3,
     "explanation": "Screens do not amplify light; a gain above 1.0 concentrates reflected light toward the on-axis viewer at the expense of off-axis seating angles and can cause uneven bright centers (hot spotting).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 103-106",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Higher gain narrows the viewing area.",
+      "Not this one: Gain does not improve color accuracy.",
+      "Not this one: Keystone comes from the projector angle, not from gain.",
+      "Correct: Screens do not amplify light; a gain above 1.0 concentrates reflected light toward the on-axis viewer at the expense of off-axis seating angles and can cause uneven bright centers (hot spotting)."
+    ]
   },
   {
     "id": 150,
@@ -3508,15 +3532,21 @@
     "topic": "Diffusion vs optical two-lens rear-projection screens",
     "prompt": "How does an optical rear-projection screen differ in construction from a standard diffusion screen?",
     "choices": [
-      "It pairs a Fresnel collimating lens with a lenticular distribution layer",
-      "It incorporates dual polarizing films that restrict vertical viewing angles",
-      "It applies microscopic glass bead coatings across a flexible vinyl substrate",
-      "It integrates ambient light rejecting filters with variable neutral density layers"
+      "It has a Fresnel lens and a lenticular layer",
+      "It has two polarizing filters behind the glass",
+      "It has a coating of glass beads on soft vinyl",
+      "It has a light-absorbing gray layer on each side"
     ],
     "answer": 0,
     "explanation": "Optical rear-projection screens pair a rear Fresnel lens (which bends diverging projector rays parallel) with a front lenticular layer (which spreads light horizontally for the audience while rejecting room ambient light).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 112-115",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: Optical rear-projection screens pair a rear Fresnel lens (which bends diverging projector rays parallel) with a front lenticular layer (which spreads light horizontally for the audience while rejecting room ambient light).",
+      "Not this one: Polarizers are used in LCDs and some 3D systems.",
+      "Not this one: This describes a type of front-projection screen.",
+      "Not this one: A tint alone does not steer the light."
+    ]
   },
   {
     "id": 151,
@@ -3526,15 +3556,21 @@
     "topic": "Distributed ceiling loudspeaker spacing configurations and dB variation",
     "prompt": "When laying out a ceiling loudspeaker grid using coverage circle radius r, which equations match Edge-to-edge, Minimum overlap, and Center-to-center spacing?",
     "choices": [
-      "Edge-to-edge: D = r; Minimum overlap: D = r × √2; Center-to-center: D = 2 × r",
-      "Edge-to-edge: D = 2 × r; Minimum overlap: D = r × √2; Center-to-center: D = r",
-      "Edge-to-edge: D = 2 × r; Minimum overlap: D = r ÷ 2; Center-to-center: D = r × √2",
-      "Edge-to-edge: D = r × √3; Minimum overlap: D = 2 × r; Center-to-center: D = r"
+      "Edge-to-edge D = r; minimum overlap D = r × √2; center-to-center D = 2r",
+      "Edge-to-edge D = 2r; minimum overlap D = r × √2; center-to-center D = r",
+      "Edge-to-edge D = 2r; minimum overlap D = r; center-to-center D = r × √2",
+      "Edge-to-edge D = r × √2; minimum overlap D = 2r; center-to-center D = r"
     ],
     "answer": 1,
     "explanation": "Per the AVIXA Master Formula Sheet, ceiling loudspeaker spacing distance D is D = 2 × r for Edge-to-edge, D = r × √2 for Minimum overlap, and D = r for Center-to-center.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6 & Appendix A, pp. 130-133, 415",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: The first and last are swapped.",
+      "Correct: Per the AVIXA Master Formula Sheet, ceiling loudspeaker spacing distance D is D = 2 × r for Edge-to-edge, D = r × √2 for Minimum overlap, and D = r for Center-to-center.",
+      "Not this one: The last two are swapped. Center-to-center is the tightest spacing.",
+      "Not this one: The first two are swapped."
+    ]
   },
   {
     "id": 152,
@@ -3544,15 +3580,21 @@
     "topic": "Three-to-one (3:1) microphone placement rule to minimize comb filtering",
     "prompt": "When placing multiple active tabletop microphones, how does the 3:1 rule minimize phase comb filtering?",
     "choices": [
-      "Microphones must maintain three times the distance to ceiling loudspeakers as to the talker",
-      "The distance from talker to microphone must be three times the adjacent microphone spacing",
-      "Adjacent microphone spacing must be three times the talker-to-microphone distance",
-      "Microphone preamplifier gain stages must decrease by 3 dB for every added open microphone"
+      "A microphone must be three times as far from a loudspeaker as from the talker",
+      "A microphone must be three times as far from the talker as from other microphones",
+      "Microphones must be three times as far from each other as from the talker",
+      "Microphones must be used in groups of three, with only one of them open"
     ],
     "answer": 2,
     "explanation": "The 3:1 rule spaces adjacent microphones at least three times the talker-to-microphone distance so off-axis arrivals are down ~9.5 to 10 dB, preventing audible comb filtering when multiple mics sum.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 139-142",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: That distance affects feedback, not combing between microphones.",
+      "Not this one: This is reversed, and it makes combing worse.",
+      "Correct: The 3:1 rule spaces adjacent microphones at least three times the talker-to-microphone distance so off-axis arrivals are down ~9.5 to 10 dB, preventing audible comb filtering when multiple mics sum.",
+      "Not this one: The rule is about distance, not number."
+    ]
   },
   {
     "id": 153,
@@ -3562,15 +3604,21 @@
     "topic": "Number of Open Microphones (NOM) 3 dB penalty per doubling",
     "prompt": "How does doubling the number of open microphones affect potential acoustic gain before feedback?",
     "choices": [
-      "System gain before feedback increases by 3 dB per doubling",
-      "System gain before feedback decreases by 6 dB per doubling",
-      "System gain before feedback remains unaffected by microphone count",
-      "System gain before feedback decreases by 3 dB per doubling"
+      "It rises by 3 dB",
+      "It falls by 6 dB",
+      "It does not change",
+      "It falls by 3 dB"
     ],
     "answer": 3,
     "explanation": "Because open microphones sum acoustic room energy according to 10 × log10(NOM), doubling the active open mic count (1 to 2, 2 to 4, 4 to 8) costs 3 dB of feedback margin; automatic mixers hold NOM low.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6 & Appendix A, pp. 144-148, 414",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: More open microphones pick up more room sound, so the margin gets smaller.",
+      "Not this one: This uses 20 log. The number of open microphones uses 10 log.",
+      "Not this one: Each open microphone adds room sound to the system.",
+      "Correct: Because open microphones sum acoustic room energy according to 10 × log10(NOM), doubling the active open mic count (1 to 2, 2 to 4, 4 to 8) costs 3 dB of feedback margin; automatic mixers hold NOM low."
+    ]
   },
   {
     "id": 154,
@@ -3597,15 +3645,21 @@
     "topic": "Unity-gain vs system-optimization gain structure methods",
     "prompt": "When establishing audio system gain structure, when is the unity-gain method preferred over the system-optimization method?",
     "choices": [
-      "In standard conference rooms where quick setup and 60 dB SNR suffice",
-      "In high-fidelity recording studios where maximum signal-to-noise ratio is mandatory",
-      "In performance concert halls where uniform analog headroom across all stages is critical",
-      "In broadcast production master control rooms where digital peak limiters calibrate inputs"
+      "In a conference room, where a fast setup and about 60 dB S/N are enough",
+      "In a recording studio, where the lowest possible noise is required",
+      "In a concert hall, where every device should clip at the same moment",
+      "In a broadcast suite, where digital limiters control all of the levels"
     ],
     "answer": 0,
     "explanation": "Unity gain keeps output equal to input (+4 dBu / 1.23 V) across devices and provides ~60 dB electronic S/N quickly for standard rooms; system optimization aligns clipping points for maximum S/N in critical listening environments.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 281-285",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Correct: Unity gain keeps output equal to input (+4 dBu / 1.23 V) across devices and provides ~60 dB electronic S/N quickly for standard rooms; system optimization aligns clipping points for maximum S/N in critical listening environments.",
+      "Not this one: System optimization gives the better signal-to-noise ratio.",
+      "Not this one: Lining up the clipping points is the optimization method.",
+      "Not this one: Limiters do not replace gain structure."
+    ]
   },
   {
     "id": 156,
@@ -3615,15 +3669,21 @@
     "topic": "Digital audio dynamic range from bit depth (20 log 2^n)",
     "prompt": "What is the theoretical dynamic range of 16-bit and 24-bit uncompressed digital audio signals?",
     "choices": [
-      "Approximately 48 dB for 16-bit and 72 dB for 24-bit",
-      "Approximately 96 dB for 16-bit and 144 dB for 24-bit",
-      "Approximately 128 dB for 16-bit and 192 dB for 24-bit",
-      "Approximately 192 dB for 16-bit and 288 dB for 24-bit"
+      "About 48 dB and 72 dB",
+      "About 96 dB and 144 dB",
+      "About 160 dB and 240 dB",
+      "About 96 dB and 192 dB"
     ],
     "answer": 1,
     "explanation": "Each bit of sample depth adds ~6.02 dB of dynamic range: 16-bit audio provides 20 × log(65,536) ≈ 96 dB, and 24-bit audio provides 20 × log(16,777,216) ≈ 144 dB.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 279-281",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: This is half the real range. Each bit adds about 6 dB.",
+      "Correct: Each bit of sample depth adds ~6.02 dB of dynamic range: 16-bit audio provides 20 × log(65,536) ≈ 96 dB, and 24-bit audio provides 20 × log(16,777,216) ≈ 144 dB.",
+      "Not this one: This allows 10 dB for each bit instead of 6.",
+      "Not this one: The first figure is right, but 192 dB is the range of 32 bits."
+    ]
   },
   {
     "id": 157,
@@ -3633,15 +3693,21 @@
     "topic": "Nyquist-Shannon sampling theorem for 20 kHz audio",
     "prompt": "Why do digital audio systems sample at 44.1 kHz or 48 kHz to capture audio up to 20 kHz?",
     "choices": [
-      "Oversampling eliminates low-frequency acoustic standing wave nulls in listening spaces",
-      "Higher sample rates permit digital audio to traverse unshielded twisted pair lines",
-      "Sampling frequency must exceed twice the highest frequency to prevent aliasing",
-      "Clock frequencies must synchronize with three-phase electrical power distribution grids"
+      "A higher rate makes the file smaller and easier to store",
+      "A higher rate lets the signal travel over longer cables",
+      "The rate must be more than twice the highest frequency",
+      "The rate must match the frequency of the power line"
     ],
     "answer": 2,
     "explanation": "Per the Nyquist-Shannon sampling theorem, exact reconstruction of an analog band-limited signal requires sampling at more than twice its highest frequency (>40 kHz for a 20 Hz–20 kHz audio signal).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 12, pp. 245-247",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: A higher sample rate makes a larger file.",
+      "Not this one: Cable length depends on the interface.",
+      "Correct: Per the Nyquist-Shannon sampling theorem, exact reconstruction of an analog band-limited signal requires sampling at more than twice its highest frequency (>40 kHz for a 20 Hz–20 kHz audio signal).",
+      "Not this one: Audio clocks do not follow the mains."
+    ]
   },
   {
     "id": 158,
@@ -3651,15 +3717,21 @@
     "topic": "Uncompressed digital video bit-rate formula and chroma subsampling factor k",
     "prompt": "When calculating raw uncompressed video payload prior to 8b/10b line-coding overhead (Bit Rate = H × V × C × FPS × k), which values of k correspond to 4:4:4, 4:2:2, and 4:2:0 chroma subsampling?",
     "choices": [
-      "k = 4 for 4:4:4, k = 2 for 4:2:2, and k = 1 for 4:2:0",
-      "k = 3 for 4:4:4, k = 2 for 4:2:2, and k = 1.5 for 4:2:0",
-      "k = 3.75 for 4:4:4, k = 2.5 for 4:2:2, and k = 1.25 for 4:2:0",
-      "k = 1.5 for 4:4:4, k = 2 for 4:2:2, and k = 3 for 4:2:0"
+      "4 for 4:4:4, 2 for 4:2:2, and 1 for 4:2:0",
+      "3 for 4:4:4, 2 for 4:2:2, and 1.5 for 4:2:0",
+      "3.75 for 4:4:4, 2.5 for 4:2:2, and 1.875 for 4:2:0",
+      "1.5 for 4:4:4, 2 for 4:2:2, and 3 for 4:2:0"
     ],
     "answer": 1,
     "explanation": "Before 8b/10b encoding overhead, 4:4:4 carries three full channels (k = 3), 4:2:2 halves horizontal chroma (k = 2), and 4:2:0 quarters chroma (k = 1.5).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 12 & Appendix A, pp. 247-250, 416",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: These are not the average number of samples per pixel.",
+      "Correct: Before 8b/10b encoding overhead, 4:4:4 carries three full channels (k = 3), 4:2:2 halves horizontal chroma (k = 2), and 4:2:0 quarters chroma (k = 1.5).",
+      "Not this one: These already include the 1.25 factor for 8b/10b coding.",
+      "Not this one: These are reversed. 4:4:4 carries the most data."
+    ]
   },
   {
     "id": 159,
@@ -3683,15 +3755,21 @@
     "topic": "Intraframe vs interframe video compression selection",
     "prompt": "When selecting video codecs, why is intraframe compression preferred for editing while interframe compression suits streaming?",
     "choices": [
-      "Intraframe yields smaller bitrates, while interframe preserves uncompressed 4:4:4 color arrays",
-      "Intraframe calculates predictive motion vectors, while interframe retains static keyframe pixels",
-      "Intraframe minimizes network bandwidth demands, while interframe optimizes local CPU processing",
-      "Intraframe encodes frames independently, while interframe encodes changes across frames"
+      "Intraframe makes the smallest files, and interframe keeps full color",
+      "Intraframe stores only motion, and interframe stores every full frame",
+      "Intraframe needs a fast network, and interframe needs a fast disk",
+      "Intraframe stores each frame whole, and interframe stores changes"
     ],
     "answer": 3,
     "explanation": "Intraframe codecs compress every frame independently - making them ideal for editing despite larger file sizes - whereas interframe codecs transmit only changes between frames in a Group of Pictures (GOP) for much lower streaming bit rates.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 12, pp. 250-253",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: Intraframe files are larger.",
+      "Not this one: These are reversed.",
+      "Not this one: Both can be stored or streamed. The structure is what differs.",
+      "Correct: Intraframe codecs compress every frame independently - making them ideal for editing despite larger file sizes - whereas interframe codecs transmit only changes between frames in a Group of Pictures (GOP) for much lower streaming bit rates."
+    ]
   },
   {
     "id": 161,
@@ -3701,15 +3779,21 @@
     "topic": "Centralized vs distributed vs client-server control CPU architectures",
     "prompt": "Which control CPU architecture ensures divisible rooms continue operating locally if core building network switches fail?",
     "choices": [
-      "Distributed architecture using independent local processors in each space",
-      "Client-server architecture relying on a centralized campus master controller",
-      "Cloud-hosted architecture running virtual machine controller instances",
-      "Centralized architecture routing control commands through core switch stacks"
+      "Distributed, with a local processor in each room",
+      "Client-server, with one main controller on campus",
+      "Cloud-based, with virtual controllers off site",
+      "Centralized, with one processor for all of the rooms"
     ],
     "answer": 0,
     "explanation": "In a distributed control architecture, each room or subsystem has its own autonomous processor and continues working locally if the network link fails, whereas a client-server setup fails whenever the central control CPU is unreachable.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 308-311",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Correct: In a distributed control architecture, each room or subsystem has its own autonomous processor and continues working locally if the network link fails, whereas a client-server setup fails whenever the central control CPU is unreachable.",
+      "Not this one: The rooms stop when the server cannot be reached.",
+      "Not this one: This needs the network and the internet link.",
+      "Not this one: A lost link cuts the rooms off from the processor."
+    ]
   },
   {
     "id": 162,
@@ -3736,15 +3820,21 @@
     "topic": "Human-centered UI principles: affordance, signifiers, constraints, mapping, feedback",
     "prompt": "A touch panel button illuminates and displays a progress countdown after being pressed. Which human-centered UI principle is demonstrated?",
     "choices": [
-      "Affordance indicating the physical interactive capabilities of the touch screen glass",
-      "Feedback confirming system receipt and indicating active status to the user",
-      "Constraint restricting unauthorized users from modifying advanced configuration parameters",
-      "Signifier visually highlighting actionable interface elements through drop shadows and borders"
+      "Affordance",
+      "Feedback",
+      "Constraint",
+      "Signifier"
     ],
     "answer": 1,
     "explanation": "The five human-centered UI principles are Affordance, Signifiers, Constraints, Mapping, and Feedback; immediate, informative visual or audible response after a button press is Feedback.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 304-307",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: An affordance is what an object lets you do.",
+      "Correct: The five human-centered UI principles are Affordance, Signifiers, Constraints, Mapping, and Feedback; immediate, informative visual or audible response after a button press is Feedback.",
+      "Not this one: A constraint limits what the user can do.",
+      "Not this one: A signifier shows where to act before the press."
+    ]
   },
   {
     "id": 164,
@@ -3758,7 +3848,7 @@
       "The specific actions and functions required for each device",
       "The control point interface and physical connector type linking each device to the control system",
       "Controlled non-AV environmental subsystems such as motorized drapes, lighting zones, rigging, or temperature sensors",
-      "The personal home bank account numbers of the installation technicians"
+      "The purchase price and the supplier of each controlled device"
     ],
     "answer": [
       0,
@@ -3768,7 +3858,14 @@
     ],
     "explanation": "A Control Functions Script itemizes all controlled AV and non-AV devices (drapes, lights, rigging, sensors), the required actions for each, and the interconnection details (control point and connector type) for client approval before coding.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 311-314",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Correct: The programmer needs to know every device that the code will control.",
+      "Correct: The script sets out what each device must do and when.",
+      "Correct: Each device needs a control method, a port, and a connector.",
+      "Correct: Drapes, lights, and sensors are often part of the same button press.",
+      "Not this one: Prices belong in the bill of materials, not in the script."
+    ]
   },
   {
     "id": 165,
@@ -3778,15 +3875,21 @@
     "topic": "Unicast vs multicast streaming architecture selection",
     "prompt": "A 300 kbps live announcement stream must reach 100 classrooms simultaneously across a 20 Mbps streaming budget. Which architecture is required?",
     "choices": [
-      "Unicast streaming, generating individual data sessions that total 30 Mbps bandwidth",
-      "Peer-to-peer streaming, redistributing traffic between client workstations across subnets",
-      "Multicast streaming, transmitting a single stream replicated by network switches",
-      "Broadcast streaming, flooding data packets through all switch ports across the VLAN"
+      "Unicast, which sends 100 separate streams",
+      "Peer-to-peer, which passes streams between PCs",
+      "Multicast, which sends one stream to a group",
+      "Broadcast, which sends to every device on the VLAN"
     ],
     "answer": 2,
     "explanation": "Unicast sends a separate stream per client (100 × 300 kbps = 30 Mbps, exceeding the 20 Mbps budget on a 100 Mbps LAN); multicast sends a single 300 kbps stream to the group address 224.0.0.0/4.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 356-360",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: This needs 30 Mbps, and the budget is 20 Mbps.",
+      "Not this one: This adds delay and depends on the classroom PCs.",
+      "Correct: Unicast sends a separate stream per client (100 × 300 kbps = 30 Mbps, exceeding the 20 Mbps budget on a 100 Mbps LAN); multicast sends a single 300 kbps stream to the group address 224.0.0.0/4.",
+      "Not this one: This floods devices that do not need it, and it stops at the router."
+    ]
   },
   {
     "id": 166,
@@ -3796,15 +3899,21 @@
     "topic": "RTP, RTCP, RTSP, and SDP streaming protocol roles",
     "prompt": "In an IP media streaming design, what are the primary roles of RTP, RTCP, and RTSP?",
     "choices": [
-      "RTP encrypts media packets, RTCP allocates IP addresses, and RTSP negotiates device codecs",
-      "RTP formats video frames, RTCP establishes TCP handshakes, and RTSP manages routing paths",
-      "RTP defines firewall rules, RTCP balances network loading, and RTSP synchronizes audio clocks",
-      "RTP carries media, RTCP reports transmission statistics, and RTSP controls playback"
+      "RTP controls playback, RTCP carries media, and RTSP reports statistics",
+      "RTP carries media, RTCP controls playback, and RTSP reports statistics",
+      "RTP encrypts media, RTCP assigns addresses, and RTSP picks the codec",
+      "RTP carries media, RTCP reports statistics, and RTSP controls playback"
     ],
     "answer": 3,
     "explanation": "RTP transports real-time media with timestamps and sequence numbers over UDP (even port), RTCP pairs on the next odd port to report QoS metrics (jitter, loss, latency) without carrying media, and RTSP handles user playback commands.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 354-358",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: All three roles are mixed up.",
+      "Not this one: The last two are swapped.",
+      "Not this one: None of these is the role of the protocol.",
+      "Correct: RTP transports real-time media with timestamps and sequence numbers over UDP (even port), RTCP pairs on the next odd port to report QoS metrics (jitter, loss, latency) without carrying media, and RTSP handles user playback commands."
+    ]
   },
   {
     "id": 167,
@@ -3814,15 +3923,21 @@
     "topic": "OSI seven-layer model media layers vs host layers",
     "prompt": "In the OSI seven-layer model, which layers represent the media layers that govern AV cabling, switching, and routing?",
     "choices": [
-      "Layers 1, 2, and 3 (Physical, Data Link, and Network)",
-      "Layers 4, 5, and 6 (Transport, Session, and Presentation)",
-      "Layers 5, 6, and 7 (Session, Presentation, and Application)",
-      "Layers 2, 3, and 4 (Data Link, Network, and Transport)"
+      "Layers 1, 2, and 3",
+      "Layers 4, 5, and 6",
+      "Layers 5, 6, and 7",
+      "Layers 2, 3, and 4"
     ],
     "answer": 0,
     "explanation": "In the OSI model, Layers 1 (Physical), 2 (Data Link / MAC switching), and 3 (Network / IP routing) are the media layers where AV infrastructure lives; Layer 4 (Transport: TCP/UDP) bridges to the upper host layers (5–7).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 317-320",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: In the OSI model, Layers 1 (Physical), 2 (Data Link / MAC switching), and 3 (Network / IP routing) are the media layers where AV infrastructure lives; Layer 4 (Transport: TCP/UDP) bridges to the upper host layers (5–7).",
+      "Not this one: These handle transport, sessions, and data formats.",
+      "Not this one: These are upper layers, close to the application.",
+      "Not this one: This leaves out the cabling and includes transport."
+    ]
   },
   {
     "id": 168,
@@ -3832,15 +3947,21 @@
     "topic": "Single-mode vs multimode optical fiber selection",
     "prompt": "What physical mechanism limits transmission distance in multimode optical fiber compared to single-mode fiber?",
     "choices": [
-      "Chromatic dispersion caused by varying light wavelengths traveling through the core",
-      "Modal dispersion caused by multiple light propagation paths within the larger core",
-      "Dielectric breakdown caused by excessive optical transmitter launch power levels",
-      "Fresnel reflection caused by mechanical air gaps between fiber mating connectors"
+      "Chromatic dispersion, from the range of colors in the light",
+      "Modal dispersion, from the many paths through the wide core",
+      "Reflection, from the small gaps at each of the connectors",
+      "Attenuation, from the thick jacket around the cladding"
     ],
     "answer": 1,
     "explanation": "Single-mode fiber uses a narrow core that eliminates modal dispersion, making it loss-limited and ideal for long distances; multimode fiber has a larger core where light paths disperse over distance, making it bandwidth-limited.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 324-327",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: This affects single-mode fiber on very long runs.",
+      "Correct: Single-mode fiber uses a narrow core that eliminates modal dispersion, making it loss-limited and ideal for long distances; multimode fiber has a larger core where light paths disperse over distance, making it bandwidth-limited.",
+      "Not this one: This happens in both fiber types.",
+      "Not this one: The jacket does not carry light."
+    ]
   },
   {
     "id": 169,
@@ -3850,15 +3971,21 @@
     "topic": "Serial control point forms: RS-232 point-to-point vs RS-422/RS-485 multidrop",
     "prompt": "A control design requires one wired serial bus to address 12 motorized shades along a 200 m corridor. Why should the designer specify RS-485 instead of RS-232?",
     "choices": [
-      "RS-232 requires multimode optical fiber transceivers beyond 15 m",
-      "RS-485 supplies 100 W DC bus power to drive shade motors directly",
-      "RS-485 uses differential signaling for long runs and multidrop addressing",
-      "RS-485 uses unbalanced signaling that eliminates bus termination resistors"
+      "RS-232 needs a shield, and this corridor has no path for one",
+      "RS-485 can carry the power for the shade motors on the data pair",
+      "RS-485 has balanced signals, long runs, and many devices on a bus",
+      "RS-485 needs no termination, so shades can be added at any point"
     ],
     "answer": 2,
     "explanation": "RS-232 is unbalanced point-to-point for short cable runs, whereas RS-485 uses balanced differential signaling over long runs and supports multidrop addressing on one shared bus.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 302-304",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: A shield does not remove the limits on length and number of devices.",
+      "Not this one: RS-485 carries data only.",
+      "Correct: RS-232 is unbalanced point-to-point for short cable runs, whereas RS-485 uses balanced differential signaling over long runs and supports multidrop addressing on one shared bus.",
+      "Not this one: A long RS-485 bus should be terminated at its ends."
+    ]
   },
   {
     "id": 170,
@@ -3868,15 +3995,21 @@
     "topic": "Compressor and limiter starting settings and threshold ordering",
     "prompt": "When configuring a speech dynamics processor, how must compressor and limiter thresholds be ordered?",
     "choices": [
-      "Limiter threshold placed 10 dB below compressor threshold",
-      "Compressor threshold aligned with brickwall limiter ceiling",
-      "Limiter threshold placed above compressor threshold",
-      "Compressor threshold set above amplifier clipping ceiling"
+      "Limiter 10 dB below the compressor",
+      "Limiter and compressor at the same level",
+      "Limiter above the compressor",
+      "Compressor above the clipping point"
     ],
     "answer": 2,
     "explanation": "For speech, a compressor starts around 3:1 (or 6:1 for music) with 10–20 ms attack and 200–500 ms release; the peak limiter (≥10:1, faster attack) must sit ~10 dB above the compressor threshold or the compressor will never be reached.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 285-289",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: The limiter acts first, and the compressor is hardly used.",
+      "Not this one: The higher ratio takes over, so the compressor has no effect.",
+      "Correct: For speech, a compressor starts around 3:1 (or 6:1 for music) with 10–20 ms attack and 200–500 ms release; the peak limiter (≥10:1, faster attack) must sit ~10 dB above the compressor threshold or the compressor will never be reached.",
+      "Not this one: The signal clips before the compressor acts."
+    ]
   },
   {
     "id": 171,
@@ -3903,15 +4036,21 @@
     "topic": "Haas precedence effect delay for under-balcony fill speakers (15 ms target, 25 ms max)",
     "prompt": "How should DSP delay be set on under-balcony fill loudspeakers to preserve sound localization on the front stage?",
     "choices": [
-      "Advance fill loudspeaker arrival by 10 ms ahead of acoustic stage sound",
-      "Delay fill loudspeakers by 80 ms to introduce distinct architectural reverberation",
-      "Match arrival times exactly to eliminate all Haas precedence psychoacoustic effects",
-      "Align acoustic arrival from the stage and add 15 ms of Haas-effect delay"
+      "Set the fill 10 ms early, so that it arrives before the stage",
+      "Set the fill 80 ms late, so that it adds to the reverberation",
+      "Set the fill to arrive at exactly the same time as the stage",
+      "Set the fill to arrive about 15 ms after the stage sound"
     ],
     "answer": 3,
     "explanation": "By the Haas (precedence) effect, adding ~15 ms beyond arrival alignment keeps localization focused on the stage; however, total excess delay must never exceed 25 ms or listeners will hear a distracting echo.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 289-292",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: The audience then hears the loudspeaker overhead as the source.",
+      "Not this one: A delay this long is heard as an echo.",
+      "Not this one: The nearer and louder fill can still pull the image away.",
+      "Correct: By the Haas (precedence) effect, adding ~15 ms beyond arrival alignment keeps localization focused on the stage; however, total excess delay must never exceed 25 ms or listeners will hear a distracting echo."
+    ]
   },
   {
     "id": 173,
@@ -3921,15 +4060,21 @@
     "topic": "Digital video interface selection: SDI vs HDMI 2.1 vs HDBaseT vs DisplayPort",
     "prompt": "A live-event facility requires uncompressed, unencrypted 4K camera feeds with embedded timecode over 90 m coaxial runs using locking connectors. Which interface meets this requirement?",
     "choices": [
-      "HDMI 2.1a",
-      "HDBaseT (IEEE 1911)",
+      "HDMI 2.1",
+      "HDBaseT",
       "DisplayPort 2.0",
       "12G-SDI"
     ],
     "answer": 3,
     "explanation": "12G-SDI carries uncompressed, unencrypted broadcast video with embedded timecode over 75 Ω coax with locking BNC connectors; HDMI and DisplayPort are short-haul interfaces and HDBaseT uses Category twisted-pair cabling.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 261-266",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: It does not run 90 m on coaxial cable, and its connector does not normally lock.",
+      "Not this one: It runs on category cable, not coax.",
+      "Not this one: It is for short runs and is not used on coax.",
+      "Correct: 12G-SDI carries uncompressed, unencrypted broadcast video with embedded timecode over 75 Ω coax with locking BNC connectors; HDMI and DisplayPort are short-haul interfaces and HDBaseT uses Category twisted-pair cabling."
+    ]
   },
   {
     "id": 174,
@@ -3939,15 +4084,21 @@
     "topic": "Verifying printed drawing scale against a known element ('fit to page' trap)",
     "prompt": "Before scaling distances off a printed architectural floor plan, why must the designer check a known dimension such as a standard door opening?",
     "choices": [
-      "CAD plotting layers hide structural columns when printed in grayscale",
-      "Print drivers set to \"fit to page\" shrink the sheet relative to the title-block scale",
-      "Architectural title blocks list nominal ceiling height instead of plan scale",
-      "Metric drawing scales cannot be converted into U.S. customary throw distances"
+      "The printer may have left out a layer with the columns",
+      "The sheet may have been shrunk to fit the paper",
+      "The title block may show the scale of another sheet",
+      "The door may have been moved since the plan was drawn"
     ],
     "answer": 1,
     "explanation": "Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 56-60",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: A missing layer does not change the scale.",
+      "Correct: Printing a PDF or CAD sheet with \"fit to page\" enabled rescales the drawing so ruler measurements no longer match the printed scale bar or title block.",
+      "Not this one: Even a correct title block is wrong if the print was resized.",
+      "Not this one: You are checking its size on paper, not its position."
+    ]
   },
   {
     "id": 175,
@@ -3957,15 +4108,21 @@
     "topic": "Converting U.S. customary (1/8 in = 1 ft) and metric (1:50) drawing scales",
     "prompt": "On an architectural plan scaled at 1/8 in = 1 ft, a throw measures 3.5 inches. On a 1:50 metric detail, a credenza measures 60 mm. What are full dimensions?",
     "choices": [
-      "14 ft throw distance and 1.2 m credenza width",
-      "28 ft throw distance and 3.0 m credenza width",
-      "35 ft throw distance and 4.5 m credenza width",
-      "42 ft throw distance and 6.0 m credenza width"
+      "14 ft and 1.2 m",
+      "28 ft and 3.0 m",
+      "42 ft and 3.6 m",
+      "56 ft and 6.0 m"
     ],
     "answer": 1,
     "explanation": "At 1/8 in. = 1 ft, each inch on paper equals 8 ft (96 in.), so 3.5 × 8 ft = 28 ft (336 in.). At 1:50 metric scale, 60 mm × 50 = 3,000 mm = 3.0 m.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 57-61",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This uses 4 ft for each inch and a scale of 1:20.",
+      "Correct: At 1/8 in. = 1 ft, each inch on paper equals 8 ft (96 in.), so 3.5 × 8 ft = 28 ft (336 in.). At 1:50 metric scale, 60 mm × 50 = 3,000 mm = 3.0 m.",
+      "Not this one: This uses 12 ft for each inch and a scale of 1:60.",
+      "Not this one: This uses a scale of 1/16 in. = 1 ft and a scale of 1:100."
+    ]
   },
   {
     "id": 176,
@@ -3975,15 +4132,21 @@
     "topic": "Section drawing vs elevation drawing for checking internal wall height",
     "prompt": "Which architectural drawing view cuts vertically through a building to reveal interior ceiling plenum heights and structural beam obstructions?",
     "choices": [
-      "Section drawing",
-      "Plan view drawing",
-      "Wall elevation drawing",
-      "Logical network topology diagram"
+      "Section",
+      "Floor plan",
+      "Elevation",
+      "Reflected ceiling plan"
     ],
     "answer": 0,
     "explanation": "While an elevation shows the exterior face of a wall like a photograph, a section drawing makes an imaginary vertical cut through the building to expose internal wall cavities, plenum depths, and structural beams.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 53-56",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: While an elevation shows the exterior face of a wall like a photograph, a section drawing makes an imaginary vertical cut through the building to expose internal wall cavities, plenum depths, and structural beams.",
+      "Not this one: A plan is a horizontal cut that looks down.",
+      "Not this one: An elevation shows the face of a wall, not what is behind it.",
+      "Not this one: This shows what is on the ceiling, not the space above it."
+    ]
   },
   {
     "id": 177,
@@ -3993,15 +4156,21 @@
     "topic": "Revising microphone preamp selection using the dBu mic output formula",
     "prompt": "A podium microphone produces 72 dB SPL at the capsule. Why must a -54.5 dBV/Pa mic be replaced if the preamp provides a maximum of 60 dB gain?",
     "choices": [
-      "The microphone outputs +54.5 dBu, overloading the mixer preamp input stage",
-      "The microphone impedance loads balanced cables, causing severe high-frequency loss",
-      "The mic outputs -74.3 dBu, requiring more than 60 dB of gain",
-      "The microphone requires 120 V phantom power rather than standard 48 V supplies"
+      "Its output is +54.5 dBu, which overloads the preamp",
+      "Its output is -54.5 dBu, which needs 54.5 dB of gain",
+      "Its output is -74.3 dBu, which needs more than 60 dB of gain",
+      "Its output is -60 dBu, which leaves no room for headroom"
     ],
     "answer": 2,
     "explanation": "Mic Output (dBu) = 72 − 94 + (−54.5) + 2.21 = −74.29 dBu, which needs 74.29 dB of gain to reach 0 dBu line level. Since the preamp has only 60 dB of gain, a more sensitive mic (e.g., −35 dBV/Pa → −54.79 dBu) must be specified.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 139-142",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: The sensitivity figure is negative, so the output is very low.",
+      "Not this one: This leaves out the 72 dB SPL level. The rating assumes 94 dB SPL.",
+      "Correct: Mic Output (dBu) = 72 − 94 + (−54.5) + 2.21 = −74.29 dBu, which needs 74.29 dB of gain to reach 0 dBu line level. Since the preamp has only 60 dB of gain, a more sensitive mic (e.g., −35 dBV/Pa → −54.79 dBu) must be specified.",
+      "Not this one: The calculation gives -74.3 dBu."
+    ]
   },
   {
     "id": 178,
@@ -4028,15 +4197,21 @@
     "topic": "Revising projector lens throw and checking f-stop light loss",
     "prompt": "Moving a projector back requires swapping to a long-throw zoom lens whose aperture is one full f-stop smaller. How does this affect light output?",
     "choices": [
-      "Light output doubles through telephoto glass, increasing screen brightness by 3 dB",
-      "Light output remains unchanged because lens f-stop affects only focal depth of field",
-      "Light transmission drops by 25 percent due to internal multi-element glass reflections",
-      "Light transmission decreases by 50 percent, cutting illumination in half"
+      "It doubles",
+      "It stays the same",
+      "It falls by 25%",
+      "It falls by 50%"
     ],
     "answer": 3,
     "explanation": "Each full f-stop step on a lens halves or doubles the transmitted light; switching to a slower long-throw lens with a one-stop smaller aperture cuts light output in half.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 108-112",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: A smaller aperture passes less light.",
+      "Not this one: The f-stop affects light as well as depth of field.",
+      "Not this one: This is half of the real loss.",
+      "Correct: Each full f-stop step on a lens halves or doubles the transmitted light; switching to a slower long-throw lens with a one-stop smaller aperture cuts light output in half."
+    ]
   },
   {
     "id": 180,
@@ -4070,15 +4245,21 @@
     "topic": "Revising ceiling loudspeaker placement away from conference table head and walls",
     "prompt": "During drawing review, a ceiling loudspeaker is located directly over the presenter podium microphone. What design modification is required?",
     "choices": [
-      "Relocate or zone the loudspeaker away from the podium to prevent feedback",
-      "Increase amplifier power to overcome acoustic cancellation over the podium",
-      "Angle the podium microphone capsule upward toward the overhead loudspeaker",
-      "Switch the ceiling loudspeaker transformer to its highest 70 V wattage tap"
+      "Move or zone the loudspeaker so that it is away from the microphone",
+      "Give the loudspeaker more power so that the podium is easy to hear",
+      "Aim the microphone up at the loudspeaker so that both are in line",
+      "Set the loudspeaker to a higher tap so that it covers more seats"
     ],
     "answer": 0,
     "explanation": "Loudspeakers placed directly over the head of a table or lectern microphone shorten D1 and cause feedback; keeping loudspeakers away from open mics and keeping their 6 dB coverage cones off hard walls preserves intelligibility and stability.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 131-134, 144",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Correct: Loudspeakers placed directly over the head of a table or lectern microphone shorten D1 and cause feedback; keeping loudspeakers away from open mics and keeping their 6 dB coverage cones off hard walls preserves intelligibility and stability.",
+      "Not this one: More level at the microphone makes feedback more likely.",
+      "Not this one: This picks up the most loudspeaker sound.",
+      "Not this one: A higher tap makes it louder. It does not widen the coverage."
+    ]
   },
   {
     "id": 182,
@@ -4088,15 +4269,21 @@
     "topic": "Calculating passive loudspeaker parallel and series impedance",
     "prompt": "Four 8-ohm loudspeakers are connected to an amplifier channel rated for 4 ohms minimum. What impedance results from parallel wiring versus series-parallel?",
     "choices": [
-      "Parallel wiring yields 4 ohms, while series-parallel wiring yields 16 ohms",
-      "Parallel wiring yields 2 ohms, while series-parallel wiring yields 8 ohms",
-      "Parallel wiring yields 8 ohms, while series-parallel wiring yields 2 ohms",
-      "Parallel wiring yields 32 ohms, while series-parallel wiring yields 4 ohms"
+      "4 ohms in parallel, and 16 ohms in series-parallel",
+      "2 ohms in parallel, and 8 ohms in series-parallel",
+      "8 ohms in parallel, and 2 ohms in series-parallel",
+      "32 ohms in parallel, and 8 ohms in series-parallel"
     ],
     "answer": 1,
     "explanation": "Equal parallel impedance is ZT = Z1 ÷ N = 8 ÷ 4 = 2 Ω, which draws excessive current from a 4 Ω amp; series-parallel gives (8+8) ÷ 2 = 8 Ω, though Chapter 6 notes series-parallel is rare in practice because field troubleshooting is difficult.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6 & Appendix A, pp. 133-136, 413",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Both are twice the correct value.",
+      "Correct: Equal parallel impedance is ZT = Z1 ÷ N = 8 ÷ 4 = 2 Ω, which draws excessive current from a 4 Ω amp; series-parallel gives (8+8) ÷ 2 = 8 Ω, though Chapter 6 notes series-parallel is rare in practice because field troubleshooting is difficult.",
+      "Not this one: These are reversed.",
+      "Not this one: 32 ohms is all four in series."
+    ]
   },
   {
     "id": 183,
@@ -4123,15 +4310,21 @@
     "topic": "HDCP 2.x device (32) and repeater depth (4 levels) limits",
     "prompt": "Under the HDCP 2.x specification, what maximum downstream device count and repeater cascade depth are supported per source transmitter?",
     "choices": [
-      "Up to 8 downstream devices and 2 repeater cascade levels",
-      "Up to 16 downstream devices and 3 repeater cascade levels",
-      "Up to 32 downstream devices and 4 repeater cascade levels",
-      "Up to 64 downstream devices and 7 repeater cascade levels"
+      "8 devices and 2 levels of repeaters",
+      "16 devices and 7 levels of repeaters",
+      "32 devices and 4 levels of repeaters",
+      "127 devices and 7 levels of repeaters"
     ],
     "answer": 2,
     "explanation": "HDCP 2.x architecture permits a theoretical maximum of 32 downstream devices and 4 levels of repeaters per source, and in practice consumer or computer sources often support far fewer keys - requiring careful key management in large distribution designs.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 273-276",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: This is below the limit.",
+      "Not this one: Seven levels is the limit in HDCP 1.x.",
+      "Correct: HDCP 2.x architecture permits a theoretical maximum of 32 downstream devices and 4 levels of repeaters per source, and in practice consumer or computer sources often support far fewer keys - requiring careful key management in large distribution designs.",
+      "Not this one: These are the HDCP 1.x limits."
+    ]
   },
   {
     "id": 185,
@@ -4141,15 +4334,21 @@
     "topic": "Active reclocking vs passive balun extenders for site pathway lengths",
     "prompt": "A conduit run increases the distance between an HDMI source and matrix switcher to 85 meters. Why must a passive balun be replaced with an active extender?",
     "choices": [
-      "Passive baluns require 480 VAC three-phase power that is unavailable at the wall box",
-      "Passive baluns induce high-frequency common-mode noise into building technical ground",
-      "Passive baluns cannot transmit uncompressed stereo analog line-level audio signals",
-      "Passive baluns lack the reclocking and equalization needed beyond 50 meters"
+      "A passive balun needs a power outlet that the wall box does not have",
+      "A passive balun carries only analog video, so it cannot handle HDMI",
+      "A passive balun blocks HDCP, so protected content will not play",
+      "A passive balun does not rebuild the signal, so its range is short"
     ],
     "answer": 3,
     "explanation": "Passive baluns neither amplify nor reclock digital transitions (~50 m max); active twisted-pair extenders reclock and regenerate the digital waveform for runs up to ~100 m, and active optical fiber extenders reach up to 30 km.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 19, pp. 396-398",
-    "chapter": 19
+    "chapter": 19,
+    "rationales": [
+      "Not this one: Passive devices need no power.",
+      "Not this one: Passive HDMI baluns exist, but their range is short.",
+      "Not this one: Distance is the problem here.",
+      "Correct: Passive baluns neither amplify nor reclock digital transitions (~50 m max); active twisted-pair extenders reclock and regenerate the digital waveform for runs up to ~100 m, and active optical fiber extenders reach up to 30 km."
+    ]
   },
   {
     "id": 186,
@@ -4159,15 +4358,21 @@
     "topic": "Adjusting delay speaker settings for site air temperature and altitude",
     "prompt": "When recalculating acoustic delay for an outdoor amphitheater at 30 °C versus a standard 20 °C room, how does the speed of sound behave?",
     "choices": [
-      "Speed of sound increases with temperature, requiring adjusted delay times",
-      "Speed of sound decreases with temperature, requiring longer delay compensation",
-      "Speed of sound remains constant regardless of atmospheric temperature changes",
-      "Speed of sound increases when ambient relative humidity exceeds 85 percent"
+      "It rises with temperature, so the delay times change",
+      "It falls with temperature, so the delay times change",
+      "It stays the same, so the delay times do not change",
+      "It depends on air pressure, not temperature"
     ],
     "answer": 0,
     "explanation": "Acoustic propagation speed depends on air temperature and altitude (rising from ~343 m/s at 20 °C to ~350 m/s at 30 °C), so delay-tower settings must be recalculated for site environmental conditions.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 290-292",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Correct: Acoustic propagation speed depends on air temperature and altitude (rising from ~343 m/s at 20 °C to ~350 m/s at 30 °C), so delay-tower settings must be recalculated for site environmental conditions.",
+      "Not this one: Sound travels faster in warm air.",
+      "Not this one: It goes from about 343 to 350 m/s in this case.",
+      "Not this one: Temperature has the main effect."
+    ]
   },
   {
     "id": 187,
@@ -4201,15 +4406,21 @@
     "topic": "Multicast reflection across non-multicast WAN or VPN segments",
     "prompt": "Two campuses must share a live multicast video stream across a corporate VPN that lacks multicast routing. What architecture enables transmission?",
     "choices": [
-      "IEEE 802.1 AVB bridging deployed across the unmanaged wide-area network",
-      "Direct single-mode optical transceivers patched into corporate border firewalls",
-      "Multicast reflectors encapsulating traffic as unicast across the VPN",
-      "Automatic private link-local addressing mapped across both remote campus subnets"
+      "AVB bridges at each end of the link between the campuses",
+      "A direct fiber patch between the two campus firewalls",
+      "Reflectors that send the stream as unicast across the VPN",
+      "Link-local addresses for the devices on both campuses"
     ],
     "answer": 2,
     "explanation": "Multicast reflection pairs a source reflector and a receive-side reflector to bridge multicast traffic across VPNs or non-multicast WAN links while allowing each site to maintain its own local addressing.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 363-365",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: AVB works at Layer 2 and cannot cross a routed VPN.",
+      "Not this one: This needs a new fiber path. The question is about the VPN.",
+      "Correct: Multicast reflection pairs a source reflector and a receive-side reflector to bridge multicast traffic across VPNs or non-multicast WAN links while allowing each site to maintain its own local addressing.",
+      "Not this one: Link-local traffic is never routed."
+    ]
   },
   {
     "id": 189,
@@ -4219,15 +4430,21 @@
     "topic": "Rescaling imported CAD blocks when unit systems differ",
     "prompt": "A millimeter-dimensioned loudspeaker CAD block is imported into an inch-based drawing without unit conversion. What scaling error occurs?",
     "choices": [
-      "The symbol is rendered at one-twelfth its correct architectural size",
-      "The CAD software automatically converts physical dimensions to inches",
-      "The symbol disappears because millimeters cannot display on inch plans",
-      "The symbol appears 25.4 times larger than its intended dimensions"
+      "It is 25.4 times too small",
+      "It is the correct size, because CAD converts the units",
+      "It is 12 times too large",
+      "It is 25.4 times too large"
     ],
     "answer": 3,
     "explanation": "CAD geometries store raw drawing units; importing a millimeter block into an inch-based drawing without scaling makes a 300 mm speaker appear 300 inches wide.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 58-61",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This happens with an inch block in a millimeter drawing.",
+      "Not this one: The question says that no conversion was made.",
+      "Not this one: This would be a mix-up of feet and inches.",
+      "Correct: CAD geometries store raw drawing units; importing a millimeter block into an inch-based drawing without scaling makes a 300 mm speaker appear 300 inches wide."
+    ]
   },
   {
     "id": 190,
@@ -4237,15 +4454,21 @@
     "topic": "Revising infrared (IR) control to wired or RF when line-of-sight is blocked",
     "prompt": "A credenza housing AV equipment is specified with solid wood doors. Why must infrared control for the enclosed equipment be revised?",
     "choices": [
-      "Infrared requires line-of-sight and cannot penetrate solid wood doors",
-      "Infrared light waves create radio frequency interference on 2.4 GHz Wi-Fi",
-      "Infrared emitter commands conflict with building fire alarm strobe sensors",
-      "Infrared signals cannot be decoded by modern digital video processors"
+      "Infrared cannot pass through a solid door",
+      "Infrared interferes with the Wi-Fi network",
+      "Infrared makes the closed cabinet too hot",
+      "Infrared works only with battery remotes"
     ],
     "answer": 0,
     "explanation": "Infrared (IR) uses modulated optical light pulses that require direct line of sight and provide no two-way status feedback; enclosing equipment or blocking the sensor requires wired serial/IP/emitter connections or RF.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 15, pp. 302-304",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Correct: Infrared (IR) uses modulated optical light pulses that require direct line of sight and provide no two-way status feedback; enclosing equipment or blocking the sensor requires wired serial/IP/emitter connections or RF.",
+      "Not this one: Infrared is light, and does not affect radio.",
+      "Not this one: The signal carries almost no heat.",
+      "Not this one: Control systems send it through wired emitters."
+    ]
   },
   {
     "id": 191,
@@ -4255,15 +4478,21 @@
     "topic": "Parametric EQ vs graphic EQ for solving narrow room resonances",
     "prompt": "A room exhibits two narrow acoustic resonance peaks. Why should the designer specify a parametric equalizer rather than a graphic equalizer?",
     "choices": [
-      "Graphic equalizers adjust only broad bands below the room Schroeder boundary",
-      "Parametric EQ allows precise adjustment of frequency, bandwidth, and cut",
-      "Parametric equalizers physically increase partition airborne sound transmission loss",
-      "Graphic equalizers require balanced patch bays that degrade dynamic headroom"
+      "A graphic equalizer cannot reduce a frequency, only boost it",
+      "A parametric equalizer lets you set frequency, width, and depth",
+      "A parametric equalizer can boost more than a graphic equalizer",
+      "A graphic equalizer works only below the Schroeder frequency"
     ],
     "answer": 1,
     "explanation": "Parametric equalizers target exact problem frequencies with adjustable Q (high Q for narrow notches, wide Q for broad shaping), whereas aggressive graphic EQ creates phase distortion and comb-like ripple across adjacent fixed bands.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 291-294",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: It can do both.",
+      "Correct: Parametric equalizers target exact problem frequencies with adjustable Q (high Q for narrow notches, wide Q for broad shaping), whereas aggressive graphic EQ creates phase distortion and comb-like ripple across adjacent fixed bands.",
+      "Not this one: The aim is a narrow cut, not more boost.",
+      "Not this one: It covers the full audio range."
+    ]
   },
   {
     "id": 192,
@@ -4304,15 +4533,21 @@
     "topic": "Avoiding concurrent hardware and software acoustic echo cancellation (AEC)",
     "prompt": "A conference room integrates a dedicated DSP alongside a software conferencing client. Why must AEC not run on both platforms simultaneously?",
     "choices": [
-      "Running dual AEC processors doubles speaker output, inducing power amplifier clipping",
-      "Dual AEC processing routes balanced microphone signals directly to auxiliary line outputs",
-      "Cascaded echo cancelers fight each other, creating audio artifacts and instability",
-      "Software AEC converts balanced microphone signals into high-impedance 70 V line feeds"
+      "Together they double the loudspeaker level and clip the amplifier",
+      "Together they send the microphones to the wrong outputs",
+      "Two cancelers in a row work against each other and cause artifacts",
+      "Two cancelers in a row use too much network bandwidth"
     ],
     "answer": 2,
     "explanation": "Cascading both hardware DSP echo cancellation and software codec echo cancellation on the same signal path degrades speech quality and makes adaptive convergence unpredictable.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 290-293",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: Echo cancelers do not raise the level.",
+      "Not this one: Routing is a separate function.",
+      "Correct: Cascading both hardware DSP echo cancellation and software codec echo cancellation on the same signal path degrades speech quality and makes adaptive convergence unpredictable.",
+      "Not this one: They work on audio inside each device."
+    ]
   },
   {
     "id": 195,
@@ -4322,15 +4557,21 @@
     "topic": "Keeping signal digital through a single DSP chain to avoid A/D-D/A cascades",
     "prompt": "Why should an audio signal chain avoid repeated conversions between analog and digital formats?",
     "choices": [
-      "Digital audio signals cannot be equalized inside standard digital signal processors",
-      "Each conversion stage induces radio frequency interference across balanced audio lines",
-      "Repeated conversions alter cable capacitance, shifting crossover cut-off frequencies",
-      "Conversions accumulate quantization noise and add cumulative processing latency"
+      "Digital audio cannot be equalized after it has been converted",
+      "Each conversion adds radio interference to the audio cables",
+      "Each conversion raises the level until the signal clips",
+      "Each conversion adds some noise and some delay"
     ],
     "answer": 3,
     "explanation": "Each analog-to-digital and digital-to-analog conversion stage adds latency and noise; best practice converts once at the source/preamp and stays digital at a single sample rate and bit depth through to the amplifier.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 280-284",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: DSPs equalize digital audio.",
+      "Not this one: Conversion does not radiate into the cables in this way.",
+      "Not this one: A well-set converter keeps the level the same.",
+      "Correct: Each analog-to-digital and digital-to-analog conversion stage adds latency and noise; best practice converts once at the source/preamp and stays digital at a single sample rate and bit depth through to the amplifier."
+    ]
   },
   {
     "id": 196,
@@ -4340,15 +4581,21 @@
     "topic": "Placing EDID emulators close to the source in multi-display revisions",
     "prompt": "When a matrix switcher lacks internal EDID management, where in the signal path should standalone EDID emulators be placed?",
     "choices": [
-      "Close to the source devices to maintain a consistent handshake",
-      "Directly behind each display panel after the twisted-pair cable receiver",
-      "Between the matrix switcher outputs and distribution amplifier inputs",
-      "At the primary network core switch where control packets are routed"
+      "Close to the source",
+      "Behind each display",
+      "At the network switch",
+      "Between two matrix outputs"
     ],
     "answer": 0,
     "explanation": "When a switcher lacks internal EDID management, placing an EDID emulator as close to the source as possible locks in a reliable handshake and prevents renegotiation blackouts when outputs switch.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 268-271",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Correct: When a switcher lacks internal EDID management, placing an EDID emulator as close to the source as possible locks in a reliable handshake and prevents renegotiation blackouts when outputs switch.",
+      "Not this one: The source is still exposed to changes in the switcher.",
+      "Not this one: EDID travels in the video cable, not on the LAN.",
+      "Not this one: This does not hold the EDID that the source reads."
+    ]
   },
   {
     "id": 197,
@@ -4358,15 +4605,21 @@
     "topic": "Sub-50V Extra Low Voltage (ELV) vs Low Voltage (LV) regulatory classes",
     "prompt": "In electrical code coordination, what defines Extra Low Voltage circuits compared to Low Voltage circuits?",
     "choices": [
-      "ELV circuits carry high-voltage utility power, while LV circuits carry battery power",
-      "ELV operates from 120 VAC to 240 VAC, while LV operates above 480 VAC three-phase",
-      "ELV cables may share conduit raceways with high-voltage branch circuits without barriers",
-      "ELV operates under 50 VAC, while LV encompasses 50 VAC to 1,000 VAC distribution"
+      "ELV is under 12 V AC, and LV is from 12 to 120 V AC",
+      "ELV is under 120 V AC, and LV is from 120 to 480 V AC",
+      "ELV is over 1,000 V AC, and LV is under 1,000 V AC",
+      "ELV is under 50 V AC, and LV is from 50 to 1,000 V AC"
     ],
     "answer": 3,
     "explanation": "Electrical codes separate Extra Low Voltage (ELV, under 50 VAC) from Low Voltage (LV, ~50–1000 VAC), governing which work classes may terminate wiring and how signal and power pathways must be separated.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 206-210",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: Both limits are too low.",
+      "Not this one: 120 V AC is a mains voltage.",
+      "Not this one: \"Extra low\" means the lowest range.",
+      "Correct: Electrical codes separate Extra Low Voltage (ELV, under 50 VAC) from Low Voltage (LV, ~50–1000 VAC), governing which work classes may terminate wiring and how signal and power pathways must be separated."
+    ]
   },
   {
     "id": 198,
@@ -4376,15 +4629,21 @@
     "topic": "Audio crossover filter order roll-off rate (6 dB/octave per order)",
     "prompt": "In a loudspeaker processor, changing a high-pass crossover from a 2nd-order filter to a 4th-order filter modifies the roll-off slope to what rate?",
     "choices": [
-      "From 6 dB/octave to 12 dB/octave",
-      "From 12 dB/octave to 24 dB/octave",
-      "From 18 dB/octave to 36 dB/octave",
-      "From 24 dB/octave to 48 dB/octave"
+      "From 6 to 12 dB per octave",
+      "From 12 to 24 dB per octave",
+      "From 18 to 24 dB per octave",
+      "From 24 to 48 dB per octave"
     ],
     "answer": 1,
     "explanation": "Filter slope increases by 6 dB/octave per filter order: 1st order = 6 dB/octave, 2nd order = 12 dB/octave, 3rd order = 18 dB/octave, 4th order = 24 dB/octave, and 8th order = 48 dB/octave.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 292-294",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: This is a change from 1st to 2nd order.",
+      "Correct: Filter slope increases by 6 dB/octave per filter order: 1st order = 6 dB/octave, 2nd order = 12 dB/octave, 3rd order = 18 dB/octave, 4th order = 24 dB/octave, and 8th order = 48 dB/octave.",
+      "Not this one: This is a change from 3rd to 4th order.",
+      "Not this one: This is a change from 4th to 8th order."
+    ]
   },
   {
     "id": 199,
@@ -4394,15 +4653,21 @@
     "topic": "Keep lecturer and teleprompter out of front-projector light beam",
     "prompt": "A presenter lectern is moved 2 meters toward center stage, placing it directly inside the front-projection beam. What problem occurs?",
     "choices": [
-      "The presenter casts shadows on screen and suffers direct beam glare",
-      "The projection lens automatically refocuses to maintain high off-axis contrast",
-      "The ambient light sensor throttles projector lamp output to prevent image blooming",
-      "The optical teleprompter glass reflects polarized light directly into the primary camera"
+      "The presenter casts a shadow and has the light in their eyes",
+      "The projector loses focus because the presenter is closer",
+      "The projector dims because it senses a person in the beam",
+      "The screen loses gain because the presenter reflects light"
     ],
     "answer": 0,
     "explanation": "Front-projection throw geometry must be checked in both plan and section views so lecterns, presenters, and teleprompters stay completely clear of the optical beam path.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 110-113",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: Front-projection throw geometry must be checked in both plan and section views so lecterns, presenters, and teleprompters stay completely clear of the optical beam path.",
+      "Not this one: Focus is fixed for the distance to the screen.",
+      "Not this one: Some laser projectors do this near the lens, but it is not the general problem.",
+      "Not this one: Gain is a property of the screen."
+    ]
   },
   {
     "id": 200,
@@ -4412,15 +4677,21 @@
     "topic": "Resolving ground-loop hum via shield integrity and balanced/isolated design",
     "prompt": "Analog audio tie-lines between a stage box and a remote control booth exhibit 60 Hz hum. What is the proper fix?",
     "choices": [
-      "Sever the protective chassis ground conductor on the front-of-house mixing console",
-      "Verify shield terminations, use common AC feed, and insert isolation transformers",
-      "Convert balanced microphone circuits into unbalanced coaxial runs using passive line splitters",
-      "Insert an active downward expander with a high threshold on every line-level bus"
+      "Disconnect the safety ground at the mixing console",
+      "Check the shields and power, and add transformers",
+      "Change the lines from balanced to unbalanced circuits",
+      "Add a noise gate to each line so that the hum is muted"
     ],
     "answer": 1,
     "explanation": "The number-one cause of hum and buzz is a poorly terminated or disconnected cable shield, followed by ground-potential differences across separate power circuits; transformer-balanced lines and proper shield/single-phase grounding resolve it safely.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 212-214, 218-220",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: This removes shock protection.",
+      "Correct: The number-one cause of hum and buzz is a poorly terminated or disconnected cable shield, followed by ground-potential differences across separate power circuits; transformer-balanced lines and proper shield/single-phase grounding resolve it safely.",
+      "Not this one: Unbalanced lines pick up more hum.",
+      "Not this one: A gate hides hum in pauses. It remains under the audio."
+    ]
   },
   {
     "id": 201,
@@ -4430,15 +4701,21 @@
     "topic": "Acoustic diffuser surface irregularity and wavelength sizing",
     "prompt": "What physical dimension rule determines whether a geometric wall diffuser will effectively scatter a specific sound wavelength?",
     "choices": [
-      "Diffuser surface depth must equal one quarter inch regardless of acoustic wavelength",
-      "Diffuser face panels must be angled at forty-five degrees relative to room corners",
-      "Surface depth must match the wavelength, spanning one to four wavelengths wide",
-      "Surface irregularities must exceed twice the room length to eliminate flutter echoes"
+      "The depth must be 25 mm, for any wavelength",
+      "The panel must be set at 45° to the nearest corner",
+      "The depth must suit the wavelength, and the width must be 1 to 4 wavelengths",
+      "The panel must be soft enough to absorb about half of the sound at that wavelength"
     ],
     "answer": 2,
     "explanation": "Acoustic diffusers scatter sound energy rather than absorbing it, but they work only when their surface depth variations match the target wavelength and the panel spans at least one to four wavelengths.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 11, pp. 226-228, 234",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Depth must suit the wavelength.",
+      "Not this one: The angle changes the direction, not the scattering.",
+      "Correct: Acoustic diffusers scatter sound energy rather than absorbing it, but they work only when their surface depth variations match the target wavelength and the panel spans at least one to four wavelengths.",
+      "Not this one: A diffuser scatters sound instead of absorbing it."
+    ]
   },
   {
     "id": 202,
@@ -4448,15 +4725,21 @@
     "topic": "In-line attenuator pads and 48V phantom power blocking hazard",
     "prompt": "An installer inserts a passive in-line pad on a balanced line carrying 48 V phantom power. What is the primary risk?",
     "choices": [
-      "The pad shifts balanced signal polarity by one hundred eighty degrees across conductors",
-      "Phantom DC voltage doubles microphone capsule sensitivity and causes premature preamplifier clipping",
-      "The passive resistive circuit converts common-mode rejection into audible high-frequency oscillation",
-      "The pad can block DC power or sustain damage from phantom voltage"
+      "The pad reverses the polarity of the microphone signal",
+      "The pad doubles the output level of the microphone",
+      "The pad turns the balanced line into an unbalanced line",
+      "The pad may block the phantom power or be damaged by it"
     ],
     "answer": 3,
     "explanation": "Phantom power (12–48 V DC) rides equally on both balanced signal conductors (returning on the shield); placing an incompatible passive pad in the line can block DC power from reaching the condenser capsule or damage the pad.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 138-140",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: A pad lowers the level. It does not swap the wires.",
+      "Not this one: A pad lowers the level.",
+      "Not this one: A balanced pad keeps the line balanced.",
+      "Correct: Phantom power (12–48 V DC) rides equally on both balanced signal conductors (returning on the shield); placing an incompatible passive pad in the line can block DC power from reaching the condenser capsule or damage the pad."
+    ]
   },
   {
     "id": 203,
@@ -4466,15 +4749,21 @@
     "topic": "ANSI-J-STD-710 architectural AV drawing symbol standard and legend",
     "prompt": "Which standard defines architectural AV drawing symbols for floor plans and RCPs, and what must every drawing sheet include?",
     "choices": [
-      "ANSI-J-STD-710; every sheet requires a clear symbol legend",
-      "IEEE 802.11ax; every sheet requires scale verification using conductor line weights",
-      "ANSI/ASA S12.60; drawing sets require structural steel welding inspection notes",
-      "ITU-R BT.1359; symbol definitions remain proprietary to each architectural CAD operator"
+      "ANSI/J-STD-710, with a symbol legend",
+      "ANSI/AVIXA F501.01, with a cable schedule",
+      "ANSI/AVIXA V202.01, with an image size table",
+      "ISO 19650, with a list of the project files"
     ],
     "answer": 0,
     "explanation": "ANSI-J-STD-710 standardizes architectural AV symbols across floor plans and RCPs, and every drawing set must include a symbol legend/key so contractors do not guess symbol meanings.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3 & Appendix B, pp. 61-63, 417",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: ANSI-J-STD-710 standardizes architectural AV symbols across floor plans and RCPs, and every drawing set must include a symbol legend/key so contractors do not guess symbol meanings.",
+      "Not this one: F501.01 covers cable labels.",
+      "Not this one: V202.01 covers image size.",
+      "Not this one: ISO 19650 covers building information management."
+    ]
   },
   {
     "id": 204,
@@ -4484,15 +4773,21 @@
     "topic": "Plan view slice height convention (1 m / 4 ft AFF)",
     "prompt": "In standard architectural and AV drawing practice, how is a plan view defined geometrically?",
     "choices": [
-      "A vertical cross-section slice extending through the building plenum to structural deck",
-      "A horizontal cut looking down at approximately 1 meter (4 feet) AFF",
-      "An axonometric perspective projection illustrating interior wall finishes and lighting",
-      "A reflected ceiling projection displaying mechanical diffusers and structural hangers"
+      "A vertical cut through the building, from roof to floor",
+      "A horizontal cut about 1 m (4 ft) up, looking down",
+      "A horizontal cut at the ceiling, shown as if in a mirror",
+      "A straight view of one wall, from the floor to the ceiling"
     ],
     "answer": 1,
     "explanation": "A plan view is a horizontal cut looking downward from about 1 m (4 ft) above the floor, establishing room geometry, door swings, wall locations, and section/elevation callout flags.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 53-55",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This is a section.",
+      "Correct: A plan view is a horizontal cut looking downward from about 1 m (4 ft) above the floor, establishing room geometry, door swings, wall locations, and section/elevation callout flags.",
+      "Not this one: This is a reflected ceiling plan.",
+      "Not this one: This is an elevation."
+    ]
   },
   {
     "id": 205,
@@ -4502,15 +4797,21 @@
     "topic": "Standard metric (1:50, 1:100) and U.S. customary (1/4 in = 1 ft) drawing scales",
     "prompt": "Which drawing scales are standard for commercial AV architectural floor plans in metric and U.S. customary units?",
     "choices": [
-      "1:10 or 1:20 metric, and 1 in. = 1 ft U.S. customary for room plans.",
-      "1:200 or 1:500 metric, and 1/16 in. = 1 ft U.S. customary for room elevations.",
-      "1:50 or 1:100 metric, and 1/4 in. = 1 ft U.S. customary.",
-      "1:1000 metric for campus site plans, and 1:1 full scale for all AV equipment rooms"
+      "1:10 or 1:20, and 1 in. = 1 ft",
+      "1:200 or 1:500, and 1/16 in. = 1 ft",
+      "1:50 or 1:100, and 1/4 in. = 1 ft",
+      "1:1 or 1:5, and 3 in. = 1 ft"
     ],
     "answer": 2,
     "explanation": "Commercial architectural plans most commonly use 1:50 or 1:100 (metric) or 1/4 in. = 1 ft / 1:48 (U.S.); venue and production drawings often use 1:25 (metric) or 1/2 in. = 1 ft / 1:24 (U.S.), while 1:10/1:20 are used for details.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 57-60",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: These scales are for details.",
+      "Not this one: These suit large sites and whole buildings.",
+      "Correct: Commercial architectural plans most commonly use 1:50 or 1:100 (metric) or 1/4 in. = 1 ft / 1:48 (U.S.); venue and production drawings often use 1:25 (metric) or 1/2 in. = 1 ft / 1:24 (U.S.), while 1:10/1:20 are used for details.",
+      "Not this one: These are for small parts drawn near full size."
+    ]
   },
   {
     "id": 206,
@@ -4520,15 +4821,21 @@
     "topic": "Functional block diagram signal-flow layout (left-to-right, top-to-bottom)",
     "prompt": "How should an AV functional block diagram be organized on a drawing sheet to represent signal flow?",
     "choices": [
-      "Loudspeakers positioned on the left and primary input sources on the right",
-      "Components organized strictly by physical room coordinates across a scaled floor plan",
-      "Devices arranged alphabetically by manufacturer model number without connecting lines",
-      "Inputs on the left, outputs on the right, reading left-to-right and top-to-bottom"
+      "Outputs on the left, inputs on the right, reading right to left",
+      "Devices placed where they will sit in the room, drawn to scale",
+      "Devices in alphabetical order, with a table of connections",
+      "Inputs on the left, outputs on the right, reading left to right"
     ],
     "answer": 3,
     "explanation": "Block diagrams are non-scaled functional drawings read left to right (sources to outputs) and top to bottom, allowing technicians to visualize signal flow and rack wiring before fabrication.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 195-197",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: This is reversed.",
+      "Not this one: This is a floor plan.",
+      "Not this one: The flow of the signal cannot be seen.",
+      "Correct: Block diagrams are non-scaled functional drawings read left to right (sources to outputs) and top to bottom, allowing technicians to visualize signal flow and rack wiring before fabrication."
+    ]
   },
   {
     "id": 207,
@@ -4562,15 +4869,21 @@
     "topic": "Signal separation in rack design (50,000:1 / ~94 dB ratio between mic and mains)",
     "prompt": "Why do AVIXA rack standards require physical separation between microphone cables and AC mains wiring inside equipment racks?",
     "choices": [
-      "High DC current from active microphone circuits causes thermal overheating along AC branch lines",
-      "Their large voltage ratio induces electromagnetic hum into sensitive audio circuits",
-      "Direct inductive coupling between circuits degrades optical fiber transceivers inside the enclosure",
-      "Parallel cable bundles alter the characteristic impedance of balanced audio wiring"
+      "Microphone cables heat up when they run beside power cables",
+      "Power cables induce hum in microphone cables, which carry tiny signals",
+      "Microphone cables add noise to the power that feeds the other equipment",
+      "Power cables weaken the light in nearby fiber-optic cables"
     ],
     "answer": 1,
     "explanation": "With mic levels around a few millivolts and mains power at 100–240 V (a ~50,000:1 ratio), vertical cable management must physically separate power, control/network, video, and low-level audio bundles.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 194-196",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: Microphone current is far too small to matter here.",
+      "Correct: With mic levels around a few millivolts and mains power at 100–240 V (a ~50,000:1 ratio), vertical cable management must physically separate power, control/network, video, and low-level audio bundles.",
+      "Not this one: The interference goes the other way.",
+      "Not this one: Light in fiber is not affected by magnetic fields."
+    ]
   },
   {
     "id": 209,
@@ -4580,15 +4893,21 @@
     "topic": "Ergonomic rack elevation placement of interactive vs non-interactive gear",
     "prompt": "On a rack elevation drawing, where should interactive user-operated devices be placed relative to non-interactive equipment?",
     "choices": [
-      "At the very top of the enclosure above all patch panels and network switches",
-      "Directly on the cabinet floor below heavy uninterruptible power supply battery banks",
-      "At seated-to-standing eye level, with heavy gear in the bottom third",
-      "Spaced equally throughout the rack between opposing front and rear exhaust fans"
+      "At the top of the rack, above the network switches",
+      "At the bottom of the rack, below the heavy equipment",
+      "Between seated and standing eye level",
+      "Behind the rear door, close to the cable connections"
     ],
     "answer": 2,
     "explanation": "Good rack design places user-accessible media players and controls between seated and standing eye height, heavy power/amplifiers in the bottom third for stability, and non-interactive gear (patch bays, RF receivers) at top or bottom.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 9, pp. 194-198",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: This is hard for some users to reach or read.",
+      "Not this one: Users would have to kneel.",
+      "Correct: Good rack design places user-accessible media players and controls between seated and standing eye height, heavy power/amplifiers in the bottom third for stability, and non-interactive gear (patch bays, RF receivers) at top or bottom.",
+      "Not this one: Users need the front of the rack."
+    ]
   },
   {
     "id": 210,
@@ -4598,15 +4917,21 @@
     "topic": "EDID data table fields for switcher inputs and outputs",
     "prompt": "What documentation table should be included in a digital video design package to prevent resolution and format mismatches?",
     "choices": [
-      "A room reverberation schedule detailing surface absorption coefficients by octave band",
-      "A structural anchor schedule listing tensile loads for ceiling projector brackets",
-      "A pathway conduit schedule specifying copper conductor percentage fill calculations",
-      "An EDID table detailing source preferences and sink native resolutions"
+      "A reverberation schedule that lists each surface",
+      "An anchor schedule that lists each projector mount",
+      "A conduit schedule that lists each cable pathway",
+      "An EDID table that lists each source and sink"
     ],
     "answer": 3,
     "explanation": "An EDID Data Table documents every input's source type, preferred resolution, and audio format alongside every output's sink type, native resolution, and audio capabilities so the switcher's EDID slots are configured systematically.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 268-271",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: This is an acoustic document.",
+      "Not this one: This is for structural work.",
+      "Not this one: This shows cable paths, not video formats.",
+      "Correct: An EDID Data Table documents every input's source type, preferred resolution, and audio format alongside every output's sink type, native resolution, and audio capabilities so the switcher's EDID slots are configured systematically."
+    ]
   },
   {
     "id": 211,
@@ -4616,15 +4941,21 @@
     "topic": "ANSI/AVIXA F501.01:2015 cable labeling standard in final drawings",
     "prompt": "Which AVIXA standard governs the systematic labeling of power and signal cables in AV design and installation packages?",
     "choices": [
-      "ANSI/AVIXA F501.01:2015 (Cable Labeling for Audiovisual Systems)",
-      "ANSI/AVIXA V202.01:2016 (Display Image Size for 2D Content)",
-      "ANSI/AVIXA A102.01:2017 (Audio Coverage Uniformity in Listener Areas)",
-      "ANSI/AVIXA V201.01:2021 (Image System Contrast Ratio in Projected Environments)"
+      "F501.01, Cable Labeling for Audiovisual Systems",
+      "F502.01, Rack Building for Audiovisual Systems",
+      "D402.02, Audiovisual Systems Performance Verification",
+      "J-STD-710, Architectural Drawing Symbols"
     ],
     "answer": 0,
     "explanation": "ANSI/AVIXA F501.01:2015 specifies cable labeling practices for power and signal paths so every termination matches the system schematics and wire schedules.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 1 & Appendix B, pp. 10, 417",
-    "chapter": 21
+    "chapter": 21,
+    "rationales": [
+      "Correct: ANSI/AVIXA F501.01:2015 specifies cable labeling practices for power and signal paths so every termination matches the system schematics and wire schedules.",
+      "Not this one: This covers building racks.",
+      "Not this one: This covers testing the system.",
+      "Not this one: This covers symbols on drawings."
+    ]
   },
   {
     "id": 212,
@@ -4634,15 +4965,21 @@
     "topic": "Twisted-pair cable shielding notation (X/YTP: U/UTP, F/UTP, S/FTP)",
     "prompt": "On a cable schedule, category cabling is designated as S/FTP. In the ISO/TIA X/YTP nomenclature, what do the letters represent?",
     "choices": [
-      "X indicates jacket flame rating; Y designates copper conductor diameter in AWG",
-      "X is the overall cable shield; Y is the individual pair shield",
-      "X specifies maximum bandwidth category; Y indicates rated pull tension in pounds",
-      "X indicates single-mode fiber count; Y designates twisted-pair copper gauge"
+      "X is the jacket rating, and Y is the wire gauge",
+      "X is the overall shield, and Y is the pair shield",
+      "X is the pair shield, and Y is the overall shield",
+      "X is the cable category, and Y is the bandwidth"
     ],
     "answer": 1,
     "explanation": "In X/YTP cable notation, X describes the overall shield around the whole core (U = unshielded, F = foil, S = braid) and Y describes the shield around each individual pair (U = unshielded, F = foil).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 324-326",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Ratings and gauge are not in this code.",
+      "Correct: In X/YTP cable notation, X describes the overall shield around the whole core (U = unshielded, F = foil, S = braid) and Y describes the shield around each individual pair (U = unshielded, F = foil).",
+      "Not this one: These are reversed.",
+      "Not this one: The category is stated separately."
+    ]
   },
   {
     "id": 213,
@@ -4676,15 +5013,21 @@
     "topic": "Foil shield (with drain wire) vs braided shield vs combination shield selection",
     "prompt": "What are the primary engineering criteria for selecting between foil, braided copper, and combination shielding on audio cables?",
     "choices": [
-      "Conductor thermal expansion coefficient, outer jacket color coding, and bulk shipping weight",
-      "Dielectric breakdown voltage, characteristic impedance tolerance, and conductor loop resistance",
-      "Jacket flame retardant rating, maximum rated pulling tension, and electrostatic field attenuation",
-      "Shield coverage percentage, mechanical flex life, and interference frequency response"
+      "Cable color, outer diameter, and weight on the reel",
+      "Voltage rating, conductor gauge, and loop resistance",
+      "Flame rating, pulling tension, and jacket material",
+      "Shield coverage, flexing, and the frequencies to block"
     ],
     "answer": 3,
     "explanation": "Shield selection balances coverage percentage (foil gives 100% coverage with a drain wire), flex life (braid withstands repeated flexing on stage/portable cables), and frequency range (combination shields join both benefits).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 219-221",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: These affect handling, not shielding.",
+      "Not this one: These describe the conductors.",
+      "Not this one: These describe the jacket.",
+      "Correct: Shield selection balances coverage percentage (foil gives 100% coverage with a drain wire), flex life (braid withstands repeated flexing on stage/portable cables), and frequency range (combination shields join both benefits)."
+    ]
   },
   {
     "id": 215,
@@ -4694,15 +5037,21 @@
     "topic": "Common-Mode Rejection Ratio (CMRR) and transformer-balanced audio specification",
     "prompt": "Why do audio specifications require balanced inputs with high Common-Mode Rejection Ratio (CMRR) on long cable runs?",
     "choices": [
-      "Differential inputs cancel identical induced noise while summing the audio signal",
-      "Balanced circuits separate line-level audio and DC phantom power onto dedicated shielded pairs",
-      "High CMRR circuits actively amplify low-frequency ambient hum to mask HVAC mechanical rumble",
-      "Balanced wiring eliminates conductor resistance and prevents high-frequency capacitive line loss"
+      "They cancel noise that is the same on both conductors",
+      "They raise the signal level so that it is above the noise",
+      "They remove the resistance and capacitance of the cable",
+      "They filter out all audio near 50 and 60 Hz"
     ],
     "answer": 0,
     "explanation": "In a balanced circuit, noise induced equally on both conductors (common-mode) is canceled when the differential input subtracts the inverted leg from the non-inverted leg, achieving 70–120 dB of rejection (with transformer balancing offering the best defense).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 218-220",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Correct: In a balanced circuit, noise induced equally on both conductors (common-mode) is canceled when the differential input subtracts the inverted leg from the non-inverted leg, achieving 70–120 dB of rejection (with transformer balancing offering the best defense).",
+      "Not this one: A higher level helps, but CMRR is about cancellation.",
+      "Not this one: Every cable has both.",
+      "Not this one: This would remove bass as well."
+    ]
   },
   {
     "id": 216,
@@ -4712,15 +5061,21 @@
     "topic": "IPv4 CIDR subnet mask and broadcast address calculation (/24 vs /16 vs /18)",
     "prompt": "For network 192.168.0.0 with mask 255.255.255.0 (/24), what is the broadcast address, and what CIDR prefix corresponds to 255.255.192.0?",
     "choices": [
-      "Broadcast is 192.168.0.0; 255.255.192.0 corresponds to /16 prefix length",
-      "Broadcast is 192.168.0.255; 255.255.192.0 corresponds to /18",
-      "Broadcast is 192.168.255.255; 255.255.192.0 corresponds to /20 prefix length",
-      "Broadcast is 192.168.0.1; 255.255.192.0 corresponds to /22 prefix length"
+      "192.168.0.0 and /18",
+      "192.168.0.255 and /18",
+      "192.168.0.255 and /20",
+      "192.168.255.255 and /18"
     ],
     "answer": 1,
     "explanation": "A /24 mask (255.255.255.0) reserves 24 network bits and 8 host bits: 192.168.0.0 is the network address, 192.168.0.1–254 are usable hosts, and 192.168.0.255 is the subnet broadcast. In 255.255.192.0, 192 is 11000000 in binary (8 + 8 + 2 = /18).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 329-332",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: 192.168.0.0 is the network address.",
+      "Correct: A /24 mask (255.255.255.0) reserves 24 network bits and 8 host bits: 192.168.0.0 is the network address, 192.168.0.1–254 are usable hosts, and 192.168.0.255 is the subnet broadcast. In 255.255.192.0, 192 is 11000000 in binary (8 + 8 + 2 = /18).",
+      "Not this one: The address is right, but /20 is 255.255.240.0.",
+      "Not this one: This is the broadcast address of a /16 network."
+    ]
   },
   {
     "id": 217,
@@ -4730,15 +5085,21 @@
     "topic": "Private IPv4 address blocks (RFC 1918) vs APIPA vs Loopback",
     "prompt": "Which address blocks are designated by RFC 1918 as private IPv4 subnets, and what does a 169.254.x.x address indicate?",
     "choices": [
-      "11.0.0.0/8, 172.32.0.0/12, and 192.168.1.0/24; 169.254.x.x indicates public routable multicast",
-      "127.0.0.0/8, 169.254.0.0/16, and 224.0.0.0/4; 169.254.x.x indicates static gateway assignment",
-      "10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16; 169.254.x.x indicates APIPA DHCP fallback",
-      "192.0.0.0/24, 198.51.100.0/24, and 203.0.113.0/24; 169.254.x.x indicates default loopback status"
+      "10.0.0.0/8, 172.32.0.0/12, and 192.168.0.0/16; DHCP failed",
+      "127.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16; DHCP failed",
+      "10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16; DHCP failed",
+      "10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16; loopback test"
     ],
     "answer": 2,
     "explanation": "The three private IPv4 ranges are 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16; 127.0.0.0/8 (127.0.0.1) is loopback, and 169.254.0.1–255.254 is APIPA automatic link-local addressing when DHCP fails.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 329-333",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: The second block starts at 172.16.0.0.",
+      "Not this one: 127.0.0.0/8 is loopback.",
+      "Correct: The three private IPv4 ranges are 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16; 127.0.0.0/8 (127.0.0.1) is loopback, and 169.254.0.1–255.254 is APIPA automatic link-local addressing when DHCP fails.",
+      "Not this one: The blocks are right, but loopback is 127.0.0.1."
+    ]
   },
   {
     "id": 218,
@@ -4748,15 +5109,21 @@
     "topic": "TCP vs UDP transport selection and port number ranges",
     "prompt": "When specifying transport protocols for AV control commands versus live streaming media, how should TCP and UDP be assigned?",
     "choices": [
-      "UDP for mission-critical command strings; TCP for all high-bandwidth multicast video packets",
-      "TCP for uncompressed audio distribution; UDP for secure touchpanel device authentication",
-      "UDP for bidirectional device feedback polling; TCP for synchronized low-latency Dante audio",
-      "TCP for reliable control delivery; UDP for real-time low-latency media streams"
+      "UDP for control, which must be reliable; TCP for live media, which must be fast",
+      "TCP for both, because lost packets must always be sent again",
+      "UDP for both, because it uses the least bandwidth on the network",
+      "TCP for control, which must be reliable; UDP for live media, which must be fast"
     ],
     "answer": 3,
     "explanation": "TCP guarantees delivery via acknowledgments and retransmission (ideal for control), whereas UDP avoids retransmission delay (ideal for real-time AV and required for all multicast); IANA ports span 0–1023 (system), 1024–49151 (user), and 49152–65535 (dynamic).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 333-336",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: These are reversed.",
+      "Not this one: Resending live media adds delay.",
+      "Not this one: A lost control command would not be noticed.",
+      "Correct: TCP guarantees delivery via acknowledgments and retransmission (ideal for control), whereas UDP avoids retransmission delay (ideal for real-time AV and required for all multicast); IANA ports span 0–1023 (system), 1024–49151 (user), and 49152–65535 (dynamic)."
+    ]
   },
   {
     "id": 219,
@@ -4766,15 +5133,21 @@
     "topic": "AV network isolation: dedicated switch behind router vs managed VLANs",
     "prompt": "How does a managed VLAN compare to a physically dedicated switch for isolating AV network traffic?",
     "choices": [
-      "A VLAN isolates traffic logically; a dedicated switch isolates traffic physically",
-      "A VLAN isolates traffic by blocking all UDP packets; dedicated switches route Layer 3 subnets",
-      "A VLAN requires separate patch panels in each rack; dedicated switches share trunk ports",
-      "A VLAN operates at the Physical layer; dedicated switches operate at the Transport layer"
+      "A VLAN separates traffic logically, and a dedicated switch does so physically",
+      "A VLAN separates traffic physically, and a dedicated switch does so logically",
+      "A VLAN needs its own cabling in each building, and a dedicated switch shares it",
+      "A VLAN blocks all multicast traffic, and a dedicated switch lets all of it pass"
     ],
     "answer": 0,
     "explanation": "A dedicated switch behind a router port isolates a small room simply, while a VLAN on managed switches logically groups AV endpoints across buildings; traffic stays switched within the VLAN and must be routed to leave the VLAN.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 321-323, 338-340",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: A dedicated switch behind a router port isolates a small room simply, while a VLAN on managed switches logically groups AV endpoints across buildings; traffic stays switched within the VLAN and must be routed to leave the VLAN.",
+      "Not this one: These are reversed.",
+      "Not this one: A VLAN shares the hardware.",
+      "Not this one: Neither is true. IGMP snooping manages multicast."
+    ]
   },
   {
     "id": 220,
@@ -4784,15 +5157,21 @@
     "topic": "Wall elevation drawings for displays, cameras, outlets, and chair rails",
     "prompt": "Which drawing type in an AV design package specifies mounting heights for displays, cameras, wall plates, and architectural chair rails?",
     "choices": [
-      "Interior wall elevation drawing",
-      "Reflected ceiling plan (RCP)",
-      "Logic network dependency diagram",
-      "Schematic audio gain-structure chart"
+      "Elevation",
+      "Reflected ceiling plan",
+      "Floor plan",
+      "Riser diagram"
     ],
     "answer": 0,
     "explanation": "An elevation drawing shows the vertical surface of a wall, establishing horizontal and vertical placement of wall-mounted displays, camera shelves, faceplates, and power receptacles relative to millwork and chair rails.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 54-56",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: An elevation drawing shows the vertical surface of a wall, establishing horizontal and vertical placement of wall-mounted displays, camera shelves, faceplates, and power receptacles relative to millwork and chair rails.",
+      "Not this one: This shows the ceiling, not wall heights.",
+      "Not this one: A plan shows where items are along the wall, but not how high.",
+      "Not this one: This shows how cables run between floors."
+    ]
   },
   {
     "id": 221,
@@ -4802,15 +5181,21 @@
     "topic": "Shop (workshop/submittal) drawings purpose and unalterable format",
     "prompt": "What is the purpose of shop drawings, and in what electronic format should drawing distributions be issued?",
     "choices": [
-      "Conceptual schematic diagrams for bidding; distributed in editable DWG format for field revisions",
-      "Preliminary spatial layouts for planning; distributed as unscaled spreadsheet equipment schedules",
-      "Detailed fabrication and wiring drawings; distributed in locked, unalterable PDF format",
-      "As-built punch list records for closeout; distributed as raw text files without title blocks"
+      "They show the concept for approval; send editable CAD files",
+      "They show what was built; send editable CAD files",
+      "They show how to build and wire it; send locked PDF files",
+      "They show the budget and the schedule; send locked PDF files"
     ],
     "answer": 2,
     "explanation": "Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 51-54",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Concept drawings come much earlier.",
+      "Not this one: These are as-built drawings.",
+      "Correct: Shop/submittal drawings translate the design intent into exact fabrication and wiring details for installers, and issuing drawings in locked PDF format prevents unauthorized or accidental edits.",
+      "Not this one: The format is right, but not the purpose."
+    ]
   },
   {
     "id": 222,
@@ -4820,15 +5205,21 @@
     "topic": "Calculating 16:9 screen width and height from diagonal using 18.3575 ratio",
     "prompt": "On a final elevation drawing, a 16:9 projection screen has a 2,500 mm diagonal. Using the 16:9 diagonal factor √(16² + 9²) = 18.36, what are the viewing width and height?",
     "choices": [
-      "Width = 2,000 mm and Height = 1,500 mm",
-      "Width = 2,118 mm and Height = 1,324 mm",
-      "Width = 2,179 mm and Height = 1,226 mm",
-      "Width = 2,286 mm and Height = 1,007 mm"
+      "2,000 mm wide and 1,500 mm high",
+      "2,120 mm wide and 1,325 mm high",
+      "2,179 mm wide and 1,226 mm high",
+      "2,500 mm wide and 1,406 mm high"
     ],
     "answer": 2,
     "explanation": "For a 16:9 aspect ratio (diagonal factor √337 ≈ 18.3575), Width = 2,500 × (16 ÷ 18.3575) ≈ 2,179 mm and Height = 2,500 × (9 ÷ 18.3575) ≈ 1,226 mm.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 93-95",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: This is a 4:3 image.",
+      "Not this one: This is a 16:10 image.",
+      "Correct: For a 16:9 aspect ratio (diagonal factor √337 ≈ 18.3575), Width = 2,500 × (16 ÷ 18.3575) ≈ 2,179 mm and Height = 2,500 × (9 ÷ 18.3575) ≈ 1,226 mm.",
+      "Not this one: This uses the diagonal as the width."
+    ]
   },
   {
     "id": 223,
@@ -4838,15 +5229,21 @@
     "topic": "Minimum preamp gain specification by microphone type (vocal, presentation, boundary)",
     "prompt": "What are typical minimum DSP preamp gains for handheld vocal mics, lectern goosenecks, and table boundary mics?",
     "choices": [
-      "~10 dB for vocal, ~20 dB for gooseneck, and ~30 dB for boundary microphones",
-      "~55 dB for vocal, ~45 dB for gooseneck, and ~35 dB for boundary microphones",
-      "~20 dB for vocal, ~50 dB for gooseneck, and ~70 dB for boundary microphones",
-      "~35 dB for vocal, ~45 dB for gooseneck, and ~55 dB for boundary"
+      "25 dB vocal, 35 dB gooseneck, and 45 dB boundary",
+      "55 dB vocal, 45 dB gooseneck, and 35 dB boundary",
+      "45 dB vocal, 45 dB gooseneck, and 45 dB boundary",
+      "35 dB vocal, 45 dB gooseneck, and 55 dB boundary"
     ],
     "answer": 3,
     "explanation": "Because talker distance increases from close-talk vocal mics (~35 dB min gain) to presentation/gooseneck mics (~45 dB) and table boundary mics (~55 dB), preamplifiers must be specified with sufficient clean gain for the farthest pickup style.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 283-286",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: Each value is about 10 dB too low.",
+      "Not this one: These are reversed. The farthest microphone needs the most gain.",
+      "Not this one: The distance to the talker differs, so the gain differs.",
+      "Correct: Because talker distance increases from close-talk vocal mics (~35 dB min gain) to presentation/gooseneck mics (~45 dB) and table boundary mics (~55 dB), preamplifiers must be specified with sufficient clean gain for the farthest pickup style."
+    ]
   },
   {
     "id": 224,
@@ -4856,15 +5253,21 @@
     "topic": "VU meter vs Peak Program Meter (PPM) specification in audio design",
     "prompt": "What is the functional difference between a Volume Unit (VU) meter and a Peak Program Meter (PPM)?",
     "choices": [
-      "VU meters display average perceived loudness; PPMs capture fast transient peaks",
-      "VU meters capture instantaneous digital clipping; PPMs display continuous RMS room noise levels",
-      "VU meters indicate acoustic sound pressure level; PPMs track amplifier thermal dissipation limits",
-      "VU meters measure electrical impedance in ohms; PPMs measure line voltage in millivolts"
+      "A VU meter shows the average level, and a PPM shows fast peaks",
+      "A VU meter shows fast peaks, and a PPM shows the average level",
+      "A VU meter shows sound pressure, and a PPM shows amplifier power",
+      "A VU meter is for analog signals, and a PPM is only for digital ones"
     ],
     "answer": 0,
     "explanation": "VU meters respond to average program level, whereas Peak Program Meters (PPM) have fast attack times that catch instantaneous transients before they hit the hard digital clipping ceiling of 0 dBFS.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 281-284",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Correct: VU meters respond to average program level, whereas Peak Program Meters (PPM) have fast attack times that catch instantaneous transients before they hit the hard digital clipping ceiling of 0 dBFS.",
+      "Not this one: These are reversed.",
+      "Not this one: Both show the level of an electrical signal.",
+      "Not this one: PPMs were used with analog systems for decades."
+    ]
   },
   {
     "id": 225,
@@ -4874,15 +5277,21 @@
     "topic": "Cable support systems: steel conduit vs cable tray vs metallic duct vs J-hooks",
     "prompt": "How do steel conduit, cable trays, and suspension J-hooks compare in mechanical and EMI protection?",
     "choices": [
-      "Suspension J-hooks provide superior magnetic shielding compared to ferrous rigid metallic conduit",
-      "Conduit provides physical and EMI shielding; trays and hooks offer no EMI shielding",
-      "Open cable trays shield low-level analog audio wiring from nearby high-voltage variable frequency drives",
-      "Metallic conduit suppresses high-frequency electrostatic noise but amplifies low-frequency 60 Hz magnetic fields"
+      "Hooks shield best, trays shield somewhat, and conduit does not shield",
+      "Steel conduit shields and protects, but trays and hooks do not shield",
+      "Trays shield best, because they are metal and open to the air",
+      "All three shield equally, so the choice depends only on the price"
     ],
     "answer": 1,
     "explanation": "Pathway selection balances cost, capacity, and protection: ferrous steel conduit shields magnetic and electric fields and protects mechanically; metallic ducts separate signal classes; open trays hold large bundles without shielding; hooks provide neither.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 10, pp. 220-223",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: This is reversed.",
+      "Correct: Pathway selection balances cost, capacity, and protection: ferrous steel conduit shields magnetic and electric fields and protects mechanically; metallic ducts separate signal classes; open trays hold large bundles without shielding; hooks provide neither.",
+      "Not this one: An open tray does not enclose the cable.",
+      "Not this one: Only steel conduit gives useful shielding."
+    ]
   },
   {
     "id": 226,
@@ -4892,15 +5301,21 @@
     "topic": "MPEG-TS container vs elementary streams for lip-sync on set-top endpoints",
     "prompt": "Why does encapsulating audio and video inside an MPEG Transport Stream (MPEG-TS) prevent lip-sync drift on set-top endpoints?",
     "choices": [
-      "MPEG-TS decodes multi-channel digital audio into uncompressed baseband analog composite signals",
-      "MPEG-TS strips packet timing headers so endpoint processors synchronize frames automatically",
-      "MPEG-TS multiplexes audio and video with common timestamps and clock references",
-      "MPEG-TS forces all downstream display devices to operate at a fixed sixty hertz refresh rate"
+      "It removes the timing data, so the display can set its own",
+      "It sends audio and video as two streams on separate ports",
+      "It carries audio and video together with a shared clock",
+      "It converts all video to the same resolution and frame rate"
     ],
     "answer": 2,
     "explanation": "MPEG Transport Stream (MPEG-TS) combines audio, video, and timing metadata into a single synchronized stream, preventing lip-sync lag on set-top-style streaming endpoints.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 355-358",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: The timing data is what keeps audio and video together.",
+      "Not this one: Separate streams can drift apart.",
+      "Correct: MPEG Transport Stream (MPEG-TS) combines audio, video, and timing metadata into a single synchronized stream, preventing lip-sync lag on set-top-style streaming endpoints.",
+      "Not this one: A container does not convert the video."
+    ]
   },
   {
     "id": 227,
@@ -4910,15 +5325,21 @@
     "topic": "Source-Specific Multicast (SSM / IGMPv3) vs Any-Source Multicast (ASM)",
     "prompt": "Why would an AV designer specify Source-Specific Multicast (SSM) with IGMPv3 rather than Any-Source Multicast (ASM)?",
     "choices": [
-      "ASM limits multicast streaming to local Layer 2 broadcast domains without IGMP snooping",
-      "SSM eliminates the requirement for multicast querier configuration on enterprise core switches",
-      "IGMPv3 converts multicast UDP streams into TCP sessions for guaranteed endpoint packet delivery",
-      "SSM forwards traffic from authorized source IPs, improving security and bandwidth"
+      "SSM works without any IGMP support on the switches",
+      "SSM sends the stream over TCP, so no packets are lost",
+      "SSM keeps the stream inside one Layer 2 network",
+      "SSM accepts a stream only from the source that is named"
     ],
     "answer": 3,
     "explanation": "Source-Specific Multicast (SSM, enabled by IGMPv3 in IPv4 and MLDv2 in IPv6) filters joins by both group address and specific source IP, preventing rogue or unauthorized multicast sources from flooding the group.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 359-363",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: It needs IGMPv3.",
+      "Not this one: Multicast uses UDP.",
+      "Not this one: SSM can be routed.",
+      "Correct: Source-Specific Multicast (SSM, enabled by IGMPv3 in IPv4 and MLDv2 in IPv6) filters joins by both group address and specific source IP, preventing rogue or unauthorized multicast sources from flooding the group."
+    ]
   },
   {
     "id": 228,
@@ -4928,15 +5349,21 @@
     "topic": "DisplayPort 2.0, USB4, and Thunderbolt 3/4 Type-C capabilities on lectern plates",
     "prompt": "How do DisplayPort 2.0 and Thunderbolt 4 over USB-C compare in bandwidth and data tunneling on lectern plates?",
     "choices": [
-      "DisplayPort carries 77.4 Gbps video; Thunderbolt 4 tunnels video, data, and power at 40 Gbps",
-      "USB-C physical interfaces provide 480 Mbps keyboard data without carrying high-definition digital video",
-      "Thunderbolt 4 transmits uncompressed 8K video over standard category copper runs up to one hundred meters",
-      "DisplayPort 2.0 requires balanced XLR termination and provides no mechanism for HDCP digital encryption"
+      "DisplayPort carries up to 77.4 Gbps of video; Thunderbolt carries video, data, and power at 40 Gbps",
+      "DisplayPort carries up to 40 Gbps of video, data, and power; Thunderbolt carries video at 77.4 Gbps",
+      "Both carry up to 40 Gbps, but only DisplayPort can work through a USB-C connector on a lectern plate",
+      "Both carry up to 77.4 Gbps, but only Thunderbolt works over category cable up to 100 m long"
     ],
     "answer": 0,
     "explanation": "DisplayPort 2.0 reaches up to 77.4 Gbps effective video rate (and runs over USB-C via DP Alt Mode), while Thunderbolt 3/4 and USB4 deliver 40 Gbps over short USB-C cables, tunneling DisplayPort, PCIe, USB, and high-wattage USB-PD power.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 263-266",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Correct: DisplayPort 2.0 reaches up to 77.4 Gbps effective video rate (and runs over USB-C via DP Alt Mode), while Thunderbolt 3/4 and USB4 deliver 40 Gbps over short USB-C cables, tunneling DisplayPort, PCIe, USB, and high-wattage USB-PD power.",
+      "Not this one: These are reversed.",
+      "Not this one: Both can use USB-C.",
+      "Not this one: Neither runs 100 m on category cable."
+    ]
   },
   {
     "id": 229,
@@ -4946,15 +5373,21 @@
     "topic": "Videowall color calibration, bezel planning, and viewing ergonomics",
     "prompt": "What optical and ergonomic factors must be specified for a multi-panel tiled videowall in an operations center?",
     "choices": [
-      "Deploying mixed panel production batches with high-gain ambient light rejecting optical projection coatings",
-      "Panel color calibration, bezel placement clear of telemetry, and proper viewing sightlines",
-      "Outdoor luminance ratings exceeding six thousand nits to overpower standard office fluorescent lighting",
-      "Independent unsynchronized frame rates and varying aspect ratios across adjacent display processor outputs"
+      "The highest brightness that is sold, and screens with high gain",
+      "Color matching, where the bezels fall, and sightlines",
+      "Panels from several batches, so that failures are spread out",
+      "A separate frame rate for each panel, set to suit its content"
     ],
     "answer": 1,
     "explanation": "Videowalls require strict inter-tile luminance and color-point matching, bezel/seam planning so text is not bisected, genlocked synchronization, and indoor luminance suited to the ambient room light (~350 cd/m² indoor vs. 6,500 cd/m² outdoor).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 5, pp. 114-118",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: An outdoor brightness level strains the eyes indoors. Gain applies to projection.",
+      "Correct: Videowalls require strict inter-tile luminance and color-point matching, bezel/seam planning so text is not bisected, genlocked synchronization, and indoor luminance suited to the ambient room light (~350 cd/m² indoor vs. 6,500 cd/m² outdoor).",
+      "Not this one: Mixed batches are harder to match in color.",
+      "Not this one: Panels must be synchronized, or motion tears."
+    ]
   },
   {
     "id": 230,
@@ -4972,7 +5405,13 @@
     "answer": 2,
     "explanation": "First solve for current: I = P ÷ V = 2 W ÷ 4 V = 0.5 A. Then apply Ohm's law: R = V ÷ I = 4 V ÷ 0.5 A = 8.0 Ω.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 2, pp. 21-25",
-    "chapter": 2
+    "chapter": 2,
+    "rationales": [
+      "Not this one: This is the current, 0.5 A, not the resistance.",
+      "Not this one: This divides 4 V by 2 W.",
+      "Correct: First solve for current: I = P ÷ V = 2 W ÷ 4 V = 0.5 A. Then apply Ohm's law: R = V ÷ I = 4 V ÷ 0.5 A = 8.0 Ω.",
+      "Not this one: This multiplies 4 by 4 by 2. The correct form is V² ÷ P."
+    ]
   },
   {
     "id": 231,
@@ -4982,15 +5421,21 @@
     "topic": "Four core components of a complete AV Design Package",
     "prompt": "Which four primary document groups constitute a complete AV design package for tendering and construction?",
     "choices": [
-      "Manufacturer sales brochures, verbal scope commitments, shipping manifests, and contractor field sketches",
-      "Equipment user manuals, structural calculation reports, bill of lading slips, and warranty documentation",
-      "Front-end specifications, coordination drawings, system drawings, and written specifications",
-      "Acoustical modeling files, contractor payment applications, daily field reports, and closeout punch lists"
+      "Program report, budget, schedule, and contract",
+      "User manuals, warranties, as-built drawings, and training plan",
+      "Front-end documents, two drawing sets, and specifications",
+      "Floor plans, elevations, sections, and reflected ceiling plans"
     ],
     "answer": 2,
     "explanation": "A complete AV design package comprises four coordinated parts: administrative front-end specifications, architectural/infrastructure drawings, AV system drawings, and detailed AV system specifications.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 3, pp. 50-53",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: These set up the project. They do not describe the design in full.",
+      "Not this one: These are closeout documents.",
+      "Correct: A complete AV design package comprises four coordinated parts: administrative front-end specifications, architectural/infrastructure drawings, AV system drawings, and detailed AV system specifications.",
+      "Not this one: These are all drawings. Specifications are missing."
+    ]
   },
   {
     "id": 232,
@@ -5000,15 +5445,21 @@
     "topic": "Bill of Materials (BOM) definition and completeness",
     "prompt": "In finalized project documentation, what is the role of the Bill of Materials (BOM)?",
     "choices": [
-      "A high-level executive summary describing operational workflow before architectural design begins",
-      "A reflected ceiling plan coordinating loudspeaker backboxes with HVAC supply and return diffusers",
-      "A formal risk register documenting stakeholder communication protocols and network firewall rules",
-      "An itemized list of all equipment, cabling, hardware, quantities, and costs required"
+      "A summary of the goals and the workflow of the client",
+      "A drawing that shows where each item is placed",
+      "A record of the risks and who must deal with them",
+      "A list of all equipment and materials, with quantities"
     ],
     "answer": 3,
     "explanation": "The Bill of Materials (BOM) is the complete itemized schedule of equipment, components, accessories, and associated costs required to construct the designed AV system.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Glossary & Chapter 3, pp. 50-52, 427",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: This is part of the program report.",
+      "Not this one: This is a plan or an elevation.",
+      "Not this one: This is a risk register.",
+      "Correct: The Bill of Materials (BOM) is the complete itemized schedule of equipment, components, accessories, and associated costs required to construct the designed AV system."
+    ]
   },
   {
     "id": 233,
@@ -5042,15 +5493,21 @@
     "topic": "Specifying every detail that affects outcome (contrast, placement, labeling, cable color)",
     "prompt": "Why must final specifications explicitly state details like display contrast, speaker aiming, engraving, and cable color coding?",
     "choices": [
-      "Trade contractors install premium hardware configurations whenever specifications lack detail",
-      "Unstated details invite field improvisation that can compromise system performance",
-      "Cable jacket color coding dictates digital video transmission bandwidth and pixel bit depth",
-      "Custom wall-plate engraving is regulated by municipal building codes under structural safety limits"
+      "Contractors use better products when the details are left out",
+      "Anything left out will be decided by someone in the field",
+      "Details in the specification remove the need for site visits",
+      "Building codes require each of these details to be written"
     ],
     "answer": 1,
     "explanation": "Specifications are the shared blueprint for all trades and the integrator ('don't assume anything'); omitting details like contrast targets, speaker placement, plate labels, or cable colors invites field improvisation that undermines user experience.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 7, pp. 151-155",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: They are more likely to choose the cheapest option.",
+      "Correct: Specifications are the shared blueprint for all trades and the integrator ('don't assume anything'); omitting details like contrast targets, speaker placement, plate labels, or cable colors invites field improvisation that undermines user experience.",
+      "Not this one: Visits are still needed to see how the work is done.",
+      "Not this one: Codes do not cover engraving or cable colors."
+    ]
   },
   {
     "id": 235,
@@ -5060,15 +5517,21 @@
     "topic": "Risk Register fields and four risk response strategies in final security docs",
     "prompt": "Which four risk response strategies are used in a security Risk Register, and what must every Mitigate entry include?",
     "choices": [
-      "Ignore, Conceal, Defer, Escalate; each requires vendor contact information and equipment list",
-      "Identify, Classify, Isolate, Resolve; each requires insurance documentation and budget approval",
-      "Avoid, Accept, Transfer, Mitigate; each requires an action, contingency, owner, and date",
-      "Filter, Compress, Equalize, Terminate; each requires port numbers and network topology diagrams"
+      "Avoid, accept, transfer, ignore; an action, budget, owner, and date",
+      "Identify, assess, rank, monitor; an action, contingency, owner, and date",
+      "Avoid, accept, transfer, mitigate; an action, contingency, owner, and date",
+      "Avoid, accept, transfer, mitigate; a vendor, price, model, and serial number"
     ],
     "answer": 2,
     "explanation": "Risk Register responses are Avoid (avert the activity), Accept (tolerate low probability/impact), Transfer (insurance, maintenance contract, or cloud), and Mitigate (change design/config); every mitigation requires an action, contingency, responsible owner, and due date.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 377-385",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Not this one: Ignoring a risk is not a response.",
+      "Not this one: These are steps for managing risk, not responses to it.",
+      "Correct: Risk Register responses are Avoid (avert the activity), Accept (tolerate low probability/impact), Transfer (insurance, maintenance contract, or cloud), and Mitigate (change design/config); every mitigation requires an action, contingency, responsible owner, and due date.",
+      "Not this one: The responses are right, but the entry must say what will be done."
+    ]
   },
   {
     "id": 236,
@@ -5078,15 +5541,21 @@
     "topic": "Disabling unused network services and replacing clear-text admin protocols in specs",
     "prompt": "What cybersecurity hardening rules must be written into finalized AV specifications for device credentials and management protocols?",
     "choices": [
-      "Retain factory default administrator credentials so technical support personnel access hardware quickly",
-      "Mandate unencrypted HTTP and Telnet protocols across all VLANs to simplify Wireshark packet capture",
-      "Assign a single shared administrative account across all networked control processors and DSP frames",
-      "Change default passwords, disable unused services, and mandate SSH/HTTPS management"
+      "Keep the default passwords, and record them in the manual",
+      "Allow Telnet and HTTP, but only for the service staff",
+      "Use one shared administrator account for all AV devices",
+      "Change default passwords, and manage by SSH or HTTPS"
     ],
     "answer": 3,
     "explanation": "Final security specifications must require changing all default passwords, handing over a secure credential schedule, disabling unused network services, enforcing encrypted HTTPS/SSH management, and avoiding shared admin accounts.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18, pp. 379-384",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Not this one: Default passwords are public.",
+      "Not this one: Anyone on the network could read the passwords.",
+      "Not this one: Nobody could tell who made a change.",
+      "Correct: Final security specifications must require changing all default passwords, handing over a secure credential schedule, disabling unused network services, enforcing encrypted HTTPS/SSH management, and avoiding shared admin accounts."
+    ]
   },
   {
     "id": 237,
@@ -5096,15 +5565,21 @@
     "topic": "Streaming Service Level Agreement (SLA) latency and quality documentation",
     "prompt": "Why must expected end-to-end latency and traffic-shaping delays be documented in a streaming Service Level Agreement (SLA)?",
     "choices": [
-      "Encoding and buffering add delay; documenting limits establishes agreed expectations",
-      "IP streaming endpoints operate with zero latency regardless of encoding profiles or network switches",
-      "Videoconferencing codecs require at least five seconds of latency to preserve lip-sync synchronization",
-      "Service Level Agreements are structural construction documents defining anchor bolt shear strength"
+      "Encoding and buffering add delay, so the limit must be agreed in advance",
+      "Delay stops the network from carrying multicast, so it must be zero",
+      "Delay is set by the display maker, so the client must approve the model",
+      "Delay is fixed by law for streaming, so the limit must be stated"
     ],
     "answer": 0,
     "explanation": "Complex compression, encryption, and traffic shaping buffers introduce delay; recording latency limits (~30 ms immediate, ~200 ms conferencing, ~1 s one-way stream) and quality expectations in the SLA prevents post-install disputes.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 348-356",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Correct: Complex compression, encryption, and traffic shaping buffers introduce delay; recording latency limits (~30 ms immediate, ~200 ms conferencing, ~1 s one-way stream) and quality expectations in the SLA prevents post-install disputes.",
+      "Not this one: Some delay is always present, and multicast tolerates it.",
+      "Not this one: Most of it comes from encoding and the network.",
+      "Not this one: No law sets it. It is a matter of agreement."
+    ]
   },
   {
     "id": 238,
@@ -5114,15 +5589,21 @@
     "topic": "Constant Bit Rate (CBR) vs Variable Bit Rate (VBR) specification in streaming docs",
     "prompt": "When should an AV designer specify Constant Bit Rate (CBR) versus Variable Bit Rate (VBR) in streaming documentation?",
     "choices": [
-      "VBR for constrained WAN circuits with fixed bandwidth limits; CBR for archival storage servers",
-      "CBR for predictable bandwidth on constrained networks; VBR for higher visual quality",
-      "CBR for high-motion sports broadcasts; VBR for simple static slide presentations with zero motion",
-      "VBR for legacy analog composite video distribution; CBR for high-speed fiber-optic network fabrics"
+      "VBR for links with a fixed limit, and CBR for the best quality",
+      "CBR for links with a fixed limit, and VBR for better quality",
+      "CBR for stored files only, and VBR for live streams only",
+      "VBR for audio only, and CBR for video only"
     ],
     "answer": 1,
     "explanation": "Constant Bit Rate (CBR) produces predictable throughput and file sizes for constrained networks, whereas Variable Bit Rate (VBR) dynamically allocates more bits to complex frames for higher visual quality.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 12, pp. 251-253",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: These are reversed.",
+      "Correct: Constant Bit Rate (CBR) produces predictable throughput and file sizes for constrained networks, whereas Variable Bit Rate (VBR) dynamically allocates more bits to complex frames for higher visual quality.",
+      "Not this one: Both can be used for live and stored video.",
+      "Not this one: Both can be used with audio or video."
+    ]
   },
   {
     "id": 239,
@@ -5132,15 +5613,21 @@
     "topic": "Codec vs container file structure distinction in digital media specs",
     "prompt": "In digital media specifications, what is the distinction between a container format and a codec?",
     "choices": [
-      "A container is a physical rack enclosure; a codec is a digital power sequencing controller",
-      "A container establishes network IP addressing; a codec controls display refresh rate timing",
-      "A container packages streams and metadata; a codec compresses and decompresses the media",
-      "A container determines video frame rate; a codec defines the physical connector pinout layout"
+      "A container compresses the media, and a codec packages the result",
+      "A container is for audio, and a codec is for video",
+      "A container packages the streams, and a codec compresses them",
+      "A container is for storage, and a codec is for live streaming"
     ],
     "answer": 2,
     "explanation": "The container defines how data streams and metadata are packaged in a file or transport, while the codec compresses/decompresses the media payload; an endpoint can open a container and still fail if it lacks the inner codec.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 12, pp. 250-253",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: These are reversed.",
+      "Not this one: Both are used with audio and video.",
+      "Correct: The container defines how data streams and metadata are packaged in a file or transport, while the codec compresses/decompresses the media payload; an endpoint can open a container and still fail if it lacks the inner codec.",
+      "Not this one: Both are used for storage and streaming."
+    ]
   },
   {
     "id": 240,
@@ -5150,15 +5637,21 @@
     "topic": "Lossless vs lossy compression specification by content criticality",
     "prompt": "How should an AV designer assign lossless versus lossy compression based on content requirements?",
     "choices": [
-      "Lossy compression for financial spreadsheets and medical diagnostic radiology workstations",
-      "Lossless compression for low-bandwidth mobile streaming over cellular data connections",
-      "Lossy compression for master audio recording archives requiring exact waveform reproduction",
-      "Lossless for bit-accurate data and diagnostic imaging; lossy for general streaming"
+      "Lossy for medical images, and lossless for web video",
+      "Lossy for all content, because nobody can see the loss",
+      "Lossless for all content, because storage is cheap",
+      "Lossless for medical images, and lossy for streaming"
     ],
     "answer": 3,
     "explanation": "Lossless compression (e.g., FLAC, PNG, ZIP) restores every bit exactly and is mandatory when data accuracy is critical; lossy compression (e.g., H.264, MP3) achieves much higher compression ratios for general media by discarding perceptually masked detail.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 12, pp. 249-252",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: These are reversed.",
+      "Not this one: Data and medical images must be exact.",
+      "Not this one: General streaming would need too much bandwidth.",
+      "Correct: Lossless compression (e.g., FLAC, PNG, ZIP) restores every bit exactly and is mandatory when data accuracy is critical; lossy compression (e.g., H.264, MP3) achieves much higher compression ratios for general media by discarding perceptually masked detail."
+    ]
   },
   {
     "id": 241,
@@ -5168,15 +5661,21 @@
     "topic": "Total AV program stream bit-rate summation (video + multi-track audio + overhead)",
     "prompt": "Why must digital transport capacity be sized for total stream bit rate rather than video bit rate alone?",
     "choices": [
-      "Auxiliary audio channels and subtitle data subtract bandwidth from the primary video stream",
-      "Total bit rate includes video, all audio tracks, and metadata overhead",
-      "Multichannel uncompressed audio requires significantly more network capacity than uncompressed 4K video",
-      "Control telemetry and timecode data travel over dedicated building ground conductors without bandwidth consumption"
+      "The audio is always larger than the video in a program",
+      "The stream also carries audio, metadata, and overhead",
+      "The video bit rate drops when audio is added to it",
+      "The network adds a second copy of the video for safety"
     ],
     "answer": 1,
     "explanation": "Program transport must be sized for the sum of Video Bit Rate + all concurrent Audio Streams (surround, multilingual, descriptive) + Overhead/Control/Timecode/Metadata; if the sum exceeds capacity, sampling or subsampling must be adjusted.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 12, pp. 248-250",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: Video is usually far larger.",
+      "Correct: Program transport must be sized for the sum of Video Bit Rate + all concurrent Audio Streams (surround, multilingual, descriptive) + Overhead/Control/Timecode/Metadata; if the sum exceeds capacity, sampling or subsampling must be adjusted.",
+      "Not this one: The streams add up.",
+      "Not this one: This is done only with a redundant design."
+    ]
   },
   {
     "id": 242,
@@ -5186,15 +5685,21 @@
     "topic": "Decibel power (10 log) vs voltage/distance (20 log) formulas in design docs",
     "prompt": "When calculating decibel changes, when is the 10 log formula used versus the 20 log formula?",
     "choices": [
-      "20 log for amplifier electrical wattage; 10 log for acoustic sound pressure level measurements",
-      "10 log for physical throw distance calculations; 20 log for radio frequency transmission power",
-      "10 log for power quantities (watts); 20 log for voltage, distance, and SPL",
-      "20 log for constant-voltage speaker taps; 10 log for analog line-level signal voltages"
+      "20 log for power; 10 log for voltage, distance, and SPL",
+      "10 log for all analog signals; 20 log for all digital signals",
+      "10 log for power; 20 log for voltage, distance, and SPL",
+      "10 log for a gain in level; 20 log for a loss in level"
     ],
     "answer": 2,
     "explanation": "Because electrical power is proportional to voltage squared (P = V²/R), power comparisons use 10 × log10(P1/P2) while voltage, current, SPL, and distance comparisons use 20 × log10.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6 & Appendix A, pp. 120-125, 412-413",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: These are reversed.",
+      "Not this one: The type of quantity decides, not analog or digital.",
+      "Correct: Because electrical power is proportional to voltage squared (P = V²/R), power comparisons use 10 × log10(P1/P2) while voltage, current, SPL, and distance comparisons use 20 × log10.",
+      "Not this one: A loss uses the same formula and gives a negative result."
+    ]
   },
   {
     "id": 243,
@@ -5204,15 +5709,21 @@
     "topic": "Pro audio line level (+4 dBu / 1.23 V vs 0 dBu / 0.775 V) vs consumer (−10 dBV / 0.316 V)",
     "prompt": "In audio interconnect schedules, what voltage references define 0 dBu, +4 dBu professional line level, and -10 dBV consumer line level?",
     "choices": [
-      "0 dBu is 0.775 V, +4 dBu is 1.23 V, and -10 dBV is 0.316 V RMS",
-      "0 dBu equals 1.00 V RMS, +4 dBu equals 4.00 V RMS, and -10 dBV equals 0.100 V RMS",
-      "0 dBu equals 0.316 V RMS, +4 dBu equals 0.775 V RMS, and -10 dBV equals 1.23 V RMS",
-      "0 dBu equals 2.00 V RMS, +4 dBu equals 10.0 V RMS, and -10 dBV equals 0.050 V RMS"
+      "0 dBu is 0.775 V, +4 dBu is 1.23 V, and -10 dBV is 0.316 V",
+      "0 dBu is 1.00 V, +4 dBu is 1.58 V, and -10 dBV is 0.316 V",
+      "0 dBu is 0.316 V, +4 dBu is 0.775 V, and -10 dBV is 1.23 V",
+      "0 dBu is 0.775 V, +4 dBu is 4.00 V, and -10 dBV is 0.100 V"
     ],
     "answer": 0,
     "explanation": "dBu is referenced to 0.775 V (so +4 dBu ≈ 1.23 V pro line level), whereas dBV is referenced to 1.0 V (so −10 dBV ≈ 0.316 V consumer line level) - a level difference of nearly 12 dB that requires proper gain/interfacing.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6 & Chapter 14, pp. 122-124, 281-285",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Correct: dBu is referenced to 0.775 V (so +4 dBu ≈ 1.23 V pro line level), whereas dBV is referenced to 1.0 V (so −10 dBV ≈ 0.316 V consumer line level) - a level difference of nearly 12 dB that requires proper gain/interfacing.",
+      "Not this one: 0 dBV is 1.00 V. The dBu reference is 0.775 V.",
+      "Not this one: The right numbers are in the wrong places.",
+      "Not this one: Only the first is right. Decibels are not added volts."
+    ]
   },
   {
     "id": 244,
@@ -5222,15 +5733,21 @@
     "topic": "Noise gate starting settings and avoiding 'gating' clipped syllables",
     "prompt": "What are recommended starting settings for a vocal noise gate, and what occurs if the threshold is set too high?",
     "choices": [
-      "Slow attack (~500 ms), 2-second release; an excessive threshold induces acoustic feedback in ceiling speakers",
-      "Fast attack (~1 ms), ~50 ms release; an excessive threshold clips opening syllables",
-      "Instantaneous attack, 10-second release; an excessive threshold doubles background HVAC noise levels in the room",
-      "Variable attack (~50 ms), zero release; an excessive threshold causes continuous high-frequency digital clipping"
+      "500 ms attack, 2 s release; it causes feedback",
+      "1 ms attack, 50 ms release; it cuts off the start of words",
+      "1 ms attack, 50 ms release; it lets more background noise in",
+      "50 ms attack, no release; it makes the signal clip"
     ],
     "answer": 1,
     "explanation": "A noise gate uses a fast ~1 ms attack and ~50 ms release to mute background noise during pauses; setting the threshold too high cuts off soft consonants and beginnings of words ('gating').",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 287-289",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: A slow attack misses the first word, and a high threshold mutes sound.",
+      "Correct: A noise gate uses a fast ~1 ms attack and ~50 ms release to mute background noise during pauses; setting the threshold too high cuts off soft consonants and beginnings of words ('gating').",
+      "Not this one: The settings are right, but this is what a low threshold does.",
+      "Not this one: A gate reduces the level, so it cannot cause clipping."
+    ]
   },
   {
     "id": 245,
@@ -5240,15 +5757,21 @@
     "topic": "Mix-minus audio matrix routing specification for conferencing",
     "prompt": "In a teleconferencing and voice-lift DSP matrix, what is the primary function of a mix-minus bus?",
     "choices": [
-      "It sums left and right stereo audio channels into a mono signal for constant-voltage ceiling distribution",
-      "It lowers the overall output signal level by exactly 10 dB when multiple open microphones are active",
-      "It provides program audio minus the local talker's microphone, preventing feedback and echo",
-      "It routes acoustic echo cancellation reference signals to recorded auxiliary media playback channels"
+      "It adds the left and right channels to make one mono signal",
+      "It lowers the level when several microphones are open",
+      "It sends each zone everything except its own talker",
+      "It removes background noise from each of the microphones"
     ],
     "answer": 2,
     "explanation": "A mix-minus feed sends a complete program/conference mix minus the recipient's own microphone (or local zone mics), preventing echo in remote conferencing and raising stability margin in distributed voice-lift.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Glossary & Chapter 14, pp. 290-292, 431",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: This is a mono sum.",
+      "Not this one: This is NOM attenuation in an automatic mixer.",
+      "Correct: A mix-minus feed sends a complete program/conference mix minus the recipient's own microphone (or local zone mics), preventing echo in remote conferencing and raising stability margin in distributed voice-lift.",
+      "Not this one: This is noise suppression."
+    ]
   },
   {
     "id": 246,
@@ -5282,15 +5805,21 @@
     "topic": "RSVP (Resource Reservation Protocol) host-initiated reservation with DiffServ",
     "prompt": "How does Resource Reservation Protocol (RSVP) operate when provisioning guaranteed network bandwidth for mission-critical video streams?",
     "choices": [
-      "The receiving host initiates periodic reservations supported across every router hop",
-      "Core network routers initiate permanent static bandwidth reservations without host participation",
-      "Edge Ethernet switches automatically double trunk port link capacity when multicast buffers fill",
-      "Transmitting encoders request Layer 2 MAC address reservations directly from destination displays"
+      "The receiver asks for the bandwidth, and every router must support it",
+      "The sender takes the bandwidth, and only the first router must agree",
+      "The switch gives the bandwidth, and no router needs to be involved",
+      "The network manager sets it once, and it stays until it is removed"
     ],
     "answer": 0,
     "explanation": "RSVP requests and periodically renews bandwidth reservations from the receiving host back along the path; every router hop must support RSVP, and it is typically paired with DiffServ traffic classes.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 17, pp. 352-355",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Correct: RSVP requests and periodically renews bandwidth reservations from the receiving host back along the path; every router hop must support RSVP, and it is typically paired with DiffServ traffic classes.",
+      "Not this one: The request comes from the receiver, and every hop takes part.",
+      "Not this one: RSVP works across routers.",
+      "Not this one: Reservations are renewed regularly, or they expire."
+    ]
   },
   {
     "id": 248,
@@ -5300,15 +5829,21 @@
     "topic": "AVIXA RP-C303.01:2018 Recommended Practices for Security in Networked AV",
     "prompt": "Which AVIXA publication provides the framework for risk identification, assessment, mitigation, and controls in networked AV systems?",
     "choices": [
-      "ANSI/AVIXA F502.01:2018 (Rack Building for Audiovisual Systems and Thermal Management)",
-      "AVIXA RP-C303.01:2018 (Recommended Practices for Security in Networked Audiovisual Systems)",
-      "ANSI/AVIXA V201.01:2021 (Image System Contrast Ratio in Projected Environments)",
-      "ANSI/AVIXA A102.01:2017 (Audio Coverage Uniformity in Listener Areas Across Venues)"
+      "S601.01, Audiovisual Systems Energy Management",
+      "RP-C303.01, Security in Networked Audiovisual Systems",
+      "TR-111, Unified Automation for Buildings",
+      "D401.01, Documentation Requirements for Audiovisual Systems"
     ],
     "answer": 1,
     "explanation": "AVIXA RP-C303.01:2018 details recommended security practices for networked audiovisual systems, guiding risk recognition, assessment, mitigation planning, and control deployment.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 18 & Appendix B, pp. 370-372, 418",
-    "chapter": 18
+    "chapter": 18,
+    "rationales": [
+      "Not this one: This covers energy use.",
+      "Correct: AVIXA RP-C303.01:2018 details recommended security practices for networked audiovisual systems, guiding risk recognition, assessment, mitigation planning, and control deployment.",
+      "Not this one: This covers links with building systems.",
+      "Not this one: This covers project documents."
+    ]
   },
   {
     "id": 249,
@@ -5321,12 +5856,18 @@
       "1.24 Gbps",
       "2.99 Gbps",
       "3.73 Gbps",
-      "11.20 Gbps"
+      "4.67 Gbps"
     ],
     "answer": 2,
     "explanation": "R = 1920 × 1080 × 8 × 1.25 × 60 × 3 = 3,732,480,000 bps ≈ 3.73 Gbps (where 1.25 accounts for 8b/10b encoding overhead across 3 RGB channels).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13 & Appendix A, pp. 258-262, 413",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: This leaves out the 3 color channels.",
+      "Not this one: This leaves out the 1.25 factor for 8b/10b encoding.",
+      "Correct: R = 1920 × 1080 × 8 × 1.25 × 60 × 3 = 3,732,480,000 bps ≈ 3.73 Gbps (where 1.25 accounts for 8b/10b encoding overhead across 3 RGB channels).",
+      "Not this one: This uses 10 bits for each color instead of 8."
+    ]
   },
   {
     "id": 250,
@@ -5336,15 +5877,21 @@
     "topic": "NAT and PAT (NAPT / masquerading) documentation for external AV access",
     "prompt": "What roles do Network Address Translation (NAT) and Port Address Translation (PAT) play at an enterprise gateway?",
     "choices": [
-      "NAT converts Layer 2 Ethernet MAC addresses into routable Layer 3 IPv4 network broadcast packets",
-      "PAT assigns every internal AV appliance a static routable public IPv4 address without firewalling",
-      "NAT rewrites private addresses; PAT shares one public IP across internal devices using ports",
-      "NAT encrypts uncompressed video payloads; PAT establishes Layer 4 TCP handshakes with endpoints"
+      "NAT assigns addresses to devices, and PAT gives each one a name",
+      "NAT encrypts the traffic, and PAT checks each of the packets",
+      "NAT translates addresses, and PAT lets many share one",
+      "NAT divides the network into VLANs, and PAT routes between them"
     ],
     "answer": 2,
     "explanation": "NAT translates private RFC 1918 addresses to global IP addresses at the gateway router, and PAT (NAPT/masquerading) shares one public IP across many internal devices while hiding internal hosts from unsolicited inbound connections.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16, pp. 331-334",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: DHCP assigns addresses, and DNS handles names.",
+      "Not this one: Neither one encrypts traffic.",
+      "Correct: NAT translates private RFC 1918 addresses to global IP addresses at the gateway router, and PAT (NAPT/masquerading) shares one public IP across many internal devices while hiding internal hosts from unsolicited inbound connections.",
+      "Not this one: Switches create VLANs, and routers connect them."
+    ]
   },
   {
     "id": 251,
@@ -5354,15 +5901,21 @@
     "topic": "AVIXA A102.01, A103.01, and A104.01 audio performance standards in specs",
     "prompt": "How do AVIXA standards A102.01, A103.01, and A104.01 differ in audio verification focus?",
     "choices": [
-      "A102.01 verifies rack ventilation, A103.01 conduit fill, and A104.01 structural anchor load",
-      "A102.01 measures ambient noise, A103.01 speaker impedance, and A104.01 microphone sensitivity",
-      "A102.01 verifies total harmonic distortion, A103.01 latency, and A104.01 acoustic reverberation",
-      "A102.01 verifies coverage uniformity, A103.01 spectral balance, and A104.01 dynamic range"
+      "A102.01 covers spectral balance, A103.01 dynamic range, and A104.01 coverage",
+      "A102.01 covers coverage, A103.01 dynamic range, and A104.01 spectral balance",
+      "A102.01 covers dynamic range, A103.01 coverage, and A104.01 spectral balance",
+      "A102.01 covers coverage, A103.01 spectral balance, and A104.01 dynamic range"
     ],
     "answer": 3,
     "explanation": "AVIXA's audio verification trio covers spatial coverage uniformity of early-arriving sound (A102.01), uniform spectral frequency response across the listening area (A103.01), and signal-to-noise dynamic range (A104.01).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, Chapter 14, & Appendix B, pp. 131, 294, 417-419",
-    "chapter": 21
+    "chapter": 21,
+    "rationales": [
+      "Not this one: The right topics are in the wrong places.",
+      "Not this one: The last two are swapped.",
+      "Not this one: The right topics are in the wrong places.",
+      "Correct: AVIXA's audio verification trio covers spatial coverage uniformity of early-arriving sound (A102.01), uniform spectral frequency response across the listening area (A103.01), and signal-to-noise dynamic range (A104.01)."
+    ]
   },
   {
     "id": 252,
@@ -5372,15 +5925,21 @@
     "topic": "IES TM-30-20 / CIE 224:2017 color fidelity index (Rf) in lighting specs",
     "prompt": "Which modern color-rendering metric uses 99 color evaluation samples to specify broadcast and videoconference lighting quality?",
     "choices": [
-      "IES TM-30-20 / CIE 224:2017 Fidelity Index (Rf)",
-      "ANSI/ASA S12.60 Reverberation Index (RT60)",
-      "IEEE 802.1BA Audio Video Bridging Metric (AVB)",
-      "SMPTE ST 2110-20 Uncompressed Video Index (UVI)"
+      "TM-30 Fidelity Index (Rf)",
+      "Color Rendering Index (Ra)",
+      "Correlated color temperature (CCT)",
+      "Light Reflectance Value (LRV)"
     ],
     "answer": 0,
     "explanation": "IES TM-30-20 (and CIE 224:2017) defines the Fidelity Index (Rf) across 99 reference color samples, overcoming limitations of the older 8-sample CRI (Ra) metric in LED-lit camera spaces.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 8, pp. 166-169",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Correct: IES TM-30-20 (and CIE 224:2017) defines the Fidelity Index (Rf) across 99 reference color samples, overcoming limitations of the older 8-sample CRI (Ra) metric in LED-lit camera spaces.",
+      "Not this one: The older CRI uses 8 samples for Ra.",
+      "Not this one: CCT describes how warm or cool white light looks.",
+      "Not this one: LRV describes how much light a surface reflects."
+    ]
   },
   {
     "id": 253,
@@ -5390,15 +5949,21 @@
     "topic": "Whiteboard reflectance specification (40-60% gray) in camera rooms",
     "prompt": "Why should a designer specify a 40% to 60% reflectance gray markerboard rather than glossy white behind a presenter?",
     "choices": [
-      "Camera autofocus mechanisms cannot acquire focal lock on matte gray surfaces beyond two meters",
-      "Glossy white creates glare and underexposes the presenter's face via camera auto-iris",
-      "Glossy white boards increase high-frequency acoustic reflections that destabilize echo cancellation",
-      "Matte gray markerboards reflect sufficient light to function effectively as front-projection screens"
+      "The camera cannot focus on a white surface behind a person",
+      "A white board causes glare and makes the face look dark",
+      "A white board echoes more, which upsets the echo canceler",
+      "A gray board can also be used as a front-projection screen"
     ],
     "answer": 1,
     "explanation": "In camera-captured rooms, a standard bright glossy whiteboard creates glare and drives auto-iris down; specifying a 40% to 60% reflectance gray board keeps subject-to-background contrast within camera tolerance (and whiteboards should never double as projection screens).",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 4 & Chapter 8, pp. 86, 173-175",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Not this one: Cameras can focus on white.",
+      "Correct: In camera-captured rooms, a standard bright glossy whiteboard creates glare and drives auto-iris down; specifying a 40% to 60% reflectance gray board keeps subject-to-background contrast within camera tolerance (and whiteboards should never double as projection screens).",
+      "Not this one: Color does not change the acoustics.",
+      "Not this one: A markerboard should not be used as a screen."
+    ]
   },
   {
     "id": 254,
@@ -5408,15 +5973,21 @@
     "topic": "Network Access Control (NAC) posture and port security documentation",
     "prompt": "In enterprise AV security documentation, how does Network Access Control (NAC) regulate devices connecting to the network?",
     "choices": [
-      "NAC automatically assigns static public IPv4 addresses to all discovered hardware endpoints",
-      "NAC strips transport encryption headers to permit deep packet inspection by edge switches",
-      "NAC grants access based on device identity, compliance posture, and connection method",
-      "NAC converts incoming TCP control streams into analog relay contact closures for lighting"
+      "It gives each new device a public IP address and a name",
+      "It copies the traffic so that a manager can inspect it",
+      "It checks who and what is connecting before giving access",
+      "It limits the bandwidth that each device can use at once"
     ],
     "answer": 2,
     "explanation": "Network Access Control (NAC) enforces policy at the network edge by checking who/what is connecting, the device's security compliance posture, and whether it enters via wired port, wireless, or VPN.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 16 & Chapter 18, pp. 336-339, 376-380",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: This is not access control.",
+      "Not this one: This is port mirroring.",
+      "Correct: Network Access Control (NAC) enforces policy at the network edge by checking who/what is connecting, the device's security compliance posture, and whether it enters via wired port, wireless, or VPN.",
+      "Not this one: This is traffic policing."
+    ]
   },
   {
     "id": 255,
@@ -5426,15 +5997,21 @@
     "topic": "Documenting HDMI InfoFrames and EIA/CEA-861-B compliance",
     "prompt": "Under EIA/CEA-861-B, what role do HDMI InfoFrames play during active digital video transmission?",
     "choices": [
-      "They provide bidirectional 100-watt power delivery over Category 6 infrastructure cabling",
-      "They execute high-bandwidth HDCP key revocation checks during vertical blanking intervals",
-      "They negotiate physical TMDS clock lane termination impedance between transmitter and display",
-      "They carry frame metadata summarizing colorimetry, aspect ratio, and audio formatting"
+      "They carry power to active cables and small devices",
+      "They carry the list of formats that the display supports",
+      "They carry the keys that are used to protect the content",
+      "They tell the display the color and audio format"
     ],
     "answer": 3,
     "explanation": "Under EIA/CEA-861-B, HDMI uses InfoFrames - compact metadata packets transmitted during blanking intervals - to inform the sink of frame-by-frame audio, color space, HDR, and format attributes.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13, pp. 262-265",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: The +5 V line does this.",
+      "Not this one: This is EDID, which goes from the display to the source.",
+      "Not this one: This is HDCP.",
+      "Correct: Under EIA/CEA-861-B, HDMI uses InfoFrames - compact metadata packets transmitted during blanking intervals - to inform the sink of frame-by-frame audio, color space, HDR, and format attributes."
+    ]
   },
   {
     "id": 256,
@@ -5444,15 +6021,21 @@
     "topic": "Noise-suppression DSP starting attenuation values (9 dB fan, 12 dB room)",
     "prompt": "What starting attenuation values are recommended for stationary DSP noise suppression on projector fan noise versus ambient room noise?",
     "choices": [
-      "~9 dB for fan noise, and ~12 dB for ambient room noise",
-      "~3 dB for fan noise, and ~6 dB for ambient room noise to avoid artifacts",
-      "~20 dB for fan noise, and ~30 dB for ambient room noise across speech bands",
-      "~1 dB for fan noise, and ~24 dB for ambient room noise under full load"
+      "9 dB for fan noise, and 12 dB for room noise",
+      "3 dB for fan noise, and 6 dB for room noise",
+      "20 dB for fan noise, and 30 dB for room noise",
+      "12 dB for fan noise, and 9 dB for room noise"
     ],
     "answer": 0,
     "explanation": "Chapter 14 recommends starting stationary noise-suppression processors at ~9 dB for moderate computer/projector fan noise and ~12 dB for heavier ambient room noise to avoid robotic speech artifacts.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 14, pp. 288-290",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Correct: Chapter 14 recommends starting stationary noise-suppression processors at ~9 dB for moderate computer/projector fan noise and ~12 dB for heavier ambient room noise to avoid robotic speech artifacts.",
+      "Not this one: This is too little to make a clear difference.",
+      "Not this one: This much makes voices sound robotic.",
+      "Not this one: These are reversed."
+    ]
   },
   {
     "id": 257,
@@ -5462,15 +6045,21 @@
     "topic": "Gated sharing vs gain sharing automatic microphone mixer specification",
     "prompt": "How does a gain-sharing automatic microphone mixer differ operationally from a gated-sharing automatic mixer?",
     "choices": [
-      "Gain sharing opens all microphones to maximum gain simultaneously regardless of talker voice levels",
-      "Gain sharing proportions gain smoothly; gated sharing switches channels at thresholds",
-      "Gated sharing maintains constant ambient room noise by attenuating unused channels by three decibels",
-      "Gain sharing applies downward expansion to line-level program inputs rather than microphone preamps"
+      "Gain sharing opens every channel fully, and gating mutes them all",
+      "Gain sharing adjusts channels smoothly, and gating turns them on or off",
+      "Gain sharing turns channels on or off, and gating adjusts them smoothly",
+      "Gain sharing is for music, and gating is for speech in a small room"
     ],
     "answer": 1,
     "explanation": "Gated automixers open and close channels at a threshold (risking clipped first syllables and background noise pumping), while gain-sharing automixers dynamically distribute a fixed total gain budget across all inputs for seamless operation.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 6, pp. 146-149",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: Gain sharing keeps the total gain constant.",
+      "Correct: Gated automixers open and close channels at a threshold (risking clipped first syllables and background noise pumping), while gain-sharing automixers dynamically distribute a fixed total gain budget across all inputs for seamless operation.",
+      "Not this one: These are reversed.",
+      "Not this one: Both are for speech."
+    ]
   },
   {
     "id": 258,
@@ -5480,15 +6069,21 @@
     "topic": "Computer Video Signal and Minimum System Bandwidth Calculation",
     "prompt": "A computer source outputs 1920 × 1080 resolution at a 60 Hz refresh rate. Using HF = ((Hpix × Vpix × fv) ÷ 2) × 3 and SF = HF × 2, what is the Minimum Video System Bandwidth (SF)?",
     "choices": [
-      "62.2 MHz",
       "124.4 MHz",
       "186.6 MHz",
+      "248.8 MHz",
       "373.2 MHz"
     ],
     "answer": 3,
     "explanation": "Highest signal frequency HF = ((1920 × 1080 × 60) ÷ 2) × 3 = 186,624,000 Hz (186.6 MHz). Minimum Video System Bandwidth SF = HF × 2 = 373.2 MHz.",
     "source": "Official CTS-D Exam Guide, 2nd ed., Chapter 13 & Appendix A, pp. 257-260, 413",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: This is pixels × refresh rate, with no other factors.",
+      "Not this one: This is HF. It still has to be doubled.",
+      "Not this one: This leaves out the 3 and doubles twice.",
+      "Correct: Highest signal frequency HF = ((1920 × 1080 × 60) ÷ 2) × 3 = 186,624,000 Hz (186.6 MHz). Minimum Video System Bandwidth SF = HF × 2 = 373.2 MHz."
+    ]
   },
   {
     "id": 259,
