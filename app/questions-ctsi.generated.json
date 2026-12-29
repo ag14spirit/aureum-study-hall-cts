@@ -5659,17 +5659,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Site Cleanup and Photographing Finished Room Before Client Walkthrough",
-    "prompt": "Before inviting the client for the closeout walkthrough and performance sign-off, what site preparation must the crew complete?",
+    "prompt": "What must the crew do before inviting the client to the closeout walkthrough?",
     "choices": [
-      "Clean floors, dress cables, remove protective films, restore furniture, and photograph the room",
-      "Leave protective bezel wraps intact, pack test instruments, and store spare cables in equipment racks",
-      "Power down main electrical breakers, lock rack doors, and place warning tags on control interfaces",
-      "Stage empty shipping cartons along perimeter walls to demonstrate new hardware installation to the client"
+      "Clean the room, remove films, and photograph the work",
+      "Leave the protective film on so that the client can remove it",
+      "Lock the racks and turn off the power to protect the system",
+      "Stack the empty cartons so that the client can count the items"
     ],
     "answer": 0,
     "explanation": "A clean, finished site is an essential closeout deliverable; vacuuming, wiping down gear, restoring furniture, and photographing the completed installation must happen before the client walkthrough.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 379-381",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: A clean, finished site is an essential closeout deliverable; vacuuming, wiping down gear, restoring furniture, and photographing the completed installation must happen before the client walkthrough.",
+      "Not this one: The site must be finished and clean when the client arrives.",
+      "Not this one: The system must be ready to demonstrate.",
+      "Not this one: Remove packaging. An inventory list shows what was delivered."
+    ]
   },
   {
     "id": 242,
@@ -5677,17 +5683,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Empty Box and Refuse Disposal Rule on Client/GC Sites",
-    "prompt": "During closeout cleanup, how must the installation crew dispose of empty cardboard packaging, packing foam, and job site refuse?",
+    "prompt": "How should the crew dispose of packaging and waste at closeout?",
     "choices": [
-      "Place broken packaging in client municipal trash bins outside the facility loading dock",
-      "Consolidate packaging materials inside available mechanical room or air plenum spaces",
-      "Dispose of waste in GC-authorized containers or haul it back to the shop",
-      "Stack flattened shipping boxes in emergency exit corridors until final punch walkthrough"
+      "Put it in the client's bins outside the building",
+      "Store it in the mechanical room for the client to remove",
+      "Use the authorized dumpster or take it away",
+      "Stack it flat by the exit until the final walkthrough"
     ],
     "answer": 2,
     "explanation": "Dumpster space on construction and client sites is tightly managed and billed; never dump boxes or refuse onsite without explicit GC/client authorization - haul it back to your shop if necessary.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 380-381",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: The client has not agreed to pay for its removal.",
+      "Not this one: This is a fire hazard and leaves work for the client.",
+      "Correct: Dumpster space on construction and client sites is tightly managed and billed; never dump boxes or refuse onsite without explicit GC/client authorization - haul it back to your shop if necessary.",
+      "Not this one: Exits must stay clear at all times."
+    ]
   },
   {
     "id": 243,
@@ -5695,17 +5707,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Safe Flat-Panel Display Cleaning Procedure Before Demonstration",
-    "prompt": "Smudges are visible on a direct-view LCD or OLED display before a demonstration. What is the correct cleaning procedure?",
+    "prompt": "How should you clean smudges from an LCD or OLED display?",
     "choices": [
-      "Leave display powered on and spray ammonia glass cleaner directly across the glass surface",
-      "Buff smudges vigorously in circular motions using standard paper towels and isopropyl alcohol",
-      "Apply optical solvent cleaner to warm screen panels using coarse lint-free shop rags",
-      "Turn off display, wipe gently with a dry or water-dampened microfiber cloth"
+      "Spray glass cleaner on the screen, and then wipe it",
+      "Rub in circles with a paper towel and alcohol",
+      "Wipe it with a damp cloth while the display is warm and on",
+      "Turn it off, and wipe it gently with a soft microfiber cloth"
     ],
     "answer": 3,
     "explanation": "Always turn off the display first, never spray liquid directly onto the panel (where it runs behind the bezel into drivers), use a soft microfiber cloth dampened with distilled water if needed, and wipe in one consistent direction.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 382-383",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Spray can run behind the bezel, and ammonia can damage the coating.",
+      "Not this one: Paper can scratch the screen, and alcohol can damage the coating.",
+      "Not this one: Turn it off first. Smudges are easier to see, and it is safer.",
+      "Correct: Always turn off the display first, never spray liquid directly onto the panel (where it runs behind the bezel into drivers), use a soft microfiber cloth dampened with distilled water if needed, and wipe in one consistent direction."
+    ]
   },
   {
     "id": 244,
@@ -5713,17 +5731,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Projection Screen Surface Cleaning Direction (Bottom to Top)",
-    "prompt": "If a front-projection fabric screen surface requires light cleaning before closeout, what technique must be followed?",
+    "prompt": "A fabric projection screen needs light cleaning. How should it be done?",
     "choices": [
-      "Wipe vigorously from top to bottom with concentrated commercial glass cleaner",
-      "Wipe gently from bottom to top using mild water and a clean sponge",
-      "Spray isopropyl solvent across the upper fabric and allow it to run downward",
-      "Scrub horizontally using a dry microfiber pad under moderate surface pressure"
+      "With a damp sponge, from top to bottom",
+      "With a damp sponge, from bottom to top",
+      "With glass cleaner, from side to side",
+      "With a dry pad, using firm pressure"
     ],
     "answer": 1,
-    "explanation": "When cleaning a projection screen surface with mild water and a clean absorbent sponge, always work from bottom to top so runoff does not leave permanent vertical drip streaks on dry lower fabric.",
+    "explanation": "Follow the screen manufacturer's instructions. In general, use a clean sponge with mild water and work from bottom to top, so that drips do not leave streaks on dry fabric.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, p. 249",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: Drips run down onto the dry fabric and leave streaks.",
+      "Correct: Follow the screen manufacturer's instructions. In general, use a clean sponge with mild water and work from bottom to top, so that drips do not leave streaks on dry fabric.",
+      "Not this one: Glass cleaner can damage the surface.",
+      "Not this one: Firm rubbing can polish or crease the surface."
+    ]
   },
   {
     "id": 245,
@@ -5731,17 +5755,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Substantial / Practical Completion (`DOC-110`) versus Final Acceptance (`DOC-120`)",
-    "prompt": "Under ANSI/AVIXA 10:2013, how does Substantial Completion (DOC-110) differ from Final Acceptance (DOC-120)?",
+    "prompt": "How does substantial completion differ from final acceptance?",
     "choices": [
-      "Substantial Completion permits beneficial use; Final Acceptance confirms all contractual obligations are complete",
-      "Substantial Completion releases final retention billing; Final Acceptance authorizes initial equipment delivery",
-      "Substantial Completion marks cable pull sign-off; Final Acceptance signifies punch list inspection kickoff",
-      "Substantial Completion transfers system title; Final Acceptance initiates manufacturer warranty registration periods"
+      "The first lets the owner use the system; the second closes the contract",
+      "The first releases the last payment; the second starts the equipment order",
+      "The first ends the warranty; the second starts the maintenance agreement",
+      "The first approves the cabling; the second approves the punch list items"
     ],
     "answer": 0,
-    "explanation": "Substantial/Practical Completion (Phase 4 / DOC-110) grants conditional acceptance for beneficial use while minor punch list items are being closed; Final Acceptance (Phase 6 / DOC-120) signifies 100% completion of all project obligations.",
+    "explanation": "At substantial completion (item DOC-110), the owner can use the system while minor items are finished. Final acceptance (item DOC-120) confirms that all contract obligations are complete.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 266-267; Chapter 16, pp. 384-386",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: At substantial completion (item DOC-110), the owner can use the system while minor items are finished. Final acceptance (item DOC-120) confirms that all contract obligations are complete.",
+      "Not this one: The last payment normally follows final acceptance.",
+      "Not this one: A warranty usually starts around completion. It does not end there.",
+      "Not this one: Substantial completion covers the working system, not only its cabling."
+    ]
   },
   {
     "id": 246,
@@ -5749,17 +5779,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Punch / Snag List Resolution and Bringing Tools to the Walkthrough",
-    "prompt": "What is a punch list during closeout, and why should the lead installer bring tools to the walkthrough?",
+    "prompt": "What is a punch list, and why should the installer bring tools to the walkthrough?",
     "choices": [
-      "A contractual penalty schedule; bringing tools enables rapid dismantling of unauthorized field modifications",
-      "A list of minor deficiencies; bringing tools allows immediate resolution during walkthrough",
-      "A log of change order discrepancies; bringing tools ensures immediate calibration of newly installed hardware",
-      "An architectural structural audit; bringing tools facilitates torque testing on ceiling loudspeaker mounts"
+      "A list of extra work requests, so that additions can start at once",
+      "A list of small items to correct, so that some can be fixed",
+      "A list of installed equipment, so that the client can check it",
+      "A list of tests to repeat, so that results can be adjusted"
     ],
     "answer": 1,
     "explanation": "The punch/snag list records minor deficiencies that must be corrected to meet contract scope (and often gates final payment); bringing tools and labels to the walkthrough lets the installer resolve minor items immediately.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, p. 46; Chapter 16, pp. 387-388",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Extra work needs a change order.",
+      "Correct: The punch/snag list records minor deficiencies that must be corrected to meet contract scope (and often gates final payment); bringing tools and labels to the walkthrough lets the installer resolve minor items immediately.",
+      "Not this one: That is the inventory.",
+      "Not this one: Tests are finished before the walkthrough."
+    ]
   },
   {
     "id": 247,
@@ -5767,17 +5803,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Demonstrating Button-by-Button Control Conformance (`100–106`)",
-    "prompt": "When demonstrating control system operation during closeout verification, which document serves as the authoritative performance benchmark?",
+    "prompt": "During closeout, which document shows whether the control system works as agreed?",
     "choices": [
-      "The manufacturer standard application programming interface reference manual",
-      "The architectural electrical reflected ceiling and wall layout schematic",
-      "The approved button-by-button specification and latency document",
-      "The structured cabling permanent link test report and switch port schedule"
+      "The control processor's programming manual",
+      "The architect's reflected ceiling plan",
+      "The approved button-by-button specification",
+      "The network switch's port schedule"
     ],
     "answer": 2,
     "explanation": "Control system closeout demonstration systematically tests every user trigger, third-party interface, and response latency against the project's approved button-by-button specification.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 13, pp. 311, 317-318",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: This explains the product, not what was agreed for this project.",
+      "Not this one: This shows positions, not how buttons should behave.",
+      "Correct: Control system closeout demonstration systematically tests every user trigger, third-party interface, and response latency against the project's approved button-by-button specification.",
+      "Not this one: This shows connections, not how buttons should behave."
+    ]
   },
   {
     "id": 248,
@@ -5785,17 +5827,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Volatile Organic Compounds (VOC) Monitoring During Installation and Closeout",
-    "prompt": "When environmental compliance is verified at closeout, how are Volatile Organic Compounds (VOCs) quantified?",
+    "prompt": "What unit is used for the volatile organic compound (VOC) content of adhesives and sealants?",
     "choices": [
-      "In decibels referenced to 1 milliwatt (dBm)",
-      "In candelas per square meter (nits)",
-      "In grams per liter (g/L) of product",
-      "In Rack Units (RU)"
+      "Parts per million (ppm)",
+      "Decibels (dB SPL)",
+      "Grams per liter (g/L)",
+      "Pounds per square inch (psi)"
     ],
     "answer": 2,
     "explanation": "Volatile Organic Compound (VOC) emissions from site adhesives, sealants, and coatings are regulated and measured in grams per liter (g/L).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, p. 381",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: This is common for a gas in air. Product content is given in g/L.",
+      "Not this one: Decibels express a ratio, such as a sound level.",
+      "Correct: Volatile Organic Compound (VOC) emissions from site adhesives, sealants, and coatings are regulated and measured in grams per liter (g/L).",
+      "Not this one: This is a unit of pressure."
+    ]
   },
   {
     "id": 249,
@@ -5803,17 +5851,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Waste Diversion Tracking for Sustainable Project Closeout",
-    "prompt": "In sustainable construction closeout reporting, what does the waste diversion metric measure?",
+    "prompt": "In a sustainability report, what does waste diversion measure?",
     "choices": [
-      "Weight or volume of waste diverted from landfills through recycling or reuse",
-      "Percentage of acoustic absorption materials reclaimed from temporary site baffles",
-      "Proportion of low-voltage cabling recycled through copper reclamation facilities",
-      "Volume of packaging cardboard shredded for acoustic ceiling tile backing fill"
+      "Waste that was recycled or reused",
+      "Waste that was moved from the site to another landfill",
+      "Waste that was avoided by ordering fewer spare parts",
+      "Waste that was burned on site to save transport"
     ],
     "answer": 0,
     "explanation": "Waste diversion tracks the weight or volume of packaging, scrap metal, cable, and de-installed electronics kept out of landfills via recycling and reuse.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, p. 381",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: Waste diversion tracks the weight or volume of packaging, scrap metal, cable, and de-installed electronics kept out of landfills via recycling and reuse.",
+      "Not this one: Moving waste between landfills does not divert it.",
+      "Not this one: That is waste reduction, not diversion.",
+      "Not this one: Diversion means recycling or reuse."
+    ]
   },
   {
     "id": 250,
@@ -5821,17 +5875,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Audio Coverage Uniformity Verification (`AP-114` / ANSI/AVIXA A102.01)",
-    "prompt": "Which ANSI/AVIXA standard governs verification item AP-114 for early-arriving sound pressure level uniformity across listener areas?",
+    "prompt": "Which standard is used for item AP-114, audio coverage in listener areas?",
     "choices": [
-      "ANSI/AVIXA A102.01 (Audio Coverage Uniformity in Listener Areas)",
-      "ANSI/AVIXA F501.01 (Cable Labeling for Audiovisual Systems)",
-      "ANSI/AVIXA V202.01 (Display Image Size for 2D Content in Audiovisual Systems)",
-      "ANSI/AVIXA D401.01 (Audiovisual Design Documentation Submittals)"
+      "ANSI/AVIXA A102.01",
+      "ANSI/AVIXA V202.01",
+      "ANSI/AVIXA A103.01",
+      "ANSI/AVIXA D401.01"
     ],
     "answer": 0,
     "explanation": "Verification item AP-114 measures and classifies early-arriving SPL uniformity across defined seating locations in accordance with ANSI/AVIXA A102.01 (Audio Coverage Uniformity in Listener Areas).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, p. 350; Appendix B, p. 437",
-    "chapter": 19
+    "chapter": 19,
+    "rationales": [
+      "Correct: Verification item AP-114 measures and classifies early-arriving SPL uniformity across defined seating locations in accordance with ANSI/AVIXA A102.01 (Audio Coverage Uniformity in Listener Areas).",
+      "Not this one: This covers display image size.",
+      "Not this one: This covers spectral balance, not coverage.",
+      "Not this one: This covers project documentation."
+    ]
   },
   {
     "id": 251,
@@ -5839,17 +5899,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Obtaining Formal Written Client Sign-Off Immediately After Demonstration/Training",
-    "prompt": "When is the optimal time for an AV project manager to obtain formal written client acceptance?",
+    "prompt": "When is the best time to ask the client for written final acceptance?",
     "choices": [
-      "Following receipt of third progress billing remittance after preliminary rough-in site inspections",
-      "Thirty days following initial substantial completion to allow informal end-user operational evaluation",
-      "Upon completion of equipment rack delivery before field device termination and commissioning begin",
-      "Immediately following successful demonstration and training while authorized stakeholders are present"
+      "When the third progress payment arrives",
+      "Thirty days after the client starts using the system",
+      "When the racks are delivered to the site",
+      "Right after the demonstration and training"
     ],
     "answer": 3,
     "explanation": "Obtaining formal written sign-off immediately at the conclusion of the successful demonstration and training session - while the client's decision-makers are present and satisfied - prevents post-handover delays in billing and closeout.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 390-391",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Payment dates do not show that the work is complete.",
+      "Not this one: Waiting makes sign-off harder and can delay payment.",
+      "Not this one: The system has not been installed or tested yet.",
+      "Correct: Obtaining formal written sign-off immediately at the conclusion of the successful demonstration and training session - while the client's decision-makers are present and satisfied - prevents post-handover delays in billing and closeout."
+    ]
   },
   {
     "id": 252,
@@ -5857,17 +5923,23 @@
     "domain": "E",
     "task": "Demonstrate to Client that System Performs to Specifications",
     "topic": "Checking Secondary Ghost Reflections on Rear-Projection Mirrors",
-    "prompt": "During visual inspection of a folded rear-projection system, a faint ghost image is visible offset from the picture. What causes this?",
+    "prompt": "A rear-projection system uses a mirror. A faint second image appears next to the picture. What causes it?",
     "choices": [
-      "Optical chromatic aberration splits spectral wavelengths across the primary folding mirror surface",
-      "Light reflects from screen backing to fold mirror and back to screen",
-      "Mismatched anti-reflective coatings on the projector exit pupil create internal lens element reflections",
-      "Interference between ambient room lighting and projector polarization filters produces optical refraction"
+      "The projector lens splits the light into its separate colors",
+      "Light reflects from the screen to the mirror and back again",
+      "The mirror has its protective film on, which bends the light",
+      "The room lights reflect from the front of the screen"
     ],
     "answer": 1,
     "explanation": "In folded rear-projection booths, secondary reflection occurs when projected light reflects off the back of the screen, hits the fold mirror again, and returns to the screen as a larger ghost image; slight geometry/angle adjustment resolves it.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, pp. 253-254",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: That causes colored edges, not a second image.",
+      "Correct: In folded rear-projection booths, secondary reflection occurs when projected light reflects off the back of the screen, hits the fold mirror again, and returns to the screen as a larger ghost image; slight geometry/angle adjustment resolves it.",
+      "Not this one: Film makes the image dull or hazy. It does not make a second image.",
+      "Not this one: Room light lowers contrast. It does not make a second image."
+    ]
   },
   {
     "id": 253,
@@ -5875,17 +5947,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Critical Prohibition: Never Train Casual End Users to Change IP Addresses",
-    "prompt": "When conducting closeout operation training for casual end users, which topic must be omitted?",
+    "prompt": "Which topic should be left out of training for casual users?",
     "choices": [
-      "Powering the audiovisual system on and selecting active presentation source inputs",
-      "Adjusting program audio listening levels and muting microphones during conferencing",
-      "Changing IP addresses, subnet masks, DSP gain structures, or core configurations",
-      "Selecting room preset lighting scenes and recalling motorized video screen positions"
+      "Turning the system on and choosing a source",
+      "Changing the volume and muting microphones",
+      "Changing IP addresses and DSP settings",
+      "Choosing a lighting scene and lowering the screen"
     ],
     "answer": 2,
     "explanation": "Casual end users should be taught basic presentation operations (power on/off, source selection, conferencing, volume/mute, presets), and must NEVER be taught how to alter IP addresses or system configurations.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 388-390",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Casual users need this for every meeting.",
+      "Not this one: Casual users need this for every meeting.",
+      "Correct: Casual end users should be taught basic presentation operations (power on/off, source selection, conferencing, volume/mute, presets), and must NEVER be taught how to alter IP addresses or system configurations.",
+      "Not this one: Casual users need these simple controls."
+    ]
   },
   {
     "id": 254,
@@ -5893,17 +5971,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Four Customer Training Audience Tiers",
-    "prompt": "Why does AVIXA closeout practice separate customer training into four audience tiers?",
+    "prompt": "Why is closeout training divided into four audience groups?",
     "choices": [
-      "To satisfy local municipal labor regulations limiting maximum technical training group sizes",
-      "To verify that end users can perform physical hardware re-termination during emergency failures",
-      "To bill individual stakeholder departments separately under standardized sub-tier training contracts",
-      "To tailor content depth to specific roles, from maintenance diagnostics to operational basics"
+      "To keep each group small enough for the room",
+      "To let each department pay for its own training",
+      "To train users to repair the system themselves",
+      "To teach each group what it needs for its role"
     ],
     "answer": 3,
     "explanation": "Tailoring training across the four audience tiers ensures technical staff master network/DSP maintenance, help-desk staff learn first-line user support, power users learn all operational modes, and casual users get clear, non-intimidating basics.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 388-390",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Group size may matter, but the reason is what each group needs to know.",
+      "Not this one: Training is part of the project, not billed by department.",
+      "Not this one: Repairs are for technical staff, not for all users.",
+      "Correct: Tailoring training across the four audience tiers ensures technical staff master network/DSP maintenance, help-desk staff learn first-line user support, power users learn all operational modes, and casual users get clear, non-intimidating basics."
+    ]
   },
   {
     "id": 255,
@@ -5911,17 +5995,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Scheduling Training as a Dedicated Event with a Written Outline",
-    "prompt": "How should client training sessions be scheduled and conducted to maximize user retention?",
+    "prompt": "How should client training be scheduled?",
     "choices": [
-      "As dedicated sessions following installation, using written outlines and role-specific guides",
-      "During active installation punch-list resolution so users observe physical hardware adjustments",
-      "Through informal impromptu walk-throughs conducted during initial contractor tool demobilization",
-      "Via automated email distribution of original manufacturer operation manuals without live demonstration"
+      "As a planned session after installation, with written guides",
+      "During the installation, so that users can see how it is built",
+      "During the final cleanup, while the crew is still in the room",
+      "By email, with links to the manufacturers' manuals"
     ],
     "answer": 0,
     "explanation": "Customer training should be scheduled as a dedicated, distraction-free session in the completed room using a written agenda/outline and role-appropriate quick-start documentation.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 388-389",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: Customer training should be scheduled as a dedicated, distraction-free session in the completed room using a written agenda/outline and role-appropriate quick-start documentation.",
+      "Not this one: An unfinished system is distracting and may be unsafe.",
+      "Not this one: People learn poorly when others are packing up around them.",
+      "Not this one: Manuals cover products, not how this system is used."
+    ]
   },
   {
     "id": 256,
@@ -5929,17 +6019,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Handling Out-of-Scope Feature Requests Raised During Training",
-    "prompt": "During end-user training, an attendee requests uncontracted control automation functions immediately. What is the proper response?",
+    "prompt": "During training, a user asks for a new control function that is not in the contract. What should you do?",
     "choices": [
-      "Reprogram the control processor GUI on site to accommodate requested automation routines",
-      "Explain system matches approved scope, and route additions to the PM as change orders",
-      "Advise attendees that requested functions will be added during standard warranty visits",
-      "Decline the request and instruct users to modify third-party device settings directly"
+      "Add it now, if the change takes only a few minutes",
+      "Explain the scope, and send the request to the PM",
+      "Promise to add it during the first warranty visit",
+      "Show the user how to add it in the control software"
     ],
     "answer": 1,
     "explanation": "Never reprogram a verified system on the spot during training or promise uncontracted features; log the client's wish-list item and route it to the Project Manager as a potential Change Order.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, p. 390",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Changing a tested system can cause new faults, and the work is outside the contract.",
+      "Correct: Never reprogram a verified system on the spot during training or promise uncontracted features; log the client's wish-list item and route it to the Project Manager as a potential Change Order.",
+      "Not this one: A warranty covers defects, not new features.",
+      "Not this one: Users should not change the system's code."
+    ]
   },
   {
     "id": 257,
@@ -5947,17 +6043,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Training Help Desk Staff on 'Hand-Holding' First-Line Support",
-    "prompt": "What is the primary objective when training client help desk and support personnel during closeout?",
+    "prompt": "What is the main goal of training the client's help desk staff?",
     "choices": [
-      "Teaching deep DSP algorithm configuration and multi-channel acoustic echo cancellation tuning",
-      "Instructing personnel on structural weight load calculations and seismic ceiling anchor testing",
-      "Teaching symptom triage and how to guide presenters through everyday operational questions",
-      "Training staff to perform optical fiber fusion splicing and OTDR trace attenuation analysis"
+      "To let them retune the DSP when users complain",
+      "To let them approve changes to the system's design",
+      "To let them guide users and triage faults",
+      "To let them carry out the yearly maintenance visit"
     ],
     "answer": 2,
     "explanation": "Help Desk training focuses on first-line triage and guiding ('hand-holding') casual users through everyday source switching, mute checks, and conference dialing - drastically reducing unnecessary service truck rolls.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, p. 389",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Tuning belongs to trained technical staff.",
+      "Not this one: Changes go through the project's change process.",
+      "Correct: Help Desk training focuses on first-line triage and guiding ('hand-holding') casual users through everyday source switching, mute checks, and conference dialing - drastically reducing unnecessary service truck rolls.",
+      "Not this one: Maintenance belongs to technicians."
+    ]
   },
   {
     "id": 258,
@@ -5965,17 +6067,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Documenting Hidden Service Pages and PIN Codes for Technical Staff",
-    "prompt": "During closeout training for client technical staff, what control interface information must be documented?",
+    "prompt": "What must the client's technical staff be told about the touch panel at closeout?",
     "choices": [
-      "The location, access sequence, and PIN codes for any hidden technician/service setup pages on the touch-panel GUI",
-      "Wholesale dealer cost schedules and manufacturer margin structures for replacement parts",
-      "Factory warranty repair authorization codes for third-party commercial video display bezels",
-      "Internal source code compiler license activation keys for commercial control programming suites"
+      "How to reach any hidden service pages, and their PIN codes",
+      "How much each replacement part costs the integrator",
+      "How the manufacturer's repair center books its work",
+      "How to buy a license for the panel's design software"
     ],
     "answer": 0,
     "explanation": "Control programmers often build hidden technician/service pages (protected by a button hold or PIN code) for routing diagnostics and startup overrides; these must be documented and taught to authorized technical staff.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 13, p. 317; Chapter 16, p. 389",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Correct: Control programmers often build hidden technician/service pages (protected by a button hold or PIN code) for routing diagnostics and startup overrides; these must be documented and taught to authorized technical staff.",
+      "Not this one: The integrator's costs are not part of the handover.",
+      "Not this one: Contact details help, but staff first need access to the service pages.",
+      "Not this one: Staff may never need this. They do need the service pages."
+    ]
   },
   {
     "id": 259,
@@ -5983,17 +6091,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Training Users on Wireless Microphone Battery Care and Mute Etiquette",
-    "prompt": "When instructing presenters on wireless microphone operation, which operational practices should be emphasized?",
+    "prompt": "What should presenters be taught about wireless microphones?",
     "choices": [
-      "Reconfiguring receiver UHF frequency groups daily and grasping the bottom antenna assembly firmly",
-      "Checking batteries, avoiding antenna shielding, muting when inactive, and staying behind loudspeakers",
-      "Leaving transmitters unmuted during session breaks and standing directly in front of main arrays",
-      "Placing transmitters in coat pockets near metal keys and adjusting master receiver squelch pots"
+      "Change the frequency each day, and hold the microphone by its base",
+      "Check the battery, keep the antenna clear, and stay behind the loudspeakers",
+      "Leave the microphone on during breaks, and stand in front of the loudspeakers",
+      "Keep the transmitter in a pocket with keys, and turn up the receiver"
     ],
     "answer": 1,
     "explanation": "Proper wireless mic training covers battery management, avoiding antenna shielding by hands or metal objects, muting unused mics, and staying behind the loudspeakers to avoid acoustic feedback.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 9, pp. 213-214; Chapter 16, p. 389",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Users should not change frequencies, and a hand on the base can cover the antenna.",
+      "Correct: Proper wireless mic training covers battery management, avoiding antenna shielding by hands or metal objects, muting unused mics, and staying behind the loudspeakers to avoid acoustic feedback.",
+      "Not this one: An open microphone picks up private talk, and standing there causes feedback.",
+      "Not this one: Metal blocks the signal, and users should not adjust the receiver."
+    ]
   },
   {
     "id": 260,
@@ -6001,17 +6115,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "ANSI/INFOCOMM 4:2012 Energy Management User Training",
-    "prompt": "Under ANSI/AVIXA energy management standards, how do user training and automation reduce ongoing facility power consumption?",
+    "prompt": "How can an AV system keep saving energy after handover?",
     "choices": [
-      "Continuous 24-hour baseline power idling prevents thermal stress cycling across projector optical engines",
-      "Manual breaker disconnection training replaces low-voltage control sequencing across audio amplifier racks",
-      "Automatic standby sleep modes are disabled to prevent network transceiver polling packet timeouts",
-      "Automated shutdown schedules combine with user training on proper power-down procedures"
+      "By leaving equipment on, so that it does not have to warm up",
+      "By having users switch off the circuit breakers at night",
+      "By turning off standby modes, so that devices respond faster",
+      "By automatic shutdown, and training users to power down"
     ],
     "answer": 3,
-    "explanation": "ANSI/INFOCOMM 4:2012 (and S601.01) achieves ongoing AV energy management through automated power-down schedules, consumption monitoring, and training users to shut down systems after use.",
+    "explanation": "ANSI/AVIXA S601.01:2021 calls for automated shutdown, monitoring, and reporting. Training users to shut systems down after use supports this.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 1, p. 9; Appendix B, p. 437",
-    "chapter": 19
+    "chapter": 19,
+    "rationales": [
+      "Not this one: Leaving equipment on uses more energy.",
+      "Not this one: Breakers are not switches, and sudden power loss can damage equipment.",
+      "Not this one: Standby modes save energy.",
+      "Correct: ANSI/AVIXA S601.01:2021 calls for automated shutdown, monitoring, and reporting. Training users to shut systems down after use supports this."
+    ]
   },
   {
     "id": 261,
@@ -6019,17 +6139,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Providing Concise Laminates / Quick-Start Guides at the Lectern",
-    "prompt": "Why should a laminated quick-start guide be placed at conference tables or lecterns alongside full documentation binders?",
+    "prompt": "Why leave a quick-start guide on the table when full manuals are supplied?",
     "choices": [
-      "Casual users require concise, immediate visual instructions to operate systems without technical assistance",
-      "Laminated sheets serve as legal verification receipts for municipal electrical inspection sign-offs",
-      "Quick-start laminates replace mandatory touch-screen control panels during emergency maintenance shutdowns",
-      "Tabletop sheets document device IP addresses and network subnet masks for visiting guest presenters"
+      "Casual users need short instructions where they work",
+      "Casual users need the IP addresses of the equipment",
+      "Casual users need proof that the room passed inspection",
+      "Casual users need a backup when the touch panel fails"
     ],
     "answer": 0,
     "explanation": "Casual users need a clear, bullet-point quick-start sheet at the point of use to perform basic presentation tasks confidently without calling the help desk.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 386, 389",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: Casual users need a clear, bullet-point quick-start sheet at the point of use to perform basic presentation tasks confidently without calling the help desk.",
+      "Not this one: Do not post network details where guests can see them.",
+      "Not this one: Inspection records belong in the closeout documents.",
+      "Not this one: A printed guide cannot replace the controls."
+    ]
   },
   {
     "id": 262,
@@ -6037,17 +6163,23 @@
     "domain": "E",
     "task": "Provide Training on AV System Operation",
     "topic": "Manual Power-Sequence Training When Sequencer Is Bypassed",
-    "prompt": "If technical staff manually power an audio rack when a sequencer is bypassed, what sequence must they follow?",
+    "prompt": "A power sequencer is bypassed, and staff must switch the audio rack by hand. In what order?",
     "choices": [
-      "Power on amplifiers first, followed by line mixers, and disconnect balanced audio inputs last",
-      "Power on sources and amplifiers simultaneously, and shut down DSP processors before muting power amps",
-      "Power on DSPs and mixers first, power amps last; reverse sequence when shutting down",
-      "Power on line-level gear and power amps in random order, provided master output faders remain at unity"
+      "On: amplifiers first, then the mixer and DSP; off: the reverse",
+      "On: everything together; off: the mixer and DSP first",
+      "On: mixer and DSP first, amplifiers last; off: the reverse",
+      "On: any order; off: any order, if the faders are down"
     ],
     "answer": 2,
     "explanation": "Whenever powering audio racks manually, staff must turn amplifiers ON last and turn amplifiers OFF first (waiting 15 seconds before shutting down upstream electronics) to prevent speaker-destroying transient thumps.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 273-275",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Amplifiers that are already on will amplify the turn-on thumps.",
+      "Not this one: This sends thumps to the loudspeakers both times.",
+      "Correct: Whenever powering audio racks manually, staff must turn amplifiers ON last and turn amplifiers OFF first (waiting 15 seconds before shutting down upstream electronics) to prevent speaker-destroying transient thumps.",
+      "Not this one: Thumps can come from devices after the faders."
+    ]
   },
   {
     "id": 263,
@@ -6055,17 +6187,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Drawings of Record (As-Builts) Definition (`DOC-111` / `DOC-115`)",
-    "prompt": "What are Drawings of Record (as-built drawings) under ANSI/AVIXA 10:2013 closeout requirements?",
+    "prompt": "What are drawings of record, or as-built drawings?",
     "choices": [
-      "Preliminary architectural concept drawings submitted during the initial schematic design bidding phase",
-      "Generic manufacturer catalog cut sheets and dimensional mounting templates gathered before installation",
-      "Unmarked shop fabrication diagrams prepared in the integration facility before site delivery occurs",
-      "Final schematics reflecting installed field modifications, cable numbers, and approved substitutions"
+      "The first concept drawings shown to the client",
+      "The manufacturers' drawings of each product",
+      "The shop drawings approved before installation",
+      "The final drawings, showing the system as installed"
     ],
     "answer": 3,
     "explanation": "Drawings of Record (As-Builts) incorporate all field redlines - exact installed cable numbers, port assignments, mounting locations, and approved substitutions - to support future maintenance and upgrades.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, p. 74; Chapter 16, pp. 384-386",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: These show early ideas, not what was built.",
+      "Not this one: These describe products, not this system.",
+      "Not this one: These do not show changes made in the field.",
+      "Correct: Drawings of Record (As-Builts) incorporate all field redlines - exact installed cable numbers, port assignments, mounting locations, and approved substitutions - to support future maintenance and upgrades."
+    ]
   },
   {
     "id": 264,
@@ -6073,17 +6211,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Organizing Equipment Manuals in the Closeout Package (`DOC-117`)",
-    "prompt": "What is best practice for organizing manufacturer equipment manuals in closeout documentation binders?",
+    "prompt": "How should equipment manuals be organized at closeout?",
     "choices": [
-      "Bind manuals chronologically by product manufacture date, and retain all copies at integrator headquarters",
-      "Arrange manuals alphabetically by function, and leave a copy with the rack",
-      "Sort documentation by equipment retail price, and deliver copies to client purchasing archives",
-      "File manuals by physical chassis rack unit size, and store them in client corporate legal files"
+      "By date of manufacture, with all copies kept by the integrator",
+      "By function, in alphabetical order, with a copy at the rack",
+      "By price, with all copies sent to the purchasing department",
+      "By rack position, with all copies kept in the legal department"
     ],
     "answer": 1,
     "explanation": "Manuals should be organized alphabetically and grouped by functional category (audio, video, control, etc.), with a copy of the operational documentation stored at the AV equipment rack for service technicians.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 386-387",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: The client needs the manuals, and dates do not help anyone find them.",
+      "Correct: Manuals should be organized alphabetically and grouped by functional category (audio, video, control, etc.), with a copy of the operational documentation stored at the AV equipment rack for service technicians.",
+      "Not this one: Technicians need the manuals, and price does not help anyone find them.",
+      "Not this one: Technicians need the manuals close to the equipment."
+    ]
   },
   {
     "id": 265,
@@ -6091,17 +6235,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Backing Up DSP Configurations and Control Source/Compiled Code",
-    "prompt": "Why must closeout documentation include off-site backups of DSP files, control code, and IP inventories?",
+    "prompt": "Why should closeout include backup copies of DSP files, control code, and network settings?",
     "choices": [
-      "To allow rapid system restoration if hardware fails, without re-engineering from scratch",
-      "To satisfy local building department requirements for low-voltage software copyright registration",
-      "To allow casual presenters to modify audio equalization curves directly from conference room laptops",
-      "To synchronize cloud diagnostic profiles automatically during scheduled network firmware updates"
+      "So that the system can be restored after a failure",
+      "So that users can change the sound from their own laptops",
+      "So that the building department can approve the software",
+      "So that the manufacturer can update the firmware remotely"
     ],
     "answer": 0,
-    "explanation": "Archiving and handing over final DSP configuration files, control code, and network/credential records ensures rapid recovery if a processor ever fails and protects the client's software ownership rights (`DOC-116`).",
+    "explanation": "With the final files and settings, a failed device can be replaced without programming it again. Keep a copy off site.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 385-387",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: With the final files and settings, a failed device can be replaced without programming it again. Keep a copy off site.",
+      "Not this one: Users should not change the DSP settings.",
+      "Not this one: Building departments do not approve AV software.",
+      "Not this one: Firmware updates do not need the project's backup files."
+    ]
   },
   {
     "id": 266,
@@ -6109,17 +6259,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "ANSI/AVIXA 10:2013 Wireless Frequency Licensing Permit (`DOC-103`)",
-    "prompt": "In ANSI/AVIXA 10:2013 documentation, what does item DOC-103 verify regarding wireless systems?",
+    "prompt": "In ANSI/INFOCOMM 10:2013, what does item DOC-103 check about wireless systems?",
     "choices": [
-      "Wireless microphone transmission range exceeds two hundred meters through concrete construction",
-      "All wireless transmitters operate within unlicensed industrial, scientific, and medical radio bands",
-      "Required frequency coordination and legal operating permits are documented for site RF spectrum",
-      "RF receiver antennas are mounted within grounded metallic enclosures for physical security protection"
+      "That the microphones reach every seat in the room",
+      "That the antennas are mounted at least 1 m apart",
+      "That any licenses required for the frequencies are in place",
+      "That the batteries are charged and labeled"
     ],
     "answer": 2,
-    "explanation": "Verification item DOC-103 confirms that valid wireless frequency licensing permits and spectrum coordination records are in place for legal operation in the venue's jurisdiction.",
+    "explanation": "DOC-103, Wireless Frequency Licensing, checks that the licenses required for the wireless frequencies have been obtained.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, p. 384",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: That is a performance test, not a document.",
+      "Not this one: That is an installation check, not a document.",
+      "Correct: DOC-103, Wireless Frequency Licensing, checks that the licenses required for the wireless frequencies have been obtained.",
+      "Not this one: That is a readiness check, not a document."
+    ]
   },
   {
     "id": 267,
@@ -6127,17 +6283,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Audio, Video, and Control Test Reports (`DOC-112`, `DOC-113`, `DOC-118`, `DOC-114`)",
-    "prompt": "Which quantitative commissioning reports must be finalized and delivered under ANSI/AVIXA 10:2013 closeout?",
+    "prompt": "Which test records are part of closeout under ANSI/INFOCOMM 10:2013?",
     "choices": [
-      "Acoustic noise criteria calculations, daily field progress logs, and equipment bills of lading",
-      "Audio, control, and video test reports, plus the final commissioning report",
-      "Structural anchor pull-test certifications, HVAC airflow balancing tables, and line voltage charts",
-      "Network penetration vulnerability scans, software patent disclosures, and employee safety records"
+      "Site survey, daily progress, and delivery reports",
+      "Audio, control, video, and final commissioning reports",
+      "Structural load, air balance, and electrical inspection reports",
+      "Network security, software, and staff safety reports"
     ],
     "answer": 1,
     "explanation": "ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (`DOC-112`), Control (`DOC-113`), and Video (`DOC-118`) test reports along with the comprehensive Final Commissioning Report (`DOC-114`).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 384-385",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: These are project records, not test reports.",
+      "Correct: ANSI/INFOCOMM 10:2013 closeout verification requires delivering the completed Audio (DOC-112), Control (DOC-113), and Video (DOC-118) test reports along with the comprehensive Final Commissioning Report (DOC-114).",
+      "Not this one: These belong to other trades.",
+      "Not this one: These are not the AV test reports that the standard lists."
+    ]
   },
   {
     "id": 268,
@@ -6145,17 +6307,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Warranty Activation and Transfer Documentation (`DOC-119`)",
-    "prompt": "Under closeout item DOC-119, what must the integration firm complete regarding warranties?",
+    "prompt": "What must the integrator do about warranties at closeout (item DOC-119)?",
     "choices": [
-      "Archive manufacturer warranty cards at integrator headquarters until warranty service is requested",
-      "Extend standard commercial warranties through third-party insurance providers without client notification",
-      "File warranty disclaimer notices with the general contractor before the substantial completion date",
-      "Register, activate, and formally transfer all manufacturer and system warranties to the client"
+      "Keep the warranty cards until the client asks for service",
+      "Extend each warranty through an outside insurer",
+      "Tell the client that warranties start after the first repair",
+      "Activate them and give the client the details"
     ],
     "answer": 3,
     "explanation": "Closeout item DOC-119 requires activating and transferring all manufacturer and system warranties to the owner, backed by an accurate inventory of model numbers, serial numbers, and coverage dates.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 385-387",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: The client must have the warranty details at closeout.",
+      "Not this one: Extending cover is a separate agreement.",
+      "Not this one: Warranties do not start with a repair.",
+      "Correct: Closeout item DOC-119 requires activating and transferring all manufacturer and system warranties to the owner, backed by an accurate inventory of model numbers, serial numbers, and coverage dates."
+    ]
   },
   {
     "id": 269,
@@ -6163,17 +6331,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Recording Final Cable Label IDs on Drawings of Record (AVIXA F501.01)",
-    "prompt": "Why must physical cable labels match the cable identifiers on finalized Drawings of Record?",
+    "prompt": "Why must cable labels match the drawings of record?",
     "choices": [
-      "To allow technicians to trace origins, destinations, and signals without toning cables",
-      "To satisfy national electrical code stipulations governing maximum printable characters on wire jackets",
-      "To verify that overall physical cable run lengths do not exceed manufacturer structural tolerances",
-      "To ensure patch cable jacket colors correspond precisely to functional network security classification"
+      "So that a technician can trace a cable without testing it",
+      "So that the inspector can count how many cables were used",
+      "So that the cable's color shows its security level",
+      "So that the cable's length can be read from its label"
     ],
     "answer": 0,
     "explanation": "Matching physical F501.01 labels on both ends of every cable to the cable schedule and Drawings of Record enables rapid, accurate fault isolation during future maintenance.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 135-136; Chapter 16, p. 385",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Correct: Matching physical F501.01 labels on both ends of every cable to the cable schedule and Drawings of Record enables rapid, accurate fault isolation during future maintenance.",
+      "Not this one: Counting cables is not the purpose.",
+      "Not this one: Labels identify cables. Color is a separate choice.",
+      "Not this one: Length may be recorded, but the purpose is to identify the cable."
+    ]
   },
   {
     "id": 270,
@@ -6181,17 +6355,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Establishing the Site Maintenance Log at Handover",
-    "prompt": "When handing over a completed AV system for ongoing service, what log should be initialized?",
+    "prompt": "Which log should be started when a finished system is handed over for service?",
     "choices": [
-      "An equipment inventory depreciation log detailing monthly asset amortization schedules for corporate accounting",
-      "A maintenance log recording service dates, technician names, findings, and corrective actions",
-      "A facility room reservation log recording scheduled presentation meeting dates, attendee headcounts, and room rates",
-      "A utility power consumption log tracking kilowatt-hour usage and electrical branch circuit breaker trip histories"
+      "A log of the equipment's value for tax purposes",
+      "A log of service visits, findings, and repairs",
+      "A log of room bookings and attendance",
+      "A log of the building's monthly power use"
     ],
     "answer": 1,
     "explanation": "Initializing a dedicated Maintenance Log at closeout ensures every future preventive maintenance visit and repair is tracked with date/time, technician name, findings, parts replaced, and follow-up recommendations.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, p. 387; Chapter 17, pp. 405-406",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: This is an accounting record.",
+      "Correct: Initializing a dedicated Maintenance Log at closeout ensures every future preventive maintenance visit and repair is tracked with date/time, technician name, findings, parts replaced, and follow-up recommendations.",
+      "Not this one: This belongs to the client's scheduling system.",
+      "Not this one: This belongs to facility management."
+    ]
   },
   {
     "id": 271,
@@ -6199,17 +6379,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Responsible Recycling When Client Declines Physical Paper Manuals (`DOC-117`)",
-    "prompt": "If a client specifies digital manuals and declines printed paper booklets, what should the installer do?",
+    "prompt": "The client wants digital manuals and does not want the paper copies. What should the installer do?",
     "choices": [
-      "Store unwanted paper manuals in empty spaces inside the equipment rack cabinet base",
-      "Return paper manuals to equipment manufacturers to receive promotional environmental credit vouchers",
-      "Discard paper documentation into municipal waste dumpsters alongside general job site construction refuse",
-      "Deliver organized digital manuals per specification and responsibly recycle surplus paper booklets"
+      "Store the paper copies in the bottom of the rack",
+      "Send the paper copies back to the manufacturers",
+      "Put the paper copies in the site's general waste",
+      "Deliver the digital copies; recycle the paper"
     ],
     "answer": 3,
     "explanation": "Under DOC-117 and environmental closeout guidelines, when the owner specifies digital manuals and declines physical booklets, the surplus paper manuals should be recycled responsibly.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 381, 385",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Loose paper in a rack blocks airflow, and the client does not want it.",
+      "Not this one: Manufacturers do not normally take manuals back.",
+      "Not this one: Paper should be recycled.",
+      "Correct: Under DOC-117 and environmental closeout guidelines, when the owner specifies digital manuals and declines physical booklets, the surplus paper manuals should be recycled responsibly."
+    ]
   },
   {
     "id": 272,
@@ -6217,17 +6403,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Documenting Final Amplifier Attenuator and EQ Settings Against Tampering",
-    "prompt": "Why record final amplifier attenuators and install security covers before closeout?",
+    "prompt": "Why should you record the final amplifier settings and fit security covers?",
     "choices": [
-      "To improve thermal convection efficiency by sealing amplifier front-panel intake grilles",
-      "To prevent electromagnetic interference from radiating outward through potentiometer shafts",
-      "To document baseline calibration and prevent unauthorized adjustments that compromise gain structure",
-      "To satisfy local building inspection codes regarding physical access to electrical terminals"
+      "To help the amplifier's fans move more air",
+      "To keep radio interference out of the controls",
+      "To prevent changes, or restore the settings",
+      "To meet the electrical code for exposed terminals"
     ],
     "answer": 2,
     "explanation": "Recording final attenuator/DSP settings in the closeout report and installing security covers/locks prevents casual tampering and allows instant restoration if settings are disturbed.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 336-337; Chapter 16, p. 386",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: Covers do not improve airflow. Make sure that they do not block it.",
+      "Not this one: Covers are there to prevent changes, not interference.",
+      "Correct: Recording final attenuator/DSP settings in the closeout report and installing security covers/locks prevents casual tampering and allows instant restoration if settings are disturbed.",
+      "Not this one: The controls are not exposed terminals."
+    ]
   },
   {
     "id": 273,
@@ -6235,17 +6427,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Transferring Final Network Device Inventory and Credentials to IT",
-    "prompt": "Why must the network device inventory and credentials be formally transferred to IT at closeout?",
+    "prompt": "Why should the network device inventory and passwords be given to IT at closeout?",
     "choices": [
-      "To support ongoing network monitoring, security auditing, firmware management, and hardware replacement",
-      "To permit corporate IT staff to reconfigure audio digital signal processing filter topologies",
-      "To enable automatic synchronization of touch-panel graphic layouts across enterprise servers",
-      "To allow network switches to negotiate broadcast storm damping profiles on unmanaged VLANs"
+      "So that IT can monitor, secure, and replace the devices",
+      "So that IT can tune the audio processing in each room",
+      "So that IT can publish the passwords to all room users",
+      "So that IT can change every device to a public address"
     ],
     "answer": 0,
     "explanation": "Handing over the verified Network Device Inventory and updated credentials at closeout enables the client's IT team to maintain cybersecurity, monitor uptime, and swap failed units seamlessly.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, pp. 285-287; Chapter 16, pp. 385-387",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Correct: Handing over the verified Network Device Inventory and updated credentials at closeout enables the client's IT team to maintain cybersecurity, monitor uptime, and swap failed units seamlessly.",
+      "Not this one: Audio tuning is not IT's work.",
+      "Not this one: Passwords must be kept secure.",
+      "Not this one: AV devices should not have public addresses."
+    ]
   },
   {
     "id": 274,
@@ -6253,17 +6451,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Project Completion Definition (Not Complete Until Closeout Finishes)",
-    "prompt": "At what point is an audiovisual installation project officially considered complete?",
+    "prompt": "When is an AV installation project complete?",
     "choices": [
-      "When physical equipment racks are bolted in place and permanent structural safety cables attached",
-      "When cleanup, documentation handover, punch resolution, training, and final sign-off are finished",
-      "When audio and video signals pass successfully through matrix switchers during preliminary testing",
-      "When the owner issues substantial completion documentation permitting partial facility occupancy"
+      "When the equipment is mounted and connected",
+      "When documents, training, and sign-off are finished",
+      "When audio and video pass through the system",
+      "When the owner starts to use the room"
     ],
     "answer": 1,
     "explanation": "An AV project is not complete when the hardware is mounted or even when verification tests pass; it is complete only when System Closeout (cleanup, documentation, training, and final acceptance sign-off) is finished.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, p. 49; Chapter 16, pp. 379, 385",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: The system still has to be tested, documented, and handed over.",
+      "Correct: An AV project is not complete when the hardware is mounted or even when verification tests pass; it is complete only when System Closeout (cleanup, documentation, training, and final acceptance sign-off) is finished.",
+      "Not this one: A first signal is only the start of testing.",
+      "Not this one: That is substantial completion. Some work remains."
+    ]
   },
   {
     "id": 275,
@@ -6271,17 +6475,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "Documenting Preventive Maintenance Schedules Based on Usage and Environment",
-    "prompt": "Which three factors determine the frequency of preventive maintenance for audiovisual components?",
+    "prompt": "Which three factors decide how often AV equipment needs preventive maintenance?",
     "choices": [
-      "Equipment purchase cost, manufacturer brand origin, and original shipping crate weight",
-      "Chassis rack unit height, power consumption wattage, and twisted pair cable gauge",
-      "Operating hours, type of usage, and physical environmental conditions",
-      "Software compiler version, network subnet class, and display native aspect ratio"
+      "Purchase price, brand, and shipping weight",
+      "Rack height, power use, and cable gauge",
+      "Operating hours, type of use, and environment",
+      "Firmware version, IP subnet, and resolution"
     ],
     "answer": 2,
     "explanation": "Preventive maintenance intervals are driven by hours of operation, type of usage, and environmental stressors such as dust, grease, or theatrical smoke/haze.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, p. 387; Chapter 17, pp. 401-403",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: These do not show how fast equipment wears.",
+      "Not this one: These are specifications, not signs of wear.",
+      "Correct: Preventive maintenance intervals are driven by hours of operation, type of usage, and environmental stressors such as dust, grease, or theatrical smoke/haze.",
+      "Not this one: These are settings. They do not cause wear."
+    ]
   },
   {
     "id": 276,
@@ -6289,17 +6499,23 @@
     "domain": "E",
     "task": "Finalize AV Project Documentation",
     "topic": "As-Built Redline Capture for Closeout Documentation",
-    "prompt": "During installation, field obstructions required rerouting two ceiling conduits and moving three network patch ports. What must the CTS-I do before finalizing the closeout package under ANSI/AVIXA D401.01?",
+    "prompt": "During installation, two conduits were rerouted and three network ports were moved. What must be done before the closeout package is final?",
     "choices": [
-      "Archive the original bid drawings unchanged to preserve the contract baseline",
-      "Record exact conduit paths, cable IDs, and port changes on field redlines for as-built drawings",
-      "Delete cable schedules from the binder and provide switch MAC tables upon warranty expiration",
-      "Submit an oral summary of field routing changes during the end-user training session"
+      "Keep the original drawings unchanged as a record of the contract",
+      "Mark the changes on the field drawings, and update the as-builts",
+      "Describe the changes to the client during the training session",
+      "List the changes in the first preventive maintenance report"
     ],
     "answer": 1,
     "explanation": "Field changes to pathways, cable labels, rack elevations, and port assignments must be marked accurately on redline drawings so verified as-built documentation reflects the installed system.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 16, pp. 381-386",
-    "chapter": 16
+    "chapter": 16,
+    "rationales": [
+      "Not this one: Keep them, but the closeout package must show what was built.",
+      "Correct: Field changes to pathways, cable labels, rack elevations, and port assignments must be marked accurately on redline drawings so verified as-built documentation reflects the installed system.",
+      "Not this one: People forget what they hear. The drawings must be updated.",
+      "Not this one: The drawings must be right before handover, not at the first visit."
+    ]
   },
   {
     "id": 277,
@@ -6307,17 +6523,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Preventive Maintenance Definition versus Operational Tasks",
-    "prompt": "Which task is an operational duty rather than a scheduled preventive maintenance activity?",
+    "prompt": "Which task is part of operating a system, not preventive maintenance?",
     "choices": [
-      "Inspecting and vacuuming projector air intake filters at fixed operating hour intervals",
-      "Performing controlled AC mains power failure tests on equipment rack battery backup units",
-      "Verifying audio gain structure and room equalization curves against documented baselines",
-      "Changing the preset operating frequencies on handheld event radios for an incoming rental show"
+      "Cleaning projector filters at a fixed number of hours",
+      "Testing the rack's UPS with a planned power cut",
+      "Checking audio levels against the original records",
+      "Changing radio channels for the next event"
     ],
     "answer": 3,
     "explanation": "Preventive maintenance inspects, cleans, calibrates, and tests equipment at fixed intervals regardless of current condition; reconfiguring radio channel presets for a show is an operational setup task, not PM.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, pp. 401-405, 411",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: This is scheduled preventive maintenance.",
+      "Not this one: This is scheduled preventive maintenance.",
+      "Not this one: This is scheduled preventive maintenance.",
+      "Correct: Preventive maintenance inspects, cleans, calibrates, and tests equipment at fixed intervals regardless of current condition; reconfiguring radio channel presets for a show is an operational setup task, not PM."
+    ]
   },
   {
     "id": 278,
@@ -6325,17 +6547,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Harsh Environments Requiring Accelerated Air Filter Maintenance",
-    "prompt": "Which operating environments require accelerated maintenance schedules for equipment cooling filters?",
+    "prompt": "Which places need their equipment filters cleaned more often?",
     "choices": [
-      "Greasy kitchens, chalk classrooms, high-traffic corridors, and theatrical fog venues",
-      "Hermetically sealed server clean rooms with positive-pressure HEPA filtration systems",
-      "Climate-controlled executive boardrooms with dedicated variable-air-volume air conditioning",
-      "Underground concrete telecommunications vaults equipped with dehumidification machinery"
+      "Kitchens, chalk classrooms, and theaters that use fog",
+      "Server rooms with filtered air and restricted access",
+      "Boardrooms with their own air conditioning system",
+      "Closets with sealed doors and their own cooling"
     ],
     "answer": 0,
     "explanation": "Airborne dust from heavy foot traffic or chalk, kitchen grease, smoke, and glycol/oil residue from theatrical fog and haze machines rapidly clog intake filters and coat heatsinks, requiring accelerated PM intervals.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, pp. 401-402",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Correct: Airborne dust from heavy foot traffic or chalk, kitchen grease, smoke, and glycol/oil residue from theatrical fog and haze machines rapidly clog intake filters and coat heatsinks, requiring accelerated PM intervals.",
+      "Not this one: Filtered air puts less dust in the filters.",
+      "Not this one: These are usually clean and lightly used.",
+      "Not this one: A sealed closet lets in less dust."
+    ]
   },
   {
     "id": 279,
@@ -6343,17 +6571,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Detecting Early Fan and Color-Wheel Bearing Failure with an Electronic Stethoscope",
-    "prompt": "Besides cooling fans, which projector component is prone to bearing wear, and how is early failure detected?",
+    "prompt": "Besides fans, which projector part has bearings that wear, and how can you find the wear early?",
     "choices": [
-      "Sealed liquid crystal display panels; early wear is detected using an optical photometer",
-      "High-speed DLP color wheels; early wear is detected using an electronic stethoscope",
-      "Internal front surface fold mirrors; early wear is detected using a laser distance meter",
-      "Motorized zoom lens assemblies; early wear is detected using an electrical impedance meter"
+      "The LCD panel; by measuring its brightness",
+      "The color wheel; by listening for bearing noise",
+      "The fold mirror; by measuring its position",
+      "The power supply; by measuring its voltage"
     ],
     "answer": 1,
     "explanation": "Cooling fans, single-DLP color wheels, and laser-phosphor wheels are high-speed rotating parts whose motor bearings wear over time; listening with an electronic stethoscope catches bearing noise before seizure and thermal shutdown.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, pp. 402-403",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: An LCD panel has no bearings.",
+      "Correct: Cooling fans, single-DLP color wheels, and laser-phosphor wheels are high-speed rotating parts whose motor bearings wear over time; listening with an electronic stethoscope catches bearing noise before seizure and thermal shutdown.",
+      "Not this one: A mirror has no bearings.",
+      "Not this one: A power supply has no bearings, apart from its fan."
+    ]
   },
   {
     "id": 280,
@@ -6361,17 +6595,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Controlled Mains-Power Pull Test for UPS Battery Verification",
-    "prompt": "Why is a green status LED on a rack UPS insufficient during PM, and what test should be performed?",
+    "prompt": "Why is a green light on a UPS not enough during maintenance, and what should you do?",
     "choices": [
-      "LEDs do not monitor output AC phase alignment; measure neutral-to-ground voltage under load",
-      "Status LEDs drift out of calibration; test internal transformer winding temperature directly",
-      "Batteries can fail under load; perform a controlled mains power pull test",
-      "LED indicators bypass battery health logic; discharge capacitors with a grounding probe"
+      "The light shows only the input voltage; measure the output voltage",
+      "The light shows only the temperature; measure the battery's heat",
+      "Weak batteries can fail under load; test with a planned power cut",
+      "The light can stay on after a fault; restart the UPS and check again"
     ],
     "answer": 2,
     "explanation": "Aged UPS batteries often show 'full charge' under zero load but collapse immediately when AC mains drops; a scheduled mains-power pull test proves the UPS holds the actual rack load.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, p. 403",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: Output voltage can be normal until the load runs on battery.",
+      "Not this one: The light usually shows status, and heat does not prove battery capacity.",
+      "Correct: Aged UPS batteries often show 'full charge' under zero load but collapse immediately when AC mains drops; a scheduled mains-power pull test proves the UPS holds the actual rack load.",
+      "Not this one: A restart does not test the batteries under load."
+    ]
   },
   {
     "id": 281,
@@ -6379,17 +6619,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Simulating Controlled Faults to Verify Redundant Failover Systems",
-    "prompt": "How should a technician verify a critical AV system equipped with automatic failover switches?",
+    "prompt": "How should automatic failover be checked during maintenance?",
     "choices": [
-      "Monitor front-panel fault lights on secondary processors during normal business operations",
-      "Disconnect load terminations on primary power amplifiers while running high-SPL audio pink noise",
-      "Reboot secondary backup processors every morning using automated facility network scheduler scripts",
-      "Simulate a controlled primary fault during a maintenance window to verify seamless switchover"
+      "Watch the backup unit's lights during normal use",
+      "Disconnect the loudspeakers while loud noise is playing",
+      "Restart the backup unit every morning on a schedule",
+      "Cause a planned fault in the main unit, and check the switch"
     ],
     "answer": 3,
     "explanation": "Redundant failover systems must be verified during PM visits by triggering a controlled primary fault to confirm seamless switchover, and active/standby units should be rotated to equalize wear.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, pp. 404-405",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: Lights do not prove that the backup will take over.",
+      "Not this one: This does not test failover and can damage the amplifier.",
+      "Not this one: A restart does not prove that the backup will take over.",
+      "Correct: Redundant failover systems must be verified during PM visits by triggering a controlled primary fault to confirm seamless switchover, and active/standby units should be rotated to equalize wear."
+    ]
   },
   {
     "id": 282,
@@ -6397,17 +6643,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "In-House Master Reference Calibration for Technician Multimeters",
-    "prompt": "What is the recommended, cost-effective method to maintain calibration across field technician test meters?",
+    "prompt": "What is a cost-effective way to keep a team's test meters accurate?",
     "choices": [
-      "Maintain lab calibration on an in-house master meter, and calibrate field meters against it",
-      "Send every field technician multimeter to third-party metrology laboratories every six months",
-      "Verify meter voltage readings against commercial alkaline nine-volt batteries prior to testing",
-      "Rely on internal self-calibration firmware routines embedded within digital multimeter processors"
+      "Have one meter calibrated by a lab, and check the others against it",
+      "Send every meter to an outside lab every six months",
+      "Check every meter against a new 9 V battery before each use",
+      "Replace every meter with a new one at the end of each year"
     ],
     "answer": 0,
     "explanation": "Sending every field meter to an accredited lab is costly and causes downtime; organizations should maintain lab certification on one master reference instrument and calibrate field meters against it in-house.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, pp. 407-408, 411",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Correct: Sending every field meter to an accredited lab is costly and causes downtime; organizations should maintain lab certification on one master reference instrument and calibrate field meters against it in-house.",
+      "Not this one: This is accurate, but it is expensive and leaves the team without meters.",
+      "Not this one: A battery's voltage varies, so it is not a reference.",
+      "Not this one: This is wasteful, and new meters also need checking."
+    ]
   },
   {
     "id": 283,
@@ -6415,17 +6667,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Maintaining Sharp Cutting/Stripping Tools and Safety Tagging Power Tools",
-    "prompt": "Why must wire strippers and blades be replaced when dull, and what applies to mains-powered tools?",
+    "prompt": "Why should dull cutting tools be replaced, and what do mains-powered tools need?",
     "choices": [
-      "Dull tools increase wire copper resistance; mains tools require dedicated grounding isolation transformers",
-      "Dull tools slip and cause lacerations; mains tools require guards and electrical safety inspection tags",
-      "Dull tools damage cable PVC insulation jackets; mains tools require yearly manufacturer torque recertification",
-      "Dull tools induce micro-fractures in copper; mains tools require weekly battery voltage discharge testing"
+      "Dull tools raise the wire's resistance; powered tools need a transformer",
+      "Dull tools slip and cause injury; powered tools need guards and inspection",
+      "Dull tools damage only the insulation; powered tools need no regular checks",
+      "Dull tools cut more slowly; powered tools need a new cord every year"
     ],
     "answer": 1,
     "explanation": "Sharp tools cut cleanly and safely without slipping, and mains-powered tools must maintain intact safety guards and current electrical safety inspection tags.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, pp. 406-407",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: The danger is injury. Powered tools need guards and inspection.",
+      "Correct: Sharp tools cut cleanly and safely without slipping, and mains-powered tools must maintain intact safety guards and current electrical safety inspection tags.",
+      "Not this one: Dull tools also injure people, and powered tools must be checked.",
+      "Not this one: The danger is injury. Cords are replaced when they are damaged."
+    ]
   },
   {
     "id": 284,
@@ -6433,17 +6691,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Inspecting High-Cycle User-Facing BYOD Patch Cables",
-    "prompt": "Why should tabletop HDMI and USB-C patch cables be inspected on every preventive maintenance visit?",
+    "prompt": "Why should tabletop HDMI and USB-C cables be checked at every maintenance visit?",
     "choices": [
-      "Copper patch cords absorb ambient humidity, causing characteristic impedance drift above rated category specs",
-      "Passive tabletop cables undergo galvanic oxidation between gold pins and aluminum shells within six months",
-      "Connectors have limited mating cycles and fail from frequent bending, yanking, and mechanical handling",
-      "Digital signal degradation in user cables increases network bandwidth utilization across corporate VLAN subnets"
+      "They absorb moisture, which slowly changes their impedance",
+      "They lose their HDCP keys if they are not used for months",
+      "They wear out from constant plugging, bending, and pulling",
+      "They slow the network when their connectors become dirty"
     ],
     "answer": 2,
     "explanation": "User-facing connectivity cables endure constant flexing, yanking, and mate/unmate wear (often rated for only a few thousand cycles) and are the #1 source of intermittent room faults.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, pp. 403-404",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: Indoor cables do not absorb enough moisture to matter.",
+      "Not this one: Keys are stored in the devices, not in the cable.",
+      "Correct: User-facing connectivity cables endure constant flexing, yanking, and mate/unmate wear (often rated for only a few thousand cycles) and are the #1 source of intermittent room faults.",
+      "Not this one: These cables do not carry the building's network traffic."
+    ]
   },
   {
     "id": 285,
@@ -6451,17 +6715,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Firmware Update Policy and Scheduled Processor Reboots During PM",
-    "prompt": "When maintaining stable control processors and DSP systems, what policy and routine action should technicians follow?",
+    "prompt": "How should updates and restarts of control processors and DSPs be handled?",
     "choices": [
-      "Install latest beta firmware immediately upon release, and keep processors powered without rebooting",
-      "Factory reset processors quarterly, and reload operational programming from original integration flash drives",
-      "Update firmware during peak operating hours to immediately verify touch-panel user interface response times",
-      "Follow client policy, back up configurations first, and schedule periodic reboots to clear memory"
+      "Install new firmware on its release day, and avoid restarts",
+      "Reset them to factory settings each quarter, and reload the files",
+      "Update them during working hours, so that users can report faults",
+      "Follow client policy, back up first, and schedule restarts"
     ],
     "answer": 3,
     "explanation": "Firmware updates should follow a clear client policy with full pre-update backups, and continuously running processors benefit from scheduled periodic reboots to maintain clean memory states.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, p. 404",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: New firmware can bring new faults, and restarts help keep systems stable.",
+      "Not this one: This adds risk with no benefit.",
+      "Not this one: A failed update would stop the client's meetings.",
+      "Correct: Firmware updates should follow a clear client policy with full pre-update backups, and continuously running processors benefit from scheduled periodic reboots to maintain clean memory states."
+    ]
   },
   {
     "id": 286,
@@ -6469,17 +6739,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Xenon Arc Lamp Protective Equipment (PPE) During Replacement",
-    "prompt": "Why must technicians wear face shields and gauntlets when replacing Xenon lamps in venue projectors?",
+    "prompt": "Why must you wear a face shield and gloves when replacing a xenon projector lamp?",
     "choices": [
-      "Cold Xenon lamps maintain high internal pressure and present severe explosive shattering hazards",
-      "Xenon burners emit hazardous high-intensity ultraviolet radiation even when disconnected from mains",
-      "Lamps contain toxic liquid chemical compounds that leak upon contact with atmospheric oxygen",
-      "Igniter circuitry stores lethal high-voltage DC charges across quartz envelope electrode terminals"
+      "The lamp is under high pressure, even when cold, and can explode",
+      "The lamp gives off ultraviolet light, even when it is disconnected",
+      "The lamp contains liquid mercury, which burns the skin",
+      "The lamp stores a high voltage, even when it is removed"
     ],
     "answer": 0,
     "explanation": "Xenon arc lamps operate under extreme internal gas pressure and present a severe explosion/shrapnel hazard when handled; full face shield, gauntlets, and body protection are mandatory.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, p. 244; Chapter 17, p. 403",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Correct: Xenon arc lamps operate under extreme internal gas pressure and present a severe explosion/shrapnel hazard when handled; full face shield, gauntlets, and body protection are mandatory.",
+      "Not this one: It gives off ultraviolet light only when it is lit.",
+      "Not this one: Xenon lamps contain xenon gas. Mercury is used in UHP lamps.",
+      "Not this one: A lamp that has been removed does not store a charge."
+    ]
   },
   {
     "id": 287,
@@ -6487,17 +6763,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "OLED Blue-Subpixel Luminance Degradation Over Lifespan",
-    "prompt": "When inspecting aging OLED displays during maintenance, which color channel degrades fastest, shifting white balance?",
+    "prompt": "Which OLED color ages fastest and shifts the white balance?",
     "choices": [
-      "Red subpixels degrade fastest due to high thermal dissipation",
-      "Blue subpixels degrade fastest due to shorter-wavelength organic breakdown",
-      "Green subpixels degrade fastest due to higher phosphor luminance efficiency",
-      "White subpixels degrade fastest due to continuous full-spectrum backlighting"
+      "Red",
+      "Blue",
+      "Green",
+      "White"
     ],
     "answer": 1,
     "explanation": "In organic light-emitting diode (OLED) panels, the shorter-wavelength blue emissive organic material has a shorter operational lifespan and degrades faster than red and green.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, p. 246",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: Red material lasts longer than blue.",
+      "Correct: In organic light-emitting diode (OLED) panels, the shorter-wavelength blue emissive organic material has a shorter operational lifespan and degrades faster than red and green.",
+      "Not this one: Green material lasts longer than blue.",
+      "Not this one: White comes from the other colors. It is not a material that ages by itself."
+    ]
   },
   {
     "id": 288,
@@ -6505,17 +6787,23 @@
     "domain": "F",
     "task": "Maintain AV Systems",
     "topic": "Maintaining Ceiling Projector Alignment Without Digital Keystone Shortcuts",
-    "prompt": "A ceiling projector image has drifted off the screen border during maintenance. What is the proper procedure?",
+    "prompt": "During maintenance, a projected image has drifted off the screen. What should you do?",
     "choices": [
-      "Engage digital keystone correction in the user menu to stretch image geometry back to screen edges",
-      "Adjust horizontal optical lens shift to maximum deflection and apply digital scaling algorithms",
-      "Inspect mount hardware, realign mechanically, verify focus, and record work in the maintenance log",
-      "Reposition the projection screen frame along wall cleats to match the shifted optical axis"
+      "Use digital keystone to move the image back into place",
+      "Use lens shift to move the image back into place",
+      "Inspect the mount, realign the projector, and log the work",
+      "Move the screen until it matches the image again"
     ],
     "answer": 2,
     "explanation": "Image drift indicates mechanical movement or loose hardware; always inspect the mount and setscrews for safety, realign mechanically/optically (never masking a loose mount with digital keystone), and log the action.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, pp. 256-258; Chapter 17, pp. 405-406",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: This hides a loose mount and lowers the resolution.",
+      "Not this one: This hides a mount that may be loose and unsafe.",
+      "Correct: Image drift indicates mechanical movement or loose hardware; always inspect the mount and setscrews for safety, realign mechanically/optically (never masking a loose mount with digital keystone), and log the action.",
+      "Not this one: The projector moved, not the screen, and its mount may be unsafe."
+    ]
   },
   {
     "id": 289,
@@ -6523,17 +6811,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Four Mandatory Pre-Troubleshooting Preparation Steps",
-    "prompt": "Before traveling to a site and touching a malfunctioning AV system, what four preparation steps must a repair technician complete?",
+    "prompt": "What should a technician do before traveling to a faulty system?",
     "choices": [
-      "Order replacement displays, issue new client change orders, clear DSP firmware, and calibrate measurement microphones",
-      "Interview building security, update CAD floor plans, recalibrate audio analyzers, and request extended contractor insurance",
-      "Review drawings, obtain documentation, pack proper spares, and confirm warranty terms",
-      "Conduct structural pull tests, test feeder transformers, update touchpanel graphics, and verify contractor licensing"
+      "Order a replacement display, and book a second technician",
+      "Update the drawings, and send the client a change order",
+      "Review the documents, pack spares, check the warranty",
+      "Clear the DSP remotely, and reload its original settings"
     ],
     "answer": 2,
     "explanation": "Effective repair starts before touching the rack: review system operation, gather as-built documentation and configs, pack test tools and spares, and confirm warranty/service-contract coverage.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 17, pp. 396-398",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: The fault is not known yet.",
+      "Not this one: Repairs do not need a change order, and the drawings may be right.",
+      "Correct: Effective repair starts before touching the rack: review system operation, gather as-built documentation and configs, pack test tools and spares, and confirm warranty/service-contract coverage.",
+      "Not this one: This may hide the cause or make the fault worse."
+    ]
   },
   {
     "id": 290,
@@ -6541,17 +6835,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Number-One Cause of Electronic System Failures (Faulty Connections)",
-    "prompt": "What is the most common cause of hardware faults in audiovisual systems, and what rule guides testing changes?",
+    "prompt": "What is the most common cause of AV system faults, and how should you test possible fixes?",
     "choices": [
-      "Faulty cable connections; change one variable at a time and revert unhelpful changes",
-      "Thermal buildup in racks; replace entire cable bundles before adjusting system software settings",
-      "Firmware corruption in DSPs; alter multiple audio settings simultaneously during initial diagnostic sweeps",
-      "Internal power supply surge damage; swap line cards across multiple chassis before verifying inputs"
+      "Bad connections; change one thing at a time",
+      "Bad connections; change several things at once",
+      "Failed power supplies; change one thing at a time",
+      "Firmware faults; change several things at once"
     ],
     "answer": 0,
     "explanation": "Most electronic system faults trace back to simple connection issues; technicians must make zero assumptions and change only one variable at a time - reverting any change that does not solve the problem.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, p. 278; Chapter 17, pp. 398-399",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Correct: Most electronic system faults trace back to simple connection issues; technicians must make zero assumptions and change only one variable at a time - reverting any change that does not solve the problem.",
+      "Not this one: The cause is right, but you would not know which change worked.",
+      "Not this one: The method is right, but connections fail more often.",
+      "Not this one: Connections fail more often, and you would not know which change worked."
+    ]
   },
   {
     "id": 291,
@@ -6559,17 +6859,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Divide and Conquer (Half-Splitting) Fault Isolation Strategy",
-    "prompt": "An auditorium audio chain produces no sound output. Where should a technician test first to isolate the fault using half-splitting?",
+    "prompt": "An auditorium has no sound. Using the half-split method, where should you test first?",
     "choices": [
-      "At the loudspeaker voice coil inside the auditorium ceiling enclosure",
-      "At the accessible midpoint between the mixer and DSP interface",
-      "At the wireless microphone capsule before evaluating receiver signal levels",
-      "At the power amplifier output terminals using a dummy load resistor"
+      "At the loudspeaker",
+      "Between the mixer and the DSP",
+      "At the microphone",
+      "At the amplifier's output"
     ],
     "answer": 1,
     "explanation": "Divide and Conquer (Half-Splitting) tests at the midpoint of a signal chain: if signal is normal at the midpoint, the fault is downstream; if absent, the fault is upstream - halving the search space on each test.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 279-280; Chapter 17, pp. 399-400",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Not this one: This is the end of the chain, not the middle.",
+      "Correct: Divide and Conquer (Half-Splitting) tests at the midpoint of a signal chain: if signal is normal at the midpoint, the fault is downstream; if absent, the fault is upstream - halving the search space on each test.",
+      "Not this one: This is the start of the chain, not the middle.",
+      "Not this one: This is close to the end of the chain."
+    ]
   },
   {
     "id": 292,
@@ -6577,17 +6883,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Midpoint Cross-Plugging (Channel Swapping) Diagnostic Interpretation",
-    "prompt": "Channel 1 is silent while Channel 2 functions normally. Swapping mixer outputs into opposite amplifier inputs moves silence to Speaker 2. Where is the fault?",
+    "prompt": "Loudspeaker 1 is silent and loudspeaker 2 works. When you swap the mixer's outputs at the amplifier, loudspeaker 2 goes silent instead. Where is the fault?",
     "choices": [
-      "Downstream in power amplifier channel 1",
-      "Downstream in passive loudspeaker 2",
-      "Within the stereo speaker crossover network",
-      "Upstream in mixer channel 1"
+      "In amplifier channel 1",
+      "In loudspeaker 2",
+      "In the cable to loudspeaker 1",
+      "In mixer channel 1"
     ],
     "answer": 3,
     "explanation": "When cross-plugging at a midpoint, if the dead channel moves to the other side, the fault is upstream (before the cross-plug); if the dead channel stays on the same speaker, the fault is downstream.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 279-280",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: Channel 1 now works with the other signal, so it is good.",
+      "Not this one: Loudspeaker 2 worked before the swap, so it is good.",
+      "Not this one: Loudspeaker 1 now works, so its cable is good.",
+      "Correct: When cross-plugging at a midpoint, if the dead channel moves to the other side, the fault is upstream (before the cross-plug); if the dead channel stays on the same speaker, the fault is downstream."
+    ]
   },
   {
     "id": 293,
@@ -6595,17 +6907,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Eliminating 50/60 Hz Ground-Loop Hum Safely Without Lifting Mains Earth",
-    "prompt": "A 60 Hz ground-loop hum appears after adding a line-level source to a lectern. Which repair action safely eliminates the hum?",
+    "prompt": "A 60 Hz hum starts when a new line-level source is connected. Which fix is safe?",
     "choices": [
-      "Remove the third grounding pin from the lectern source AC power plug",
-      "Insert an audio isolation transformer while keeping AC earth grounds intact",
-      "Install a three-prong to two-prong ground lift cheater adapter at the amplifier rack",
-      "Disconnect the building electrical panel safety ground conductor feeding the equipment rack"
+      "Cut the ground pin off the source's power plug",
+      "Add an audio isolation transformer",
+      "Use a ground-lift adapter at the amplifier",
+      "Disconnect the ground wire at the electrical panel"
     ],
     "answer": 1,
     "explanation": "Never defeat an AC mains safety earth ground (which creates a lethal shock hazard); break audio ground loops in the signal path using an audio isolation transformer or by lifting the audio shield at the receiving end only.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 8, pp. 195-196; Chapter 11, pp. 271, 276",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: This removes the safety ground and can cause a fatal shock.",
+      "Correct: Never defeat an AC mains safety earth ground (which creates a lethal shock hazard); break audio ground loops in the signal path using an audio isolation transformer or by lifting the audio shield at the receiving end only.",
+      "Not this one: This removes the safety ground and can cause a fatal shock.",
+      "Not this one: This removes the safety ground from the whole circuit."
+    ]
   },
   {
     "id": 294,
@@ -6613,17 +6931,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Diagnosing Cheap HDMI Distribution Amplifier HDCP Key Exhaustion",
-    "prompt": "A Blu-ray player works on individual screens, but all screens go blank when fed through a 1x4 HDMI splitter. What is the cause?",
+    "prompt": "A Blu-ray player works with each display alone, but all displays are blank through an HDMI splitter. What is the cause?",
     "choices": [
-      "The splitter fails to manage HDCP keys across multiple sinks",
-      "The Blu-ray player defaults to analog composite video when split",
-      "The display contrast ratio drops below basic decision making levels",
-      "The HDMI cable capacitance causes excessive high-frequency jitter"
+      "The splitter does not handle HDCP for several displays",
+      "The player lowers its output power when it feeds a splitter",
+      "The displays need longer cables when they share a source",
+      "The splitter sends a smaller share of the image to each display"
     ],
     "answer": 0,
     "explanation": "When a source works directly with each sink but fails through a splitter/DA, the DA is failing to manage EDID or HDCP key/repeater authentication across multiple downstream sinks.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, p. 242; Chapter 15, pp. 357-358",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Correct: When a source works directly with each sink but fails through a splitter/DA, the DA is failing to manage EDID or HDCP key/repeater authentication across multiple downstream sinks.",
+      "Not this one: A player does not change its output power.",
+      "Not this one: Longer cables make signal problems worse.",
+      "Not this one: A splitter copies the whole image to each output."
+    ]
   },
   {
     "id": 295,
@@ -6631,17 +6955,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Systematic RS-232 Serial Control Fault Isolation Before Calling Programmer",
-    "prompt": "An RS-232 port stops controlling a display after rack cables are dressed. What four hardware checks must occur before contacting the programmer?",
+    "prompt": "A display stops answering RS-232 commands after rack cables are tidied. What should you check before calling the programmer?",
     "choices": [
-      "Inspect projector lens calibration, verify DHCP scope lease time, check EDID settings, and test audio levels",
-      "Verify network switch VLAN tagging, test HDMI hot plug voltage, replace serial transceiver chips, and reflash firmware",
-      "Verify port connection, pinout continuity, serial baud parameters, and display control settings",
-      "Confirm AC line voltage stability, reterminate twisted-pair audio pairs, adjust DSP input trim, and measure speaker impedance"
+      "The projector lens, the DHCP lease, and the audio levels",
+      "The VLAN, the HDMI voltage, and the processor's firmware",
+      "The port, the cable, the serial settings, and the display menu",
+      "The AC voltage, the DSP input, and the loudspeaker load"
     ],
     "answer": 2,
     "explanation": "Before escalating to a control programmer, always verify port assignment, physical cable pinout/continuity (TX/RX/GND), serial parameters (baud, parity, data/stop bits), and device menu standby/control settings.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 13, pp. 319-320",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: None of these affects a serial connection.",
+      "Not this one: None of these is likely to change when cables are moved.",
+      "Correct: Before escalating to a control programmer, always verify port assignment, physical cable pinout/continuity (TX/RX/GND), serial parameters (baud, parity, data/stop bits), and device menu standby/control settings.",
+      "Not this one: None of these affects a serial connection."
+    ]
   },
   {
     "id": 296,
@@ -6649,17 +6979,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Diagnosing Non-Minimum Phase Acoustic Cancellation (Single vs. Multiple Locations)",
-    "prompt": "A frequency response dip remains unchanged after applying parametric EQ boost. How do you distinguish a driver alignment fault from a room reflection?",
+    "prompt": "EQ boost does not change a dip in the frequency response. How can you tell a crossover problem from a room reflection?",
     "choices": [
-      "Increase DSP equalizer filter gain by fifteen decibels to overcome boundary reflection attenuation across wide seating zones",
-      "Inspect the local network subnet configuration to verify proper communication with the digital signal processor core",
-      "Replace the calibrated omnidirectional measurement microphone with a handheld sound pressure level meter set to fast response",
-      "Measure multiple seats; crossover faults appear across multiple locations while reflections remain localized"
+      "Raise the boost by 15 dB and see whether the dip fills in",
+      "Turn the test signal down and see whether the dip moves",
+      "Change to a different microphone and measure the same seat",
+      "Measure several seats and see whether the dip is in all of them"
     ],
     "answer": 3,
     "explanation": "When an EQ filter produces no acoustic change, the dip is a phase cancellation: if present across multiple seat locations, the cause is crossover/multi-driver interference; if localized to one spot, it is an architectural reflection.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 348-349",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: The dip is a cancellation. More boost wastes power and cannot fill it.",
+      "Not this one: Level does not change where cancellations occur.",
+      "Not this one: A different microphone would show the same dip.",
+      "Correct: When an EQ filter produces no acoustic change, the dip is a phase cancellation: if present across multiple seat locations, the cause is crossover/multi-driver interference; if localized to one spot, it is an architectural reflection."
+    ]
   },
   {
     "id": 297,
@@ -6667,17 +7003,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Tracing Unlabeled Copper Cables with an Inductive Tone Generator and Probe",
-    "prompt": "During service work on an unlabelled cable bundle, how should a technician identify which twisted pair runs to a specific wall plate?",
+    "prompt": "How can you find which cable in an unlabeled bundle goes to a certain wall plate?",
     "choices": [
-      "Energize the wall plate with low-voltage AC mains power and detect current flow with a clamp meter",
-      "Inject an audio tone at the wall plate and trace the pair using an inductive probe",
-      "Cut sequential cables at the rack punch-down block until continuity is lost at the field station",
-      "Connect an optical time-domain reflectometer to measure acoustic echo reflections along copper conductors"
+      "Put low-voltage AC on the wall plate and use a clamp meter",
+      "Put a tone on the wall plate and trace it with a probe",
+      "Cut the cables one at a time until the wall plate goes dead",
+      "Pull on the wall plate cable and see which one moves"
     ],
     "answer": 1,
     "explanation": "A two-piece tone generator and inductive probe ('fox and hound') injects a harmless tone onto an unenergized copper pair so the matching cable can be identified inductively inside a bundle without stripping insulation.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, p. 305",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: Putting power on an unknown cable can damage equipment.",
+      "Correct: A two-piece tone generator and inductive probe ('fox and hound') injects a harmless tone onto an unenergized copper pair so the matching cable can be identified inductively inside a bundle without stripping insulation.",
+      "Not this one: This destroys good cables.",
+      "Not this one: Pulling can damage cables, and it rarely works in a tied bundle."
+    ]
   },
   {
     "id": 298,
@@ -6685,17 +7027,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Step 3 Failure Analysis: Preventing Repeat System Failures",
-    "prompt": "After repairing a faulty hardware component in an AV system, what action must the technician take during failure analysis?",
+    "prompt": "A faulty part has been repaired. What should the technician do next as failure analysis?",
     "choices": [
-      "Determine why the failure occurred, document root causes, and log preventive recommendations",
-      "Close the service ticket immediately to reduce recorded labor hours on the project balance sheet",
-      "Notify the client that equipment failures result from normal component aging without further testing",
-      "Clear all hardware diagnostic logs and reset network switches to factory default configurations"
+      "Find out why it failed, and record how to prevent it",
+      "Close the service ticket quickly to keep labor costs low",
+      "Tell the client that parts fail with age, and leave it there",
+      "Clear the logs and reset the equipment to factory settings"
     ],
     "answer": 0,
     "explanation": "Step 3 of systematic troubleshooting requires root-cause failure analysis (evaluating whether training, PM schedules, cooling, or component selection caused the breakdown) and updating the Maintenance Log to prevent repeat failures.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 280-281; Chapter 17, pp. 405-406",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Correct: Step 3 of systematic troubleshooting requires root-cause failure analysis (evaluating whether training, PM schedules, cooling, or component selection caused the breakdown) and updating the Maintenance Log to prevent repeat failures.",
+      "Not this one: The fault may return if its cause is not known.",
+      "Not this one: Age is only one possible cause.",
+      "Not this one: This destroys evidence of the cause."
+    ]
   },
   {
     "id": 299,
@@ -6703,17 +7051,23 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Diagnosing PC Fallback Resolution versus Media Player Black Screen on EDID Loss",
-    "prompt": "A laptop drops to low resolution while a dedicated media player outputs black video on the same display. Which failure explains both symptoms?",
+    "prompt": "On one display, a laptop shows only a low resolution and a media player shows a black screen. What explains both?",
     "choices": [
-      "A high ambient noise floor causing acoustic feedback across the audio conference system",
-      "An impedance tap mismatch on the constant-voltage distributed paging amplifier line",
-      "An EDID or Hot Plug Detect communication failure between the display and sources",
-      "Excessive projector throw distance causing automatic shutdown of digital video transceivers"
+      "A display lamp that is near the end of its life",
+      "A cable that carries video but not audio",
+      "An EDID or hot plug detection failure",
+      "A scaler that is set to the wrong aspect ratio"
     ],
     "answer": 2,
     "explanation": "When EDID or +5V HPD fails, computers typically fall back to a low default resolution, whereas dedicated AV sources (media players, cameras) often output no video at all or drop to 480p.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 15, pp. 354-356",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: A weak lamp makes the image dim. It does not change the resolution.",
+      "Not this one: Missing audio does not affect the picture.",
+      "Correct: When EDID or +5V HPD fails, computers typically fall back to a low default resolution, whereas dedicated AV sources (media players, cameras) often output no video at all or drop to 480p.",
+      "Not this one: This changes the picture's shape. It does not cause a black screen."
+    ]
   },
   {
     "id": 300,
@@ -6721,16 +7075,22 @@
     "domain": "F",
     "task": "Repair AV Systems",
     "topic": "Diagnosing Backward-Wired 70V Loudspeaker Step-Down Transformer",
-    "prompt": "Replacing a ceiling speaker on a 70V line trips the amplifier over-current protection. An impedance sweep reads near zero. What caused this?",
+    "prompt": "A new ceiling loudspeaker on a 70 V line trips the amplifier's protection, and the line measures close to 0 Ω. What is the cause?",
     "choices": [
-      "Selecting a two-and-a-half watt transformer tap instead of the specified five-watt tap",
-      "Using unshielded twisted-pair cabling instead of plenum-rated coaxial speaker wire",
-      "Reversing speaker polarity on an adjacent ceiling loudspeaker within the same audio zone",
-      "Wiring the step-down transformer backward or connecting an eight-ohm voice coil directly"
+      "The transformer was set to a lower tap than specified",
+      "The cable has no shield and picks up interference",
+      "The loudspeaker's polarity is the reverse of its neighbors",
+      "The transformer is wired backward or bypassed"
     ],
     "answer": 3,
     "explanation": "Connecting an 8-ohm voice coil directly to a 70V line - or wiring a step-down transformer backward so its low-Z secondary faces the amplifier - presents a near-dead short on the constant-voltage line and trips the amplifier.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 9, pp. 223-227",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: A lower tap draws less power and raises the impedance.",
+      "Not this one: Interference does not change the impedance.",
+      "Not this one: Reversed polarity does not change the impedance.",
+      "Correct: Connecting an 8-ohm voice coil directly to a 70V line - or wiring a step-down transformer backward so its low-Z secondary faces the amplifier - presents a near-dead short on the constant-voltage line and trips the amplifier."
+    ]
   }
 ]

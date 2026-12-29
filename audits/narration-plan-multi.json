@@ -1,6 +1,6 @@
 {
   "cts": {
-    "generatedAt": "2026-12-29T21:27:19.254Z",
+    "generatedAt": "2026-12-29T21:27:21.866Z",
     "questionCount": 375,
     "masteryBankQuestionCount": 300,
     "finalCramQuestionCount": 75,
@@ -33,7 +33,7 @@
     }
   },
   "cts-i": {
-    "generatedAt": "2026-12-29T21:27:19.308Z",
+    "generatedAt": "2026-12-29T21:27:21.916Z",
     "questionCount": 375,
     "masteryBankQuestionCount": 300,
     "finalCramQuestionCount": 75,
@@ -44,14 +44,14 @@
       "rationale": 1457,
       "review": 375
     },
-    "totalUtf8Bytes": 878322,
-    "estimatedWords": 134591,
-    "estimatedMinutesAt145Wpm": 928.2,
-    "estimatedMp3MegabytesAt64Kbps": 445.5,
+    "totalUtf8Bytes": 768431,
+    "estimatedWords": 120600,
+    "estimatedMinutesAt145Wpm": 831.7,
+    "estimatedMp3MegabytesAt64Kbps": 399.2,
     "priceEstimate": {
       "basis": "Fish Audio public pricing checked 2026-07-22; verify again before generation",
       "usdPerMillionUtf8Bytes": 15,
-      "estimatedUsd": 13.17
+      "estimatedUsd": 11.53
     },
     "safety": {
       "apiKeyInManifest": false,
@@ -66,7 +66,7 @@
     }
   },
   "cts-d": {
-    "generatedAt": "2026-12-29T21:27:19.381Z",
+    "generatedAt": "2026-12-29T21:27:21.989Z",
     "questionCount": 375,
     "masteryBankQuestionCount": 300,
     "finalCramQuestionCount": 75,
