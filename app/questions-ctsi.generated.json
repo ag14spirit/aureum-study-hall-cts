@@ -1209,17 +1209,23 @@
     "domain": "B",
     "task": "Complete Field Reports",
     "topic": "Daily Progress Report Contents and Purpose",
-    "prompt": "Why must an installer submit regular progress reports with dated site photographs into project management systems?",
+    "prompt": "Why should an installer send regular progress reports with dated photographs?",
     "choices": [
-      "To document completed work and flag site issues affecting schedule or budget",
-      "To eliminate the contractual requirement for final as-built drawing submittals at closeout",
-      "To authorize field technicians to alter contracted scope without formal client approval",
-      "To calculate acoustic critical distance metrics for public address speaker commissioning"
+      "To record finished work and flag issues that affect time or cost",
+      "To replace the as-built drawings that are normally due at closeout",
+      "To authorize small scope changes without a signed change order",
+      "To show that the installed system meets its performance criteria"
     ],
     "answer": 0,
     "explanation": "Progress reports record installation status as of a specific date and alert the project manager and general contractor early to any site bottlenecks or trade delays affecting schedule or budget.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 45-46",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: Progress reports record installation status as of a specific date and alert the project manager and general contractor early to any site bottlenecks or trade delays affecting schedule or budget.",
+      "Not this one: Progress reports do not replace as-built drawings.",
+      "Not this one: A report cannot change the scope. Only a change order can.",
+      "Not this one: Performance is shown by verification test reports."
+    ]
   },
   {
     "id": 53,
@@ -1229,15 +1235,21 @@
     "topic": "Letter of Transmittal Function",
     "prompt": "Which document must accompany drawings, physical samples, or formal submittals sent to a client or architect?",
     "choices": [
-      "An informal verbal memorandum",
+      "A change order",
       "A letter of transmittal",
-      "An unpriced bill of materials",
-      "A warranty claim waiver form"
+      "A punch list",
+      "A certificate of insurance"
     ],
     "answer": 1,
     "explanation": "A Letter of Transmittal serves as the official cover record for any document or sample delivery, listing sender, recipient, itemized contents with revision dates, and required action.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 42-43",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: A change order modifies the contract. It is not a cover document.",
+      "Correct: A Letter of Transmittal serves as the official cover record for any document or sample delivery, listing sender, recipient, itemized contents with revision dates, and required action.",
+      "Not this one: A punch list records unfinished or faulty items near the end of a project.",
+      "Not this one: Insurance is proved once, not with each submittal."
+    ]
   },
   {
     "id": 54,
@@ -1245,17 +1257,23 @@
     "domain": "B",
     "task": "Complete Field Reports",
     "topic": "Recording MAC Addresses and Serial Numbers for Inventory",
-    "prompt": "Why must the installer record each networked endpoint MAC address, serial number, and location on the field report?",
+    "prompt": "Why should the installer record each network device's MAC address, serial number, and location?",
     "choices": [
-      "Because physical MAC addresses update dynamically whenever an upstream network switch reboots",
-      "Because device serial numbers determine nominal loudspeaker transformer impedance tap ratings",
-      "To populate the Network Device Inventory for DHCP reservations and warranty tracking",
-      "Because building fire codes require MAC addresses stamped onto wall penetration firestop sleeves"
+      "Because the MAC address changes whenever the switch restarts",
+      "Because the serial number is needed to assign an IP address",
+      "Because IT needs them for addressing, and closeout needs them for warranty",
+      "Because the control processor finds devices by their room location"
     ],
     "answer": 2,
     "explanation": "Recording physical MAC addresses, serial numbers, and firmware versions onsite is essential for the IT Network Device Inventory (Reserve DHCP and port security) and for closeout warranty documentation.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, p. 98; Chapter 12, p. 286",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: A hardware MAC address does not change when a switch restarts.",
+      "Not this one: DHCP uses the MAC address, not the serial number.",
+      "Correct: Recording physical MAC addresses, serial numbers, and firmware versions onsite is essential for the IT Network Device Inventory (Reserve DHCP and port security) and for closeout warranty documentation.",
+      "Not this one: Control systems reach devices by IP address or hostname, not by room."
+    ]
   },
   {
     "id": 55,
@@ -1263,17 +1281,23 @@
     "domain": "B",
     "task": "Complete Field Reports",
     "topic": "Documenting Control Button Discrepancies During Testing",
-    "prompt": "A touch-panel button triggers an unexpected behavior during client testing. How should the installer document and communicate this event?",
+    "prompt": "During testing, a touch panel button does something the client did not expect. What should the installer do?",
     "choices": [
-      "Inform the client that programming errors occurred and promise complimentary script revisions",
-      "Omit logging the event in test records to avoid creating contentious contractual documentation",
-      "Provide administrative processor passwords to the client for immediate onsite script modifications",
-      "Record the exact observed behavior and escalate findings to the project manager"
+      "Tell the client the code is wrong and promise a free correction",
+      "Leave it out of the test record until the programmer has seen it",
+      "Give the client the processor password so that they can change it",
+      "Write down what the button did and tell the project manager"
     ],
     "answer": 3,
     "explanation": "When a control function behaves unexpectedly or a client expects a different action, only write down what the button actually did; never call it 'broken' or verbally agree to uncontracted scope changes.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 13, pp. 317-319",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: It may be a scope change, and a promise could commit the company to unpaid work.",
+      "Not this one: A test record must show what happened, or the problem may be lost.",
+      "Not this one: Passwords and code changes go through the project manager and programmer.",
+      "Correct: When a control function behaves unexpectedly or a client expects a different action, only write down what the button actually did; never call it 'broken' or verbally agree to uncontracted scope changes."
+    ]
   },
   {
     "id": 56,
@@ -1281,17 +1305,23 @@
     "domain": "B",
     "task": "Complete Field Reports",
     "topic": "Redline Markup Procedure on Field Drawings",
-    "prompt": "When an authorized field routing change occurs during rough-in, how must the installer record it on site drawings?",
+    "prompt": "How should an installer record an approved routing change during rough-in?",
     "choices": [
-      "Mark exact changes in red ink on designated field markup drawings",
-      "Erase original CAD lines on master prints using drafting correction fluid",
-      "Retain terminal reassignments in memory until final warranty commissioning inspections",
-      "Excise modified schematic sections from drawing sheets using utility razor blades"
+      "Mark it in red on the field drawing set",
+      "Correct it on the original CAD file",
+      "Describe it in the daily progress report",
+      "Note it on a label at the end of the cable"
     ],
     "answer": 0,
     "explanation": "All field wiring, routing, or terminal modifications must be recorded clearly in red pencil/pen ('redlines' or markups) on the designated field drawing set so they can be approved and incorporated into the final Drawings of Record.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, p. 55; Chapter 5, pp. 95-97",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Correct: All field wiring, routing, or terminal modifications must be recorded clearly in red pencil/pen ('redlines' or markups) on the designated field drawing set so they can be approved and incorporated into the final Drawings of Record.",
+      "Not this one: The CAD file is updated later, from the field markups.",
+      "Not this one: A report is useful, but the drawing must show the change.",
+      "Not this one: A label identifies the cable. It does not show the route."
+    ]
   },
   {
     "id": 57,
@@ -1301,15 +1331,21 @@
     "topic": "Photographing Concealed Infrastructure Before Closure",
     "prompt": "Why should an installer photograph in-wall blocking and conduit stub-ups before drywall installation?",
     "choices": [
-      "To replace formal structural engineering calculations and municipal plan review certification stamps",
-      "To provide verifiable proof of backing locations and workmanship before surfaces are sealed",
-      "To publish proprietary architectural floor plans across public trade social media channels",
-      "To calibrate reference white balance and color rendering parameters for room videoconferencing cameras"
+      "To replace the structural engineer's approval of the mounting",
+      "To prove where the backing is before the wall hides it",
+      "To show the client which trades are behind schedule",
+      "To let the inspector approve the framing without a visit"
     ],
     "answer": 1,
     "explanation": "Dated field photographs of in-wall blocking, conduits, and firestopping before walls or ceilings are closed prove compliance and provide exact location references during final trim-out.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, p. 45; Chapter 7, p. 167",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: A photograph cannot stand in for engineering approval.",
+      "Correct: Dated field photographs of in-wall blocking, conduits, and firestopping before walls or ceilings are closed prove compliance and provide exact location references during final trim-out.",
+      "Not this one: That belongs in a progress report. The photograph records location and workmanship.",
+      "Not this one: Inspectors decide how they inspect. A photograph does not replace that."
+    ]
   },
   {
     "id": 58,
@@ -1317,17 +1353,23 @@
     "domain": "B",
     "task": "Complete Field Reports",
     "topic": "ANSI/INFOCOMM 10:2013 Systems Integration Verification Log",
-    "prompt": "Which items are logged during Phase 2 (Systems Integration Verification) of ANSI/INFOCOMM 10:2013?",
+    "prompt": "In ANSI/INFOCOMM 10:2013, which checks belong to the systems integration phase?",
     "choices": [
-      "Architectural program statements, client stakeholder interviews, and preliminary budget estimates",
-      "Client final billing clearances, contract lien waivers, and accounting retention releases",
-      "Level mounting, termination strain relief, phantom power settings, and rack thermal gradients",
-      "Five-year preventive maintenance schedules, warranty extensions, and long-term battery replacements"
+      "Site survey results, room dimensions, and conduit locations",
+      "Audio coverage, image contrast, and audio/video sync",
+      "Level mounting, strain relief, phantom power, and heat",
+      "As-built drawings, training records, and warranty dates"
     ],
     "answer": 2,
-    "explanation": "Systems Integration Verification occurs during offsite and onsite build to verify that gear is level, terminations have strain relief, phantom power is set properly, and rack thermal gradients meet specifications.",
+    "explanation": "Systems integration verification happens while the system is being built. It confirms that equipment is mounted level, terminations are not under stress, phantom power is correct, and rack temperatures are acceptable.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 265-266",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: These belong to pre-integration, before the system is built.",
+      "Not this one: These are performance tests, done after integration.",
+      "Correct: Systems integration verification happens while the system is being built. It confirms that equipment is mounted level, terminations are not under stress, phantom power is correct, and rack temperatures are acceptable.",
+      "Not this one: These belong to closeout."
+    ]
   },
   {
     "id": 59,
@@ -1335,17 +1377,23 @@
     "domain": "B",
     "task": "Complete Field Reports",
     "topic": "Documenting Pre-Power Continuity and Impedance Readings",
-    "prompt": "Before connecting 70V/100V loudspeaker lines to amplifiers, what measurement must be recorded in field logs?",
+    "prompt": "What must be measured and recorded on each 70 V or 100 V loudspeaker line before it is connected to the amplifier?",
     "choices": [
-      "DC resistance measured while amplifiers operate at maximum rated program output",
-      "Optical return loss measured in decibels across line isolation transformer coils",
-      "IPv6 network prefix allocations configured on loudspeaker transformer primary windings",
-      "AC impedance sweep confirming values fall within ±10% of design calculations"
+      "DC resistance, within 10% of the calculated impedance",
+      "Line voltage, within 10% of 70 V or 100 V",
+      "Cable capacitance, within 10% of the published value",
+      "Impedance, within 10% of the calculated value"
     ],
     "answer": 3,
     "explanation": "Each disconnected loudspeaker line must be swept with an AC impedance meter and logged within ±10% of the calculated impedance before connecting to the amplifier.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 9, pp. 225-227",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: A DC reading shows only the transformer winding, not the load the amplifier sees.",
+      "Not this one: There is no line voltage until the amplifier is connected and driven.",
+      "Not this one: Capacitance matters little on a loudspeaker line. The amplifier needs a safe load.",
+      "Correct: Each disconnected loudspeaker line must be swept with an AC impedance meter and logged within ±10% of the calculated impedance before connecting to the amplifier."
+    ]
   },
   {
     "id": 60,
@@ -1353,17 +1401,23 @@
     "domain": "B",
     "task": "Complete Field Reports",
     "topic": "Site Security and Daily Tool/Inventory Accounting",
-    "prompt": "What security procedure should the installer follow at the end of each shift on a multi-trade job site?",
+    "prompt": "What should the installer do at the end of each shift on a site shared with other trades?",
     "choices": [
-      "Lock staged gear and tools in a secure, designated storage area or gang box and update the site inventory log",
-      "Leave precision test analyzers on elevated rolling scaffolds to accelerate morning startup",
-      "Transfer storage room keys to third-party delivery personnel for after-hours material drops",
-      "Stage unpacked wireless microphones across open drywall corridors for inventory counting"
+      "Lock up tools and equipment and update the inventory log",
+      "Leave test gear on the scaffold so that work can start early",
+      "Give the storage key to another trade for late deliveries",
+      "Unpack the next day's equipment so that it is ready to install"
     ],
     "answer": 0,
     "explanation": "Construction sites have high traffic from multiple trades; tools and staged AV equipment must be inventoried and locked in a secure gang box or designated lockable room at the end of every shift.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 47-48; Chapter 5, p. 88",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: Construction sites have high traffic from multiple trades; tools and staged AV equipment must be inventoried and locked in a secure gang box or designated lockable room at the end of every shift.",
+      "Not this one: Unattended test gear can be stolen, damaged, or knocked down.",
+      "Not this one: Sharing the key means that nobody is responsible for missing items.",
+      "Not this one: Unpacked equipment is easier to steal and exposed to dust."
+    ]
   },
   {
     "id": 61,
@@ -1371,17 +1425,23 @@
     "domain": "B",
     "task": "Complete Field Reports",
     "topic": "Recording Device Firmware Versions on Field Logs",
-    "prompt": "Why is recording installed firmware revisions for DSPs, switchers, and processors vital in project reports?",
+    "prompt": "Why should project reports record the firmware version of each DSP, switcher, and processor?",
     "choices": [
-      "Firmware revision numbers dictate physical rack unit spacing between chassis",
-      "Ensures endpoint compatibility and accelerates troubleshooting or unit replacement",
-      "Structural engineers require firmware numbers to calculate dynamic ceiling anchor loads",
-      "Firmware versions govern National Electrical Code conduit fill percentage limits"
+      "Because the version sets how much rack space each unit needs",
+      "Because devices must be compatible, and spares must match",
+      "Because the warranty ends when the firmware is updated",
+      "Because the newest version is required to pass verification"
     ],
     "answer": 1,
     "explanation": "Recording exact software and firmware versions in the field log and Network Device Inventory verifies feature/protocol compatibility and allows service technicians to match revisions if a unit is swapped.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, p. 286; Chapter 16, p. 387",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: Rack space depends on the chassis, not on its firmware.",
+      "Correct: Recording exact software and firmware versions in the field log and Network Device Inventory verifies feature/protocol compatibility and allows service technicians to match revisions if a unit is swapped.",
+      "Not this one: Normal updates do not end a warranty.",
+      "Not this one: Verification requires a documented, compatible version, not always the newest."
+    ]
   },
   {
     "id": 62,
@@ -1413,17 +1473,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Purpose of Attending Weekly Construction Meetings",
-    "prompt": "What is the primary reason the AV team must attend weekly onsite construction coordination meetings?",
+    "prompt": "Why should the AV team attend weekly construction coordination meetings?",
     "choices": [
-      "To instruct carpentry trades on configuring network switch virtual local area networks",
-      "To negotiate lower hourly billing rates for mechanical plumbing trade subcontractors",
-      "To market consumer electronic hardware directly to project management personnel",
-      "To identify trade schedule and routing shifts before they impact AV installations"
+      "To train the other trades on how the AV system operates",
+      "To approve payments to the other trades on the project",
+      "To get change orders signed without going through the PM",
+      "To hear about schedule changes that affect AV work"
     ],
     "answer": 3,
     "explanation": "Attending weekly construction meetings keeps the AV team informed of architectural, mechanical, or electrical schedule and routing changes that could impact AV rough-in, mounting, or completion dates.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 41-42; Chapter 5, p. 83",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Training is for users and support staff, near the end of the project.",
+      "Not this one: The AV team does not approve other trades' payments.",
+      "Not this one: Change orders follow the formal process, not a meeting shortcut.",
+      "Correct: Attending weekly construction meetings keeps the AV team informed of architectural, mechanical, or electrical schedule and routing changes that could impact AV rough-in, mounting, or completion dates."
+    ]
   },
   {
     "id": 64,
@@ -1433,15 +1499,21 @@
     "topic": "Task Dependencies on a Gantt Chart",
     "prompt": "A task to mount a display is linked to wall framing and painting on a schedule. What concept does this represent?",
     "choices": [
-      "A task dependency",
-      "A contractual scope exclusion",
-      "An unapproved change directive",
-      "A post-closeout warranty waiver"
+      "A dependency",
+      "A scope exclusion",
+      "A milestone",
+      "Float"
     ],
     "answer": 0,
     "explanation": "A dependency is a relationship in which one task cannot start until a preceding task by another trade (such as framing, blocking, drywall, and painting) has been completed.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 38-40",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: A dependency is a relationship in which one task cannot start until a preceding task by another trade (such as framing, blocking, drywall, and painting) has been completed.",
+      "Not this one: An exclusion says what the contract does not cover.",
+      "Not this one: A milestone is a single key event, not a link between tasks.",
+      "Not this one: Float is the time a task can slip without delaying the project."
+    ]
   },
   {
     "id": 65,
@@ -1449,17 +1521,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Electrical Contractor Coordination for Mains Faults",
-    "prompt": "Testing reveals a faulty branch breaker and neutral-to-ground fault in an AC receptacle. Who must perform the repair?",
+    "prompt": "Testing finds a faulty breaker and a neutral-to-ground fault in a wall outlet. Who should make the repair?",
     "choices": [
-      "The lead AV installation technician using insulated hand tools",
-      "A licensed electrical contractor / electrician authorized on the project",
-      "The control systems programmer via remote diagnostic software",
-      "The acoustic consultant during equalization commissioning visits"
+      "The lead AV technician, using insulated tools",
+      "A licensed electrician assigned to the project",
+      "The building's IT manager, during a planned outage",
+      "The AV programmer, after shutting down the racks"
     ],
     "answer": 1,
     "explanation": "AV technicians must never modify or repair building AC mains wiring or distribution panels; all high-voltage mains wiring faults must be referred to a licensed electrician.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 276-278",
-    "chapter": 11
+    "chapter": 11,
+    "rationales": [
+      "Not this one: AV technicians must not repair building power wiring, whatever tools they use.",
+      "Correct: AV technicians must never modify or repair building AC mains wiring or distribution panels; all high-voltage mains wiring faults must be referred to a licensed electrician.",
+      "Not this one: IT staff are not qualified to repair building power wiring.",
+      "Not this one: Shutting down the racks does not make the building wiring safe or legal to repair."
+    ]
   },
   {
     "id": 66,
@@ -1467,17 +1545,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "IT Network Manager's Three Core Priorities",
-    "prompt": "When coordinating networked AV deployment with an IT Network Manager, which three core priorities govern IT decisions?",
+    "prompt": "Which three goals guide an IT manager's decisions about AV on the network?",
     "choices": [
-      "Maximum amplifier wattage, high optical screen gain, and low color temperature",
-      "Minimum rack unit heights, unshielded audio cabling, and analog video signals",
-      "Network efficiency, network security, and maximum system uptime",
-      "Open firewall port rules, static client addressing, and unmanaged network hubs"
+      "Signal quality, loudness, and image contrast",
+      "Low cost, simple cabling, and fast installation",
+      "Network efficiency, security, and uptime",
+      "Open ports, static addresses, and unmanaged switches"
     ],
     "answer": 2,
     "explanation": "Every IT Network Manager prioritizes three core goals: network efficiency, network security, and maximum uptime. Aligning the AV Network Device Inventory with these three goals ensures smooth IT collaboration.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, pp. 284-286",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: These are AV goals. IT looks after the network.",
+      "Not this one: These may matter to the project, but they are not IT's main goals.",
+      "Correct: Every IT Network Manager prioritizes three core goals: network efficiency, network security, and maximum uptime. Aligning the AV Network Device Inventory with these three goals ensures smooth IT collaboration.",
+      "Not this one: These usually work against IT's goals."
+    ]
   },
   {
     "id": 67,
@@ -1485,17 +1569,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Fire Alarm and Life-Safety Interlock Coordination",
-    "prompt": "Under ANSI/INFOCOMM 10:2013, how must the installer coordinate AV systems with fire alarm contractors?",
+    "prompt": "How should the AV system work with the fire alarm system?",
     "choices": [
-      "Configure commercial AV power amplifiers to override, suppress, and silence building fire evacuation alarms",
-      "Disconnect fire strobe indicators whenever they introduce optical glare onto projection screens",
-      "Postpone testing fire alarm control relays until building emergency evacuations occur",
-      "Verify that fire panel triggers immediately mute program audio and initiate emergency overrides"
+      "AV audio should play louder so that people hear instructions",
+      "AV racks should lose all power so that nothing can interfere",
+      "AV staff should mute the audio by hand when an alarm sounds",
+      "A fire alarm signal should mute AV audio automatically"
     ],
     "answer": 3,
     "explanation": "Code-mandated life-safety integration requires coordinating with the fire-alarm contractor and verifying that a fire panel trigger immediately mutes AV program audio and executes required emergency visual/audio overrides.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 13, pp. 314, 318; Chapter 14, p. 350",
-    "chapter": 13
+    "chapter": 13,
+    "rationales": [
+      "Not this one: Program audio must stop, so that the alarm and instructions can be heard.",
+      "Not this one: Parts of the system may be needed for emergency messages.",
+      "Not this one: A manual step can be missed. The mute must be automatic.",
+      "Correct: Code-mandated life-safety integration requires coordinating with the fire-alarm contractor and verifying that a fire panel trigger immediately mutes AV program audio and executes required emergency visual/audio overrides."
+    ]
   },
   {
     "id": 68,
@@ -1503,17 +1593,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Mechanical HVAC Coordination for After-Hours Rack Cooling",
-    "prompt": "Why must the AV team coordinate after-hours HVAC schedules for dedicated equipment closets with facility managers?",
+    "prompt": "Why should the AV team ask the facility manager about after-hours cooling for equipment closets?",
     "choices": [
-      "Primary HVAC often shuts down after hours, causing enclosed racks to overheat",
-      "Equipment rack cooling fans automatically reverse airflow direction during weekend setback periods",
-      "Optical fiber patch cords experience signal attenuation if ambient closet temperatures fall below 25°C",
-      "Constant-voltage 70V loudspeaker transformers require continuous 90% relative humidity to function"
+      "The building cooling may shut down at night, and racks can overheat",
+      "Rack fans run backward when the building pressure drops at night",
+      "Fiber links lose signal when a closet cools below 25°C at night",
+      "Loudspeaker transformers need high humidity to work at night"
     ],
     "answer": 0,
     "explanation": "Many commercial buildings shut down primary HVAC systems overnight and on weekends; if an AV rack room lacks dedicated 24/7 cooling or ventilation, standby heat load will bake the electronics and shorten component life.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 8, pp. 191-193; Chapter 17, p. 402",
-    "chapter": 17
+    "chapter": 17,
+    "rationales": [
+      "Correct: Many commercial buildings shut down primary HVAC systems overnight and on weekends; if an AV rack room lacks dedicated 24/7 cooling or ventilation, standby heat load will bake the electronics and shorten component life.",
+      "Not this one: Fans do not change direction. The risk is loss of cool supply air.",
+      "Not this one: Fiber works well below this temperature. Heat is the concern.",
+      "Not this one: Transformers do not need humidity. Heat is the concern."
+    ]
   },
   {
     "id": 69,
@@ -1521,17 +1617,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Liability When Modifying Another Contractor's Work",
-    "prompt": "What is the consequence if an installer cuts or alters structural framing installed by another trade without authorization?",
+    "prompt": "What happens if an installer cuts another trade's structural framing without approval?",
     "choices": [
-      "The framing subcontractor issues financial credits directly to the integration firm",
-      "The installer and integrator assume full liability for structural failure or code non-compliance",
-      "The general contractor absorbs all legal liabilities once drywall finishes conceal modifications",
-      "Equipment manufacturers automatically extend product structural warranties by five calendar years"
+      "The framing contractor must repair it at no charge",
+      "The installer's company becomes liable for any failure",
+      "The general contractor becomes liable once the wall is closed",
+      "The change is accepted if the building inspector does not object"
     ],
     "answer": 1,
     "explanation": "Modifying another contractor's structural framing, electrical, or mechanical work without formal engineering approval and trade coordination transfers liability for any failure directly to the AV installer.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 156-158",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: The trade that made the change is responsible, not the framer.",
+      "Correct: Modifying another contractor's structural framing, electrical, or mechanical work without formal engineering approval and trade coordination transfers liability for any failure directly to the AV installer.",
+      "Not this one: Closing the wall does not move the liability.",
+      "Not this one: Silence is not approval. An engineer must approve structural changes."
+    ]
   },
   {
     "id": 70,
@@ -1539,17 +1641,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Millwork and Lectern Ventilation and Cutout Coordination",
-    "prompt": "Which three details must the AV team verify with millwork fabricators before custom lecterns and tables are built?",
+    "prompt": "What should the AV team confirm with the millworker before a custom lectern is built?",
     "choices": [
-      "Wood veneer botanical species, stain tint percentages, and protective lacquer chemical compositions",
-      "Executive chair leather grain textures, caster wheel friction ratings, and table base weights",
-      "Cutout templates, internal rack rail clearances, and equipment ventilation pathways",
-      "Furniture shipping crate dimensions, delivery dock schedules, and freight insurance coverage limits"
+      "Wood species, stain color, and type of lacquer",
+      "Shipping crate size, delivery date, and freight cost",
+      "Cutout sizes, clearances, and ventilation",
+      "Drawer count, caster type, and door handle style"
     ],
     "answer": 2,
     "explanation": "Furniture and console coordination requires verifying exact tabletop/panel cutout dimensions, internal mounting depth and cable-entry clearances, rear/front service access, and thermal intake/exhaust openings.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 4, p. 58; Chapter 8, pp. 187, 191",
-    "chapter": 8
+    "chapter": 8,
+    "rationales": [
+      "Not this one: These are the architect's choices and do not affect the equipment.",
+      "Not this one: These matter later. They do not decide whether the equipment fits.",
+      "Correct: Furniture and console coordination requires verifying exact tabletop/panel cutout dimensions, internal mounting depth and cable-entry clearances, rear/front service access, and thermal intake/exhaust openings.",
+      "Not this one: These affect use and appearance, not whether equipment fits and stays cool."
+    ]
   },
   {
     "id": 71,
@@ -1557,17 +1665,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Borrowing Access Equipment from Other Trades",
-    "prompt": "An unattended scissor lift belonging to another trade is parked in the corridor. What is the correct procedure?",
+    "prompt": "Another trade's scissor lift is parked in the corridor, and you need one. What should you do?",
     "choices": [
-      "Operate the lift immediately if the work task takes less than thirty minutes",
-      "Stand on platform top guardrails to access elevated ceiling spaces without repositioning the machine",
-      "Remove equipment inspection lockout tags from the base control box before operating the machine",
-      "Obtain explicit permission, verify operator certification, and confirm insurance coverage"
+      "Use it if the job will take less than thirty minutes",
+      "Use it if you are certified to operate that type of lift",
+      "Use it if the general contractor says that nobody needs it",
+      "Use it only with the owner's permission and insurance cover"
     ],
     "answer": 3,
-    "explanation": "Installers must never borrow another contractor's ladders, scaffolding, or lifts without explicit permission, operator certification, and confirmation that insurance policies cover shared equipment.",
+    "explanation": "Never use another contractor's ladder, scaffold, or lift without the owner's permission, operator certification, and confirmation that insurance covers shared equipment.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 94-95",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Permission, certification, and insurance matter however short the job is.",
+      "Not this one: Certification is needed, but it does not give permission or insurance cover.",
+      "Not this one: The lift's owner must agree, and insurance must cover you.",
+      "Correct: Installers must never borrow another contractor's ladders, scaffolding, or lifts without explicit permission, operator certification, and confirmation that insurance policies cover shared equipment."
+    ]
   },
   {
     "id": 72,
@@ -1575,17 +1689,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Post-Tension Concrete Slab Coordination with GC",
-    "prompt": "Floor slabs in a high-rise facility are post-tensioned concrete. What coordination step is mandatory before drilling ceiling anchors?",
+    "prompt": "What must happen before drilling anchors into a post-tensioned concrete slab?",
     "choices": [
-      "Coordinate with the structural engineer to scan or X-ray tendons before drilling",
-      "Increase drill bit diameter and embedment depth to ensure adequate pullout strength",
-      "Use water lubrication while cutting through high-tension steel reinforcement cables",
-      "Drive powder-actuated fasteners across the slab surface to avoid drilling hazards"
+      "The tendons must be located by a scan or X-ray",
+      "The drill depth must be increased for more holding power",
+      "The drill must be cooled with water while it cuts steel",
+      "The anchors must be changed to powder-driven fasteners"
     ],
     "answer": 0,
     "explanation": "Post-tension concrete contains steel cables under extreme tension; severing or nicking a tendon can cause catastrophic structural collapse. Always coordinate with the GC/structural engineer to X-ray or scan the slab first.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 168-169",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Correct: Post-tension concrete contains steel cables under extreme tension; severing or nicking a tendon can cause catastrophic structural collapse. Always coordinate with the GC/structural engineer to X-ray or scan the slab first.",
+      "Not this one: Drilling deeper makes it more likely that you hit a tendon.",
+      "Not this one: A tendon must never be cut. It is under extreme tension.",
+      "Not this one: Powder-driven fasteners can also strike a tendon."
+    ]
   },
   {
     "id": 73,
@@ -1593,17 +1713,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Ceiling Grid Coordination for Tile Bridges",
-    "prompt": "How must recessed loudspeakers be supported in suspended acoustic tile ceilings to prevent sagging and code violations?",
+    "prompt": "How should a recessed loudspeaker be supported in a suspended tile ceiling?",
     "choices": [
-      "Rest the speaker enclosure directly upon mineral-fiber acoustic ceiling tiles",
-      "Use load-rated tile bridges with independent safety wires anchored to structure",
-      "Secure speaker enclosures to adjacent fire sprinkler pipes using nylon cable ties",
-      "Adhere speaker bezels to the bottom of ceiling tiles with silicone sealant"
+      "On the ceiling tile, with a bead of sealant around the edge",
+      "On a tile bridge, with a safety wire to the building structure",
+      "On the ceiling tile, with a safety wire to the ceiling grid",
+      "On a tile bridge, with a cable tie to the sprinkler pipe"
     ],
     "answer": 1,
     "explanation": "Recessed ceiling speakers must use a tile bridge spanning the grid tees so the acoustic tile carries no weight, supplemented by an independent support wire anchored to true building structure where required by code.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 9, pp. 221-223",
-    "chapter": 9
+    "chapter": 9,
+    "rationales": [
+      "Not this one: The tile can sag or break. It must carry no weight.",
+      "Correct: Recessed ceiling speakers must use a tile bridge spanning the grid tees so the acoustic tile carries no weight, supplemented by an independent support wire anchored to true building structure where required by code.",
+      "Not this one: The tile must carry no weight, and the wire must go to structure, not the grid.",
+      "Not this one: The bridge is right, but nothing may be tied to sprinkler pipes."
+    ]
   },
   {
     "id": 74,
@@ -1611,17 +1737,23 @@
     "domain": "B",
     "task": "Coordinate with Allied Trades",
     "topic": "Lighting Control and Window Shade Coordination",
-    "prompt": "Direct sunlight washes out a projection screen. Which allied system integration should be coordinated to meet target contrast?",
+    "prompt": "Direct sunlight washes out a projected image. What should be coordinated to restore contrast?",
     "choices": [
-      "Raise audio subwoofer crossover frequencies to 250 Hz in system DSP configurations",
-      "Insert passive HDMI inline equalizers behind projector digital video input ports",
-      "Coordinate motorized window shades and zoned lighting presets with control systems",
-      "Enable maximum digital keystone compensation within the projector installation setup menu"
+      "A longer throw distance, so that the image is larger",
+      "Digital keystone correction, so that the image is square",
+      "Motorized shades and preset lighting levels in the room",
+      "A lower black level setting on the source equipment"
     ],
     "answer": 2,
     "explanation": "Ambient light on the screen raises black-level luminance and ruins contrast ratio; coordinating motorized window shades and lighting control zones keeps ambient light off the projection surface.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 13, p. 304; Chapter 15, pp. 363-366",
-    "chapter": 15
+    "chapter": 15,
+    "rationales": [
+      "Not this one: A larger image spreads the light and lowers contrast further.",
+      "Not this one: Keystone correction changes shape, not contrast, and can lose detail.",
+      "Correct: Ambient light on the screen raises black-level luminance and ruins contrast ratio; coordinating motorized window shades and lighting control zones keeps ambient light off the projection surface.",
+      "Not this one: The source cannot remove sunlight from the screen."
+    ]
   },
   {
     "id": 75,
@@ -1629,17 +1761,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "RFI Submission for Relocated HVAC Duct Conflict",
-    "prompt": "A newly installed HVAC duct blocks a planned ceiling projector location. What is the correct first step?",
+    "prompt": "New ductwork blocks the planned position of a ceiling projector. What should the installer do first?",
     "choices": [
-      "Relocate the mount two meters laterally and apply maximum digital horizontal keystone",
-      "Cut a clearance notch in the sheet-metal duct using mechanical tin snips",
-      "Cancel the projection display installation and abandon ceiling mounting brackets onsite",
-      "Document the obstruction and have the project manager submit a formal RFI"
+      "Move the mount and correct the image with keystone",
+      "Notch the duct so that the projector has clearance",
+      "Ask the mechanical contractor to move the new duct",
+      "Record the conflict and have the PM submit an RFI"
     ],
     "answer": 3,
     "explanation": "Moving a projector alters throw distance, lens requirements, and viewing geometry; the installer must stop, document the site conflict, and escalate via the PM to issue a formal Request for Information (RFI).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 43-44, 51",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Moving it changes throw and geometry, and that is a design decision.",
+      "Not this one: Never alter another trade's work.",
+      "Not this one: Requests to another trade go through the project manager.",
+      "Correct: Moving a projector alters throw distance, lens requirements, and viewing geometry; the installer must stop, document the site conflict, and escalate via the PM to issue a formal Request for Information (RFI)."
+    ]
   },
   {
     "id": 76,
@@ -1647,17 +1785,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Request for Change (RFC) for Discontinued Equipment",
-    "prompt": "A contracted DSP is discontinued and replaced by a model with different pricing and ports. Which document initiates contract modification?",
+    "prompt": "A specified DSP is discontinued, and its replacement has a different price and different ports. Which document starts the contract change?",
     "choices": [
-      "A Request for Change detailing cost, schedule, and performance impacts",
-      "A shipping carrier bill of lading noting discontinued hardware catalog items",
-      "An internal warehouse calibration and test instrument inventory tracking log",
-      "A formal certificate of substantial completion executed by all project stakeholders"
+      "A request for change",
+      "A letter of transmittal",
+      "A punch list",
+      "A request for information"
     ],
     "answer": 0,
     "explanation": "When a contracted product is discontinued or a specification must be modified, the integrator submits a Request for Change (RFC) detailing cost, schedule, and technical impacts to obtain a signed Change Order (CO).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 43-45; Chapter 5, pp. 96, 102",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Correct: When a contracted product is discontinued or a specification must be modified, the integrator submits a Request for Change (RFC) detailing cost, schedule, and technical impacts to obtain a signed Change Order (CO).",
+      "Not this one: A transmittal is a cover document for items being sent.",
+      "Not this one: A punch list records unfinished or faulty work near the end.",
+      "Not this one: An RFI asks a question. It does not propose a change in cost or scope."
+    ]
   },
   {
     "id": 77,
@@ -1665,17 +1809,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Signed Change Order Prerequisite Before Scope Addition",
-    "prompt": "A client representative verbally asks an installer to add two displays and wall plates during rough-in. How must the installer respond?",
+    "prompt": "A client representative asks an installer to add two displays during rough-in. How should the installer respond?",
     "choices": [
-      "Install the displays immediately from truck stock and invoice the client verbally",
-      "Route the request through the project manager for a signed Change Order",
-      "Remove existing ceiling loudspeakers to offset the added video display equipment costs",
-      "Decline to communicate with client personnel and halt installation work immediately"
+      "Install them now and add the cost to the final invoice",
+      "Send the request to the project manager for a change order",
+      "Install them if the parts are in stock and the time is short",
+      "Refuse the request and explain that the scope is final"
     ],
     "answer": 1,
     "explanation": "Field technicians must never execute out-of-scope additions on verbal client requests; all scope, cost, or schedule modifications require a formal Change Order (CO) signed by authorized representatives.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 44-45; Chapter 16, p. 390",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: Unapproved work may not be paid for and may affect other work.",
+      "Correct: Field technicians must never execute out-of-scope additions on verbal client requests; all scope, cost, or schedule modifications require a formal Change Order (CO) signed by authorized representatives.",
+      "Not this one: Even small additions need a signed change order.",
+      "Not this one: Scope can change through the proper process, and the installer should not decide."
+    ]
   },
   {
     "id": 78,
@@ -1685,15 +1835,21 @@
     "topic": "Construction Change Directive (CCD) Time-Critical Field Order",
     "prompt": "When time constraints prevent standard change processing, which written instrument directs immediate work execution?",
     "choices": [
-      "A Work Breakdown Structure dictionary",
-      "An equipment Letter of Transmittal",
-      "A Construction Change Directive",
-      "A Certificate of Substantial Completion"
+      "A request for information",
+      "A letter of transmittal",
+      "A construction change directive",
+      "A certificate of substantial completion"
     ],
     "answer": 2,
     "explanation": "A Construction Change Directive (CCD) is an official written field order issued by the owner or general contractor directing immediate execution of a modification when time does not permit the full RFI-RFC-CO sequence.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, pp. 44-45",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: An RFI asks for clarification. It does not direct work.",
+      "Not this one: A transmittal only accompanies items being sent.",
+      "Correct: A Construction Change Directive (CCD) is an official written field order issued by the owner or general contractor directing immediate execution of a modification when time does not permit the full RFI-RFC-CO sequence.",
+      "Not this one: This records that the system is ready for use."
+    ]
   },
   {
     "id": 79,
@@ -1701,17 +1857,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Notifying Guarantors on Major Change Orders",
-    "prompt": "When a Change Order significantly increases contract value or extends schedules, which external parties may require notification?",
+    "prompt": "A change order greatly increases the contract value. Which outside parties may need to be told?",
     "choices": [
-      "Municipal public library historical archive and documentation committees",
-      "Equipment shipping freight transportation and logistics courier services",
-      "Commercial real estate leasing brokers and building maintenance personnel",
-      "Project guarantors such as financing institutions, bonding companies, and insurance providers"
+      "The building inspector and the fire marshal",
+      "The equipment manufacturers and freight carriers",
+      "The tenants and the building maintenance staff",
+      "The lenders, bonding company, and insurers"
     ],
     "answer": 3,
     "explanation": "When a Change Order pushes a project substantially over its original budget or timeline, project guarantors - including financing, bonding, and insurance agencies - must be notified.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 3, p. 45",
-    "chapter": 3
+    "chapter": 3,
+    "rationales": [
+      "Not this one: They enforce codes. Contract value is not their concern.",
+      "Not this one: They supply the project but do not guarantee it.",
+      "Not this one: They may care about the schedule, but they do not guarantee the project.",
+      "Correct: When a Change Order pushes a project substantially over its original budget or timeline, project guarantors - including financing, bonding, and insurance agencies - must be notified."
+    ]
   },
   {
     "id": 80,
@@ -1719,17 +1881,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Updating Network Device Inventory After Hardware Swap",
-    "prompt": "A faulty networked DSP is replaced on a network using Reserve DHCP. What information must be communicated to IT?",
+    "prompt": "A networked DSP is replaced on a network that uses reserved DHCP. What must IT be given?",
     "choices": [
-      "The replacement unit's new hardware MAC address so IT can update the DHCP reservation and NAC whitelist",
-      "The shipping gross weight of the replacement hardware packaging carton and pallet",
-      "The overall length and wire gauge of the AC power cord connected to the UPS",
-      "The color code of hook-and-loop cable fasteners installed throughout equipment racks"
+      "The MAC address of the new unit",
+      "The IP address of the failed unit",
+      "The serial number of the new unit",
+      "The firmware version of the failed unit"
     ],
     "answer": 0,
     "explanation": "Because Reserve DHCP and Network Access Control (NAC) bind an IP address and port permission to a specific 48-bit physical MAC address, swapping hardware requires giving IT the replacement unit's new MAC address.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, pp. 286, 300",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Correct: Because Reserve DHCP and Network Access Control (NAC) bind an IP address and port permission to a specific 48-bit physical MAC address, swapping hardware requires giving IT the replacement unit's new MAC address.",
+      "Not this one: IT already has that address in the reservation. It needs the new hardware address.",
+      "Not this one: A DHCP reservation uses the MAC address, not the serial number.",
+      "Not this one: Firmware does not affect the address reservation."
+    ]
   },
   {
     "id": 81,
@@ -1737,17 +1905,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Structural Engineer Approval for Field Mount Relocation",
-    "prompt": "An obstruction requires moving a 96 kg loudspeaker rigging point to a secondary roof truss. Who must approve the plan?",
+    "prompt": "A 96 kg loudspeaker must move to a different roof truss. Who must approve the new location?",
     "choices": [
-      "The digital signal processor audio commissioning programmer",
-      "A licensed structural engineer through written approval",
-      "The regional commercial sales representative for the manufacturer",
-      "The general contractor site safety apprentice technician"
+      "The system's acoustic consultant",
+      "A licensed structural engineer",
+      "The loudspeaker manufacturer",
+      "The general contractor's superintendent"
     ],
     "answer": 1,
     "explanation": "Any modification to heavy overhead mounting locations or substructures must be evaluated and approved in writing by a qualified structural engineer.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 7, pp. 156-159",
-    "chapter": 7
+    "chapter": 7,
+    "rationales": [
+      "Not this one: The consultant can judge coverage, not structural load.",
+      "Correct: Any modification to heavy overhead mounting locations or substructures must be evaluated and approved in writing by a qualified structural engineer.",
+      "Not this one: The manufacturer rates the loudspeaker and its hardware, not the building.",
+      "Not this one: The superintendent coordinates the site but cannot approve structural loads."
+    ]
   },
   {
     "id": 82,
@@ -1755,17 +1929,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Escalating Unforeseen Asbestos or Hazardous Material Discovery",
-    "prompt": "While opening a ceiling plenum, an installer discovers friable pipe insulation suspected to contain asbestos. What is the mandatory action?",
+    "prompt": "Above a ceiling, an installer finds crumbling pipe insulation that may contain asbestos. What should happen next?",
     "choices": [
-      "Sweep loose insulation into disposal containers and immediately resume conduit pathway installation",
-      "Cut through pipe insulation using reciprocating saws while wearing basic particulate dust masks",
-      "Stop work immediately, leave material undisturbed, and notify project safety authorities",
-      "Coat the exposed insulation with solvent contact cleaner before routing raceways"
+      "Bag the loose insulation, and then continue the work",
+      "Put on a dust mask, and then work around the insulation",
+      "Stop work, leave it alone, and tell the site safety contact",
+      "Spray it with sealant so that the fibers cannot spread"
     ],
     "answer": 2,
     "explanation": "Whenever suspected hazardous materials such as asbestos or lead dust are encountered, installers must immediately stop work in that zone without disturbing the material and escalate to site safety authorities.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 5, pp. 91-94",
-    "chapter": 5
+    "chapter": 5,
+    "rationales": [
+      "Not this one: Handling it can release fibers. Only trained specialists may do this.",
+      "Not this one: A dust mask does not protect against asbestos fibers.",
+      "Correct: Whenever suspected hazardous materials such as asbestos or lead dust are encountered, installers must immediately stop work in that zone without disturbing the material and escalate to site safety authorities.",
+      "Not this one: Any disturbance can release fibers. Leave it alone."
+    ]
   },
   {
     "id": 83,
@@ -1773,17 +1953,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Handling Wall Obstructions During Manual Screen Mounting",
-    "prompt": "A lowered projection screen will cover a wall thermostat and fire alarm pull station. What should the installer do?",
+    "prompt": "When lowered, a projection screen will cover a thermostat and a fire alarm pull station. What should the installer do?",
     "choices": [
-      "Fasten the screen housing and permit fabric to cover the fire alarm station",
-      "Detach the fire alarm station and recess it inside the wall cavity space",
-      "Cut an inspection viewing window directly into the projection screen fabric surface",
-      "Stop work and submit an RFI to resolve the life-safety clearance conflict"
+      "Install it, because the screen is raised most of the time",
+      "Move the pull station to a clear place on the same wall",
+      "Install it and add a sign that shows where the station is",
+      "Stop and submit an RFI to resolve the conflict"
     ],
     "answer": 3,
     "explanation": "A lowered projection screen must never obstruct fire alarms, thermostats, light switches, or life-safety devices; any location conflict must be escalated to the PM/designer before mounting.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 10, pp. 249-250",
-    "chapter": 10
+    "chapter": 10,
+    "rationales": [
+      "Not this one: The pull station must be reachable at all times.",
+      "Not this one: Only the fire alarm contractor may move life-safety devices.",
+      "Not this one: A sign does not make a covered station accessible.",
+      "Correct: A lowered projection screen must never obstruct fire alarms, thermostats, light switches, or life-safety devices; any location conflict must be escalated to the PM/designer before mounting."
+    ]
   },
   {
     "id": 84,
@@ -1791,17 +1977,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Passive PAD Insertion for Line-Level Overload",
-    "prompt": "Mixer output voltage overloads a downstream processor fixed input stage during gain calibration. What modification resolves this overload?",
+    "prompt": "During gain setting, a mixer's output overloads the fixed input of the next device. What fixes this?",
     "choices": [
-      "Insert a passive resistive attenuator pad ahead of the processor input",
-      "Disconnect the AC safety earth ground terminal on the processor power supply",
-      "Short balanced audio input pins 2 and 3 together inside the XLR connector",
-      "Set downstream power amplifier input sensitivity potentiometers to maximum gain"
+      "A passive attenuator (pad) before the input",
+      "A lifted ground on the device's power cord",
+      "A higher input gain on the power amplifier",
+      "An unbalanced connection at the input"
     ],
     "answer": 0,
     "explanation": "During System Optimization, upstream devices output hot signal levels just below clipping; if a downstream input lacks an input trim and overloads, a passive PAD (attenuator) is inserted to drop the level into its operating window.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 332-335",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Correct: During System Optimization, upstream devices output hot signal levels just below clipping; if a downstream input lacks an input trim and overloads, a passive PAD (attenuator) is inserted to drop the level into its operating window.",
+      "Not this one: Lifting a safety ground is dangerous, and it does not lower the level.",
+      "Not this one: The amplifier comes later, so it cannot fix an input that already clips.",
+      "Not this one: Unbalancing invites noise and is not a proper way to lower the level."
+    ]
   },
   {
     "id": 85,
@@ -1809,17 +2001,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Correcting VPN MTU Packet Fragmentation on Video Streams",
-    "prompt": "Video streams stutter over an encrypted VPN due to packet fragmentation exceeding 1518 bytes. What configuration modification resolves this issue?",
+    "prompt": "Video stutters over an encrypted VPN because packets are being split. What setting fixes this?",
     "choices": [
-      "Replace horizontal Category 6A patch cords with voice-grade Category 3 unshielded wiring",
-      "Reduce video endpoint MTU size so VPN encapsulation headers do not exceed 1518 bytes",
-      "Configure room cameras to switch from progressive scanning to interlaced scanning modes",
-      "Reassign codec network interfaces to link-local automatic private IP addressing schemes"
+      "A higher bit rate on the video encoder",
+      "A smaller packet size (MTU) on the video endpoints",
+      "A longer DHCP lease time on the video endpoints",
+      "A change from progressive to interlaced video"
     ],
     "answer": 1,
-    "explanation": "VPN encryption encapsulates packets in an extra header; if the resulting frame exceeds the 1518-byte Ethernet MTU limit, routers fragment each packet into two frames, ruining real-time media timing. Lowering the endpoint MTU prevents fragmentation.",
+    "explanation": "A VPN adds extra headers to each packet. If the result is larger than the network allows (a standard Ethernet frame is at most 1,518 bytes), it is split in two, which upsets real-time timing. A smaller MTU at the endpoint leaves room for the headers.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 12, pp. 291-292",
-    "chapter": 12
+    "chapter": 12,
+    "rationales": [
+      "Not this one: A higher bit rate sends more packets and makes the problem worse.",
+      "Correct: A VPN adds extra headers to each packet. If the result is larger than the network allows (a standard Ethernet frame is at most 1,518 bytes), it is split in two, which upsets real-time timing. A smaller MTU at the endpoint leaves room for the headers.",
+      "Not this one: Lease time affects addressing, not packet size.",
+      "Not this one: Scan format does not change how large each packet is."
+    ]
   },
   {
     "id": 86,
@@ -1827,17 +2025,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Upsizing Conduit When Three-Cable Pull Hits Jam Ratio",
-    "prompt": "A three-cable pull yields a 3.0 jam ratio across conduit bends. What modification should be recommended before pulling?",
+    "prompt": "Three cables in one conduit give a jam ratio of 3.0. What should be done before pulling?",
     "choices": [
-      "Strip protective outer jackets from all three cables before initiating the pathway pull",
-      "Apply 5,000 N of mechanical pulling tension using motorized pathway winch equipment",
-      "Upsize conduit or divide cables across pathways to avoid the 2.8 to 3.2 jamming zone",
-      "Apply thermal torch heat to metallic conduit sweep elbows during cable pulling operations"
+      "Strip the outer jackets to make the cables thinner",
+      "Use a powered winch to pull through the bends",
+      "Use a larger conduit or split the cables between two",
+      "Add extra lubricant and pull more slowly at the bends"
     ],
     "answer": 2,
     "explanation": "A jam ratio of 30 mm ÷ 10 mm = 3.0 sits in the middle of the 2.8–3.2 danger zone where three cables wedge together at a slightly oval conduit bend; the conduit should be upsized or the pull divided.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 131-132",
-    "chapter": 6
+    "chapter": 6,
+    "rationales": [
+      "Not this one: The jacket protects the cable and carries its fire rating.",
+      "Not this one: More force on wedged cables damages them.",
+      "Correct: A jam ratio of 30 mm ÷ 10 mm = 3.0 sits in the middle of the 2.8–3.2 danger zone where three cables wedge together at a slightly oval conduit bend; the conduit should be upsized or the pull divided.",
+      "Not this one: Lubricant lowers friction but does not stop three cables from wedging."
+    ]
   },
   {
     "id": 87,
@@ -1845,17 +2049,23 @@
     "domain": "B",
     "task": "Address Needed Field Modifications",
     "topic": "Adding Acoustic Treatment or Re-Aiming When Reflection < 5 ms",
-    "prompt": "An impulse response reveals a strong reflection arriving 3 ms after direct sound. Why can't DSP EQ resolve this, and what action is required?",
+    "prompt": "A strong reflection arrives 3 ms after the direct sound. Why can't equalization fix it, and what will?",
     "choices": [
-      "Boost graphic equalizer filters by +12 dB across octave bands above 2 kHz to mask delay",
-      "Reverse line-level audio polarity on all downstream amplifier channels driving the room",
-      "Replace measurement microphones with bidirectional figure-8 capsules to cancel early reflections",
-      "Time windows under 5 ms lack frequency resolution; re-aim speakers or add acoustic absorption"
+      "The reflection is too quiet to measure; raise the test level",
+      "The reflection is only at low frequencies; add a subwoofer",
+      "The reflection reverses polarity; swap the amplifier leads",
+      "The reflection arrives too soon; treat the surface or re-aim"
     ],
     "answer": 3,
-    "explanation": "When the earliest reflection arrives less than 5 ms after the direct sound, the FFT time window is too narrow for full frequency resolution; the physical reflection must be treated with absorption or avoided by re-aiming the speaker.",
+    "explanation": "When a reflection arrives less than about 5 ms after the direct sound, the time window needed to exclude it is too short to give useful frequency resolution. Add absorption at the surface, or move or re-aim the loudspeaker.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 344-346",
-    "chapter": 14
+    "chapter": 14,
+    "rationales": [
+      "Not this one: The reflection is strong. The problem is that it arrives too soon.",
+      "Not this one: A subwoofer adds energy. It does not remove a reflection.",
+      "Not this one: Reversing polarity changes the pattern of cancellation but does not remove it.",
+      "Correct: When a reflection arrives less than about 5 ms after the direct sound, the time window needed to exclude it is too short to give useful frequency resolution. Add absorption at the surface, or move or re-aim the loudspeaker."
+    ]
   },
   {
     "id": 88,
