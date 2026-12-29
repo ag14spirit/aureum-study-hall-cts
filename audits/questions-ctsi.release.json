@@ -1231,25 +1231,25 @@
     "type": "single",
     "domain": "A",
     "task": "Prepare for Installation",
-    "topic": "Plenum-Rated Cable Requirement in Return Air Spaces",
-    "prompt": "When routing cable through an environmental return-air ceiling without ductwork, which jacket rating is required?",
+    "topic": "Plenum jacket ratings",
+    "prompt": "Cable will run through a ceiling space used for return air. Which jacket rating does it need?",
     "choices": [
-      "Plenum-rated / Low Smoke Zero Halogen (CMP / CL2P / CL3P / LSZH)",
-      "General-purpose polyvinyl chloride jacket (CM or CMG)",
-      "Riser-rated flame-retardant non-plenum jacket (CMR)",
-      "Direct-burial cross-linked polyethylene jacket (PE)"
+      "Plenum (CMP)",
+      "General purpose (CM)",
+      "Riser (CMR)",
+      "Low smoke (LSZH)"
     ],
     "answer": 0,
-    "explanation": "Any cable routed through an environmental air-handling plenum space must have a fire-retardant, low-smoke plenum jacket rating (such as CMP or LSZH) to prevent toxic smoke circulation during a fire.",
+    "explanation": "Cable in an air-handling space needs a plenum rating, such as CMP, which limits flame spread and smoke. The exam guide says plenum cable is often called LSZH, but the two are different ratings. Check the marking on the jacket.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 110-112",
     "chapter": 6,
-    "studyNote": "Any cable routed through an environmental air-handling plenum space must have a fire-retardant, low-smoke plenum jacket rating (such as CMP or LSZH) to prevent toxic smoke circulation during a fire. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link.",
     "rationales": [
-      "Correct: Any cable routed through an environmental air-handling plenum space must have a fire-retardant, low-smoke plenum jacket rating (such as CMP or LSZH) to prevent toxic smoke circulation during a fire. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link.",
-      "Not this one: “General-purpose polyvinyl chloride jacket (CM or CMG)” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Any cable routed through an environmental air-handling plenum space must have a fire-retardant, low-smoke plenum jacket rating (such as CMP or LSZH) to prevent toxic smoke circulation during a fire. Best answer: Plenum-rated / Low Smoke Zero Halogen (CMP / CL2P / CL3P / LSZH).",
-      "Not this one: “Riser-rated flame-retardant non-plenum jacket (CMR)” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Any cable routed through an environmental air-handling plenum space must have a fire-retardant, low-smoke plenum jacket rating (such as CMP or LSZH) to prevent toxic smoke circulation during a fire. Best answer: Plenum-rated / Low Smoke Zero Halogen (CMP / CL2P / CL3P / LSZH).",
-      "Not this one: “Direct-burial cross-linked polyethylene jacket (PE)” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Any cable routed through an environmental air-handling plenum space must have a fire-retardant, low-smoke plenum jacket rating (such as CMP or LSZH) to prevent toxic smoke circulation during a fire. Best answer: Plenum-rated / Low Smoke Zero Halogen (CMP / CL2P / CL3P / LSZH)."
-    ]
+      "Correct: Cable in an air-handling space needs a plenum rating, such as CMP, which limits flame spread and smoke. The exam guide says plenum cable is often called LSZH, but the two are different ratings. Check the marking on the jacket.",
+      "Not this one: A general-purpose jacket gives off too much flame and smoke for an air-handling space.",
+      "Not this one: A riser jacket is tested for vertical shafts between floors, not for air-handling spaces.",
+      "Not this one: LSZH describes jacket chemistry. It is not a plenum rating unless the cable is also marked CMP."
+    ],
+    "studyNote": "Cable in an air-handling space needs a plenum rating, such as CMP, which limits flame spread and smoke. The exam guide says plenum cable is often called LSZH, but the two are different ratings. Check the marking on the jacket. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link."
   },
   {
     "id": 46,
@@ -1681,25 +1681,25 @@
     "type": "single",
     "domain": "B",
     "task": "Complete Field Reports",
-    "topic": "Logging Ambient and Quiescent Noise Floor Metrics",
-    "prompt": "Under ANSI/INFOCOMM 10:2013 item AP-112, which two acoustic noise measurements must be logged?",
+    "topic": "AP-112 acoustical ambient noise",
+    "prompt": "What does ANSI/INFOCOMM 10:2013 item AP-112, Acoustical Ambient Noise, measure?",
     "choices": [
-      "Exterior traffic noise and rooftop HVAC condenser vibration frequencies",
-      "Peak sound pressure level of emergency notification alarms during testing",
-      "Room ambient background noise and audio system quiescent noise floor",
-      "Acoustic reverberation decay time and mechanical drill motor sound levels"
+      "Noise from the audio system with no signal playing",
+      "The time that sound takes to decay by 60 dB",
+      "Background noise in the room, compared with the project limit",
+      "The level difference between speech and program audio"
     ],
     "answer": 2,
-    "explanation": "Verification item AP-112 requires measuring and logging the room's ambient background noise alongside the audio system's quiescent (idle) noise floor to prove the electronic system does not raise background noise.",
+    "explanation": "AP-112 checks that background noise in the room is within the limit in the project documents. The standard says that audio system quiescent noise is tested separately. Finish HVAC testing and balancing before taking this reading.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 350-352",
     "chapter": 14,
-    "studyNote": "Verification item AP-112 requires measuring and logging the room's ambient background noise alongside the audio system's quiescent (idle) noise floor to prove the electronic system does not raise background noise. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: “Exterior traffic noise and rooftop HVAC condenser vibration frequencies” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Verification item AP-112 requires measuring and logging the room's ambient background noise alongside the audio system's quiescent (idle) noise floor to prove the electronic system does not raise background noise. Best answer: Room ambient background noise and audio system quiescent noise floor.",
-      "Not this one: The choice “Peak sound pressure level of emergency…alarms during testing” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Verification item AP-112 requires measuring and logging the room's ambient background noise alongside the audio system's quiescent (idle) noise floor to prove the electronic system does not raise background noise. Best answer: Room ambient background noise and audio system quiescent noise floor.",
-      "Correct: Verification item AP-112 requires measuring and logging the room's ambient background noise alongside the audio system's quiescent (idle) noise floor to prove the electronic system does not raise background noise. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “Acoustic reverberation decay time and…motor sound levels” addresses a related concern but omits or misorders the decisive requirement in this situation. Decisive rule: Verification item AP-112 requires measuring and logging the room's ambient background noise alongside the audio system's quiescent (idle) noise floor to prove the electronic system does not raise background noise. Best answer: Room ambient background noise and audio system quiescent noise floor."
-    ]
+      "Not this one: That is quiescent noise, which the standard tests separately.",
+      "Not this one: That is reverberation time.",
+      "Correct: AP-112 checks that background noise in the room is within the limit in the project documents. The standard says that audio system quiescent noise is tested separately. Finish HVAC testing and balancing before taking this reading.",
+      "Not this one: That is about matching audio levels, not room noise."
+    ],
+    "studyNote": "AP-112 checks that background noise in the room is within the limit in the project documents. The standard says that audio system quiescent noise is tested separately. Finish HVAC testing and balancing before taking this reading. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 63,
@@ -2904,24 +2904,24 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Maximum Pulling Tension for 24 AWG Microphone Cable",
-    "prompt": "A microphone cable contains two 24 AWG signal conductors and one 24 AWG drain wire, each rated at 1.8 kg (4 lb) tension. What is the maximum pull tension?",
+    "prompt": "A microphone cable has two 24 AWG conductors and a 24 AWG drain wire. Each is rated for 1.8 kg (4 lb) of pulling tension. What is the cable's maximum pulling tension?",
     "choices": [
       "1.8 kg (4 lb)",
       "5.4 kg (12 lb)",
-      "7.8 kg (18 lb)",
+      "7.8 kg (17 lb)",
       "25.0 kg (55 lb)"
     ],
     "answer": 1,
     "explanation": "Total allowable pulling tension equals the sum of each conductor's tension limit: 1.8 kg + 1.8 kg + 1.8 kg = 5.4 kg (4 lb + 4 lb + 4 lb = 12 lb).",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 137-138, 151",
     "chapter": 6,
-    "studyNote": "Total allowable pulling tension equals the sum of each conductor's tension limit: 1.8 kg + 1.8 kg + 1.8 kg = 5.4 kg (4 lb + 4 lb + 4 lb = 12 lb). CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link.",
     "rationales": [
-      "Not this one: “1.8 kg (4 lb)” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Total allowable pulling tension equals the sum of each conductor's tension limit: 1.8 kg + 1.8 kg + 1.8 kg = 5.4 kg (4 lb + 4 lb + 4 lb = 12 lb). Best answer: 5.4 kg (12 lb).",
-      "Correct: Total allowable pulling tension equals the sum of each conductor's tension limit: 1.8 kg + 1.8 kg + 1.8 kg = 5.4 kg (4 lb + 4 lb + 4 lb = 12 lb). CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link.",
-      "Not this one: “7.8 kg (18 lb)” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Total allowable pulling tension equals the sum of each conductor's tension limit: 1.8 kg + 1.8 kg + 1.8 kg = 5.4 kg (4 lb + 4 lb + 4 lb = 12 lb). Best answer: 5.4 kg (12 lb).",
-      "Not this one: “25.0 kg (55 lb)” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Total allowable pulling tension equals the sum of each conductor's tension limit: 1.8 kg + 1.8 kg + 1.8 kg = 5.4 kg (4 lb + 4 lb + 4 lb = 12 lb). Best answer: 5.4 kg (12 lb)."
-    ]
+      "Not this one: This counts only one conductor.",
+      "Correct: Total allowable pulling tension equals the sum of each conductor's tension limit: 1.8 kg + 1.8 kg + 1.8 kg = 5.4 kg (4 lb + 4 lb + 4 lb = 12 lb).",
+      "Not this one: This uses the 3 kg rating of 22 AWG for the two conductors.",
+      "Not this one: This is far above the total for three small conductors."
+    ],
+    "studyNote": "Total allowable pulling tension equals the sum of each conductor's tension limit: 1.8 kg + 1.8 kg + 1.8 kg = 5.4 kg (4 lb + 4 lb + 4 lb = 12 lb). CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link."
   },
   {
     "id": 108,
@@ -3079,24 +3079,24 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Riser-Rated Cable Requirement for Vertical Inter-Floor Shafts",
-    "prompt": "When pulling backbone audiovisual cables vertically through a non-plenum building riser shaft, what cable rating is required?",
+    "prompt": "Cable will run vertically between floors in a non-plenum shaft. What is the minimum jacket rating?",
     "choices": [
-      "Riser-rated fire-retardant cable such as CMR or OFNR",
-      "General-purpose communication cable with braided steel armor",
-      "Plenum-rated CMP cable containing moisture-blocking gel compounds",
-      "Direct-burial cross-linked polyethylene cable with lead shielding"
+      "Riser (CMR or OFNR)",
+      "General purpose (CM or OFN)",
+      "Limited use (CMX)",
+      "Outdoor direct burial"
     ],
     "answer": 0,
-    "explanation": "Vertical runs between floors require riser-rated cable (preventing flame propagation from floor to floor) equipped with internal strength members so the cable's own hanging weight does not stretch the conductors.",
+    "explanation": "Cable that runs between floors needs a riser rating, which limits the vertical spread of fire. Plenum cable may be used instead. A riser rating is not a load rating, so the weight of the cable still needs support.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 111-112",
     "chapter": 6,
-    "studyNote": "Vertical runs between floors require riser-rated cable (preventing flame propagation from floor to floor) equipped with internal strength members so the cable's own hanging weight does not stretch the conductors. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link.",
     "rationales": [
-      "Correct: Vertical runs between floors require riser-rated cable (preventing flame propagation from floor to floor) equipped with internal strength members so the cable's own hanging weight does not stretch the conductors. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link.",
-      "Not this one: “General-purpose communication cable with braided steel armor” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Vertical runs between floors require riser-rated cable (preventing flame propagation from floor to floor) equipped with internal strength members so the cable's own hanging weight does not stretch the conductors. Best answer: Riser-rated fire-retardant cable such as CMR or OFNR.",
-      "Not this one: “Plenum-rated CMP cable containing moisture-blocking gel compounds” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Vertical runs between floors require riser-rated cable (preventing flame propagation from floor to floor) equipped with internal strength members so the cable's own hanging weight does not stretch the conductors. Best answer: Riser-rated fire-retardant cable such as CMR or OFNR.",
-      "Not this one: “Direct-burial cross-linked polyethylene cable with lead shielding” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Vertical runs between floors require riser-rated cable (preventing flame propagation from floor to floor) equipped with internal strength members so the cable's own hanging weight does not stretch the conductors. Best answer: Riser-rated fire-retardant cable such as CMR or OFNR."
-    ]
+      "Correct: Cable that runs between floors needs a riser rating, which limits the vertical spread of fire. Plenum cable may be used instead. A riser rating is not a load rating, so the weight of the cable still needs support.",
+      "Not this one: General-purpose cable is not tested for fire spread between floors.",
+      "Not this one: CMX is for small residential or enclosed runs, not a commercial riser.",
+      "Not this one: Direct burial cable resists moisture, but often has no indoor fire rating."
+    ],
+    "studyNote": "Cable that runs between floors needs a riser rating, which limits the vertical spread of fire. Plenum cable may be used instead. A riser rating is not a load rating, so the weight of the cable still needs support. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link."
   },
   {
     "id": 115,
@@ -3313,24 +3313,24 @@
     "domain": "C",
     "task": "Pull Cable",
     "topic": "Cat 6 versus Cat 6A 10 Gbps Distance Limits",
-    "prompt": "What are the maximum 10 Gbps transmission distances for Category 6 compared to Category 6A twisted-pair cable?",
+    "prompt": "What is the maximum distance for 10 Gbps over Category 6 and Category 6A cable?",
     "choices": [
-      "Cat 6 supports 10 Gbps to 35 m; Cat 6A supports 10 Gbps to 75 m",
-      "Cat 6 supports 10 Gbps to 55 m; Cat 6A supports 10 Gbps to 100 m",
-      "Cat 6 supports 10 Gbps to 75 m; Cat 6A supports 10 Gbps to 150 m",
-      "Cat 6 supports 10 Gbps to 100 m; Cat 6A supports 10 Gbps to 200 m"
+      "35 m for Cat 6; 75 m for Cat 6A",
+      "55 m for Cat 6; 100 m for Cat 6A",
+      "75 m for Cat 6; 150 m for Cat 6A",
+      "100 m for Cat 6; 200 m for Cat 6A"
     ],
     "answer": 1,
-    "explanation": "Category 6 (250 MHz) is limited to 55 m (180 ft) at 10 Gbps due to alien crosstalk, whereas Category 6A (500 MHz, with a physical spline/separator) supports 10 Gbps over the full 100 m (328 ft) channel.",
+    "explanation": "Interference between neighboring cables limits Category 6 to 55 m at 10 Gbps, and to as little as 37 m in dense bundles. Category 6A supports 10 Gbps over the full 100 m.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 6, pp. 114-116",
     "chapter": 6,
-    "studyNote": "Category 6 (250 MHz) is limited to 55 m (180 ft) at 10 Gbps due to alien crosstalk, whereas Category 6A (500 MHz, with a physical spline/separator) supports 10 Gbps over the full 100 m (328 ft) channel. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link.",
     "rationales": [
-      "Not this one: “Cat 6 supports 10 Gbps to 35 m; Cat 6A supports 10 Gbps to 75 m” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Category 6 (250 MHz) is limited to 55 m (180 ft) at 10 Gbps due to alien crosstalk, whereas Category 6A (500 MHz, with a physical spline/separator) supports 10 Gbps over the full 100 m (328 ft) channel. Best answer: Cat 6 supports 10 Gbps to 55 m; Cat 6A supports 10 Gbps to 100 m.",
-      "Correct: Category 6 (250 MHz) is limited to 55 m (180 ft) at 10 Gbps due to alien crosstalk, whereas Category 6A (500 MHz, with a physical spline/separator) supports 10 Gbps over the full 100 m (328 ft) channel. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link.",
-      "Not this one: “Cat 6 supports 10 Gbps to 75 m; Cat 6A supports 10 Gbps to 150 m” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Category 6 (250 MHz) is limited to 55 m (180 ft) at 10 Gbps due to alien crosstalk, whereas Category 6A (500 MHz, with a physical spline/separator) supports 10 Gbps over the full 100 m (328 ft) channel. Best answer: Cat 6 supports 10 Gbps to 55 m; Cat 6A supports 10 Gbps to 100 m.",
-      "Not this one: “Cat 6 supports 10 Gbps to 100 m; Cat 6A supports 10 Gbps to 200 m” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Category 6 (250 MHz) is limited to 55 m (180 ft) at 10 Gbps due to alien crosstalk, whereas Category 6A (500 MHz, with a physical spline/separator) supports 10 Gbps over the full 100 m (328 ft) channel. Best answer: Cat 6 supports 10 Gbps to 55 m; Cat 6A supports 10 Gbps to 100 m."
-    ]
+      "Not this one: Both figures are too short.",
+      "Correct: Interference between neighboring cables limits Category 6 to 55 m at 10 Gbps, and to as little as 37 m in dense bundles. Category 6A supports 10 Gbps over the full 100 m.",
+      "Not this one: Twisted-pair Ethernet is limited to 100 m.",
+      "Not this one: Cat 6 reaches 100 m only at 1 Gbps, and no category reaches 200 m."
+    ],
+    "studyNote": "Interference between neighboring cables limits Category 6 to 55 m at 10 Gbps, and to as little as 37 m in dense bundles. Category 6A supports 10 Gbps over the full 100 m. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link."
   },
   {
     "id": 123,
@@ -3488,7 +3488,7 @@
     "domain": "D",
     "task": "Assemble AV Rack",
     "topic": "Rack Assembly and Population Sequence per AVIXA F502.01",
-    "prompt": "Place the shop rack-population and assembly steps in the safest, standards-compliant sequence per AVIXA F502.01.",
+    "prompt": "Place the steps for building an equipment rack in the shop in the safest order.",
     "steps": [
       "Lay the rack horizontally on its back over a padded blanket on the shop floor and verify rail squareness",
       "Install the heaviest equipment (UPS units and power amplifiers) in the bottom third of the rack, supporting deep chassis on rear rails",
@@ -3672,25 +3672,25 @@
     "type": "connect",
     "domain": "D",
     "task": "Wire the AV Equipment Rack",
-    "topic": "AVIXA F502.01 Opposite-Side Signal Separation and 100 mm Spacing",
-    "prompt": "Under AVIXA F502.01, what minimum spacing is required between high-voltage power bundles and low-voltage signal bundles in a rack? Draw the connection from the prompt node to the best destination.",
+    "topic": "Rack cable separation",
+    "prompt": "AVIXA F502.01 lists recommended spacing between cable types in a rack. How far should AC power cable be from microphone-level cable? Draw the connection from the prompt node to the best destination.",
     "choices": [
-      "Separate bundles on opposite rack sides with at least 100 mm spacing",
-      "Combine all cables into a single center-laced bundle using nylon ties",
-      "Maintain at least 300 mm spacing between bundles on the same rack rail",
-      "Route all bundles along the top rack flange with grounded copper tape"
+      "At least 300 mm (12 in.)",
+      "At least 100 mm (4 in.)",
+      "At least 50 mm (2 in.)",
+      "No set distance, if they are bundled separately"
     ],
     "answer": "0",
-    "explanation": "Because AC mains and mic-level signals differ in voltage by ~50,000:1 (~94 dB), high-level/power bundles (Loudspeaker, RF, Power, Ground) and low-level/signal bundles (Mic, Line, Video, Control, Network) go on opposite sides of the rack with at least 100 mm (4 in.) between bundles.",
+    "explanation": "Table 1 of AVIXA F502.01 recommends at least 300 mm (12 in.) between AC power and microphone-level cable. Line-level audio needs 100 mm (4 in.) from AC power, and video, data, and loudspeaker cable need 50 mm (2 in.). If there is not enough space, use as much separation as you can.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 8, pp. 197-199",
     "chapter": 8,
-    "studyNote": "Because AC mains and mic-level signals differ in voltage by ~50,000:1 (~94 dB), high-level/power bundles (Loudspeaker, RF, Power, Ground) and low-level/signal bundles (Mic, Line, Video, Control, Network) go on opposite sides of the rack with at least 100 mm (4 in.) between bundles. CTS-I cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
     "rationales": [
-      "Correct: Because AC mains and mic-level signals differ in voltage by ~50,000:1 (~94 dB), high-level/power bundles (Loudspeaker, RF, Power, Ground) and low-level/signal bundles (Mic, Line, Video, Control, Network) go on opposite sides of the rack with at least 100 mm (4 in.) between bundles. CTS-I cue: distinguish one device function from a programmed sequence and verify both command and feedback paths.",
-      "Not this one: “Combine all cables into a single center-laced bundle using nylon ties” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Because AC mains and mic-level signals differ in voltage by ~50,000:1 (~94 dB), high-level/power bundles (Loudspeaker, RF, Power, Ground) and low-level/signal bundles (Mic, Line, Video, Control, Network) go on opposite sides of the rack with at least 100 mm (4 in.) between bundles. Best answer: Separate bundles on opposite rack sides with at least 100 mm spacing.",
-      "Not this one: “Maintain at least 300 mm spacing between bundles on the same rack rail” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Because AC mains and mic-level signals differ in voltage by ~50,000:1 (~94 dB), high-level/power bundles (Loudspeaker, RF, Power, Ground) and low-level/signal bundles (Mic, Line, Video, Control, Network) go on opposite sides of the rack with at least 100 mm (4 in.) between bundles. Best answer: Separate bundles on opposite rack sides with at least 100 mm spacing.",
-      "Not this one: “Route all bundles along the top rack flange with grounded copper tape” names a related term or action, but its function does not match the specific definition or decision requested here. Decisive rule: Because AC mains and mic-level signals differ in voltage by ~50,000:1 (~94 dB), high-level/power bundles (Loudspeaker, RF, Power, Ground) and low-level/signal bundles (Mic, Line, Video, Control, Network) go on opposite sides of the rack with at least 100 mm (4 in.) between bundles. Best answer: Separate bundles on opposite rack sides with at least 100 mm spacing."
-    ]
+      "Correct: Table 1 of AVIXA F502.01 recommends at least 300 mm (12 in.) between AC power and microphone-level cable. Line-level audio needs 100 mm (4 in.) from AC power, and video, data, and loudspeaker cable need 50 mm (2 in.). If there is not enough space, use as much separation as you can.",
+      "Not this one: This is the figure for AC power and line-level audio.",
+      "Not this one: This is the figure for AC power and video, data, or loudspeaker cable.",
+      "Not this one: This applies to signals that are more alike, such as line-level audio and video."
+    ],
+    "studyNote": "Table 1 of AVIXA F502.01 recommends at least 300 mm (12 in.) between AC power and microphone-level cable. Line-level audio needs 100 mm (4 in.) from AC power, and video, data, and loudspeaker cable need 50 mm (2 in.). If there is not enough space, use as much separation as you can. CTS-I cue: identify the signal type, path, interference control, routing function, and published cable limits before choosing or testing the link."
   },
   {
     "id": 138,
@@ -3873,24 +3873,24 @@
     "domain": "D",
     "task": "Distribute AV Equipment",
     "topic": "Four Standard Audio Signal Voltage Levels",
-    "prompt": "Which option correctly matches the four standard audio classifications to their nominal signal levels?",
+    "prompt": "Which list gives the correct nominal levels for the four audio signal types?",
     "choices": [
-      "Mic: -10 dBV; Consumer line: ~1 mV; Pro line: +4 dBu; Speaker: up to ~24 V",
-      "Mic: ~0.3 to 1 mV; Consumer line: -10 dBV; Pro line: +4 dBu; Speaker: up to ~100 V",
-      "Mic: 0 dBu; Consumer line: +4 dBu; Pro line: -10 dBV; Speaker: up to ~70 V",
-      "Mic: ~1 V; Consumer line: 1.23 V; Pro line: 316 mV; Speaker: up to ~240 V"
+      "Mic −10 dBV; consumer line −60 dBu; pro line +4 dBu; speaker up to 100 V",
+      "Mic −60 to −50 dBu; consumer line −10 dBV; pro line +4 dBu; speaker up to 100 V",
+      "Mic −60 to −50 dBu; consumer line +4 dBu; pro line −10 dBV; speaker up to 100 V",
+      "Mic −60 to −50 dBu; consumer line −10 dBV; pro line +4 dBu; speaker up to 1 V"
     ],
     "answer": 1,
-    "explanation": "Mic level is a few millivolts (−60 to −50 dBu), consumer line level is −10 dBV (0.316 V), professional line level is 0 dBu (0.775 V) to +4 dBu (1.23 V), and speaker level reaches up to 70.7 V / 100 V.",
+    "explanation": "Microphone level is a few millivolts (−60 to −50 dBu). Consumer line level is −10 dBV (316 mV). Professional line level is 0 to +4 dBu (775 mV to 1.23 V). Loudspeaker lines can reach 70.7 V or 100 V.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 9, pp. 207-208; Chapter 14, p. 325",
     "chapter": 9,
-    "studyNote": "Mic level is a few millivolts (−60 to −50 dBu), consumer line level is −10 dBV (0.316 V), professional line level is 0 dBu (0.775 V) to +4 dBu (1.23 V), and speaker level reaches up to 70.7 V / 100 V. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “Mic: -10 dBV; Consumer line: ~1 mV; Pro…Speaker: up to ~24 V” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Mic level is a few millivolts (−60 to −50 dBu), consumer line level is −10 dBV (0.316 V), professional line level is 0 dBu (0.775 V) to +4 dBu (1.23 V), and speaker level reaches up to 70.7 V / 100 V. Best answer: Mic: ~0.3 to 1 mV; Consumer line: -10 dBV; Pro line: +4 dBu; Speaker: up to ~100 V.",
-      "Correct: Mic level is a few millivolts (−60 to −50 dBu), consumer line level is −10 dBV (0.316 V), professional line level is 0 dBu (0.775 V) to +4 dBu (1.23 V), and speaker level reaches up to 70.7 V / 100 V. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “Mic: 0 dBu; Consumer line: +4 dBu; Pro…Speaker: up to ~70 V” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Mic level is a few millivolts (−60 to −50 dBu), consumer line level is −10 dBV (0.316 V), professional line level is 0 dBu (0.775 V) to +4 dBu (1.23 V), and speaker level reaches up to 70.7 V / 100 V. Best answer: Mic: ~0.3 to 1 mV; Consumer line: -10 dBV; Pro line: +4 dBu; Speaker: up to ~100 V.",
-      "Not this one: The choice “Mic: ~1 V; Consumer line: 1.23 V; Pro line:…Speaker: up to ~240 V” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Mic level is a few millivolts (−60 to −50 dBu), consumer line level is −10 dBV (0.316 V), professional line level is 0 dBu (0.775 V) to +4 dBu (1.23 V), and speaker level reaches up to 70.7 V / 100 V. Best answer: Mic: ~0.3 to 1 mV; Consumer line: -10 dBV; Pro line: +4 dBu; Speaker: up to ~100 V."
-    ]
+      "Not this one: The microphone and consumer line figures are swapped.",
+      "Correct: Microphone level is a few millivolts (−60 to −50 dBu). Consumer line level is −10 dBV (316 mV). Professional line level is 0 to +4 dBu (775 mV to 1.23 V). Loudspeaker lines can reach 70.7 V or 100 V.",
+      "Not this one: The consumer and professional line figures are swapped.",
+      "Not this one: Loudspeaker level is much higher than line level."
+    ],
+    "studyNote": "Microphone level is a few millivolts (−60 to −50 dBu). Consumer line level is −10 dBV (316 mV). Professional line level is 0 to +4 dBu (775 mV to 1.23 V). Loudspeaker lines can reach 70.7 V or 100 V. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 146,
@@ -4537,12 +4537,12 @@
     "domain": "D",
     "task": "Test the AV System",
     "topic": "Audio System Power-On and Power-Off Sequencing",
-    "prompt": "Place the steps for safely powering an audio system ON and then powering it OFF in the mandatory chronological order to protect loudspeakers from transient thumps.",
+    "prompt": "Put these steps in the right order for turning an audio system on before an event and off after it.",
     "steps": [
-      "Powering ON Step 1: Turn on all audio source devices, mixers, DSPs, and crossovers first",
-      "Powering ON Step 2: Turn on the power amplifiers LAST",
-      "Powering OFF Step 1: Turn off the power amplifiers FIRST",
-      "Powering OFF Step 2: Wait 15 seconds for amplifier rails to discharge/mute, then turn off upstream DSPs, mixers, and sources"
+      "Before the event, turn on the sources, mixer, and DSP",
+      "Turn on the power amplifiers",
+      "After the event, turn off the power amplifiers",
+      "Wait 15 seconds, and then turn off the DSP, mixer, and sources"
     ],
     "explanation": "To prevent turn-on/turn-off transients from destroying speakers, always turn power amplifiers ON last, and turn power amplifiers OFF first followed by a 15-second wait before shutting down upstream gear.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 11, pp. 273-275",
@@ -5515,24 +5515,24 @@
     "domain": "D",
     "task": "Test the AV System",
     "topic": "HDCP 2.x Repeater Cascade Limits (32 Devices and 4 Levels) and Locality Check",
-    "prompt": "Under HDCP 2.x specifications, what are the maximum device count, maximum repeater cascade depth, and locality-check round-trip time limit?",
+    "prompt": "What are the limits of HDCP 2.x for devices, repeater levels, and the round-trip check?",
     "choices": [
-      "Up to 32 devices, 4 repeater levels, and less than 20 ms locality round-trip",
-      "Up to 16 devices, 2 repeater levels, and less than 10 ms locality round-trip",
-      "Up to 64 devices, 7 repeater levels, and less than 50 ms locality round-trip",
-      "Up to 128 devices, 8 repeater levels, and less than 100 ms locality round-trip"
+      "32 devices, 4 levels, and 20 ms",
+      "32 devices, 7 levels, and 100 ms",
+      "127 devices, 7 levels, and 20 ms",
+      "127 devices, 4 levels, and 100 ms"
     ],
     "answer": 0,
-    "explanation": "HDCP 2.x supports a maximum of 32 connected devices across up to 4 cascaded repeater levels, with an initial key return ≤ 100 ms and a locality check requiring round-trip response in < 20 ms (7 ms timer).",
+    "explanation": "HDCP 2.x allows up to 32 devices across 4 repeater levels. From version 2.2, the round-trip check must finish within 20 ms. Versions 2.0 and 2.1 used 7 ms.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 15, pp. 356-358",
     "chapter": 15,
-    "studyNote": "HDCP 2.x supports a maximum of 32 connected devices across up to 4 cascaded repeater levels, with an initial key return ≤ 100 ms and a locality check requiring round-trip response in < 20 ms (7 ms timer). CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Correct: HDCP 2.x supports a maximum of 32 connected devices across up to 4 cascaded repeater levels, with an initial key return ≤ 100 ms and a locality check requiring round-trip response in < 20 ms (7 ms timer). CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “Up to 16 devices, 2 repeater levels, and…locality round-trip” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: HDCP 2.x supports a maximum of 32 connected devices across up to 4 cascaded repeater levels, with an initial key return ≤ 100 ms and a locality check requiring round-trip response in < 20 ms (7 ms timer). Best answer: Up to 32 devices, 4 repeater levels, and less than 20 ms locality round-trip.",
-      "Not this one: The choice “Up to 64 devices, 7 repeater levels, and…locality round-trip” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: HDCP 2.x supports a maximum of 32 connected devices across up to 4 cascaded repeater levels, with an initial key return ≤ 100 ms and a locality check requiring round-trip response in < 20 ms (7 ms timer). Best answer: Up to 32 devices, 4 repeater levels, and less than 20 ms locality round-trip.",
-      "Not this one: The choice “Up to 128 devices, 8 repeater levels, and…locality round-trip” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: HDCP 2.x supports a maximum of 32 connected devices across up to 4 cascaded repeater levels, with an initial key return ≤ 100 ms and a locality check requiring round-trip response in < 20 ms (7 ms timer). Best answer: Up to 32 devices, 4 repeater levels, and less than 20 ms locality round-trip."
-    ]
+      "Correct: HDCP 2.x allows up to 32 devices across 4 repeater levels. From version 2.2, the round-trip check must finish within 20 ms. Versions 2.0 and 2.1 used 7 ms.",
+      "Not this one: Seven levels is an HDCP 1.x limit, and 20 ms is the round-trip limit.",
+      "Not this one: 127 devices and 7 levels are HDCP 1.x limits.",
+      "Not this one: 127 devices is an HDCP 1.x limit, and 20 ms is the round-trip limit."
+    ],
+    "studyNote": "HDCP 2.x allows up to 32 devices across 4 repeater levels. From version 2.2, the round-trip check must finish within 20 ms. Versions 2.0 and 2.1 used 7 ms. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 207,
@@ -5565,24 +5565,24 @@
     "domain": "D",
     "task": "Test the AV System",
     "topic": "ANSI/AVIXA V201.01 (ISCR) Four Viewing Categories and Contrast Ratios",
-    "prompt": "Under ANSI/AVIXA V201.01, what are the minimum contrast ratios for the four defined viewing categories?",
+    "prompt": "Under ANSI/AVIXA V201.01, what are the minimum checkerboard contrast ratios for the four viewing categories?",
     "choices": [
-      "5:1 Passive, 10:1 Basic Decision Making, 25:1 Analytical Decision Making, 50:1 Full Motion Video",
-      "7:1 Passive, 15:1 Basic Decision Making, 50:1 Analytical Decision Making, 80:1 Full Motion Video",
-      "10:1 Passive, 20:1 Basic Decision Making, 40:1 Analytical Decision Making, 100:1 Full Motion Video",
-      "15:1 Passive, 30:1 Basic Decision Making, 60:1 Analytical Decision Making, 120:1 Full Motion Video"
+      "Passive 7:1; basic 20:1; analytical 125:1; full motion video 285:1",
+      "Passive 7:1; basic 15:1; analytical 50:1; full motion video 80:1",
+      "Passive 15:1; basic 7:1; analytical 50:1; full motion video 80:1",
+      "Passive 7:1; basic 15:1; analytical 80:1; full motion video 50:1"
     ],
     "answer": 1,
-    "explanation": "ISCR defines four minimum contrast ratios measured under normal room ambient light: 7:1 for Passive Viewing, 15:1 for Basic Decision-Making (BDM), 50:1 for Analytical Decision-Making (ADM), and 80:1 for Full-Motion Video (FMV).",
+    "explanation": "The minimum checkerboard ratios are 7:1 for passive viewing, 15:1 for basic decision making, 50:1 for analytical decision making, and 80:1 for full motion video. The 2021 edition also sets sequential ratios of 7:1, 20:1, 125:1, and 285:1.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 15, pp. 363-365",
     "chapter": 15,
-    "studyNote": "ISCR defines four minimum contrast ratios measured under normal room ambient light: 7:1 for Passive Viewing, 15:1 for Basic Decision-Making (BDM), 50:1 for Analytical Decision-Making (ADM), and 80:1 for Full-Motion Video (FMV). CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
     "rationales": [
-      "Not this one: The choice “5:1 Passive, 10:1 Basic Decision Making,…Full Motion Video” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: ISCR defines four minimum contrast ratios measured under normal room ambient light: 7:1 for Passive Viewing, 15:1 for Basic Decision-Making (BDM), 50:1 for Analytical Decision-Making (ADM), and 80:1 for Full-Motion Video (FMV). Best answer: 7:1 Passive, 15:1 Basic Decision Making, 50:1 Analytical Decision Making, 80:1 Full Motion Video.",
-      "Correct: ISCR defines four minimum contrast ratios measured under normal room ambient light: 7:1 for Passive Viewing, 15:1 for Basic Decision-Making (BDM), 50:1 for Analytical Decision-Making (ADM), and 80:1 for Full-Motion Video (FMV). CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “10:1 Passive, 20:1 Basic Decision Making,…Full Motion Video” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: ISCR defines four minimum contrast ratios measured under normal room ambient light: 7:1 for Passive Viewing, 15:1 for Basic Decision-Making (BDM), 50:1 for Analytical Decision-Making (ADM), and 80:1 for Full-Motion Video (FMV). Best answer: 7:1 Passive, 15:1 Basic Decision Making, 50:1 Analytical Decision Making, 80:1 Full Motion Video.",
-      "Not this one: The choice “15:1 Passive, 30:1 Basic Decision Making,…Full Motion Video” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: ISCR defines four minimum contrast ratios measured under normal room ambient light: 7:1 for Passive Viewing, 15:1 for Basic Decision-Making (BDM), 50:1 for Analytical Decision-Making (ADM), and 80:1 for Full-Motion Video (FMV). Best answer: 7:1 Passive, 15:1 Basic Decision Making, 50:1 Analytical Decision Making, 80:1 Full Motion Video."
-    ]
+      "Not this one: These are the sequential contrast ratios.",
+      "Correct: The minimum checkerboard ratios are 7:1 for passive viewing, 15:1 for basic decision making, 50:1 for analytical decision making, and 80:1 for full motion video. The 2021 edition also sets sequential ratios of 7:1, 20:1, 125:1, and 285:1.",
+      "Not this one: The passive and basic decision-making figures are swapped.",
+      "Not this one: The analytical and full motion video figures are swapped."
+    ],
+    "studyNote": "The minimum checkerboard ratios are 7:1 for passive viewing, 15:1 for basic decision making, 50:1 for analytical decision making, and 80:1 for full motion video. The 2021 edition also sets sequential ratios of 7:1, 20:1, 125:1, and 285:1. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 209,
@@ -5614,22 +5614,28 @@
     "type": "hotspot",
     "domain": "D",
     "task": "Test the AV System",
-    "topic": "ISCR Contrast Ratio Calculation and Conformance Grading",
-    "prompt": "In a Basic Decision Making room (minimum 15:1), white squares average 240 nits and black squares average 12 nits. What is the result? Select the correct labeled region in the diagram.",
+    "topic": "Checkerboard contrast result",
+    "prompt": "A room is used for basic decision making (at least 15:1). At one location, the white areas average 240 nits and the black areas average 12 nits. What is the result? Select the correct labeled region in the diagram.",
     "choices": [
-      "Contrast ratio is 20:1; a system 'Partially Conforms' if 1 to 4 locations fall below the minimum ratio by no more than 10%",
-      "12:1 contrast ratio, partially conforming because one location falls within ten percent of threshold",
-      "18:1 contrast ratio, failing because minimum white luminance must exceed 300 nits under ambient light",
-      "28:1 contrast ratio, exceeding threshold after subtracting ambient room illuminance from black levels"
+      "20:1, so this location meets the minimum",
+      "12:1, so this location fails to meet the minimum",
+      "20:1, but this location fails because white is below 300 nits",
+      "28:1, once the black level is subtracted from the white"
     ],
     "answer": "0",
-    "explanation": "Contrast Ratio = Average White Luminance ÷ Average Black Luminance = 240 ÷ 12 = 20:1 (exceeding the 15:1 BDM threshold). Under V201.01, 'Partially Conforms' means 1 to 4 locations miss the target by ≤ 10%.",
+    "explanation": "Contrast ratio = 240 ÷ 12 = 20:1, which is above the 15:1 minimum. To conform to ANSI/AVIXA V201.01:2021, all five locations must meet both the checkerboard and the sequential ratios. The result is pass or fail. An earlier edition allowed partial conformance.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 15, pp. 365-366; Appendix A, p. 430",
     "chapter": 15,
+    "rationales": [
+      "Correct: Contrast ratio = 240 ÷ 12 = 20:1, which is above the 15:1 minimum. To conform to ANSI/AVIXA V201.01:2021, all five locations must meet both the checkerboard and the sequential ratios. The result is pass or fail. An earlier edition allowed partial conformance.",
+      "Not this one: 12 is the black level in nits, not the ratio.",
+      "Not this one: The ratio is right, but the standard sets no minimum white level.",
+      "Not this one: Do not subtract. Divide the average white by the average black."
+    ],
     "hotspots": [
       {
         "id": "0",
-        "label": "Contrast ratio is 20:1; a system 'Partially Conforms' if 1 to 4 locations fall below the minimum ratio by no more than 10%",
+        "label": "20:1, so this location meets the minimum",
         "x": 5,
         "y": 12,
         "w": 42,
@@ -5637,7 +5643,7 @@
       },
       {
         "id": "1",
-        "label": "12:1 contrast ratio, partially conforming because one location falls within ten percent of threshold",
+        "label": "12:1, so this location fails to meet the minimum",
         "x": 53,
         "y": 12,
         "w": 42,
@@ -5645,7 +5651,7 @@
       },
       {
         "id": "2",
-        "label": "18:1 contrast ratio, failing because minimum white luminance must exceed 300 nits under ambient light",
+        "label": "20:1, but this location fails because white is below 300 nits",
         "x": 5,
         "y": 56,
         "w": 42,
@@ -5653,20 +5659,14 @@
       },
       {
         "id": "3",
-        "label": "28:1 contrast ratio, exceeding threshold after subtracting ambient room illuminance from black levels",
+        "label": "28:1, once the black level is subtracted from the white",
         "x": 53,
         "y": 56,
         "w": 42,
         "h": 32
       }
     ],
-    "studyNote": "Contrast Ratio = Average White Luminance ÷ Average Black Luminance = 240 ÷ 12 = 20:1 (exceeding the 15:1 BDM threshold). Under V201.01, 'Partially Conforms' means 1 to 4 locations miss the target by ≤ 10%. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-    "rationales": [
-      "Correct: Contrast Ratio = Average White Luminance ÷ Average Black Luminance = 240 ÷ 12 = 20:1 (exceeding the 15:1 BDM threshold). Under V201.01, 'Partially Conforms' means 1 to 4 locations miss the target by ≤ 10%. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job.",
-      "Not this one: The choice “12:1 contrast ratio, partially conforming…percent of threshold” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Contrast Ratio = Average White Luminance ÷ Average Black Luminance = 240 ÷ 12 = 20:1 (exceeding the 15:1 BDM threshold). Under V201.01, 'Partially Conforms' means 1 to 4 locations miss the target by ≤ 10%. Best answer: Contrast ratio is 20:1; a system 'Partially Conforms' if 1 to 4 locations fall below the minimum ratio by no more than 10%.",
-      "Not this one: The choice “18:1 contrast ratio, failing because…under ambient light” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Contrast Ratio = Average White Luminance ÷ Average Black Luminance = 240 ÷ 12 = 20:1 (exceeding the 15:1 BDM threshold). Under V201.01, 'Partially Conforms' means 1 to 4 locations miss the target by ≤ 10%. Best answer: Contrast ratio is 20:1; a system 'Partially Conforms' if 1 to 4 locations fall below the minimum ratio by no more than 10%.",
-      "Not this one: The choice “28:1 contrast ratio, exceeding threshold…from black levels” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Contrast Ratio = Average White Luminance ÷ Average Black Luminance = 240 ÷ 12 = 20:1 (exceeding the 15:1 BDM threshold). Under V201.01, 'Partially Conforms' means 1 to 4 locations miss the target by ≤ 10%. Best answer: Contrast ratio is 20:1; a system 'Partially Conforms' if 1 to 4 locations fall below the minimum ratio by no more than 10%."
-    ]
+    "studyNote": "Contrast ratio = 240 ÷ 12 = 20:1, which is above the 15:1 minimum. To conform to ANSI/AVIXA V201.01:2021, all five locations must meet both the checkerboard and the sequential ratios. The result is pass or fail. An earlier edition allowed partial conformance. CTS-I cue: identify the exact function or procedure named in the stem and reject related terms that do a different job."
   },
   {
     "id": 211,
@@ -5799,24 +5799,24 @@
     "domain": "D",
     "task": "Calibrate the AV System",
     "topic": "SPL Meter Class 1 versus Class 2 Tolerances and A/C/Z Weighting",
-    "prompt": "What are the accuracy tolerances of Class 1 and Class 2 SPL meters, and when should A, C, and Z weightings be selected?",
+    "prompt": "Which weighting should you choose on a sound level meter for each use?",
     "choices": [
-      "Class 1 is ±0.2 dB and Class 2 is ±0.5 dB; A for cinema calibration, C for speech, Z for mechanical vibration",
-      "Class 1 is ±0.7 dB and Class 2 is ±1.0 dB; A for speech/ambient, C for loud sound, Z for flat",
-      "Class 1 is ±1.0 dB and Class 2 is ±2.0 dB; A for high-SPL concerts, C for background HVAC noise, Z for speech intelligibility",
-      "Class 1 is ±1.5 dB and Class 2 is ±3.0 dB; A for unweighted acoustic pressure, C for subwoofers, Z for ambient room noise"
+      "A for loud music; C for quiet rooms; Z for speech",
+      "A for quiet rooms and speech; C for loud sound; Z for a flat response",
+      "A for a flat response; C for speech; Z for loud sound",
+      "A for low frequencies; C for high frequencies; Z for speech"
     ],
     "answer": 1,
-    "explanation": "Class 1 (±0.7 dB) and Class 2 (±1.0 dB) SPL meters use A-weighting to match human low-level ear roll-off for HVAC/speech, C-weighting for high-SPL program levels, and Z-weighting (Zero) for an unweighted flat response.",
+    "explanation": "A-weighting matches hearing at low levels, so it suits background noise and speech. C-weighting suits loud sound. Z-weighting is flat. The exam guide gives tolerances of ±0.7 dB for Class 1 meters and ±1.0 dB for Class 2.",
     "source": "Official CTS-I Exam Guide, 2nd ed., Chapter 14, pp. 325-327",
     "chapter": 14,
-    "studyNote": "Class 1 (±0.7 dB) and Class 2 (±1.0 dB) SPL meters use A-weighting to match human low-level ear roll-off for HVAC/speech, C-weighting for high-SPL program levels, and Z-weighting (Zero) for an unweighted flat response. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
     "rationales": [
-      "Not this one: The choice “Class 1 is ±0.2 dB and Class 2 is ±0.5 dB;…mechanical vibration” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Class 1 (±0.7 dB) and Class 2 (±1.0 dB) SPL meters use A-weighting to match human low-level ear roll-off for HVAC/speech, C-weighting for high-SPL program levels, and Z-weighting (Zero) for an unweighted flat response. Best answer: Class 1 is ±0.7 dB and Class 2 is ±1.0 dB; A for speech/ambient, C for loud sound, Z for flat.",
-      "Correct: Class 1 (±0.7 dB) and Class 2 (±1.0 dB) SPL meters use A-weighting to match human low-level ear roll-off for HVAC/speech, C-weighting for high-SPL program levels, and Z-weighting (Zero) for an unweighted flat response. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct.",
-      "Not this one: The choice “Class 1 is ±1.0 dB and Class 2 is ±2.0 dB;…intelligibility” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Class 1 (±0.7 dB) and Class 2 (±1.0 dB) SPL meters use A-weighting to match human low-level ear roll-off for HVAC/speech, C-weighting for high-SPL program levels, and Z-weighting (Zero) for an unweighted flat response. Best answer: Class 1 is ±0.7 dB and Class 2 is ±1.0 dB; A for speech/ambient, C for loud sound, Z for flat.",
-      "Not this one: The choice “Class 1 is ±1.5 dB and Class 2 is ±3.0 dB;…ambient room noise” uses the wrong value, unit, or relationship for the stated quantities. Decisive rule: Class 1 (±0.7 dB) and Class 2 (±1.0 dB) SPL meters use A-weighting to match human low-level ear roll-off for HVAC/speech, C-weighting for high-SPL program levels, and Z-weighting (Zero) for an unweighted flat response. Best answer: Class 1 is ±0.7 dB and Class 2 is ±1.0 dB; A for speech/ambient, C for loud sound, Z for flat."
-    ]
+      "Not this one: A suits quiet levels and C suits loud ones.",
+      "Correct: A-weighting matches hearing at low levels, so it suits background noise and speech. C-weighting suits loud sound. Z-weighting is flat. The exam guide gives tolerances of ±0.7 dB for Class 1 meters and ±1.0 dB for Class 2.",
+      "Not this one: Z is the flat weighting.",
+      "Not this one: Weightings follow how people hear at different levels, not frequency ranges."
+    ],
+    "studyNote": "A-weighting matches hearing at low levels, so it suits background noise and speech. C-weighting suits loud sound. Z-weighting is flat. The exam guide gives tolerances of ±0.7 dB for Class 1 meters and ±1.0 dB for Class 2. CTS-I cue: follow the signal flow and keep acoustic, electrical, and level concepts distinct."
   },
   {
     "id": 217,
